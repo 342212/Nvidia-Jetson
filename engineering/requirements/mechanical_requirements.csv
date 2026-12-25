@@ -1,0 +1,12 @@
+requirement_id,category,parameter,value,unit,module_variant,document,revision,printed_page,table_or_figure,confidence,verification_status,notes
+H001,Envelope,Plan dimensions,100 x 87,mm,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module
+H002,Connector,Molex Mirror Mezz,699,pins,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Mating part number unspecified
+H003,Thermal,Integrated thermal transfer plate,Present,feature,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+H004,Connector,Board-to-board interface,Same connector as T5000,comparison,Jetson AGX Orin 64GB,DA-11926-001,1.2,1,Introduction,HIGH,SOURCE_CHECKED,Explicitly not pin compatible
+H005,Thermal,Temperature at TTP surface,-25 to 80,°C,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Note 1. Not ambient or junction temperature
+H006,Envelope,Module dimensions,100 x 87.0 x 15.29,mm,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Table 4,HIGH,SOURCE_CHECKED,Shared cell. No tolerance stack
+H007,Thermal,Corner holes,4,holes,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Table 4,HIGH,SOURCE_CHECKED,Thermal solution mounting
+H008,Thermal,Corner hole diameter,3.5,mm,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Table 4,HIGH,SOURCE_CHECKED,Do not transfer to PCB drilling
+H009,Thermal,Thermal transfer plate,Additional custom thermal solution required,condition,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Table 4,HIGH,SOURCE_CHECKED,Table note
+H010,Mechanical,Internal drawing spans,92 x 79,mm,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Figure 4,HIGH,SOURCE_CHECKED,Reference only. No datum or tolerance inferred
+H011,Mechanical,Spring screw access holes,4,holes,Jetson AGX Orin 64GB,DA-11926-001,1.2,8,Figure 4,HIGH,SOURCE_CHECKED,Red marks in Orin view. Distinct from corner mounts

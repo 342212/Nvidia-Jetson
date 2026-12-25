@@ -22,3 +22,13 @@ negative tests rejected 9.0.2 and missing tools. Stock template ERC and DRC
 reported violations. PDF, Gerber, board-only STEP and ngspice smoke tests
 worked. See the audit for counts and limitations. No hardware tests ran.
 Recheck activation in future sessions. Await an owner assignment.
+
+## A04 — NVIDIA document extraction
+
+Processed both uploaded revisions independently. Added five CSVs under
+engineering/requirements/ and four guides under documentation/nvidia/.
+Updated tracking, roadmap, changelog and CSV ignore exception. Checked
+145 IDs, numeric value tokens, page references and all 14 comparison tables.
+The 15 conflict and gap records require review before affected design work.
+No vendor PDFs committed. No electrical choices or physical tests.
+Await the next owner brief.

@@ -1,0 +1,44 @@
+requirement_id,category,parameter,value,unit,module_variant,document,revision,printed_page,table_or_figure,confidence,verification_status,notes
+M001,CPU,Architecture,Arm Cortex-A78AE v8.2 64-bit,type,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M002,CPU,Core count,12,cores,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M003,CPU,Maximum frequency,2.2,GHz,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M004,CPU,L2 total,3,MB,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M005,CPU,L3 total,6,MB,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M006,CPU,L1 instruction and data per core,64 + 64,KB,Jetson AGX Orin 64GB,TB_10749-001,1.2,9,CPU,HIGH,SOURCE_CHECKED,Instruction and data respectively
+M007,CPU,L2 per core,256,KB,Jetson AGX Orin 64GB,TB_10749-001,1.2,9,CPU,HIGH,SOURCE_CHECKED,Module capability
+M008,CPU,L3 per cluster,2,MB,Jetson AGX Orin 64GB,TB_10749-001,1.2,9,CPU,HIGH,SOURCE_CHECKED,Module capability
+M009,GPU,Architecture,NVIDIA Ampere,type,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M010,GPU,CUDA cores,2048,cores,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M011,GPU,Tensor cores,64,cores,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M012,GPU,Maximum frequency,1.3,GHz,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M013,GPU,Streaming multiprocessors,16,SM,Jetson AGX Orin 64GB,TB_10749-001,1.2,5,GPU,HIGH,SOURCE_CHECKED,Up to
+M014,GPU,Peak FP32 CUDA,5.3,TFLOPS,Jetson AGX Orin 64GB,TB_10749-001,1.2,5,GPU,HIGH,SOURCE_CHECKED,Rounded relative to B p4
+M015,GPU,Peak sparse INT8 Tensor,170,TOPS,Jetson AGX Orin 64GB,TB_10749-001,1.2,5,GPU,HIGH,SOURCE_CHECKED,GPU only
+M016,AI,INT8 performance,275,TOPS,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,B p4 identifies this as sparse peak
+M017,AI,NVDLA v2.0,2,engines,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M018,AI,Maximum DLA frequency,1.6,GHz,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M019,AI,Peak sparse INT8 DLA,105,TOPS,Jetson AGX Orin 64GB,TB_10749-001,1.2,7,DLA,HIGH,SOURCE_CHECKED,Combined DLAs
+M020,Vision,Accelerator,PVA v2.0,type,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M021,Memory,LPDDR5 capacity,64,GB,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M022,Memory,Bus width,256,bit,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M023,Memory,Bandwidth,204.8,GB/s,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,See B p4
+M024,Memory,Maximum DRAM clock,3200,MHz,Jetson AGX Orin 64GB,TB_10749-001,1.2,10,Memory & Storage,HIGH,SOURCE_CHECKED,Module capability
+M025,Storage,eMMC 5.1,64,GB,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,On module
+M026,Video,H.265 encode alternatives,2x4K60 / 4x4K30 / 8x1080p60 / 16x1080p30,streams,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Also lists H.264 and AV1
+M027,Video,H.265 decode alternatives,1x8K30 / 3x4K60 / 7x4K30 / 11x1080p60 / 22x1080p30,streams,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Also lists H.264 VP9 and AV1
+M028,CPU,Cortex A78AE 64-bit topology,3 x 4,clusters x cores,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,12 cores
+M029,GPU,Ampere CUDA and Tensor,2048 / 64,cores,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,2 GPC and 8 TPC
+M030,AI,Peak sparse INT8,275,TOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module total
+M031,AI,Peak dense INT8,138,TOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module total
+M032,GPU,Peak Tensor INT8,170,TOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Sparse
+M033,GPU,Peak Tensor FP16,85,TFLOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Sparse
+M034,GPU,Peak CUDA FP32,5.32,TFLOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M035,AI,Peak DLA INT8,105,TOPS,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,2 NVDLA 2.0 engines
+M036,Vision,PVA v2,1,engine,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+M037,Memory,LPDDR5 capacity,64,GB,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,256-bit at 3200 MHz
+M038,Memory,Bandwidth,204,GB/s,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,Precision differs from A p4
+M039,Storage,eMMC,64,GB,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,On module
+M040,Storage,NOR boot flash,64,MB,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Separate from eMMC
+M041,Storage,NOR secure key flash,8,MB,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Separate from boot flash
+M042,Video,Hardware decoder,1,engine,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,AV1 H.264 H.265/HEVC VP9 VP8 VC1 MPEG2 MPEG4
+M043,Video,Hardware encoder,1,engine,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,AV1 H.264 H.265/HEVC and VP9 listed. Verify software exposure

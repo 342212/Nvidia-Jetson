@@ -1,0 +1,16 @@
+requirement_id,category,parameter,value,unit,module_variant,document,revision,printed_page,table_or_figure,confidence,verification_status,notes
+C001,Storage,UFS,Support removed,revision change,Jetson AGX Orin 64GB,TB_10749-001,1.2,ii,Document history,MEDIUM,REVIEW_REQUIRED,Residual mentions in Figure 3 p3 and I/O p13. Do not count as available
+C002,Memory,Printed per-pin rate,6400,Gbps/pin,Jetson AGX Orin 64GB,TB_10749-001,1.2,10,Memory & Storage,MEDIUM,REVIEW_REQUIRED,Unit appears inconsistent with 256-bit bus and 204.8 GB/s. No replacement inferred
+C003,Memory,Bandwidth,204,GB/s,Jetson AGX Orin 64GB,DA-11926-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,A Table 1 p4 and p10 give 204.8. Possible rounding
+C004,CSI,D-PHY and C-PHY,1.2 / 1.1,versions,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,Table 2,MEDIUM,REVIEW_REQUIRED,A Table 1 p4 and B Table 1 p5 give 2.1 / 2.0. Confirm before PHY selection
+C005,Serial,UART count,5,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,MEDIUM,REVIEW_REQUIRED,A Tables 1 and 2 pp4 and 13 give four. A Figure 3 p3 separates debug. B Figure 1 p2 also shows debug separately. Counting convention unresolved
+C006,Serial,UART4 RX and CTS,H6 / L6,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,17,Table 11,MEDIUM,REVIEW_REQUIRED,Table 14 pp25 and 27 gives RGMII_RD2 and GPIO02. Page 26 lists UART4_RX and UART4_CTS at L48 and L49. Hold mapping
+C007,PCIe,Up to four controllers,4,controllers,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,PCIe,MEDIUM,REVIEW_REQUIRED,Table 5 pp9-10 config 2 names C0 C1 C4 C5 C7. Check allowed combinations and software
+C008,Supply,SYS_VIN_SV,3.3,V,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 3,MEDIUM,REVIEW_REQUIRED,Table 1 p6 also lists SV. Prose states two main supplies plus backup and Figure 1 p2 shows HV MV and BBATT. Confirm role
+C009,Display,eDP version,1.4,revision,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,MEDIUM,REVIEW_REQUIRED,A Table 1 p4 gives 1.4a. Verify DSCT wording before relying on compression
+C010,Display,H48 SoC label,RSVD,label,Jetson AGX Orin 64GB,DA-11926-001,1.2,10,Table 6,MEDIUM,REVIEW_REQUIRED,Table 14 p25 says SNN. Neither establishes a usable output
+C011,CSI,Orin virtual channel camera maximum,Unspecified,gap,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,MEDIUM,REVIEW_REQUIRED,A Table 1 p4 gives 16 via VCs. B figure of 32 cameras is Thor only
+C012,Audio,Second DMIC location,Incomplete,gap,Jetson AGX Orin 64GB,DA-11926-001,1.2,14,Table 8,MEDIUM,REVIEW_REQUIRED,H53 and J54 blank in Orin columns. Two DMICs listed in Table 1 p6
+C013,Serial,I2C mapping coverage,Partial,gap,Jetson AGX Orin 64GB,DA-11926-001,1.2,15,Table 9,MEDIUM,REVIEW_REQUIRED,Eight interfaces stated p14. Table does not establish eight selectable pairs
+C014,Ethernet,MGBE note reference,Note 1,reference,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,MEDIUM,REVIEW_REQUIRED,Thor-side marker points to TTP temperature note. No additional Orin Ethernet constraint
+C015,Connector,Pin coverage,Differences only,gap,Jetson AGX Orin 64GB,DA-11926-001,1.2,20,Table 14,MEDIUM,REVIEW_REQUIRED,Pages 20-27 exclude common entries. No definitive pin or electrical table

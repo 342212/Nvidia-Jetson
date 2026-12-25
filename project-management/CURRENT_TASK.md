@@ -1,3 +1,3 @@
 # Current task
 
-A03 — KiCad 10 environment audit — VERIFIED. No task is active.
+A04 — NVIDIA document extraction — VERIFIED. No task is active.
