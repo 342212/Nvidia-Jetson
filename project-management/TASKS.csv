@@ -1,3 +1,4 @@
 task_id,phase,title,reasoning_level,dependencies,status,deliverables,validation,commit,notes
 A01,A,Repository initialization,LIGHT,,VERIFIED,Directory structure and project records,Structure and Git checks,e412b96640598285b2b6510a6b787bcf01811ae0,Repository checks only
-A02,A,Persistent project instructions,LIGHT,A01,VERIFIED,AGENTS.md and tracking records,Rule coverage and tracking consistency,,Locate commit with git log --grep=A02
+A02,A,Persistent project instructions,LIGHT,A01,VERIFIED,AGENTS.md and tracking records,Rule coverage and tracking consistency,10739e43a8544f3ba393118c5754bcd9aaceffa9,Documentation only
+A03,A,KiCad 10 environment audit,,A02,VERIFIED,Environment checker and setup guide and JSON inventory,CLI gates and template and SPICE checks,,Audit only. See git log --grep=A03

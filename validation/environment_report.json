@@ -1,0 +1,103 @@
+{
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "architecture": "x86_64",
+  "uid": 1000,
+  "required": {
+    "python3": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "version": "3.12.14"
+    },
+    "git": {
+      "path": "/usr/local/bin/git",
+      "version": "git version 2.56.1"
+    },
+    "kicad-cli": {
+      "path": "/workspace/kicad10/usr/bin/kicad-cli",
+      "version": "10.0.9"
+    }
+  },
+  "optional": {
+    "kicad": {
+      "path": "/workspace/kicad10/usr/bin/kicad",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "eeschema": {
+      "path": "/workspace/kicad10/usr/bin/eeschema",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "pcbnew": {
+      "path": "/workspace/kicad10/usr/bin/pcbnew",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "gh": {
+      "path": "/usr/bin/gh",
+      "version": "gh version 2.46.0 (2025-01-13 Debian 2.46.0-3)"
+    },
+    "ngspice": {
+      "path": "/workspace/kicad10/usr/bin/ngspice",
+      "version": "47"
+    },
+    "Xyce": {
+      "path": null,
+      "version": null
+    },
+    "xschem": {
+      "path": null,
+      "version": null
+    },
+    "freecad": {
+      "path": "/usr/bin/freecad",
+      "version": "1.0.0+dfsg-8+deb13u3"
+    },
+    "openscad": {
+      "path": "/usr/bin/openscad",
+      "version": "2021.01-8"
+    },
+    "blender": {
+      "path": "/usr/bin/blender",
+      "version": "4.3.2+dfsg-2"
+    },
+    "inkscape": {
+      "path": "/usr/bin/inkscape",
+      "version": "1.4-6"
+    }
+  },
+  "python_modules_visible": {
+    "pcbnew": false,
+    "kipy": false
+  },
+  "library_search_paths": {
+    "symbols": {
+      "path": "/workspace/kicad10/usr/share/kicad/symbols",
+      "directory_exists": true
+    },
+    "footprints": {
+      "path": "/workspace/kicad10/usr/share/kicad/footprints",
+      "directory_exists": true
+    },
+    "3dmodels": {
+      "path": "/usr/share/kicad/3dmodels",
+      "directory_exists": false
+    },
+    "template": {
+      "path": "/workspace/kicad10/usr/share/kicad/template",
+      "directory_exists": true
+    }
+  },
+  "cli_help": {
+    "root": true,
+    "sch": true,
+    "pcb": true,
+    "sch erc": true,
+    "pcb drc": true,
+    "sch export pdf": true,
+    "pcb export pdf": true,
+    "pcb export gerbers": true,
+    "pcb export step": true
+  },
+  "kicad_major_10": true,
+  "required_cli_preflight_passed": true
+}

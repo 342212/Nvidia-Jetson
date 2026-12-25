@@ -12,4 +12,4 @@
 | H | PCB engineering |
 | I | Validation and manufacturing |
 
-Only A01 and A02 are defined in the [task register](project-management/TASKS.csv).
+A01 through A03 are defined in the [task register](project-management/TASKS.csv).

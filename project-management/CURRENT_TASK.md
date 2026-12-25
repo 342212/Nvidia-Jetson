@@ -1,3 +1,3 @@
 # Current task
 
-A02 — Persistent project instructions — VERIFIED. No task is active.
+A03 — KiCad 10 environment audit — VERIFIED. No task is active.
