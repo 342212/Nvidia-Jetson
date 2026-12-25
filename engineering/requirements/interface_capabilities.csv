@@ -1,0 +1,66 @@
+requirement_id,category,parameter,value,unit,module_variant,document,revision,printed_page,table_or_figure,confidence,verification_status,notes
+I001,PCIe,Gen4 maximum arrangement,2 x8 / 1 x4 / 2 x1,links,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Shared UPHY. No simultaneous availability assumed
+I002,PCIe,Gen4 lanes,22,lanes,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,I/O,HIGH,SOURCE_CHECKED,All root port. Only some endpoint
+I003,USB,USB 3.2,3,ports,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Shares UPHY with PCIe and MGBE
+I004,USB,USB 2.0,4,ports,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I005,Ethernet,GbE,1,interface,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I006,Ethernet,10 Gigabit Ethernet XFI,1,interface,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,I/O,HIGH,SOURCE_CHECKED,Module capability
+I007,Display,Multimode output,1,interface,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,8K60 DP 1.4a with MST / eDP 1.4a / HDMI 2.1
+I008,Display,DP MST,2,displays,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,I/O,HIGH,SOURCE_CHECKED,One physical interface
+I009,CSI,MIPI CSI-2,16,lanes,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I010,CSI,Camera maximum,6,cameras,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,16 via virtual channels
+I011,CSI,D-PHY 2.1 maximum,40,Gbps,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,Version disputed by A Table 2
+I012,CSI,C-PHY 2.0 maximum,164,Gbps,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,Version disputed by A Table 2
+I013,CSI,D-PHY revision,1.2,revision,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,Table 2,MEDIUM,REVIEW_REQUIRED,40 Gbps maximum
+I014,CSI,C-PHY revision,1.1,revision,Jetson AGX Orin 64GB,TB_10749-001,1.2,13,Table 2,MEDIUM,REVIEW_REQUIRED,164 Gbps maximum
+I015,Serial,UART,4,interfaces,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,MEDIUM,REVIEW_REQUIRED,Figure 3 separately shows debug UART
+I016,Serial,SPI,3,interfaces,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I017,Serial,I2C,8,interfaces,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I018,Serial,CAN,2,interfaces,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I019,Audio,I2S,4,interfaces,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,DMIC and DSPK also listed
+I020,Control,PWM,4,outputs,Jetson AGX Orin 64GB,TB_10749-001,1.2,3,Figure 3,HIGH,SOURCE_CHECKED,GPIOs also shown
+I021,PCIe,Lane count,22,lanes,Jetson AGX Orin 64GB,DA-11926-001,1.2,2,Figure 1,HIGH,SOURCE_CHECKED,USB 3.2 and MGBE share with PCIe
+I022,PCIe,Gen4 arrangement,2 x8 / 1 x4 / 2 x1,links,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Endpoint only on the two x8. One lane of one x8 shared with MGBE
+I023,PCIe,Gen4 controllers up to,4,controllers,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,PCIe,MEDIUM,REVIEW_REQUIRED,Compare Table 5 config 2
+I024,USB,USB 2.0,4,ports,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Shared table cell
+I025,USB,USB 3.2 Gen2,3,ports,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,10 Gbps. Check P0 sharing
+I026,Ethernet,RGMII,10 / 100 / 1000,Mbit/s,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Orin cell specifies RGMII despite combined row heading
+I027,Ethernet,MGBE XFI,1,interface,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,10 Gbps shared with one PCIe lane
+I028,Ethernet,XFI MDIO,Present,feature,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Multi-Gigabit Ethernet,HIGH,SOURCE_CHECKED,One MGBE controller
+I029,UPHY,Blocks,3,blocks,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,UPHY Mapping Options,HIGH,SOURCE_CHECKED,Options only
+I030,UPHY,UPHY0 lane 0 config 1,USB 3.2 P0,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Table 5,HIGH,SOURCE_CHECKED,Mutually exclusive with config 2
+I031,UPHY,UPHY0 lane 0 config 2,PCIe x1 C0 RP,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Table 5,HIGH,SOURCE_CHECKED,Replaces USB P0
+I032,UPHY,UPHY0 lanes 1 and 2,USB 3.2 P1 and P2,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Table 5,HIGH,SOURCE_CHECKED,Both configs respectively
+I033,UPHY,UPHY0 lane 3,PCIe x1 C1 RP,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Table 5,HIGH,SOURCE_CHECKED,Both configs
+I034,UPHY,UPHY0 lanes 4 to 7,PCIe x4 C4 RP,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,9,Table 5,HIGH,SOURCE_CHECKED,Both configs. Merged cells
+I035,UPHY,UPHY1 lanes 0 to 7,PCIe x8 C5 RP/EP,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,10,Table 5,HIGH,SOURCE_CHECKED,Both configs
+I036,UPHY,UPHY2 lane 4 config 1,MGBE C0,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,10,Table 5,HIGH,SOURCE_CHECKED,Other shaded cells carry no assignment
+I037,UPHY,UPHY2 lanes 0 to 7 config 2,PCIe x8 C7 RP/EP,option,Jetson AGX Orin 64GB,DA-11926-001,1.2,10,Table 5,HIGH,SOURCE_CHECKED,Replaces config 1 MGBE
+I038,Display,Multimode output,1,interface,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,8K60 or 2x4K60. eDP 1.4 HBR3 MST DSCT as printed and HDMI 2.1
+I039,Display,HDMI DP eDP,Single interface with MST,feature,Jetson AGX Orin 64GB,DA-11926-001,1.2,10,HDMI and DisplayPort,HIGH,SOURCE_CHECKED,Alternative modes
+I040,Display,D52/D51 module names,HDMI_DP2_TX0_N / HDMI_DP2_TX0_P,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,11,Table 6,HIGH,SOURCE_CHECKED,Orin SoC group HS_DISP0. Module and SoC indices differ
+I041,CSI,MIPI CSI-2,16,lanes,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,Virtual channel count blank on Orin side
+I042,CSI,D-PHY 2.1,40,Gbps,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,6 x2 or 4 x4
+I043,CSI,C-PHY 2.0,164,Gbps,Jetson AGX Orin 64GB,DA-11926-001,1.2,5,Table 1,HIGH,SOURCE_CHECKED,6 x2 or 4 x3 + 2 x1 or 4 x4
+I044,CSI,Camera or serializer groupings,4 x4 / 3 x4 + 2 x2 / 2 x4 + 4 x2 / 1 x4 + 5 x2 / 6 x2,options,Jetson AGX Orin 64GB,DA-11926-001,1.2,12,CSI,HIGH,SOURCE_CHECKED,No lane assignment
+I045,Clock,CAM MCLK,2,clocks,Jetson AGX Orin 64GB,DA-11926-001,1.2,2,Figure 1,HIGH,SOURCE_CHECKED,Module capability
+I046,Clock,General purpose clocks,2,clocks,Jetson AGX Orin 64GB,DA-11926-001,1.2,2,Figure 1,HIGH,SOURCE_CHECKED,Module capability
+I047,Storage,SDMMC on SDCARD pins,1,interface,Jetson AGX Orin 64GB,DA-11926-001,1.2,13,SDIO and SD Card,HIGH,SOURCE_CHECKED,SD Card or SDIO
+I048,Audio,I2S,4,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I049,Audio,I2S3_SCLK at C59,GP206_DAP4_CLK,label,Jetson AGX Orin 64GB,DA-11926-001,1.2,13,Table 7,HIGH,SOURCE_CHECKED,Module and SoC numbering differ
+I050,Audio,DMIC,2,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I051,Audio,C61 and B62,GPIO9 and GPIO8,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,14,Table 8,HIGH,SOURCE_CHECKED,DMIC3_CLK and DMIC3_DAT respectively. Do not fill blank Orin cells
+I052,Audio,DSPK,1,interface,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Module capability
+I053,Serial,I2C,8,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Includes DP_AUX per p14
+I054,Serial,J52 and J53,DP1_AUX_CH_P / DP1_AUX_CH_N,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,15,Table 9,HIGH,SOURCE_CHECKED,I2C4 CLK and DAT at SoC. Do not double count
+I055,Serial,SPI,3,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,16,Table 10,HIGH,SOURCE_CHECKED,SPI1 and SPI3 show CS0 and CS1. SPI2 shows CS0
+I056,Serial,UART up to,5,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,17,Table 11,MEDIUM,REVIEW_REQUIRED,UART3 debug. UART1 and UART4 strap labels. UART2 DDRCODE labels
+I057,Debug,UART3 TX and RX,H62 / K60,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,17,Table 11,HIGH,SOURCE_CHECKED,Debug only in table
+I058,Control,PWM up to,4,pins,Jetson AGX Orin 64GB,DA-11926-001,1.2,18,Table 12,HIGH,SOURCE_CHECKED,K62 FAN_PWM and H52 GPIO27 shown. Blank cells excluded
+I059,Serial,CAN,2,interfaces,Jetson AGX Orin 64GB,DA-11926-001,1.2,18,Table 13,HIGH,SOURCE_CHECKED,D59 and F58 show CAN0 DOUT and DIN
+I060,Serial,CAN1 DOUT and DIN,H61 / B61,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,19,Table 13,HIGH,SOURCE_CHECKED,Do not renumber using Thor
+I061,Control,Fan,PWM and tach input,feature,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Shared cell
+I062,Wireless,WiFi,External solution required,condition,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Shared cell
+I063,Debug,JTAG and debug UART,Supported,feature,Jetson AGX Orin 64GB,DA-11926-001,1.2,19,Debug,HIGH,SOURCE_CHECKED,Module capability
+I064,Control,System signals,"Power/reset handshake, force recovery, WDT reset",functions,Jetson AGX Orin 64GB,DA-11926-001,1.2,2,Figure 1,HIGH,SOURCE_CHECKED,No sequencing or logic levels specified
+I065,Connector,A14 and A15,UPHY_RX8_N / UPHY_RX8_P,labels,Jetson AGX Orin 64GB,DA-11926-001,1.2,20,Table 14,HIGH,SOURCE_CHECKED,Difference example only. No pinout inference

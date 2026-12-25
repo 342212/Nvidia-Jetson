@@ -1,0 +1,12 @@
+requirement_id,category,parameter,value,unit,module_variant,document,revision,printed_page,table_or_figure,confidence,verification_status,notes
+P001,Power,Module range,15 to 60,W,Jetson AGX Orin 64GB,TB_10749-001,1.2,4,Table 1,HIGH,SOURCE_CHECKED,64GB column only
+P002,Power,Optimized budgets,15 / 30 / 50,W,Jetson AGX Orin 64GB,TB_10749-001,1.2,14,Power Profiles,HIGH,SOURCE_CHECKED,Alternative modes
+P003,Power,MAXN up to,60,W,Jetson AGX Orin 64GB,TB_10749-001,1.2,14,Power Profiles,HIGH,SOURCE_CHECKED,Module performance mode
+P004,Power,Module modes,15 / 30 / 50,W,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Maximum up to 60 W
+P005,Power,MAXN up to,60,W,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 2,HIGH,SOURCE_CHECKED,No carrier load or transient budget specified
+P006,Supply,SYS_VIN_HV,7 to 20,V,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 3,HIGH,SOURCE_CHECKED,Shared cell. Input range
+P007,Supply,SYS_VIN_MV,5,V,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 3,HIGH,SOURCE_CHECKED,Shared cell. Nominal
+P008,Supply,SYS_VIN_SV,3.3,V,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 3,MEDIUM,REVIEW_REQUIRED,Shared cell. Nominal. External supply obligation unresolved
+P009,RTC,PMIC_BBATT D37,1.85 to 5.5,V,Jetson AGX Orin 64GB,DA-11926-001,1.2,7,Table 3,HIGH,SOURCE_CHECKED,Shared cell. Nominal backup input with system off. Non-rechargeable cells only
+P010,RTC,PMIC_BBATT direction,Input only,direction,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Non-rechargeable cells only
+P011,RTC,Accuracy,±11,s/day,Jetson AGX Orin 64GB,DA-11926-001,1.2,6,Table 1,HIGH,SOURCE_CHECKED,Orin only
