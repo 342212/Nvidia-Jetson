@@ -8,9 +8,7 @@
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups
-*-cache*
 *-bak
-*-bak*
 *~
 ~*
 _autosave-*
@@ -32,6 +30,7 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+!/project-management/TASKS.csv
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
@@ -41,3 +40,42 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Local backups and KiCad locks
+*.kicad_*.lck
+*.kicad_*.lock
+*.bak.*
+backups/
+*.swp
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Simulation scratch files
+/hardware/simulations/tmp/
+/hardware/simulations/**/*.raw
+/hardware/simulations/**/*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.secrets/
+secrets/
+credentials.json
+credentials.local.*
+*.pem
+*.key
+*.p12
+*.pfx
