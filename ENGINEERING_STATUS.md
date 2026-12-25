@@ -1,15 +1,17 @@
 # REV-A engineering status
 
-Phase A — Engineering foundation. A01 and A02 are VERIFIED for repository and documentation checks only. No task is active.
+Phase A · A04-R complete. No task is active. [A05](project-management/NEXT_TASK.md)
+is the recommended next assignment.
 
-A03 — VERIFIED for the [environment audit](documentation/ENVIRONMENT.md).
-Activate KiCad 10 per the [setup guide](documentation/KICAD_SETUP.md) before use.
-The system default remains KiCad 9.
+| Task | Verification boundary |
+| --- | --- |
+| A01 | VERIFIED · repository structure |
+| A02 | VERIFIED · persistent instructions |
+| A03 | VERIFIED · isolated KiCad environment audit |
+| A04 | VERIFIED · source extraction only |
+| A04-R | VERIFIED · [repository and engineering audit](engineering/reviews/A04-R_REPOSITORY_AUDIT.md) |
 
-A04 — VERIFIED for [source extraction](documentation/nvidia/SOURCE_REGISTER.md) only.
-Review the [open evidence gaps](documentation/nvidia/MISSING_REFERENCES.md) before design.
-
-Electrical design, component selection and PCB architecture remain open.
-No hardware has been validated or released for fabrication.
-
-See the [next task](project-management/NEXT_TASK.md) and [blockers](project-management/BLOCKERS.md).
+There is no native project or electrical implementation. No design has been
+approved, physically tested or released. Resolve [open risks](engineering/risks/INITIAL_RISK_REGISTER.csv)
+before affected decisions. Use the [exact version checks](VALIDATION.md)
+before engineering work. The default system KiCad is 9.0.2.

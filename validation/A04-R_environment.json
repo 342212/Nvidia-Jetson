@@ -1,0 +1,182 @@
+{
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "architecture": "x86_64",
+  "uid": 1000,
+  "required": {
+    "python3": {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "version": "3.12.14"
+    },
+    "git": {
+      "path": "/usr/local/bin/git",
+      "version": "git version 2.56.1"
+    },
+    "kicad-cli": {
+      "path": "/workspace/kicad10/usr/bin/kicad-cli",
+      "version": "10.0.9"
+    }
+  },
+  "optional": {
+    "kicad": {
+      "path": "/workspace/kicad10/usr/bin/kicad",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "eeschema": {
+      "path": "/workspace/kicad10/usr/bin/eeschema",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "pcbnew": {
+      "path": "/workspace/kicad10/usr/bin/pcbnew",
+      "version": null,
+      "suite_version": "10.0.9"
+    },
+    "gh": {
+      "path": "/usr/bin/gh",
+      "version": "gh version 2.46.0 (2025-01-13 Debian 2.46.0-3)"
+    },
+    "ngspice": {
+      "path": "/workspace/kicad10/usr/bin/ngspice",
+      "version": "47"
+    },
+    "Xyce": {
+      "path": null,
+      "version": null
+    },
+    "xschem": {
+      "path": null,
+      "version": null
+    },
+    "freecad": {
+      "path": "/usr/bin/freecad",
+      "version": "1.0.0+dfsg-8+deb13u3"
+    },
+    "openscad": {
+      "path": "/usr/bin/openscad",
+      "version": "2021.01-8"
+    },
+    "blender": {
+      "path": "/usr/bin/blender",
+      "version": "4.3.2+dfsg-2"
+    },
+    "inkscape": {
+      "path": "/usr/bin/inkscape",
+      "version": "1.4-6"
+    }
+  },
+  "python_modules_visible": {
+    "pcbnew": false,
+    "kipy": false
+  },
+  "library_search_paths": {
+    "symbols": {
+      "path": "/workspace/kicad10/usr/share/kicad/symbols",
+      "directory_exists": true
+    },
+    "footprints": {
+      "path": "/workspace/kicad10/usr/share/kicad/footprints",
+      "directory_exists": true
+    },
+    "3dmodels": {
+      "path": "/usr/share/kicad/3dmodels",
+      "directory_exists": false
+    },
+    "template": {
+      "path": "/workspace/kicad10/usr/share/kicad/template",
+      "directory_exists": true
+    }
+  },
+  "cli_help": {
+    "root": true,
+    "sch": true,
+    "pcb": true,
+    "sch erc": true,
+    "pcb drc": true,
+    "sch export pdf": true,
+    "pcb export pdf": true,
+    "pcb export gerbers": true,
+    "pcb export step": true
+  },
+  "kicad_major_10": true,
+  "required_cli_preflight_passed": true,
+  "audit": {
+    "task": "A04-R",
+    "branch": "work",
+    "baseline": "9fdb1af6641718e8a5fa6b618ef57a7f0e96b843",
+    "remote_work_before_push": "9fdb1af6641718e8a5fa6b618ef57a7f0e96b843",
+    "remote_main_at_inspection": "79bd0f513c0ae5877a8b246d8ff70079f4d695a7",
+    "baseline_tree": "c4bcb3a5ea564ac78f8e1e7acc14fb31b4b5ea3e",
+    "remote": "https://github.com/342212/Nvidia-Jetson.git",
+    "git_read": "verified",
+    "push_dry_run": "up to date",
+    "write_evidence": "Pre-commit snapshot. Check git ls-remote origin refs/heads/work against the delivered commit.",
+    "activation": "source /workspace/kicad10/activate",
+    "system_kicad_package": "9.0.2+dfsg-1",
+    "library_packages": {
+      "kicad-symbols": "10.0.9-1~bpo13+1",
+      "kicad-footprints": "10.0.9-1~bpo13+1"
+    },
+    "binding_probe": {
+      "interpreter": "/usr/bin/python3",
+      "PYTHONPATH": "/workspace/kicad10/usr/lib/python3/dist-packages",
+      "pcbnew_build": "10.0.9+1"
+    },
+    "preflight": {
+      "command": "python3 scripts/verification/check_environment.py",
+      "exit": 0,
+      "matches_A03_inventory": true,
+      "missing_tools_exit": 1
+    },
+    "project": {
+      "native_files": 0,
+      "erc": "not run",
+      "drc": "not run",
+      "physical_tests": "not run"
+    },
+    "tool_checks": {
+      "scope": "Temporary empty and deliberately truncated files outside checkout. Native CLI error and warning defaults. No project inputs.",
+      "schematic_pdf_pages": 1,
+      "gerber_layer": "F.Cu",
+      "step": "not rerun",
+      "gui": "not tested",
+      "spice": {
+        "command": "ngspice -n -b smoke.cir",
+        "input": "existing A03 standalone operating point fixture, 1 V across 1 kOhm",
+        "exit": 0,
+        "node_n_V": 1.0,
+        "source_branch_A": -0.001,
+        "integrated_gui": "not tested"
+      },
+      "erc": {
+        "command": "kicad-cli sch erc --format json --exit-code-violations -o REPORT INPUT",
+        "empty_exit": 0,
+        "empty_violations": [],
+        "default_ignored_checks": [
+          "single_global_label",
+          "four_way_junction",
+          "simulation_model_issue",
+          "footprint_filter"
+        ],
+        "truncated_exit": 3,
+        "truncated_result": "Failed to load schematic"
+      },
+      "drc": {
+        "command": "kicad-cli pcb drc --format json --exit-code-violations -o REPORT INPUT",
+        "empty_exit": 5,
+        "empty_violations": [
+          "invalid_outline"
+        ],
+        "default_ignored_checks": [
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch"
+        ],
+        "truncated_exit": 3,
+        "truncated_result": "Failed to load board: Expecting ''('' in 'broken.kicad_pcb', line 2, offset 1."
+      }
+    }
+  }
+}

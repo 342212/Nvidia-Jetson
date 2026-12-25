@@ -32,3 +32,15 @@ Updated tracking, roadmap, changelog and CSV ignore exception. Checked
 The 15 conflict and gap records require review before affected design work.
 No vendor PDFs committed. No electrical choices or physical tests.
 Await the next owner brief.
+
+## A04-R — Repository reconciliation and audit
+
+Started from clean work at 9fdb1af. Verified A01–A04 within their original
+scopes. Added the [audit](../engineering/reviews/A04-R_REPOSITORY_AUDIT.md),
+[environment results](../validation/A04-R_environment.json),
+[matrix](reports/A04-R_TASK_MATRIX.csv) and [risk register](../engineering/risks/INITIAL_RISK_REGISTER.csv).
+Reconciled tracking and two Git ignore exceptions. Checked source hashes,
+schema, references, local links and Git diffs. Disposable native controls
+produced the expected missing-outline error and rejected truncated inputs.
+The existing A03 SPICE fixture ran successfully. No project or physical
+tests ran. See [blockers](BLOCKERS.md). A05 is recommended and unstarted.

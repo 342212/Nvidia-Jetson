@@ -32,6 +32,8 @@ fp-info-cache
 *.csv
 !/project-management/TASKS.csv
 !/engineering/requirements/*.csv
+!/engineering/risks/INITIAL_RISK_REGISTER.csv
+!/project-management/reports/A04-R_TASK_MATRIX.csv
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip

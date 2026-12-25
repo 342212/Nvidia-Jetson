@@ -1,0 +1,11 @@
+task_id,title,status,commit,expected,existing,missing,technical_assessment,validation_evidence
+A01,Repository initialization,VERIFIED,e412b96640598285b2b6510a6b787bcf01811ae0,"50 leaf directories, 8 root guides, 2 Git files and 5 management files",All 65 initial paths retained,None,Original 10-column register and two task rows. Structural scope only,"Tree comparison, ignore and link checks"
+A02,Persistent engineering instructions,VERIFIED,10739e43a8544f3ba393118c5754bcd9aaceffa9,Root AGENTS.md,12 sections unchanged since A02,None,"Task isolation, source fields, design restrictions and approval boundaries present","Git blob comparison, 7 fields and 7 states checked"
+A03,KiCad 10 environment verification,VERIFIED,09c5810f45263c4e1d3be0b220169a3bed58ce56,"Checker, environment and setup guides and environment JSON",All 4 present,None for audit,Activated CLI matches 10.0.9. Major-only checker cannot enforce patch or binding,"A04-R_environment.json, native controls and ngspice fixture"
+A04,NVIDIA technical documentation extraction,VERIFIED,9fdb1af6641718e8a5fa6b618ef57a7f0e96b843,5 extraction CSVs and 4 NVIDIA guides,All 9 present,None for extraction,Source-level claims only. 25 rows require review including 15 conflict records,"Both hashes, printed pages, value tokens, table ranges and semantic sampling"
+A04-R,Repository reconciliation and audit,VERIFIED,,"Report, environment JSON, matrix and risk register",All 4 present,None for reconciliation,No design approval. Open risks retained,"Schema, references, diff and baseline checks"
+A05,Official engineering documentation acquisition,NOT_STARTED,,Official source set and gap inventory,No completed deliverable,Official source set and gap inventory,Not assessed,No execution in A04-R
+A06,Engineering requirements database,NOT_STARTED,,Traceable engineering requirements,No completed deliverable,Traceable engineering requirements,Not assessed,No execution in A04-R
+A07,Native KiCad 10 project initialization,NOT_STARTED,,Clean native project,No completed deliverable,Clean native project,Not assessed,No execution in A04-R
+A08,Automated engineering validation,NOT_STARTED,,Automated checks,No completed deliverable,Automated checks,Not assessed,No execution in A04-R
+A09,GitHub Actions integration,NOT_STARTED,,CI workflow,No completed deliverable,CI workflow,Not assessed,No execution in A04-R
