@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "79ca1774-b622-5a58-8bea-343eb4e4a310")
+	(paper "A3")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "S20  /  USB Type-C")
+	)
+	(lib_symbols)
+	(text "VERIFICATION"
+		(exclude_from_sim no)
+		(at 21 57.4 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "09d17fdb-ad2b-567c-9823-dec809fd41e5")
+	)
+	(text "A07-P structure   /   A05 sources   /   A06 requirements   /   A07 acceptance"
+		(exclude_from_sim no)
+		(at 54 51.8 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "1041e0a2-8f34-59d3-a52f-7d9e1dfec298")
+	)
+	(text "G05   /   USB"
+		(exclude_from_sim no)
+		(at 202 24 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "17592ad2-672d-5d27-b63b-decd0bb6ce2f")
+	)
+	(text "OBJECTIVE"
+		(exclude_from_sim no)
+		(at 21 35 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "2260e7ee-bd0a-5f8f-944c-2c81a256a25f")
+	)
+	(text "Structure only. Electrical and physical verification pending."
+		(exclude_from_sim no)
+		(at 54 57.4 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "36971dd4-12e3-5b37-9482-2395ed85ee61")
+	)
+	(text "Assess cable orientation and port roles."
+		(exclude_from_sim no)
+		(at 54 35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "4a4b0fbc-265a-55ba-b51c-dc2d4192f20d")
+	)
+	(text "Port allocation and power direction"
+		(exclude_from_sim no)
+		(at 54 40.6 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "57445621-7fe9-58a4-98d6-d9c6bc1964cd")
+	)
+	(text "20   /   USB Type-C"
+		(exclude_from_sim no)
+		(at 21 24 0)
+		(effects
+			(font
+				(size 3.1 3.1)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "85168e24-bbff-587a-b168-6f85702d8283")
+	)
+	(text "Type-C specification and routing guidance"
+		(exclude_from_sim no)
+		(at 54 46.2 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "d16a524e-f0ff-5eab-9730-6c6d47e6adb9")
+	)
+	(text "TASKS"
+		(exclude_from_sim no)
+		(at 21 51.8 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "df8fd64a-7825-525b-bd7e-21f668dd090f")
+	)
+	(text "DEPENDENCIES"
+		(exclude_from_sim no)
+		(at 21 40.6 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "f9121cc4-ebfd-5687-9956-232bd03e4c23")
+	)
+	(text "REFERENCES"
+		(exclude_from_sim no)
+		(at 21 46.2 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "fba00037-b473-5753-92e6-f3682214b3ef")
+	)
+	(polyline
+		(pts
+			(xy 21 30) (xy 202 30)
+		)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "1a42c769-70e1-5a6e-bbf1-2543499802a3")
+	)
+)

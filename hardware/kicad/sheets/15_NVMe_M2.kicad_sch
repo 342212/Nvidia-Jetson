@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9487e93c-182a-5fe3-b7a1-c1e12738ea74")
+	(paper "A3")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "S15  /  NVMe M.2")
+	)
+	(lib_symbols)
+	(text "OBJECTIVE"
+		(exclude_from_sim no)
+		(at 21 35 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "258528aa-0ac7-56d5-99ac-57a367f1d2bc")
+	)
+	(text "Storage requirements and M.2 specification"
+		(exclude_from_sim no)
+		(at 54 46.2 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "2af7bb7c-ea3e-5f43-aaf0-9e77c6fd0746")
+	)
+	(text "TASKS"
+		(exclude_from_sim no)
+		(at 21 51.8 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "305a1471-7c9c-520d-867b-140f50a7d315")
+	)
+	(text "REFERENCES"
+		(exclude_from_sim no)
+		(at 21 46.2 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "9ff14626-f4e0-5272-bba2-c594eae65bd7")
+	)
+	(text "Boot support and lane allocation"
+		(exclude_from_sim no)
+		(at 54 40.6 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "a58fdea2-b664-592d-ab91-468ad7c69cf6")
+	)
+	(text "A07-P structure   /   A05 sources   /   A06 requirements   /   A07 acceptance"
+		(exclude_from_sim no)
+		(at 54 51.8 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "b2b1eb9e-3eab-5db4-99d0-e2ec099ef82e")
+	)
+	(text "DEPENDENCIES"
+		(exclude_from_sim no)
+		(at 21 40.6 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "b66bb864-7549-5e03-a15a-b99ef84cb7cb")
+	)
+	(text "G03   /   High-speed storage and expansion"
+		(exclude_from_sim no)
+		(at 202 24 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "ba41c2a8-9e3e-5e26-b1cf-445e92d31fdf")
+	)
+	(text "15   /   NVMe M.2"
+		(exclude_from_sim no)
+		(at 21 24 0)
+		(effects
+			(font
+				(size 3.1 3.1)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "bab7537c-fbf3-5e33-902f-19608cf0a768")
+	)
+	(text "Structure only. Electrical and physical verification pending."
+		(exclude_from_sim no)
+		(at 54 57.4 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "bef2847e-fd74-5e0f-82c9-e26365c3b9f9")
+	)
+	(text "VERIFICATION"
+		(exclude_from_sim no)
+		(at 21 57.4 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "c17b572b-f10c-5de7-beb7-751fd6b17c2f")
+	)
+	(text "Assess storage interface feasibility."
+		(exclude_from_sim no)
+		(at 54 35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "f38888ed-663e-5b44-a899-1c4ccc99c4ef")
+	)
+	(polyline
+		(pts
+			(xy 21 30) (xy 202 30)
+		)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "fb10adc0-637b-5b0d-a991-9c6b85e54942")
+	)
+)

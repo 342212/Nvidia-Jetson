@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e5061408-97c7-5246-a7a1-3077e466f5df")
+	(paper "A3")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "S14  /  PCIe expansion")
+	)
+	(lib_symbols)
+	(text "UPHY sharing and mechanical envelope"
+		(exclude_from_sim no)
+		(at 54 40.6 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "079753d5-139e-52a4-aaed-1467ffa41dd4")
+	)
+	(text "VERIFICATION"
+		(exclude_from_sim no)
+		(at 21 57.4 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "1455c150-e05f-5378-8117-c15f95e7fec4")
+	)
+	(text "TASKS"
+		(exclude_from_sim no)
+		(at 21 51.8 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "1cc949b4-b13c-523a-9c07-57973e3ecf8e")
+	)
+	(text "OBJECTIVE"
+		(exclude_from_sim no)
+		(at 21 35 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "2a1d948f-8348-597f-ba16-3b9542c5ba7f")
+	)
+	(text "Assess expansion link availability."
+		(exclude_from_sim no)
+		(at 54 35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "2d9dee58-f272-5dfa-b9d9-c74db486a3b4")
+	)
+	(text "G03   /   High-speed storage and expansion"
+		(exclude_from_sim no)
+		(at 202 24 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "3c640caa-ef35-58c0-9dbb-9ddc471e11f4")
+	)
+	(text "DEPENDENCIES"
+		(exclude_from_sim no)
+		(at 21 40.6 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "52739743-0290-5652-bb4e-d621430a54b2")
+	)
+	(text "A07-P structure   /   A05 sources   /   A06 requirements   /   A07 acceptance"
+		(exclude_from_sim no)
+		(at 54 51.8 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "582d6d53-c33b-52b8-9480-e43a5268d856")
+	)
+	(text "REFERENCES"
+		(exclude_from_sim no)
+		(at 21 46.2 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "5e58e0b5-509e-571c-afed-bf99acb82cb3")
+	)
+	(text "14   /   PCIe expansion"
+		(exclude_from_sim no)
+		(at 21 24 0)
+		(effects
+			(font
+				(size 3.1 3.1)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "a243095b-ea80-5c4b-a936-3a6be1f99bc1")
+	)
+	(text "Lane matrix and PCIe design rules"
+		(exclude_from_sim no)
+		(at 54 46.2 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "ae04096f-9f69-5316-8946-b2d218d0f228")
+	)
+	(text "Structure only. Electrical and physical verification pending."
+		(exclude_from_sim no)
+		(at 54 57.4 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "f73df849-a0b5-527d-93c0-c4f80d815101")
+	)
+	(polyline
+		(pts
+			(xy 21 30) (xy 202 30)
+		)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "94fb2106-4027-51bb-89b2-f592f2d159e6")
+	)
+)

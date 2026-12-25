@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>ORION-X64.kicad_sch</source>
+    <date>2026-12-25T20:27:32</date>
+    <tool>Eeschema 10.0.9+1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>ORION-X64.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="INDEX  /  Carrier board hierarchy"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Module/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G01_Module.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G01  /  Module"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Module/Module connector/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/44d095c1-f82c-502e-be65-d213525f66ac/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>01_Module_Connector.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S01  /  Module connector"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Module/Module power/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/e51f79ab-1719-516c-b56c-070f58b5ae62/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>02_Module_Power.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S02  /  Module power"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Module/Module control/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/5ee72f5d-34a5-5abe-ac5e-b4e62114a759/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>03_Module_Control.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S03  /  Module control"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/Module/Reset and recovery/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/c7890d3d-11e5-558b-a6d1-a42c811422c6/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>04_Reset_Recovery.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S04  /  Reset and recovery"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/Module/Boot configuration/" tstamps="/e5725c62-7b25-579a-a5b0-53c509b47267/9aebfdc0-f94d-5bec-8a04-1a36d1787046/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>05_Boot_Configuration.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S05  /  Boot configuration"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/Power electronics/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G02_Power_electronics.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G02  /  Power electronics"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/Power electronics/DC input/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/28e34c30-9542-5e7b-bc71-1d7be863f1e7/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>06_DC_Input.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S06  /  DC input"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/Power electronics/Input protection/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/486de1b1-9b5b-5d28-b353-f473c10c15ab/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>07_Input_Protection.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S07  /  Input protection"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="11" name="/Power electronics/Main power/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/d47ced18-771f-50a5-8885-1d766dce51ec/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>08_Main_Power.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S08  /  Main power"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="12" name="/Power electronics/Peripheral power/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/da00fa79-adcd-5296-84b6-83904034e6c8/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>09_Peripheral_Power.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S09  /  Peripheral power"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="13" name="/Power electronics/Auxiliary power/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/5ed66830-ec16-5d0f-b624-c5d81fa0dbf8/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>10_Auxiliary_Power.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S10  /  Auxiliary power"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="14" name="/Power electronics/Power sequencing/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/94e92628-5c81-5696-9d06-84e1934c7421/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>11_Power_Sequencing.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S11  /  Power sequencing"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="15" name="/Power electronics/Power monitoring/" tstamps="/7d10fe20-da2d-52a6-9643-1686e8c49c01/3162adca-d59e-5fd0-8f0f-7314eaa7c336/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>12_Power_Monitoring.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S12  /  Power monitoring"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="16" name="/High-speed storage and expansion/" tstamps="/3a00e4be-af44-5868-bd7c-b61231fe12e3/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G03_High-speed_storage_and_expansion.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G03  /  High-speed storage and expansion"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="17" name="/High-speed storage and expansion/PCIe clocking/" tstamps="/3a00e4be-af44-5868-bd7c-b61231fe12e3/e79361cc-c29a-5147-b841-16a7655f837b/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>13_PCIe_Clocking.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S13  /  PCIe clocking"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="18" name="/High-speed storage and expansion/PCIe expansion/" tstamps="/3a00e4be-af44-5868-bd7c-b61231fe12e3/5fc11e91-5469-5773-954f-50bd0e78e805/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>14_PCIe_Expansion.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S14  /  PCIe expansion"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="19" name="/High-speed storage and expansion/NVMe M.2/" tstamps="/3a00e4be-af44-5868-bd7c-b61231fe12e3/f71f14c2-b82c-5e0a-aec0-0757969b4378/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>15_NVMe_M2.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S15  /  NVMe M.2"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="20" name="/High-speed storage and expansion/Wireless M.2/" tstamps="/3a00e4be-af44-5868-bd7c-b61231fe12e3/88f3d03c-6708-5cf5-bc3f-8995920f1dc6/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>16_Wireless_M2.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S16  /  Wireless M.2"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="21" name="/Networking/" tstamps="/d1c17cba-e9b9-5cf9-a61c-b67f7e083953/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G04_Networking.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G04  /  Networking"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="22" name="/Networking/Ethernet PHY/" tstamps="/d1c17cba-e9b9-5cf9-a61c-b67f7e083953/67c371c2-267e-5edf-8274-af98df42d160/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>17_Ethernet_PHY.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S17  /  Ethernet PHY"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="23" name="/Networking/Ethernet connector/" tstamps="/d1c17cba-e9b9-5cf9-a61c-b67f7e083953/ba4fe729-4314-52c1-a5d5-0b0e3e176ee5/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>18_Ethernet_Connector.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S18  /  Ethernet connector"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="24" name="/USB/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G05_USB.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G05  /  USB"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="25" name="/USB/USB architecture/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/4206237c-c3e0-5b36-a1cf-6169cf4d3e76/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>19_USB_Architecture.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S19  /  USB architecture"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="26" name="/USB/USB Type-C/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/e3e3c9fb-c5fc-5162-954f-8b25680c4c91/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>20_USB_Type_C.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S20  /  USB Type-C"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="27" name="/USB/USB power delivery/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/a94c53f3-1fcb-5ba5-a233-f8d74524c4e3/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>21_USB_Power_Delivery.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S21  /  USB power delivery"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="28" name="/USB/USB hub/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/0269a5fa-29db-513d-9e38-ffbb6b4eb500/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>22_USB_Hub.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S22  /  USB hub"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="29" name="/USB/USB Type-A/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/4efad175-d4cb-5687-8a15-71fe4d3da1b3/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>23_USB_Type_A.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S23  /  USB Type-A"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="30" name="/USB/USB recovery/" tstamps="/a7915389-8949-5260-ae07-f0d11957a1c6/c828ef03-beac-5bea-88b7-b4d17ebe4506/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>24_USB_Recovery.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S24  /  USB recovery"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="31" name="/Display and cameras/" tstamps="/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G06_Display_and_cameras.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G06  /  Display and cameras"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="32" name="/Display and cameras/DisplayPort/" tstamps="/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/2c550dae-b478-50b0-884c-53419e064e51/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>25_DisplayPort.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S25  /  DisplayPort"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="33" name="/Display and cameras/MIPI CSI/" tstamps="/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/79fb782a-2a29-5b4c-9487-91b95f348958/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>26_MIPI_CSI.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S26  /  MIPI CSI"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="34" name="/Display and cameras/Camera power/" tstamps="/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/b7859d08-5391-5125-a799-60a3104c3de7/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>27_Camera_Power.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S27  /  Camera power"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="35" name="/Industrial communication/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G07_Industrial_communication.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G07  /  Industrial communication"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="36" name="/Industrial communication/CAN interfaces/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/ba04aaad-b508-598f-96c5-758795d7ba95/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>28_CAN_Interfaces.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S28  /  CAN interfaces"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="37" name="/Industrial communication/RS-485/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/c913c101-458a-584a-b619-41579cc6515c/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>29_RS485.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S29  /  RS-485"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="38" name="/Industrial communication/UART/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/05a4f3fd-6a3b-57fa-9c78-6c5bed04aa59/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>30_UART.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S30  /  UART"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="39" name="/Industrial communication/SPI/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/d383ea53-4d36-5211-9364-66766422cd61/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>31_SPI.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S31  /  SPI"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="40" name="/Industrial communication/I2C/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/54cd7bae-3ef8-5476-ac15-f503e28032da/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>32_I2C.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S32  /  I2C"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="41" name="/Industrial communication/GPIO expansion/" tstamps="/4dd749a0-b8e4-5769-873a-e64fa4664e66/9dfcdf46-7a80-566a-acd1-d8bc36696d6f/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>33_GPIO_Expansion.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S33  /  GPIO expansion"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="42" name="/Auxiliary systems/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>G08_Auxiliary_systems.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="G08  /  Auxiliary systems"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="43" name="/Auxiliary systems/Audio/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/83e72c06-f8f5-53c5-8f12-7f145914734c/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>34_Audio.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S34  /  Audio"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="44" name="/Auxiliary systems/SD card/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/9c5d9a7d-beac-5af2-aae1-83aa14e74c06/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>35_SD_Card.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S35  /  SD card"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="45" name="/Auxiliary systems/RTC/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/b0b576f1-4ae1-5336-9e60-a60736efa29b/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>36_RTC.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S36  /  RTC"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="46" name="/Auxiliary systems/Debug and JTAG/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/103d9c67-170e-5ac5-8f7b-db752d1188d8/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>37_Debug_JTAG.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S37  /  Debug and JTAG"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="47" name="/Auxiliary systems/Fan control/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/3b40dc1d-850a-5b16-81d3-e5ed15a83b6b/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>38_Fan_Control.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S38  /  Fan control"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="48" name="/Auxiliary systems/Temperature monitoring/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/7a0ff88e-2996-5da2-b068-d976e2253924/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>39_Temperature_Monitoring.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S39  /  Temperature monitoring"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="49" name="/Auxiliary systems/Status indicators/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/978f545f-4947-57c2-b87a-fcc2ea05c4f1/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>40_Status_Indicators.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S40  /  Status indicators"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="50" name="/Auxiliary systems/Test points/" tstamps="/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/86b00c25-effd-5adf-a4cc-79c2976619e0/">
+      <title_block>
+        <title>NVIDIA Jetson AGX Orin 64GB Carrier Board</title>
+        <company>ORION-X64</company>
+        <rev>REV-A</rev>
+        <date>2026-12-25</date>
+        <source>41_Test_Points.kicad_sch</source>
+        <comment number="1" value="Designer  ABDERRAHIM AKABL"/>
+        <comment number="2" value="PRELIMINARY"/>
+        <comment number="3" value="Platform  Jetson AGX Orin 64GB"/>
+        <comment number="4" value="S41  /  Test points"/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components/>
+  <libparts/>
+  <libraries/>
+  <nets/>
+</export>

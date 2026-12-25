@@ -1,0 +1,13 @@
+{
+  "pages": 50,
+  "groups": 8,
+  "subsystems": 41,
+  "unique_uuids": 804,
+  "local_libraries": [
+    "symbols",
+    "footprints"
+  ],
+  "empty_board": true,
+  "electrical_content": false,
+  "status": "PASS"
+}

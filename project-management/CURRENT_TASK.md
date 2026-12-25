@@ -1,7 +1,8 @@
 # Current task
 
-**A05 — Official engineering documentation acquisition · HIGH · BLOCKED**
+**A07-P — Native KiCad 10 project initialization · HIGH · VERIFIED**
 
-[Acquisition and checks](../documentation/nvidia/A05_ACQUISITION_REPORT.md)
-are recorded. The exact commercial ordering cross-reference and nine P0
-categories remain unresolved. No electrical work is approved.
+The [structure report](../engineering/reviews/A07-P_STRUCTURE_REPORT.md)
+records 50 native pages, the empty board, local libraries and checks.
+The missing-outline DRC error remains open by design. Stop here.
+A05 remains BLOCKED, A06 and full A07 remain NOT_STARTED.

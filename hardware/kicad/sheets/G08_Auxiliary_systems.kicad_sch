@@ -1,0 +1,705 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4cdf93cc-6be6-55bc-951d-ed8c15558bd6")
+	(paper "A4")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "G08  /  Auxiliary systems")
+	)
+	(lib_symbols)
+	(text "Organizational scope only."
+		(exclude_from_sim no)
+		(at 21 172 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "05e64169-0218-53d5-8329-942a3a2cef3e")
+	)
+	(text "36"
+		(exclude_from_sim no)
+		(at 24.32 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "068ff61c-fc63-5bf4-a61f-8eafa879fecc")
+	)
+	(text "34"
+		(exclude_from_sim no)
+		(at 24.32 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "1536145a-b0b5-56b1-ac0c-f27c66268a28")
+	)
+	(text "38"
+		(exclude_from_sim no)
+		(at 24.32 109.22 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "1a2669de-1682-5f52-bdef-2b823057da67")
+	)
+	(text "35"
+		(exclude_from_sim no)
+		(at 157.67 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "268f0277-c5bb-54d1-a237-e3800cf03d4e")
+	)
+	(text "PRELIMINARY"
+		(exclude_from_sim no)
+		(at 21 164 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "34242868-8c28-5839-8321-a684c69f782f")
+	)
+	(text "Subsystem sheet    /    Page 48"
+		(exclude_from_sim no)
+		(at 171.67 113.06 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "39c34e4e-1f3d-5459-b49e-cfa9508b2638")
+	)
+	(text "Subsystem sheet    /    Page 44"
+		(exclude_from_sim no)
+		(at 171.67 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "3b5e75ff-0557-5ee1-9a1b-45258a105147")
+	)
+	(text "Auxiliary systems"
+		(exclude_from_sim no)
+		(at 21 36 0)
+		(effects
+			(font
+				(size 3.7 3.7)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "43e78618-f86e-53ad-a0b9-1d69b6cbd6d6")
+	)
+	(text "SUBSYSTEMS   34  -  41"
+		(exclude_from_sim no)
+		(at 275 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "48f42e0b-d175-5d72-86d5-30b6e5838da0")
+	)
+	(text "Subsystem sheet    /    Page 47"
+		(exclude_from_sim no)
+		(at 38.32 113.06 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "5669f67e-8c3d-574f-b5ba-c8838374ff5d")
+	)
+	(text "Subsystem sheet    /    Page 43"
+		(exclude_from_sim no)
+		(at 38.32 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "6bdeb8a1-1607-5f59-930f-f495821ad9cc")
+	)
+	(text "Subsystem sheet    /    Page 46"
+		(exclude_from_sim no)
+		(at 171.67 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "761e193e-2ec5-5154-86fe-957dfbb72332")
+	)
+	(text "Subsystem sheet    /    Page 50"
+		(exclude_from_sim no)
+		(at 171.67 139.73 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "832a5fae-ac03-5a38-8bef-e711ba0da676")
+	)
+	(text "Subsystem sheet    /    Page 45"
+		(exclude_from_sim no)
+		(at 38.32 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "98339f65-2bcf-50e5-8927-470de59adcbf")
+	)
+	(text "41"
+		(exclude_from_sim no)
+		(at 157.67 135.89 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "9d0f7154-21a0-5760-8bed-b6e0030f10a9")
+	)
+	(text "Subsystem sheet    /    Page 49"
+		(exclude_from_sim no)
+		(at 38.32 139.73 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "a8e139e2-3be0-523d-929a-64406dd9744f")
+	)
+	(text "ORION-X64    /    GROUP  08"
+		(exclude_from_sim no)
+		(at 21 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "bd56000e-f670-56ee-a8c5-cc9e7fa1338f")
+	)
+	(text "37"
+		(exclude_from_sim no)
+		(at 157.67 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "c65fe6e0-6ec7-5e65-8a19-437edc46a5d4")
+	)
+	(text "40"
+		(exclude_from_sim no)
+		(at 24.32 135.89 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "ea8861b7-90f6-5e0a-936c-7e561c70879e")
+	)
+	(text "Electrical review pending."
+		(exclude_from_sim no)
+		(at 21 178 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "f45df97d-87bf-52e7-a5f4-b0ff604ebd0b")
+	)
+	(text "39"
+		(exclude_from_sim no)
+		(at 157.67 109.22 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "fc20d991-36ff-5cfd-91fa-e13f5fb9f85b")
+	)
+	(polyline
+		(pts
+			(xy 21 28) (xy 275 28)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "e8986587-96b2-5213-933a-8b9a17e01d4d")
+	)
+	(sheet
+		(at 153.67 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "103d9c67-170e-5ac5-8f7b-db752d1188d8")
+		(property "Sheetname" "Debug and JTAG"
+			(at 171.67 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "37_Debug_JTAG.kicad_sch"
+			(at 171.67 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "46")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 99.06)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "3b40dc1d-850a-5b16-81d3-e5ed15a83b6b")
+		(property "Sheetname" "Fan control"
+			(at 38.32 106.06 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "38_Fan_Control.kicad_sch"
+			(at 38.32 117.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "47")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 99.06)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "7a0ff88e-2996-5da2-b068-d976e2253924")
+		(property "Sheetname" "Temperature monitoring"
+			(at 171.67 106.06 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "39_Temperature_Monitoring.kicad_sch"
+			(at 171.67 117.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "48")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "83e72c06-f8f5-53c5-8f12-7f145914734c")
+		(property "Sheetname" "Audio"
+			(at 38.32 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "34_Audio.kicad_sch"
+			(at 38.32 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "43")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 125.73)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "86b00c25-effd-5adf-a4cc-79c2976619e0")
+		(property "Sheetname" "Test points"
+			(at 171.67 132.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "41_Test_Points.kicad_sch"
+			(at 171.67 144.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "50")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 125.73)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "978f545f-4947-57c2-b87a-fcc2ea05c4f1")
+		(property "Sheetname" "Status indicators"
+			(at 38.32 132.73 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "40_Status_Indicators.kicad_sch"
+			(at 38.32 144.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "49")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "9c5d9a7d-beac-5af2-aae1-83aa14e74c06")
+		(property "Sheetname" "SD card"
+			(at 171.67 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "35_SD_Card.kicad_sch"
+			(at 171.67 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "44")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "b0b576f1-4ae1-5336-9e60-a60736efa29b")
+		(property "Sheetname" "RTC"
+			(at 38.32 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "36_RTC.kicad_sch"
+			(at 38.32 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756"
+					(page "45")
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,282 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T20:27:27",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24",
+            "violations": []
+        },
+        {
+            "path": "/Module/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267",
+            "violations": []
+        },
+        {
+            "path": "/Module/Module connector/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267/44d095c1-f82c-502e-be65-d213525f66ac",
+            "violations": []
+        },
+        {
+            "path": "/Module/Module power/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267/e51f79ab-1719-516c-b56c-070f58b5ae62",
+            "violations": []
+        },
+        {
+            "path": "/Module/Module control/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267/5ee72f5d-34a5-5abe-ac5e-b4e62114a759",
+            "violations": []
+        },
+        {
+            "path": "/Module/Reset and recovery/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267/c7890d3d-11e5-558b-a6d1-a42c811422c6",
+            "violations": []
+        },
+        {
+            "path": "/Module/Boot configuration/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267/9aebfdc0-f94d-5bec-8a04-1a36d1787046",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/DC input/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/28e34c30-9542-5e7b-bc71-1d7be863f1e7",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Input protection/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/486de1b1-9b5b-5d28-b353-f473c10c15ab",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Main power/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/d47ced18-771f-50a5-8885-1d766dce51ec",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Peripheral power/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/da00fa79-adcd-5296-84b6-83904034e6c8",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Auxiliary power/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/5ed66830-ec16-5d0f-b624-c5d81fa0dbf8",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Power sequencing/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/94e92628-5c81-5696-9d06-84e1934c7421",
+            "violations": []
+        },
+        {
+            "path": "/Power electronics/Power monitoring/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/7d10fe20-da2d-52a6-9643-1686e8c49c01/3162adca-d59e-5fd0-8f0f-7314eaa7c336",
+            "violations": []
+        },
+        {
+            "path": "/High-speed storage and expansion/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/3a00e4be-af44-5868-bd7c-b61231fe12e3",
+            "violations": []
+        },
+        {
+            "path": "/High-speed storage and expansion/PCIe clocking/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/3a00e4be-af44-5868-bd7c-b61231fe12e3/e79361cc-c29a-5147-b841-16a7655f837b",
+            "violations": []
+        },
+        {
+            "path": "/High-speed storage and expansion/PCIe expansion/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/3a00e4be-af44-5868-bd7c-b61231fe12e3/5fc11e91-5469-5773-954f-50bd0e78e805",
+            "violations": []
+        },
+        {
+            "path": "/High-speed storage and expansion/NVMe M.2/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/3a00e4be-af44-5868-bd7c-b61231fe12e3/f71f14c2-b82c-5e0a-aec0-0757969b4378",
+            "violations": []
+        },
+        {
+            "path": "/High-speed storage and expansion/Wireless M.2/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/3a00e4be-af44-5868-bd7c-b61231fe12e3/88f3d03c-6708-5cf5-bc3f-8995920f1dc6",
+            "violations": []
+        },
+        {
+            "path": "/Networking/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/d1c17cba-e9b9-5cf9-a61c-b67f7e083953",
+            "violations": []
+        },
+        {
+            "path": "/Networking/Ethernet PHY/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/d1c17cba-e9b9-5cf9-a61c-b67f7e083953/67c371c2-267e-5edf-8274-af98df42d160",
+            "violations": []
+        },
+        {
+            "path": "/Networking/Ethernet connector/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/d1c17cba-e9b9-5cf9-a61c-b67f7e083953/ba4fe729-4314-52c1-a5d5-0b0e3e176ee5",
+            "violations": []
+        },
+        {
+            "path": "/USB/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB architecture/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/4206237c-c3e0-5b36-a1cf-6169cf4d3e76",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB Type-C/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/e3e3c9fb-c5fc-5162-954f-8b25680c4c91",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB power delivery/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/a94c53f3-1fcb-5ba5-a233-f8d74524c4e3",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB hub/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/0269a5fa-29db-513d-9e38-ffbb6b4eb500",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB Type-A/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/4efad175-d4cb-5687-8a15-71fe4d3da1b3",
+            "violations": []
+        },
+        {
+            "path": "/USB/USB recovery/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6/c828ef03-beac-5bea-88b7-b4d17ebe4506",
+            "violations": []
+        },
+        {
+            "path": "/Display and cameras/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ab5f528a-26ec-5e43-90b2-b8b0f86e952a",
+            "violations": []
+        },
+        {
+            "path": "/Display and cameras/DisplayPort/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/2c550dae-b478-50b0-884c-53419e064e51",
+            "violations": []
+        },
+        {
+            "path": "/Display and cameras/MIPI CSI/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/79fb782a-2a29-5b4c-9487-91b95f348958",
+            "violations": []
+        },
+        {
+            "path": "/Display and cameras/Camera power/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ab5f528a-26ec-5e43-90b2-b8b0f86e952a/b7859d08-5391-5125-a799-60a3104c3de7",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/CAN interfaces/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/ba04aaad-b508-598f-96c5-758795d7ba95",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/RS-485/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/c913c101-458a-584a-b619-41579cc6515c",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/UART/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/05a4f3fd-6a3b-57fa-9c78-6c5bed04aa59",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/SPI/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/d383ea53-4d36-5211-9364-66766422cd61",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/I2C/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/54cd7bae-3ef8-5476-ac15-f503e28032da",
+            "violations": []
+        },
+        {
+            "path": "/Industrial communication/GPIO expansion/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/4dd749a0-b8e4-5769-873a-e64fa4664e66/9dfcdf46-7a80-566a-acd1-d8bc36696d6f",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Audio/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/83e72c06-f8f5-53c5-8f12-7f145914734c",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/SD card/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/9c5d9a7d-beac-5af2-aae1-83aa14e74c06",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/RTC/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/b0b576f1-4ae1-5336-9e60-a60736efa29b",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Debug and JTAG/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/103d9c67-170e-5ac5-8f7b-db752d1188d8",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Fan control/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/3b40dc1d-850a-5b16-81d3-e5ed15a83b6b",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Temperature monitoring/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/7a0ff88e-2996-5da2-b068-d976e2253924",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Status indicators/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/978f545f-4947-57c2-b87a-fcc2ea05c4f1",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary systems/Test points/",
+            "uuid_path": "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/ba49c04c-6c31-5dc8-8bac-0f1f79f7e756/86b00c25-effd-5adf-a4cc-79c2976619e0",
+            "violations": []
+        }
+    ],
+    "source": "ORION-X64.kicad_sch"
+}

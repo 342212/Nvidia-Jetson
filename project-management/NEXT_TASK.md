@@ -1,5 +1,8 @@
 # Next execution
 
+A07-P ended after structural verification. Await a new assignment.
+The project structure does not satisfy full A07 acceptance.
+
 **Resume A05 · HIGH · BLOCKED** until network access changes or authorized
 documents arrive. Use the [queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
 and [target matrix](../engineering/architecture/TARGET_MODULE.md). Check the

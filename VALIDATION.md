@@ -1,10 +1,11 @@
 # REV-A validation
 
 [Audit evidence](engineering/reviews/A04-R_REPOSITORY_AUDIT.md) covers the
-repository, source extraction and tool behavior. No ORION-X64 ERC, DRC,
-simulation or physical test has run. The [A04-R inventory](validation/A04-R_environment.json)
-records isolated controls. The empty-board outline error is expected only
-on that disposable input.
+repository, source extraction and tool behavior. The [A04-R inventory](validation/A04-R_environment.json)
+records isolated controls. The [A07-P report](engineering/reviews/A07-P_STRUCTURE_REPORT.md)
+covers the actual native project. ERC returned 0 and DRC returned 5 with
+one missing-outline error on the intentionally empty board. There have
+been no project simulations or physical tests.
 
 ## Before engineering work
 
@@ -27,7 +28,7 @@ done
 
 Require CLI 10.0.9, binding build 10.0.9+1 and 10.0.9 symbols and footprints
 under /workspace/kicad10/usr. The checker alone accepts major version 10.
-Begin A07 cleanly. Never copy the A03 distribution fixture into the project.
+Preserve the A07-P native hierarchy. Never copy the A03 distribution fixture into the project.
 
 ## Repository checks
 
