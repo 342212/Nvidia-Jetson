@@ -1,0 +1,45 @@
+requirement_id,engineering_area,source_id,document_revision,section,page,table_or_figure,coverage_status,remaining_gap,related_risk_id
+SRC-001,Module data sheet,NEED-DS,UNKNOWN,Ordering information and ratings,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Match production P/N, assembly, revisions, DRAM units and limits",R01 R02 R03 R07
+SRC-002,Product design guide,NEED-PDG,UNKNOWN,Carrier requirements and signal tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm applicable controlled release and all electrical rules,R01 R02 R04
+SRC-003,Complete pin list,NEED-PIN,UNKNOWN,699-contact table with mating view,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Require every contact, voltage domain and NC rule including disputed pins",R02 R06
+SRC-004,Pinmux workbook,NEED-MUX,UNKNOWN,Production SKU and boot configuration sheets,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm workbook version, defaults, pad voltages and BSP match",R02 R06
+SRC-005,Power and sequencing,NEED-PDG,UNKNOWN,Power diagrams plus DS electrical tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Require mandatory rails, tolerances, peaks, absolute limits and timing",R01
+SRC-006,Module drawing,NEED-MECH,UNKNOWN,Dimensioned module and mating views,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Check stack height, tolerances, load and keepouts",R03
+SRC-007,Thermal guide,NEED-THERM,UNKNOWN,"Cooling, fasteners and thermal plate",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm temperature definitions, interface and pressure limits",R03
+SRC-008,Connector specification,NEED-CON,UNKNOWN,"Mating chart, numbering and pad drawing",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Identify exact mating pair from NVIDIA before using manufacturer data,R02 R03
+SRC-009,Errata and PCNs,NEED-CHANGE,UNKNOWN,Affected parts and revision cut-ins,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Reconcile notices against ordering code, lot and FAB",R01 R02 R03 R10
+SRC-010,Carrier schematic,NEED-REF,UNKNOWN,Reference schematic and revision block,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Obtain native or PDF reference for exact carrier revision,R01 R02 R06
+SRC-011,Reference design package,NEED-REF,UNKNOWN,Manifest and revision notes,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match design package and module variant,R02 R04
+SRC-012,Carrier BOM,NEED-REF,UNKNOWN,BOM revision and population options,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Check matching BOM and connector references,R02 R03
+SRC-013,Reference layout and stackup,NEED-REF,UNKNOWN,PCB database and fabrication notes,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm whether stackup is released and applicable,R03 R04
+SRC-014,Design review checklist,NEED-CHECK,UNKNOWN,Schematic and PCB checklists,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Locate official review criteria including PDG appendices,R01 R02 R03
+SRC-015,UPHY,NEED-PDG,UNKNOWN,UPHY lane configuration tables and BSP ODMDATA,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Reconcile lane alternatives and controller restrictions,R04
+SRC-016,Adaptation and bring-up,NEED-BSP,UNKNOWN,Jetson AGX Orin Series platform adaptation,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify supported modules, selected release and board configuration",R04 R06
+SRC-017,PCIe,NEED-BSP,UNKNOWN,PCIe controller configuration,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify root and endpoint modes, sidebands and DT nodes",R04
+SRC-018,USB and Type-C,NEED-BSP,UNKNOWN,Porting USB and Type-C role switching,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm lane mapping, companion ports and role control",R04
+SRC-019,Ethernet,NEED-BSP,UNKNOWN,Ethernet controller and PHY configuration,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify RGMII and MGBE modes, clocks and MDIO",R04
+SRC-020,MIPI CSI,NEED-BSP,UNKNOWN,Camera development and virtual channels,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Verify lane and VC limits with DS and PDG,R05
+SRC-021,Display,NEED-BSP,UNKNOWN,Display configuration and head limits,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Check PHY versions, MST and supported modes",R05
+SRC-022,Module CAD,NEED-MCAD,UNKNOWN,3D assembly,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match physical revision and controlled drawing,R03
+SRC-023,Carrier CAD,NEED-CCAD,UNKNOWN,Reference assembly,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm reference carrier revision and datum system,R03
+SRC-024,Power management,NEED-BSP,UNKNOWN,Platform power and performance,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match nvpmodel profiles to SKU and software version,R01 R07
+SRC-025,SI models and routing,NEED-SI,UNKNOWN,Model manifest plus PDG routing tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify released models, stackup and routing constraints",R04 R05
+SRC-026,Reliability and environment,NEED-DS,UNKNOWN,"Operating, storage and qualification limits",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm commercial limits and qualification evidence separately from Industrial,R03 R07
+SRC-001,Module data sheet,TB,1.2,Module capability,4,Table 1,SUPPORT_ONLY,64GB column only,R01 R02 R03 R07
+SRC-003,Complete pin list,AN,1.2,Connector differences,20–27,Table 14,SUPPORT_ONLY,Only 221 distinct changed contacts,R02 R06
+SRC-004,Pinmux workbook,GPIO,v2.1.13,compats_jetson_orins,N/A,Lines 130–136,SUPPORT_ONLY,Device strings do not resolve the production pinmux,R02 R06
+SRC-005,Power and sequencing,AN,1.2,Module Power and Input Voltage Rails,7,Tables 2–3,SUPPORT_ONLY,Ratings and sequencing missing,R01
+SRC-006,Module drawing,AN,1.2,Mechanical differences,8,Table 4 and Figure 4,SUPPORT_ONLY,No toleranced module drawing,R03
+SRC-007,Thermal guide,AN,1.2,TTP,6 and 8,Tables 1 and 4,SUPPORT_ONLY,Thermal solution and mounting limits missing,R03
+SRC-008,Connector specification,TB,1.2,Mechanical,4,Table 1,SUPPORT_ONLY,699-pin Molex Mirror Mezz family only,R02 R03
+SRC-010,Carrier schematic,TB,1.2,Developer Kit,17–18,Table 3,SUPPORT_ONLY,Kit features only,R01 R02 R06
+SRC-015,UPHY,AN,1.2,UPHY,9–10,Table 5,SUPPORT_ONLY,Unresolved controller count,R04
+SRC-016,Adaptation and bring-up,JP,1 rev 8 build 16780,supportedHardware.seriesIds,N/A,releases,SUPPORT_ONLY,Family discovery only,R04 R06
+SRC-016,Adaptation and bring-up,WIKI,wiki edit 2026-12-10,Supported,N/A,Available Combinations,SUPPORT_ONLY,No board-specific bring-up instructions,R04 R06
+SRC-017,PCIe,UEFI,r36.4.4,PcieDWControllerDxe/PcieControllerDt.c,N/A,FindFdtPcieControllerNode,SUPPORT_ONLY,Firmware context only,R04
+SRC-018,USB and Type-C,UEFI,r36.4.4,UsbPadCtlDxe/UsbPadCtlTegra234.c,N/A,InitUsb3PadX,SUPPORT_ONLY,No Type-C design evidence,R04
+SRC-019,Ethernet,UEFI,r36.4.4,EqosDeviceDxe/PhyMgbe.c,N/A,PhyMGBEConfig,SUPPORT_ONLY,No physical allocation,R04
+SRC-020,MIPI CSI,AN,1.2,Camera and CSI,5 and 12,Table 1 and CSI text,SUPPORT_ONLY,Confirm VC limits and PHY revisions,R05
+SRC-021,Display,AN,1.2,HDMI and DisplayPort,10–12,Table 6,SUPPORT_ONLY,Check reserved pins and controller limits,R05
+SRC-024,Power management,TB,1.2,Power Profiles,14,Prose,SUPPORT_ONLY,No BSP configuration authority,R01 R07
+SRC-026,Reliability and environment,AN,1.2,Temperature,6,Table 1 Note 1,SUPPORT_ONLY,Plate temperature only,R03 R07

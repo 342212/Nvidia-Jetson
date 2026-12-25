@@ -44,3 +44,15 @@ schema, references, local links and Git diffs. Disposable native controls
 produced the expected missing-outline error and rejected truncated inputs.
 The existing A03 SPICE fixture ran successfully. No project or physical
 tests ran. See [blockers](BLOCKERS.md). A05 is recommended and unstarted.
+
+## A05 — Official engineering documentation acquisition · HIGH · BLOCKED
+
+Started on work at 2b1a870. Rechecked the two supplied PDFs and acquired
+six public NVIDIA software records and one upstream comparison outside Git.
+Added the [catalog](../documentation/nvidia/A05_SOURCE_CATALOG.csv),
+[report](../documentation/nvidia/A05_ACQUISITION_REPORT.md), target and
+applicability notes, download queue, risk and coverage CSVs and Python
+source checks. [Validation](../validation/A05_source_validation.json)
+matched ten files including the local audit record. Twelve tests passed.
+Network restrictions block controlled references. Resume A05 only.
+No design work, risk closure, hardware validation or A06 execution.

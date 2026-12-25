@@ -33,6 +33,8 @@ fp-info-cache
 !/project-management/TASKS.csv
 !/engineering/requirements/*.csv
 !/engineering/risks/INITIAL_RISK_REGISTER.csv
+!/engineering/risks/A05_RISK_EVIDENCE.csv
+!/documentation/nvidia/A05_SOURCE_CATALOG.csv
 !/project-management/reports/A04-R_TASK_MATRIX.csv
 
 # Archived Backups (KiCad 6.0)

@@ -1,14 +1,13 @@
-# Next recommended task
+# Next execution
 
-**A05 — Official engineering documentation acquisition · NOT_STARTED · HIGH**
+**Resume A05 · HIGH · BLOCKED** until network access changes or authorized
+documents arrive. Use the [queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+and [target matrix](../engineering/architecture/TARGET_MODULE.md). Check the
+commercial ordering table, assembly and change notices first. Validate
+content, record source revisions and hashes and rerun the source checks.
+Do not advance to A06 on a metadata-only pass.
 
-Await assignment. Start with the [source register](../documentation/nvidia/SOURCE_REGISTER.md),
-[reference gaps](../documentation/nvidia/MISSING_REFERENCES.md) and
-[open risks](../engineering/risks/INITIAL_RISK_REGISTER.csv). Confirm the
-production 64GB ordering code and revision for applicability. Use authorized
-vendor access and respect redistribution terms.
-
-A05–A09 titles are owner-supplied. Reasoning levels, dependencies and
-acceptance checks for unstarted work are proposals. Multiple dependencies
-in TASKS.csv are space-separated. Blank historical levels were unspecified.
-The [audit matrix](reports/A04-R_TASK_MATRIX.csv) is a snapshot at A04-R.
+A06–A09 remain unstarted. Their dependencies and acceptance checks are
+proposals. The [audit matrix](reports/A04-R_TASK_MATRIX.csv) and
+[initial risks](../engineering/risks/INITIAL_RISK_REGISTER.csv) are historical
+snapshots. See the [A05 risk mapping](../engineering/risks/A05_RISK_EVIDENCE.csv).

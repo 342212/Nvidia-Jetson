@@ -1,5 +1,7 @@
 # Current task
 
-A04-R — Repository reconciliation and audit — VERIFIED.
-No task is active. See the [audit](../engineering/reviews/A04-R_REPOSITORY_AUDIT.md)
-and [next assignment recommendation](NEXT_TASK.md).
+**A05 — Official engineering documentation acquisition · HIGH · BLOCKED**
+
+[Acquisition and checks](../documentation/nvidia/A05_ACQUISITION_REPORT.md)
+are recorded. The exact commercial ordering cross-reference and nine P0
+categories remain unresolved. No electrical work is approved.

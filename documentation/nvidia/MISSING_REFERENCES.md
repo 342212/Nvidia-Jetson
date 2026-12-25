@@ -16,3 +16,11 @@ requests, not additional sources used for A04.
 
 Keep unresolved items open until confirmed by primary evidence or written
 vendor clarification. Developer kit headers cannot resolve production pin gaps.
+
+## A05 follow-up
+
+All original evidence requests remain open. Use the
+[prioritized queue](A05_REQUIRED_DOWNLOADS.md) and
+[coverage table](../../engineering/requirements/SOURCE_COVERAGE.csv)
+for the 26 source categories. Do not count a search or software index as
+a verified electrical reference.

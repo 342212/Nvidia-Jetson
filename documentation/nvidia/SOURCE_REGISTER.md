@@ -52,3 +52,11 @@ Layout-preserving text was checked against raw PDF text for numeric value
 tokens and printed page references. Rendered spot checks included A p. 4
 and B pp. 5–7 and 9–10 for column boundaries, signs and merged rows.
 Page-level matching alone cannot resolve contradictory source statements.
+
+## A05 update · controlled acquisition blocked
+
+The A04 source history above remains intact. The [A05 catalog](A05_SOURCE_CATALOG.csv)
+uses TB for A and AN for B. New software sources provide supporting evidence
+only. See the [acquisition report](A05_ACQUISITION_REPORT.md) for date,
+integrity checks, metadata conventions and access restrictions. Follow the
+[applicability review](A05_DOCUMENT_APPLICABILITY.md) before reusing a claim.
