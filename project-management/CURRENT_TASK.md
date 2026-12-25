@@ -1,3 +1,3 @@
 # Current task
 
-A01 — Repository initialization is complete. No task is in progress.
+A02 — Persistent project instructions — VERIFIED. No task is active.

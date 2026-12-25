@@ -1,3 +1,3 @@
 # Next task
 
-A02 — Persistent project instructions (phase A). Pending a separate brief.
+No further task assigned after A02. Await the next owner brief.
