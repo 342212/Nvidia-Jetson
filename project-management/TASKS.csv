@@ -1,0 +1,3 @@
+task_id,phase,title,reasoning_level,dependencies,status,deliverables,validation,commit,notes
+A01,A,Repository initialization,LIGHT,,Completed,Directory structure and project records,Structure and Git checks,,See Git history for the A01 commit
+A02,A,Persistent project instructions,,A01,Pending,,,,Awaiting separate task brief
