@@ -1,0 +1,480 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ecbd9e2d-8291-5a28-a51e-45709e877589")
+	(paper "A4")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "G01  /  Module")
+	)
+	(lib_symbols)
+	(text "Subsystem sheet    /    Page 03"
+		(exclude_from_sim no)
+		(at 38.32 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "08c2aa23-c6dd-59f0-aa2a-71dc4a71293b")
+	)
+	(text "Subsystem sheet    /    Page 05"
+		(exclude_from_sim no)
+		(at 38.32 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "1ad5202e-d7b4-575a-b0a6-381a9bad45e1")
+	)
+	(text "Organizational scope only."
+		(exclude_from_sim no)
+		(at 21 172 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "22fcf264-1d56-5e86-a1b0-ba3897595504")
+	)
+	(text "PRELIMINARY"
+		(exclude_from_sim no)
+		(at 21 164 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "314abc79-406e-506c-be3b-fa28ae50913b")
+	)
+	(text "Subsystem sheet    /    Page 07"
+		(exclude_from_sim no)
+		(at 38.32 113.06 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "36d712c4-3c96-5d7f-981d-c536659b617a")
+	)
+	(text "05"
+		(exclude_from_sim no)
+		(at 24.32 109.22 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "3d825a93-56cc-518d-a536-552e71ad98c3")
+	)
+	(text "Electrical review pending."
+		(exclude_from_sim no)
+		(at 21 178 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "46ca252f-2722-5ca2-a23e-64dd7f60c089")
+	)
+	(text "ORION-X64    /    GROUP  01"
+		(exclude_from_sim no)
+		(at 21 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "4c0e2cdc-2d92-5dab-9978-d508b6e7c550")
+	)
+	(text "Module"
+		(exclude_from_sim no)
+		(at 21 36 0)
+		(effects
+			(font
+				(size 3.7 3.7)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "5b9abd8f-e1a0-5254-9c9c-8578921e3745")
+	)
+	(text "Subsystem sheet    /    Page 04"
+		(exclude_from_sim no)
+		(at 171.67 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "5cd094f1-3132-5d67-84dc-e04a23d0c6e9")
+	)
+	(text "03"
+		(exclude_from_sim no)
+		(at 24.32 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "8bbf472d-40b8-5ac9-af07-e08e019ab702")
+	)
+	(text "04"
+		(exclude_from_sim no)
+		(at 157.67 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "94d1ca48-2f82-5c74-9fde-71e576cfe113")
+	)
+	(text "02"
+		(exclude_from_sim no)
+		(at 157.67 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "ce364b54-6a5e-503b-b5e8-0b83e38423cc")
+	)
+	(text "Subsystem sheet    /    Page 06"
+		(exclude_from_sim no)
+		(at 171.67 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "d0e5d0f9-7e7c-5cf9-99c6-1fd8c442ede3")
+	)
+	(text "01"
+		(exclude_from_sim no)
+		(at 24.32 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "e3f9c7a6-c2d2-53ce-8c3a-d0d6b6841a95")
+	)
+	(text "SUBSYSTEMS   01  -  05"
+		(exclude_from_sim no)
+		(at 275 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "f276fcc1-81d8-5b04-ac70-b47d3b5aa988")
+	)
+	(polyline
+		(pts
+			(xy 21 28) (xy 275 28)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "d2637731-d83c-5a79-b251-f401be740837")
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "44d095c1-f82c-502e-be65-d213525f66ac")
+		(property "Sheetname" "Module connector"
+			(at 38.32 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "01_Module_Connector.kicad_sch"
+			(at 38.32 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "5ee72f5d-34a5-5abe-ac5e-b4e62114a759")
+		(property "Sheetname" "Module control"
+			(at 38.32 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "03_Module_Control.kicad_sch"
+			(at 38.32 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 99.06)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "9aebfdc0-f94d-5bec-8a04-1a36d1787046")
+		(property "Sheetname" "Boot configuration"
+			(at 38.32 106.06 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "05_Boot_Configuration.kicad_sch"
+			(at 38.32 117.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "c7890d3d-11e5-558b-a6d1-a42c811422c6")
+		(property "Sheetname" "Reset and recovery"
+			(at 171.67 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "04_Reset_Recovery.kicad_sch"
+			(at 171.67 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "e51f79ab-1719-516c-b56c-070f58b5ae62")
+		(property "Sheetname" "Module power"
+			(at 171.67 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "02_Module_Power.kicad_sch"
+			(at 171.67 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/e5725c62-7b25-579a-a5b0-53c509b47267"
+					(page "4")
+				)
+			)
+		)
+	)
+)

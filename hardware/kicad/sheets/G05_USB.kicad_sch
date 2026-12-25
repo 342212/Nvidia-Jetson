@@ -1,0 +1,555 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "68556199-f17d-5743-803c-0eb37875fcb8")
+	(paper "A4")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "G05  /  USB")
+	)
+	(lib_symbols)
+	(text "Subsystem sheet    /    Page 28"
+		(exclude_from_sim no)
+		(at 171.67 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "01f36b2f-844d-5ca2-81c0-10637c583335")
+	)
+	(text "20"
+		(exclude_from_sim no)
+		(at 157.67 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "29353831-c652-5634-b00f-d8433a86861c")
+	)
+	(text "Subsystem sheet    /    Page 26"
+		(exclude_from_sim no)
+		(at 171.67 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "47f0e326-bf1c-56f1-bca4-74fb36f4fee2")
+	)
+	(text "23"
+		(exclude_from_sim no)
+		(at 24.32 109.22 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "572ba334-f402-59f6-87a1-c9275bdc4f3a")
+	)
+	(text "24"
+		(exclude_from_sim no)
+		(at 157.67 109.22 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "7ad50709-1cb0-57fa-b0ec-86832b2ff3be")
+	)
+	(text "Subsystem sheet    /    Page 25"
+		(exclude_from_sim no)
+		(at 38.32 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "874f07d1-0f7e-5a72-bb67-ad781cff8c63")
+	)
+	(text "SUBSYSTEMS   19  -  24"
+		(exclude_from_sim no)
+		(at 275 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "8ae1a47c-8b07-55d7-906a-b8a9d5cf733f")
+	)
+	(text "Subsystem sheet    /    Page 29"
+		(exclude_from_sim no)
+		(at 38.32 113.06 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "995136be-6994-52da-8e32-21eb23538f17")
+	)
+	(text "PRELIMINARY"
+		(exclude_from_sim no)
+		(at 21 164 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "9c9c908e-545a-559b-927f-c4925a881cc6")
+	)
+	(text "ORION-X64    /    GROUP  05"
+		(exclude_from_sim no)
+		(at 21 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "b4b1e937-5090-51ef-95ce-4ee40f34eaeb")
+	)
+	(text "Organizational scope only."
+		(exclude_from_sim no)
+		(at 21 172 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "c724d24f-146d-5573-8b92-4bbf668e968c")
+	)
+	(text "Subsystem sheet    /    Page 30"
+		(exclude_from_sim no)
+		(at 171.67 113.06 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "cb8ed5b0-25e7-5e8c-bf6d-fc51948c3d24")
+	)
+	(text "19"
+		(exclude_from_sim no)
+		(at 24.32 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "cb97553f-4a4e-551b-8035-4b46e0e47584")
+	)
+	(text "21"
+		(exclude_from_sim no)
+		(at 24.32 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "da818b70-a23c-5f00-b496-510c089234d1")
+	)
+	(text "22"
+		(exclude_from_sim no)
+		(at 157.67 82.55 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "e2b2efb1-d78e-56f1-8995-186099a6a51d")
+	)
+	(text "Subsystem sheet    /    Page 27"
+		(exclude_from_sim no)
+		(at 38.32 86.39 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "e7386d85-33f4-5ce5-8b24-e45147b1bdd2")
+	)
+	(text "USB"
+		(exclude_from_sim no)
+		(at 21 36 0)
+		(effects
+			(font
+				(size 3.7 3.7)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "f2645ddd-9ca1-59ab-9049-811ab441b690")
+	)
+	(text "Electrical review pending."
+		(exclude_from_sim no)
+		(at 21 178 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "f2ad8db0-8533-5a61-8ab1-5657da196f17")
+	)
+	(polyline
+		(pts
+			(xy 21 28) (xy 275 28)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "ebf0e5c9-75cb-5bd0-af36-bfddeaa8d945")
+	)
+	(sheet
+		(at 153.67 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "0269a5fa-29db-513d-9e38-ffbb6b4eb500")
+		(property "Sheetname" "USB hub"
+			(at 171.67 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "22_USB_Hub.kicad_sch"
+			(at 171.67 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "4206237c-c3e0-5b36-a1cf-6169cf4d3e76")
+		(property "Sheetname" "USB architecture"
+			(at 38.32 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "19_USB_Architecture.kicad_sch"
+			(at 38.32 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 99.06)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "4efad175-d4cb-5687-8a15-71fe4d3da1b3")
+		(property "Sheetname" "USB Type-A"
+			(at 38.32 106.06 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "23_USB_Type_A.kicad_sch"
+			(at 38.32 117.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "29")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 72.39)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "a94c53f3-1fcb-5ba5-a233-f8d74524c4e3")
+		(property "Sheetname" "USB power delivery"
+			(at 38.32 79.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "21_USB_Power_Delivery.kicad_sch"
+			(at 38.32 90.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "27")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 99.06)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "c828ef03-beac-5bea-88b7-b4d17ebe4506")
+		(property "Sheetname" "USB recovery"
+			(at 171.67 106.06 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "24_USB_Recovery.kicad_sch"
+			(at 171.67 117.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "30")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "e3e3c9fb-c5fc-5162-954f-8b25680c4c91")
+		(property "Sheetname" "USB Type-C"
+			(at 171.67 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "20_USB_Type_C.kicad_sch"
+			(at 171.67 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/a7915389-8949-5260-ae07-f0d11957a1c6"
+					(page "26")
+				)
+			)
+		)
+	)
+)

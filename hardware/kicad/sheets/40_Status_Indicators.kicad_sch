@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a4b23a65-6eef-595e-8b95-4ed0bf243f86")
+	(paper "A4")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "S40  /  Status indicators")
+	)
+	(lib_symbols)
+	(text "Structure only. Electrical and physical verification pending."
+		(exclude_from_sim no)
+		(at 54 57.4 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "116bef99-90f5-5f9b-a1a4-29b348aad21a")
+	)
+	(text "Define user-visible operating states."
+		(exclude_from_sim no)
+		(at 54 35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "13415b59-9d25-5db6-a302-0e3743468e6e")
+	)
+	(text "DEPENDENCIES"
+		(exclude_from_sim no)
+		(at 21 40.6 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "17fda64e-4371-5259-bc93-cab43857d287")
+	)
+	(text "Indicator requirements and state table"
+		(exclude_from_sim no)
+		(at 54 46.2 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "37afa9c5-dc1c-5e81-b12b-6d454ba533d8")
+	)
+	(text "State definitions and I/O availability"
+		(exclude_from_sim no)
+		(at 54 40.6 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "3ca708c3-0de7-5780-9b0c-fafba84d2053")
+	)
+	(text "REFERENCES"
+		(exclude_from_sim no)
+		(at 21 46.2 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "538c84da-6913-51f2-841a-f6ee3036673d")
+	)
+	(text "A07-P structure   /   A05 sources   /   A06 requirements   /   A07 acceptance"
+		(exclude_from_sim no)
+		(at 54 51.8 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "5b3ca15f-35e7-5507-a8f1-2d075d8449b5")
+	)
+	(text "VERIFICATION"
+		(exclude_from_sim no)
+		(at 21 57.4 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "6ceffae5-95d2-5dc9-989b-9c06b43e86a2")
+	)
+	(text "40   /   Status indicators"
+		(exclude_from_sim no)
+		(at 21 24 0)
+		(effects
+			(font
+				(size 3.1 3.1)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "8c018285-37d2-5d1d-a8a1-748783602514")
+	)
+	(text "OBJECTIVE"
+		(exclude_from_sim no)
+		(at 21 35 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "b1cfaf61-a3c1-5d5b-a4d4-77490d1fe676")
+	)
+	(text "TASKS"
+		(exclude_from_sim no)
+		(at 21 51.8 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "bdd2ca00-df05-51b7-ac71-97f9fa4efacf")
+	)
+	(text "G08   /   Auxiliary systems"
+		(exclude_from_sim no)
+		(at 202 24 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "cd097f5f-6e04-5b45-a44e-48664a630328")
+	)
+	(polyline
+		(pts
+			(xy 21 30) (xy 202 30)
+		)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "e538fc35-fbb6-56d9-abca-3610fb698f58")
+	)
+)

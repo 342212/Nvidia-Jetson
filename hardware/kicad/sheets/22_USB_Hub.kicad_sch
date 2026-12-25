@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ea24a816-4b4b-54ba-bf4f-74049c8ff2e6")
+	(paper "A3")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "S22  /  USB hub")
+	)
+	(lib_symbols)
+	(text "TASKS"
+		(exclude_from_sim no)
+		(at 21 51.8 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "1c1b95fa-d940-5023-926c-03b89b20a605")
+	)
+	(text "G05   /   USB"
+		(exclude_from_sim no)
+		(at 202 24 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "1d86c38a-eb32-54fa-bf0b-4d57e54e0520")
+	)
+	(text "Structure only. Electrical and physical verification pending."
+		(exclude_from_sim no)
+		(at 54 57.4 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "23416997-68a7-5968-859c-e7013ca2eb81")
+	)
+	(text "REFERENCES"
+		(exclude_from_sim no)
+		(at 21 46.2 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "2c8fab71-c81b-5388-9c93-f6be1a89ea60")
+	)
+	(text "DEPENDENCIES"
+		(exclude_from_sim no)
+		(at 21 40.6 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "3f6e87c0-51b3-5169-9d79-9889a9108906")
+	)
+	(text "OBJECTIVE"
+		(exclude_from_sim no)
+		(at 21 35 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "4513f344-fee9-56cb-b438-86c49121d7df")
+	)
+	(text "VERIFICATION"
+		(exclude_from_sim no)
+		(at 21 57.4 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "87825822-6239-5643-bc1b-17aab8a9b3f8")
+	)
+	(text "Evaluate downstream expansion needs."
+		(exclude_from_sim no)
+		(at 54 35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "93c611df-362e-5d03-8be9-1a1ba3e43c4c")
+	)
+	(text "Host capacity and port budget"
+		(exclude_from_sim no)
+		(at 54 40.6 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "9722a1ff-4b84-5b0e-a66b-bad03b214d1c")
+	)
+	(text "A07-P structure   /   A05 sources   /   A06 requirements   /   A07 acceptance"
+		(exclude_from_sim no)
+		(at 54 51.8 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "9e8b6704-fbf7-5df3-b3ec-a980295d1b12")
+	)
+	(text "22   /   USB hub"
+		(exclude_from_sim no)
+		(at 21 24 0)
+		(effects
+			(font
+				(size 3.1 3.1)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "c55895ee-7455-5ae2-9eb7-49b50657c8b3")
+	)
+	(text "USB topology and current limits"
+		(exclude_from_sim no)
+		(at 54 46.2 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "e89a9877-ede4-5771-a6e0-35b5f05b8dc3")
+	)
+	(polyline
+		(pts
+			(xy 21 30) (xy 202 30)
+		)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "4a2c40b1-b8af-5bc9-927e-c49d73d0717b")
+	)
+)

@@ -1,0 +1,255 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3693ed9e-2bf1-5a2e-8dfb-810b7aee67c4")
+	(paper "A4")
+	(title_block
+		(title "NVIDIA Jetson AGX Orin 64GB Carrier Board")
+		(date "2026-12-25")
+		(rev "REV-A")
+		(company "ORION-X64")
+		(comment 1 "Designer  ABDERRAHIM AKABL")
+		(comment 2 "PRELIMINARY")
+		(comment 3 "Platform  Jetson AGX Orin 64GB")
+		(comment 4 "G04  /  Networking")
+	)
+	(lib_symbols)
+	(text "17"
+		(exclude_from_sim no)
+		(at 24.32 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "0ee222d1-4688-5e88-9d69-119ec44b91ba")
+	)
+	(text "Electrical review pending."
+		(exclude_from_sim no)
+		(at 21 178 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "10a984bf-0f73-5303-9c74-cade91725333")
+	)
+	(text "18"
+		(exclude_from_sim no)
+		(at 157.67 55.88 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "62356c3e-f4c4-5b9b-b738-08a1990f2d22")
+	)
+	(text "Organizational scope only."
+		(exclude_from_sim no)
+		(at 21 172 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "6a09b5ff-0230-5ef1-ad45-23992d0023e1")
+	)
+	(text "SUBSYSTEMS   17  -  18"
+		(exclude_from_sim no)
+		(at 275 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify right)
+		)
+		(uuid "967a8ca1-b6ec-5310-9a17-5c54e5b23d06")
+	)
+	(text "Subsystem sheet    /    Page 23"
+		(exclude_from_sim no)
+		(at 171.67 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "9d83748d-c2df-5eae-a488-b7be0725560d")
+	)
+	(text "PRELIMINARY"
+		(exclude_from_sim no)
+		(at 21 164 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 158 63 20 1)
+			)
+			(justify left)
+		)
+		(uuid "b0cf114b-cece-5250-82b6-8adf28fb1d2e")
+	)
+	(text "Subsystem sheet    /    Page 22"
+		(exclude_from_sim no)
+		(at 38.32 59.72 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+				(color 61 85 105 1)
+			)
+			(justify left)
+		)
+		(uuid "bb0306a9-5723-523b-9da2-456236d00b40")
+	)
+	(text "Networking"
+		(exclude_from_sim no)
+		(at 21 36 0)
+		(effects
+			(font
+				(size 3.7 3.7)
+				(bold yes)
+				(color 22 48 72 1)
+			)
+			(justify left)
+		)
+		(uuid "c9edb05c-a59d-5af3-9bdf-5478d3a24f5e")
+	)
+	(text "ORION-X64    /    GROUP  04"
+		(exclude_from_sim no)
+		(at 21 23 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(bold yes)
+				(color 0 113 119 1)
+			)
+			(justify left)
+		)
+		(uuid "e1a941cc-2156-5570-86d2-fe1062f16da4")
+	)
+	(polyline
+		(pts
+			(xy 21 28) (xy 275 28)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 0 113 119 1)
+		)
+		(uuid "2fde0e22-d601-5960-a918-d89a80ef41fc")
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "67c371c2-267e-5edf-8274-af98df42d160")
+		(property "Sheetname" "Ethernet PHY"
+			(at 38.32 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "17_Ethernet_PHY.kicad_sch"
+			(at 38.32 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/d1c17cba-e9b9-5cf9-a61c-b67f7e083953"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 45.72)
+		(size 121.92 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 63 119 141 1)
+		)
+		(fill
+			(color 242 248 250 1)
+		)
+		(uuid "ba4fe729-4314-52c1-a5d5-0b0e3e176ee5")
+		(property "Sheetname" "Ethernet connector"
+			(at 171.67 52.72 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 2.65 2.65)
+					(bold yes)
+					(color 22 48 72 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "18_Ethernet_Connector.kicad_sch"
+			(at 171.67 64.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 61 85 105 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ORION-X64"
+				(path "/e9e8eba2-67ae-57ef-a8ed-5fc469cfed24/d1c17cba-e9b9-5cf9-a61c-b67f7e083953"
+					(page "23")
+				)
+			)
+		)
+	)
+)

@@ -12,3 +12,28 @@ A04 extraction complete. UART4 contacts, UPHY combinations, SYS_VIN_SV role,
 PHY versions and the complete production pinout remain unresolved. See
 [conflicts](../engineering/requirements/document_conflicts.csv) and
 [missing references](../documentation/nvidia/MISSING_REFERENCES.md).
+
+## A04-R disposition
+
+Both A04 sources were available for this audit. No blocker prevents starting
+A05 when assigned. Confirm the exact module ordering code and obtain any
+required vendor access. [R01–R06](../engineering/risks/INITIAL_RISK_REGISTER.csv)
+block affected electrical, mechanical and interface decisions. No hardware
+implementation is authorized by this review.
+
+## A05 · BLOCKED
+
+The network proxy denied CONNECT with 403 for developer.nvidia.com,
+docs.nvidia.com and www.molex.com even on elevated retry. Allow those
+destinations in the running environment or provide authorized copies
+from the [queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
+Vendor authentication remains unknown. The P3701-0005 candidate needs
+NVIDIA confirmation for the commercial 64GB ordering code, revisions,
+errata and PCNs. P0 content coverage is 0/9. All previously open risks
+remain open, including all five disputed contacts.
+
+## A07-P · Structural verification complete
+
+No structural blocker. The [DRC report](../validation/kicad/A07-P/drc.json)
+retains one missing-outline error. Board geometry awaits approved mechanical
+requirements. The A05 evidence gaps still block A06 and full A07 acceptance.

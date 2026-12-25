@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ORION-X64") (type "KiCad") (uri "${KIPRJMOD}/libraries/footprints/ORION-X64.pretty") (options "") (descr "ORION-X64 project footprints"))
+)

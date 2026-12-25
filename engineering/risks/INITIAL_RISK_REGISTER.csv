@@ -1,0 +1,11 @@
+risk_id,priority,status,area,evidence,impact,closure_criterion
+R01,P0,OPEN,Input power,C008 P005-P010 B pp. 2 and 6-7,Incorrect supply role or sequence could damage the module,Confirm HV MV SV and backup obligations including tolerances currents transients and sequencing from controlled power specifications
+R02,P0,OPEN,Connector and pinout,C006 C010 C015 H002 H004 B Tables 6 11 14,Mirrored or misassigned contacts could short supplies or drive reserved pins,Check every contact and orientation against production pin list and mating drawings including H6 L6 L48 L49 and H48
+R03,P0,OPEN,Mechanical and thermal,H005-H011 B pp. 6 and 8,Incorrect clamping or thermal assumptions could cause mechanical damage or overheating,Verify stack tolerances spring access mounting loads and cooling against drawings and thermal guide
+R04,P1,OPEN,UPHY and storage,C001 C007 C014 I030-I037,Advertised maxima may contend or be unavailable,Reconcile controller count and UFS history with Orin design guide and BSP mode tables before allocation
+R05,P1,OPEN,Camera and display,C004 C009 C011,Wrong PHY revision or VC assumptions could prevent operation,Confirm physical interface revisions and supported camera and display combinations for target SKU and BSP
+R06,P1,OPEN,Peripheral pinmux,C005 C012 C013 I054,Debug and AUX resources could be double-counted or left inaccessible,Reconcile UART inventory DMIC gaps and I2C alternatives against production pinmux and strap rules
+R07,P2,OPEN,Performance estimates,C002 C003 M023 M038,Literal per-pin units or rounded figures could distort the bandwidth budget,Confirm rate units and bandwidth in the production data sheet
+R08,P2,OPEN,Tool reproducibility,A03 checker and A04-R environment JSON,Unactivated shells or different bindings can produce incompatible results,Check exact CLI and binding builds and library versions per shell and provision matching 3D models before assembly checks
+R09,P3,CLOSED,Administrative consistency,Pre-audit VALIDATION.md TASKS.csv and .gitignore,Stale instructions and ignored reports could hide work,Reconciled task names and evidence links and confirmed both audit CSVs tracked
+R10,P3,OPEN,Source handling,A04 SOURCE_REGISTER.md,Uploads outside Git may be unavailable in another session,Maintain permitted retrieval locations and compare revisions and hashes before reuse

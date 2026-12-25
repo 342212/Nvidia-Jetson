@@ -1,5 +1,12 @@
 task_id,phase,title,reasoning_level,dependencies,status,deliverables,validation,commit,notes
 A01,A,Repository initialization,LIGHT,,VERIFIED,Directory structure and project records,Structure and Git checks,e412b96640598285b2b6510a6b787bcf01811ae0,Repository checks only
-A02,A,Persistent project instructions,LIGHT,A01,VERIFIED,AGENTS.md and tracking records,Rule coverage and tracking consistency,10739e43a8544f3ba393118c5754bcd9aaceffa9,Documentation only
-A03,A,KiCad 10 environment audit,,A02,VERIFIED,Environment checker and setup guide and JSON inventory,CLI gates and template and SPICE checks,09c5810f45263c4e1d3be0b220169a3bed58ce56,Audit only
-A04,A,NVIDIA document extraction,,A03,VERIFIED,Five requirements CSVs and four NVIDIA summaries,Source pages and numeric tokens and 14 tables checked,,Extraction only. See git log --grep=A04
+A02,A,Persistent engineering instructions,LIGHT,A01,VERIFIED,AGENTS.md and tracking records,Rule coverage and tracking consistency,10739e43a8544f3ba393118c5754bcd9aaceffa9,Documentation only
+A03,A,KiCad 10 environment verification,,A02,VERIFIED,Environment checker and setup guide and JSON inventory,CLI gates and template and SPICE checks,09c5810f45263c4e1d3be0b220169a3bed58ce56,Audit only
+A04,A,NVIDIA technical documentation extraction,,A03,VERIFIED,Five requirements CSVs and four NVIDIA summaries,Source pages and numeric tokens and 14 tables checked,9fdb1af6641718e8a5fa6b618ef57a7f0e96b843,Extraction only. 15 source conflicts and gaps remain open
+A04-R,A,Repository reconciliation and audit,,A04,VERIFIED,"Audit report, environment JSON, task matrix and risk register","History, source and tool checks plus artifact validation",2b1a87042d98af59315212230c997e47eaeb428b,No hardware approval
+A05,A,Official engineering documentation acquisition,HIGH,A04-R,BLOCKED,"Source catalog, target matrix, acquisition and evidence records, validator",12 tests passed. All 26 categories assessed. P0 content 0/9 qualified,,Resume A05 for controlled documents and exact SKU. See git log --grep=A05
+A06,A,Engineering requirements database,HIGH,A05,NOT_STARTED,Traceable engineering requirements,"Check sources, conflicts and acceptance criteria",,Proposed planning fields only. Await assignment
+A07,A,Native KiCad 10 project initialization,HIGH,A03 A06,NOT_STARTED,Clean native project,Validate loading and relative paths with KiCad 10,,Full acceptance pending A06. A07-P covers structure only
+A07-P,A,Native KiCad 10 project initialization,HIGH,A03,VERIFIED,"Native 50-page hierarchy, empty PCB, libraries, PDF and structural validator","24 tests passed. ERC 0. DRC 1 expected invalid_outline",,Owner-authorized preparation only. Full A07 still requires A06. See git log --grep=A07-P
+A08,A,Automated engineering validation,HIGH,A07,NOT_STARTED,Automated checks,Exercise positive and negative cases,,Proposed planning fields only. Await assignment
+A09,A,GitHub Actions integration,HIGH,A08,NOT_STARTED,CI workflow,Verify workflow execution and reporting,,Proposed planning fields only. Await assignment

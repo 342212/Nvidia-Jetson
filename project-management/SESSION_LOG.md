@@ -32,3 +32,38 @@ Updated tracking, roadmap, changelog and CSV ignore exception. Checked
 The 15 conflict and gap records require review before affected design work.
 No vendor PDFs committed. No electrical choices or physical tests.
 Await the next owner brief.
+
+## A04-R — Repository reconciliation and audit
+
+Started from clean work at 9fdb1af. Verified A01–A04 within their original
+scopes. Added the [audit](../engineering/reviews/A04-R_REPOSITORY_AUDIT.md),
+[environment results](../validation/A04-R_environment.json),
+[matrix](reports/A04-R_TASK_MATRIX.csv) and [risk register](../engineering/risks/INITIAL_RISK_REGISTER.csv).
+Reconciled tracking and two Git ignore exceptions. Checked source hashes,
+schema, references, local links and Git diffs. Disposable native controls
+produced the expected missing-outline error and rejected truncated inputs.
+The existing A03 SPICE fixture ran successfully. No project or physical
+tests ran. See [blockers](BLOCKERS.md). A05 is recommended and unstarted.
+
+## A05 — Official engineering documentation acquisition · HIGH · BLOCKED
+
+Started on work at 2b1a870. Rechecked the two supplied PDFs and acquired
+six public NVIDIA software records and one upstream comparison outside Git.
+Added the [catalog](../documentation/nvidia/A05_SOURCE_CATALOG.csv),
+[report](../documentation/nvidia/A05_ACQUISITION_REPORT.md), target and
+applicability notes, download queue, risk and coverage CSVs and Python
+source checks. [Validation](../validation/A05_source_validation.json)
+matched ten files including the local audit record. Twelve tests passed.
+Network restrictions block controlled references. Resume A05 only.
+No design work, risk closure, hardware validation or A06 execution.
+
+## A07-P — Native KiCad 10 project initialization · HIGH · VERIFIED
+
+Started clean on work at 3e70da9. The owner authorized organization after
+A03 independently of A06. Added the [project](../hardware/kicad/ORION-X64.kicad_pro),
+local libraries, 50-page hierarchy, [PDF](../documentation/architecture/ORION-X64_Schematic_Structure.pdf),
+preview, validator, tests and [evidence](../validation/kicad/A07-P/).
+All 24 tests passed. ERC found zero violations. DRC returned 5 for the
+intentionally absent outline only. See the [review](../engineering/reviews/A07-P_STRUCTURE_REPORT.md).
+No new document acquisition, electrical implementation, physical tests or
+approvals. A05 is still blocked. Await further assignment.

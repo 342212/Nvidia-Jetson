@@ -1,0 +1,69 @@
+{
+  "errors": [],
+  "file_checks": {
+    "AN": "MATCH",
+    "DT": "MATCH",
+    "GPIO": "MATCH",
+    "GUIDE": "MATCH",
+    "JP": "MATCH",
+    "LOCAL-ENV": "MATCH",
+    "SDK": "MATCH",
+    "TB": "MATCH",
+    "UEFI": "MATCH",
+    "WIKI": "MATCH"
+  },
+  "mapped_open_risks": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R10"
+  ],
+  "metadata_valid": true,
+  "requirements": {
+    "NETWORK_BLOCKED": 26
+  },
+  "source_records": {
+    "ACQUIRED_VERIFIED": 10,
+    "NETWORK_BLOCKED": 14
+  },
+  "url_availability_only": {
+    "https://codeload.github.com/NVIDIA/edk2-nvidia/zip/refs/tags/r36.4.4": "REACHABLE_200",
+    "https://developer.download.nvidia.com/sdkmanager/sdkm-config/Jetson/Linux/sdkml2_jetson_linux.json": "REACHABLE_200",
+    "https://developer.download.nvidia.com/sdkmanager/sdkm-config/main/sdkml1_repo.json": "REACHABLE_200",
+    "https://developer.nvidia.com/embedded/downloads": "NETWORK_BLOCKED",
+    "https://developer.nvidia.com/embedded/downloads#?search=Jetson%20AGX%20Orin%20Module%20Data%20Sheet": "NETWORK_BLOCKED",
+    "https://developer.nvidia.com/embedded/jetson-agx-orin": "NETWORK_BLOCKED",
+    "https://docs.nvidia.com/jetson/": "NETWORK_BLOCKED",
+    "https://github.com/NVIDIA/edk2-nvidia/releases/tag/r36.4.4": "REACHABLE_200",
+    "https://github.com/NVIDIA/edk2-nvidia/wiki/Combos": "REACHABLE_200",
+    "https://github.com/NVIDIA/jetson-gpio/blob/v2.1.13/lib/python/Jetson/GPIO/gpio_pin_data.py": "REACHABLE_200",
+    "https://github.com/NVIDIA/jetson-gpio/tree/v2.1.13": "REACHABLE_200",
+    "https://github.com/torvalds/linux/blob/v6.18/Documentation/devicetree/bindings/arm/tegra.yaml": "REACHABLE_200",
+    "https://raw.githubusercontent.com/NVIDIA/jetson-gpio/d46fefb53aa5a7dd718549bce2d4cee8001ecb0b/README.md": "REACHABLE_200",
+    "https://raw.githubusercontent.com/NVIDIA/jetson-gpio/d46fefb53aa5a7dd718549bce2d4cee8001ecb0b/lib/python/Jetson/GPIO/gpio_pin_data.py": "REACHABLE_200",
+    "https://raw.githubusercontent.com/torvalds/linux/v6.18/Documentation/devicetree/bindings/arm/tegra.yaml": "REACHABLE_200",
+    "https://raw.githubusercontent.com/wiki/NVIDIA/edk2-nvidia/Combos.md": "REACHABLE_200",
+    "https://www.molex.com/": "NETWORK_BLOCKED"
+  },
+  "warnings": [
+    "NEED-DS: unknown revision",
+    "NEED-PDG: unknown revision",
+    "NEED-PIN: unknown revision",
+    "NEED-MUX: unknown revision",
+    "NEED-MECH: unknown revision",
+    "NEED-THERM: unknown revision",
+    "NEED-CON: unknown revision",
+    "NEED-CHANGE: unknown revision",
+    "NEED-REF: unknown revision",
+    "NEED-CHECK: unknown revision",
+    "NEED-BSP: unknown revision",
+    "NEED-MCAD: unknown revision",
+    "NEED-CCAD: unknown revision",
+    "NEED-SI: unknown revision"
+  ]
+}
