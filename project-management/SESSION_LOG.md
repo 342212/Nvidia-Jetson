@@ -110,3 +110,14 @@ Reconciled 699 positions and 93 physical pairs. Recorded 12 holds. All
 89 tests passed. Both viewer modes and deterministic regeneration passed.
 Controlled records stay local. No native changes, allocations or hardware
 tests. A05 remains BLOCKED. Await A06-V assignment.
+
+## A06-V · Independent module connector engineering review · EXTRA HIGH · VERIFIED
+
+Started clean on work at df22b38. Verified isolated KiCad 10.0.9 and source
+hashes. Added the independent reader and synthetic suite in scripts/verification,
+[three engineering reviews](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md)
+and seven A06V reports in validation. Controlled datasets stay outside Git.
+All 699 identities and 93 physical memberships agree. The register separates
+22 findings from contact matching. Detected 25/25 mutations. All 89 baseline
+and two new tests passed. No physical tests or native edits. Await separate
+assignment. Do not infer release from review completion.

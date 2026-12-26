@@ -1,0 +1,7 @@
+family,pairs,compatible,direction_hold,position_errors,polarity_errors,assigned
+CSI_DPHY,24,24,0,0,0,0
+DISPLAY_AUX,1,1,0,0,0,0
+DISPLAY_TX,4,4,0,0,0,0
+REFERENCE_CLOCK,12,11,1,0,0,0
+UPHY,48,48,0,0,0,0
+USB_2,4,4,0,0,0,0

@@ -1,14 +1,12 @@
 # Next execution
 
-Await a separate assignment for **A06-V independent connector review**.
-Use the authorized DG 1.81 with embedded PIN 1.5 and MUX 2.2. Follow the
-[local rebuild procedure](../hardware/pinmux/connector/README.md).
-Independently verify identities, orientation, pair roles, reserved
-exceptions and [open discrepancies](../validation/A06C_discrepancies.csv).
-Review KiCad candidates before symbol implementation. No assignment follows
-automatically from normalization.
+No task is assigned. A separate **C02-A preliminary symbol organization plan**
+is feasible under [gate 7](../engineering/reviews/A06-V_SYMBOL_READINESS.md).
+Limit that work to grouping, ownership, visible exceptions and proposed tests.
+No native generation, footprint, connections or lane allocation.
 
-Full A06 still depends on A05. Preserve A07-P. The [remaining queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
-and [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv)
-require controlled ordering and FAB evidence, dynamic power, mechanical,
-thermal, mating and change applicability documentation.
+Keep [critical holds](../engineering/reviews/A06-V_CRITICAL_FINDINGS.md)
+and [link corrections](../validation/A06V_findings.csv) open for separate review.
+For a rerun use the [controlled replay procedure](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md#reproduction-and-validation).
+Full A06 depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+and [change notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).

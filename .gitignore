@@ -95,3 +95,4 @@ credentials.local.*
 !/hardware/pinmux/connector/README.md
 !/hardware/pinmux/connector/schema.sql
 !/validation/A06C_*.csv
+!/validation/A06V_*.csv

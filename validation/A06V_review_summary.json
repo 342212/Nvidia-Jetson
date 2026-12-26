@@ -1,0 +1,149 @@
+{
+  "baseline": "df22b38e348ff58d966dc750900eae58bc82ffb4",
+  "comparisons": 20271,
+  "contacts": 699,
+  "electrical_approval": false,
+  "fields": 29,
+  "findings": {
+    "P0": 10,
+    "P1": 9,
+    "P2": 2,
+    "P3": 1
+  },
+  "gates": {
+    "1": {
+      "boundary": "Logical inventory only",
+      "result": "PASS"
+    },
+    "10": {
+      "boundary": "Resolve interface, sequencing, variant and link holds before wiring",
+      "result": "FAIL"
+    },
+    "2": {
+      "boundary": "Commercial mapping with four annotations retained",
+      "result": "PASS"
+    },
+    "3": {
+      "boundary": "JAO only, L53 open, no ordering or FAB approval",
+      "result": "PASS_WITH_RESTRICTIONS"
+    },
+    "4": {
+      "boundary": "Membership only, E26/E27 held, no mode or polarity changes",
+      "result": "PASS_WITH_RESTRICTIONS"
+    },
+    "5": {
+      "boundary": "Resolve blocked pins, type changes and mode reviews before release",
+      "result": "FAIL"
+    },
+    "6": {
+      "boundary": "Roster only, enforce J62 and isolate optional D37",
+      "result": "PASS_WITH_RESTRICTIONS"
+    },
+    "7": {
+      "boundary": "Organization and review plan only, visible holds",
+      "result": "PASS_WITH_RESTRICTIONS"
+    },
+    "8": {
+      "boundary": "No native generation until type and exclusion controls are reviewed",
+      "result": "FAIL"
+    },
+    "9": {
+      "boundary": "Require mating drawing and carrier reference alignment",
+      "result": "INSUFFICIENT_EVIDENCE"
+    }
+  },
+  "literal_cells": 20174,
+  "name_errors": 0,
+  "pairs": 93,
+  "physical_testing": false,
+  "position_errors": 0,
+  "source_checks": {
+    "annotations": 4,
+    "blank": 16,
+    "functions": 1534,
+    "hashes": {
+      "DG": "ec8bdadfe7a534cfe7e8eb0cd3a4cf0a103a7df5f5b09b40a2e553c4fa7726a0",
+      "DS": "052d20bca6e86fe801c897eeb334959a8e847327300eee300ee8ccc8bf878e6f",
+      "MUX": "157112b28fd6c6ce5d1521a9ff0784518b549d74c384c834d7e5cc02fd84fc10",
+      "PIN": "c544f3a26dfaa51cf0fe6e88b5080eeb7967f7c2c11da1d274ced97f247e2682",
+      "SCH": "dadb2b8525de0ec8ca1a38b773ece41e8feb648e9b5744ed365b92b4842cb25a"
+    },
+    "matrix_populated": 699,
+    "operating": {
+      "PMIC_BBATT": [
+        "1.85",
+        "3.3",
+        "5.5"
+      ],
+      "SYS_VIN_HV": [
+        "7",
+        "12",
+        "20"
+      ],
+      "SYS_VIN_MV": [
+        "4.75",
+        "5",
+        "5.25"
+      ]
+    },
+    "pinmux": {
+      "broken_names": 59,
+      "different_rows": 55,
+      "global_broken": 49,
+      "groups": {
+        "CSI": 48,
+        "USB": 7
+      },
+      "minimum_row": 10,
+      "module_rows": 389,
+      "names": 197,
+      "offsets": {
+        "-1": 20,
+        "-3": 8,
+        "1": 19,
+        "3": 8
+      },
+      "validation_covered": 389,
+      "validation_first": "AS84:AS105"
+    },
+    "printed_agree": 699,
+    "references": 3152,
+    "repeated": {
+      "GND": 245,
+      "RSVD": 37,
+      "SYS_VIN_HV": 39,
+      "SYS_VIN_MV": 10
+    },
+    "uphy_resources": 24
+  },
+  "traceability": {
+    "duplicate_edges": 0,
+    "evidence_rows": 180,
+    "missing_sentinels": 0,
+    "requirements": 134,
+    "review": {
+      "CONDITIONAL_ONLY": 567,
+      "DIRECTION_FILTER": 66,
+      "EXCLUDE_GENERIC_DC": 4,
+      "INVENTORY_ONLY": 1398,
+      "MANAGEMENT_NOT_LINE_RATE": 2,
+      "PAD_MODE_FILTER": 630,
+      "RETAIN_PARENT_CONDITION": 170,
+      "ROLE_RELEVANT": 582
+    },
+    "scope": {
+      "CONDITIONAL": 1267,
+      "INVENTORY": 1398,
+      "SIGNAL": 754
+    },
+    "targeted": 413,
+    "total": 3419,
+    "variant_mismatch": 0
+  },
+  "type_decisions": {
+    "ACCEPTABLE_FOR_PRELIMINARY_SYMBOL": 475,
+    "BLOCKED": 6,
+    "CHANGE_RECOMMENDED": 40,
+    "REVIEW_REQUIRED": 178
+  }
+}
