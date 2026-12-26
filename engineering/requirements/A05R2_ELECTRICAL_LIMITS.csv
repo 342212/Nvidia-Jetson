@@ -1,0 +1,78 @@
+limit_id,class,parameter,minimum,typical,maximum,unit,test_conditions,applicable_variant,source_id,document_revision,printed_page,table_number,verification_status
+EL001,ABSOLUTE,SYS_VIN_HV,-0.5,,22.5,V,Stress only,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL002,ABSOLUTE,SYS_VIN_MV,-0.5,,6.0,V,Stress only,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL003,ABSOLUTE,SYS_VIN_SV,-0.3,,6.0,V,Stress only,JAOi only,DS,1.81,48,7-1,SOURCE_CHECKED
+EL004,ABSOLUTE,PMIC_BBATT,-0.3,,5.5,V,Stress only,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL005,ABSOLUTE,SYS_VIN_HV,,,5.4,A,Imax at 20 V,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL006,ABSOLUTE,SYS_VIN_MV,,,6.0,A,Imax at 5 V,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL007,ABSOLUTE,SYS_VIN_SV,,,1.0,A,Imax,JAOi only,DS,1.81,48,7-1,SOURCE_CHECKED
+EL008,ABSOLUTE,PMIC_BBATT,-0.3,,50,uA,RTC backup Imax as printed,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL009,ABSOLUTE,VM_PIN,-0.5,,VDD + 0.5,V,Powered I/O with driver set to open drain,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL010,ABSOLUTE,DD,-0.5,,3.63,V,Open drain pad,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL011,ABSOLUTE,Tttp,-25,,80,°C,TTP surface,JAO commercial 64GB,DS,1.81,48,7-1,SOURCE_CHECKED
+EL012,RECOMMENDED,SYS_VIN_HV,7,12,20,V,Connector per §3.1. Main input for indicated variant,JAO commercial 64GB,DS,1.81,49,7-2,SOURCE_CHECKED
+EL013,RECOMMENDED,SYS_VIN_MV,4.75,5,5.25,V,Connector per §3.1. Main input for indicated variant,JAO commercial 64GB,DS,1.81,49,7-2,SOURCE_CHECKED
+EL014,RECOMMENDED,SYS_VIN_SV,3.135,3.3,3.465,V,Connector per §3.1. Main input for indicated variant,JAOi only,DS,1.81,49,7-2,SOURCE_CHECKED
+EL015,RECOMMENDED,PMIC_BBATT,1.85,3.3,5.5,V,Connector per §3.1. Optional RTC input only,JAO commercial 64GB,DS,1.81,49,7-2,SOURCE_CHECKED
+EL016,CMOS,VOL,,,0.15 * VDD,V,IOL 1 mA,JAO commercial 64GB,DS,1.81,49,7-4,SOURCE_CHECKED
+EL017,CMOS,VOH,0.75 * VDD,,,V,IOH -1 mA,JAO commercial 64GB,DS,1.81,50,7-4,SOURCE_CHECKED
+EL018,CMOS,VIL,-0.5,,0.25 * VDD,V,Input low,JAO commercial 64GB,DS,1.81,50,7-4,SOURCE_CHECKED
+EL019,CMOS,VIH,0.70 * VDD,,VDD + 0.5,V,Input high,JAO commercial 64GB,DS,1.81,50,7-4,SOURCE_CHECKED
+EL020,OD,VIL,-0.5,,0.25 * VDD,V,Input low,JAO commercial 64GB,DS,1.81,50,7-5,SOURCE_CHECKED
+EL021,OD,VIH,0.75 * VDD,,3.63,V,Input high,JAO commercial 64GB,DS,1.81,50,7-5,SOURCE_CHECKED
+EL022,OD,VOL,,,0.15 * VDD,V,IOL 1 mA,JAO commercial 64GB,DS,1.81,50,7-5,SOURCE_CHECKED
+EL023,OD,I2C VOL,,,0.3 * VDD,V,IOL 3.3 mA,JAO commercial 64GB,DS,1.81,50,7-5,SOURCE_CHECKED
+EL024,OD,VOH,0.85 * VDD,,,V,IOH -1 mA,JAO commercial 64GB,DS,1.81,50,7-5,SOURCE_CHECKED
+EL025,OPERATING,TTP,-25,,80,°C,Plate surface only,JAO commercial 64GB,DS,1.81,11,1-2,SOURCE_CHECKED
+EL026,OPERATING,Module power,,,60,W,Up to. Profiles 15 / 30 / 50 W. No rail allocation,JAO commercial 64GB,DS,1.81,9,1-2,SOURCE_CHECKED
+EL027,HANDLING,Storage ambient,18,,30,°C,Climate-controlled storage,JAO commercial 64GB,DS,1.81,49,7-3,SOURCE_CHECKED
+EL028,HANDLING,Humidity,30,,70,%RH,Storage,JAO commercial 64GB,DS,1.81,49,7-3,SOURCE_CHECKED
+EL029,HANDLING,Storage life,,,5,years,Stated duration from NVIDIA shipment. Packed and unpowered,JAO commercial 64GB,DS,1.81,49,7-3,SOURCE_CHECKED
+EL030,HANDLING,Transport,-40,,85,°C,Limited time per note 1,JAO commercial 64GB,DS,1.81,49,7-3,SOURCE_CHECKED
+EL031,DOMAIN,SYS_RESET_N,,1.8,,V,Module pull-up domain,JAO commercial 64GB,DG,1.81,16,5-1,SOURCE_CHECKED
+EL032,DOMAIN,VDDIN_PWR_BAD_N,,5,,V,Module pull-up domain,JAO commercial 64GB,DG,1.81,16,5-1,SOURCE_CHECKED
+EL033,DOMAIN,CARRIER_POWER_ON,,3.3,,V,Module pull-up domain,JAO commercial 64GB,DG,1.81,17,5-1,SOURCE_CHECKED
+EL034,SEQUENCE,MV stable to HV ramp,1,,,ms,Minimum delay after MV stabilizes. Also pp27–28 notes,JAO commercial 64GB,DG,1.81,20,Figure 5-2,SOURCE_CHECKED
+EL035,SEQUENCE,SV stable before main rails,20,,,ms,Industrial only. Excluded for commercial,JAOi only,DG,1.81,27,5-3,SOURCE_CHECKED
+EL036,SEQUENCE,MV before restart,,,<100,mV,Strict discharge threshold after shutdown,JAO commercial 64GB,DG,1.81,23,Figure 5-5 note 2,SOURCE_CHECKED
+EL037,SERVICE,Main rails before insertion or removal,,,<0.6,V,Disconnect and discharge. No hot plug,JAO commercial 64GB,DG,1.81,16,Chapter 5 caution,SOURCE_CHECKED
+EL038,DOMAIN,MODULE_POWER_ON,,5,,V,CMOS input L54,JAO commercial 64GB,DG,1.81,17,5-1,SOURCE_CHECKED
+EL039,DOMAIN,PERIPHERAL_RESET_N,,1.8,,V,CMOS input L58,JAO commercial 64GB,DG,1.81,17,5-1,SOURCE_CHECKED
+EL040,DOMAIN,FORCE_RECOVERY_N,,1.8,,V,CMOS input L10,JAO commercial 64GB,DG,1.81,17,5-1,SOURCE_CHECKED
+EL041,DOMAIN,POWER_BTN_N,,3.3,,V,Open drain at module L61,JAO commercial 64GB,DG,1.81,17,5-1,SOURCE_CHECKED
+EL042,DOMAIN,RGMII_RD2,,1.8,,V,CMOS in indicated role,JAO commercial 64GB,DG,1.81,61,8-1,SOURCE_CHECKED
+EL043,DOMAIN,GPIO02,,1.8,,V,CMOS in indicated role,JAO commercial 64GB,DG,1.81,86,11-1,SOURCE_CHECKED
+EL044,DOMAIN,UART4_RX / CTS,,1.8,,V,CMOS in indicated role,JAO commercial 64GB,DG,1.81,102,15-1,SOURCE_CHECKED
+EL045,DOMAIN,CAN0_DIN / DOUT,,3.3,,V,CMOS in indicated role,JAO commercial 64GB,DG,1.81,105,16-1,SOURCE_CHECKED
+EL046,SEQUENCE,HV valid to MODULE_POWER_ON,50,,,ms,Timing arrow starts at HV plateau. Confirm threshold references,JAO commercial 64GB,DG,1.81,20,Figure 5-2,FIGURE_REVIEW
+EL047,SEQUENCE,Module power to CARRIER_POWER_ON,,,5,ms,Last module supply to carrier enable,JAO commercial 64GB,DG,1.81,20,Figure 5-2,FIGURE_REVIEW
+EL048,SEQUENCE,CARRIER_POWER_ON to SYS_RESET_N,17,,50,ms,Reset release. Check external peripheral reset,JAO commercial 64GB,DG,1.81,20,Figure 5-2,FIGURE_REVIEW
+EL049,SEQUENCE,Event to SYS_RESET_N,,,≤0 to 25,us,Ambiguous notation retained. Do not derive a minimum,JAO commercial 64GB,DG,1.81,23,Figure 5-5,FIGURE_REVIEW
+EL050,SEQUENCE,Event to CARRIER_POWER_ON low,,,760,us,Fault case only,JAO commercial 64GB,DG,1.81,23,Figure 5-5,FIGURE_REVIEW
+EL051,SEQUENCE,Carrier rail discharge,,,1.4,ms,From CARRIER_POWER_ON fall to annotated carrier rail edges,JAO commercial 64GB,DG,1.81,23,Figure 5-5,FIGURE_REVIEW
+EL052,SEQUENCE,Event to main rail fall,10,,,ms,HV first recommended. Verify start and end references,JAO commercial 64GB,DG,1.81,23,Figure 5-5,FIGURE_REVIEW
+EL053,TIMING,SCK,,,81.6,MHz,SPI initiator,JAO commercial 64GB,DS,1.81,33,5-2,SOURCE_CHECKED
+EL054,TIMING,FSI SPI SCK,,,40,MHz,SPI initiator,JAO commercial 64GB,DS,1.81,33,5-2,SOURCE_CHECKED
+EL055,TIMING,tSCP,1000/Fsck(max),,1000/Fsck(min),ns,SPI initiator with Fsck in MHz. Apply both period and frequency constraints,JAO commercial 64GB,DS,1.81,33,5-2,SOURCE_CHECKED
+EL056,TIMING,tCH,0.45*tSCP,,0.55*tSCP,ns,SPI initiator,JAO commercial 64GB,DS,1.81,33,5-2,SOURCE_CHECKED
+EL057,TIMING,tCL,0.45*tSCP,,0.55*tSCP,ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL058,TIMING,tCSS,2,,,ns,SPI initiator chip select,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL059,TIMING,tCSH,3,,,ns,SPI initiator chip select,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL060,TIMING,tCS,10,,,ns,SPI initiator chip select,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL061,TIMING,SCK,,,51,MHz,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL062,TIMING,FSI SPI SCK,,,26,MHz,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL063,TIMING,tSCP,20,,,ns,SPI target with Fsck in MHz. Apply both period and frequency constraints,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL064,TIMING,tCH,0.45*tSCP,,0.55*tSCP,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL065,TIMING,tCL,0.45*tSCP,,0.55*tSCP,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL066,TIMING,tCSS,1*tSCP,,,ns,SPI target chip select,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL067,TIMING,tCSH,1*tSCP,,,ns,SPI target chip select,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL068,TIMING,tCS,1*tSCP,,,ns,SPI target chip select,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL069,TIMING,tCRT,0.1,,,V/ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL070,TIMING,tCFT,0.1,,,V/ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL071,TIMING,tSU MISO,2,,,ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL072,TIMING,tHD MISO,3,,,ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL073,TIMING,tDD MOSI,,,6,ns,SPI initiator,JAO commercial 64GB,DS,1.81,34,5-2,SOURCE_CHECKED
+EL074,TIMING,tSU MOSI,4,,,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL075,TIMING,tHD MOSI,2,,,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL076,TIMING,tDD MISO,2.5,,17,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED
+EL077,TIMING,tHO MISO,2,,,ns,SPI target,JAO commercial 64GB,DS,1.81,34,5-3,SOURCE_CHECKED

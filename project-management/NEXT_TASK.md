@@ -1,16 +1,11 @@
 # Next execution
 
-A07-P ended after structural verification. Await a new assignment.
-The project structure does not satisfy full A07 acceptance.
+Await a separate assignment. Resume A05 with the actual R36.4.4 Quick
+Start table, DA-11090-001 v2.3, production ordering cross-reference
+and full [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).
+Check the affected products and revision cut-ins before qualifying any code.
+Use the [remaining source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
 
-**Resume A05 · HIGH · BLOCKED** until network access changes or authorized
-documents arrive. Use the [queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
-and [target matrix](../engineering/architecture/TARGET_MODULE.md). Check the
-commercial ordering table, assembly and change notices first. Validate
-content, record source revisions and hashes and rerun the source checks.
-Do not advance to A06 on a metadata-only pass.
-
-A06–A09 remain unstarted. Their dependencies and acceptance checks are
-proposals. The [audit matrix](reports/A04-R_TASK_MATRIX.csv) and
-[initial risks](../engineering/risks/INITIAL_RISK_REGISTER.csv) are historical
-snapshots. See the [A05 risk mapping](../engineering/risks/A05_RISK_EVIDENCE.csv).
+The [progression assessment](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
+identifies independent preparation possible without a purchased module.
+Full A06 still depends on A05. Preserve A07-P and its 50-page hierarchy.

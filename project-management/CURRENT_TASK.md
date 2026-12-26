@@ -1,8 +1,8 @@
 # Current task
 
-**A07-P — Native KiCad 10 project initialization · HIGH · VERIFIED**
+**A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED**
 
-The [structure report](../engineering/reviews/A07-P_STRUCTURE_REPORT.md)
-records 50 native pages, the empty board, local libraries and checks.
-The missing-outline DRC error remains open by design. Stop here.
-A05 remains BLOCKED, A06 and full A07 remain NOT_STARTED.
+The [review](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
+establishes the commercial product. Ordering numbers, exact assembly,
+hardware revisions and applicable PCNs remain unverified. A05 is BLOCKED.
+A05-R2 and A07-P stay VERIFIED. A06 and full A07 remain NOT_STARTED.

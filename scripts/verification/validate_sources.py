@@ -87,7 +87,7 @@ def file_check(path, row):
             return 'invalid PDF signature or trailer'
         if row['file_format'] == 'JSON':
             json.loads(data)
-        if row['file_format'] == 'ZIP':
+        if row['file_format'] in {'ZIP', 'XLSM', 'NVXLSX'}:
             with zipfile.ZipFile(path) as archive:
                 if archive.testzip() is not None:
                     return 'archive CRC failure'
@@ -185,7 +185,8 @@ def validate(tables, files=None, root=ROOT):
                 if risks.get(rid) != r['priority']:
                     errors.append(f'{rid}: risk missing or wrong priority')
                 mapped.add(rid)
-            if (state == 'SUPPORT_ONLY' and status not in ACQUIRED) or (state != 'SUPPORT_ONLY' and state != status):
+            partial = state == 'SUPPORT_ONLY' or (table == COV and state == 'PARTIAL')
+            if (partial and status not in ACQUIRED) or (not partial and state != status):
                 errors.append(f'{key}: inconsistent evidence status')
     if set(primary) != {f'SRC-{n:03}' for n in range(1, 27)}:
         errors.append('incomplete SRC-001 through SRC-026 coverage')

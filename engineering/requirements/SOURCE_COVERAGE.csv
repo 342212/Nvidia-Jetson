@@ -1,45 +1,54 @@
 requirement_id,engineering_area,source_id,document_revision,section,page,table_or_figure,coverage_status,remaining_gap,related_risk_id
-SRC-001,Module data sheet,NEED-DS,UNKNOWN,Ordering information and ratings,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Match production P/N, assembly, revisions, DRAM units and limits",R01 R02 R03 R07
-SRC-002,Product design guide,NEED-PDG,UNKNOWN,Carrier requirements and signal tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm applicable controlled release and all electrical rules,R01 R02 R04
-SRC-003,Complete pin list,NEED-PIN,UNKNOWN,699-contact table with mating view,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Require every contact, voltage domain and NC rule including disputed pins",R02 R06
-SRC-004,Pinmux workbook,NEED-MUX,UNKNOWN,Production SKU and boot configuration sheets,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm workbook version, defaults, pad voltages and BSP match",R02 R06
-SRC-005,Power and sequencing,NEED-PDG,UNKNOWN,Power diagrams plus DS electrical tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Require mandatory rails, tolerances, peaks, absolute limits and timing",R01
-SRC-006,Module drawing,NEED-MECH,UNKNOWN,Dimensioned module and mating views,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Check stack height, tolerances, load and keepouts",R03
-SRC-007,Thermal guide,NEED-THERM,UNKNOWN,"Cooling, fasteners and thermal plate",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm temperature definitions, interface and pressure limits",R03
-SRC-008,Connector specification,NEED-CON,UNKNOWN,"Mating chart, numbering and pad drawing",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Identify exact mating pair from NVIDIA before using manufacturer data,R02 R03
+SRC-001,Module data sheet,DS,1.81,§§1 3 7,9–13 17–18 48–56,1-1 to 1-3 and 7-1 to 7-6,ACQUIRED_VERIFIED,Commercial product data verified. Ordering crosswalk and FAB separate open gates.,R01 R02 R03 R07
+SRC-002,Product design guide,DG,1.81,§§1–26,1–131,Chapters and attachments,ACQUIRED_VERIFIED,Hardware rules available. Confirm supersession before design.,R01 R02 R04
+SRC-003,Complete pin list,PIN,1.5,Jetson_AGX_Orin_DG,workbook,C2:C700 vs matrix,ACQUIRED_VERIFIED,699 contact identities. Verify manufacturer orientation and change notices separately.,R02 R06
+SRC-004,Pinmux workbook,MUX,2.2,Customer-Readme and Jetson_AGX_Orin,workbook,25 and 6–8,ACQUIRED_VERIFIED,"Static workbook available. Reconcile six legacy labels, recalculation and release compatibility.",R02 R06
+SRC-005,Power and sequencing,DG,1.81,§§5.1–5.6,16–30,5-1 and Figs 5-2 to 5-5,PARTIAL,"Require rail current versus time, inrush and transient limits. Resolve checklist discrepancies.",R01
+SRC-006,Module drawing,DS,1.81,§7.3,53–56,Figs 7-1 to 7-5,PARTIAL,"Obtain revision-specific datum, keepouts, mechanical stack and load drawings.",R03
+SRC-007,Thermal guide,DS,1.81,§§1 and 7,8 11 48,1-2 and 7-1,PARTIAL,TTP limits only. Obtain Thermal Design Guide and mounting limits.,R03
+SRC-008,Connector specification,DG,1.81,§3,8–13,Figs 3-1 and 3-2,PARTIAL,"Obtain Supported Component List and Molex mating specification, drawings and application guide.",R02 R03
 SRC-009,Errata and PCNs,NEED-CHANGE,UNKNOWN,Affected parts and revision cut-ins,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Reconcile notices against ordering code, lot and FAB",R01 R02 R03 R10
 SRC-010,Carrier schematic,NEED-REF,UNKNOWN,Reference schematic and revision block,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Obtain native or PDF reference for exact carrier revision,R01 R02 R06
 SRC-011,Reference design package,NEED-REF,UNKNOWN,Manifest and revision notes,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match design package and module variant,R02 R04
 SRC-012,Carrier BOM,NEED-REF,UNKNOWN,BOM revision and population options,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Check matching BOM and connector references,R02 R03
 SRC-013,Reference layout and stackup,NEED-REF,UNKNOWN,PCB database and fabrication notes,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm whether stackup is released and applicable,R03 R04
-SRC-014,Design review checklist,NEED-CHECK,UNKNOWN,Schematic and PCB checklists,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Locate official review criteria including PDG appendices,R01 R02 R03
-SRC-015,UPHY,NEED-PDG,UNKNOWN,UPHY lane configuration tables and BSP ODMDATA,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Reconcile lane alternatives and controller restrictions,R04
-SRC-016,Adaptation and bring-up,NEED-BSP,UNKNOWN,Jetson AGX Orin Series platform adaptation,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify supported modules, selected release and board configuration",R04 R06
-SRC-017,PCIe,NEED-BSP,UNKNOWN,PCIe controller configuration,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify root and endpoint modes, sidebands and DT nodes",R04
-SRC-018,USB and Type-C,NEED-BSP,UNKNOWN,Porting USB and Type-C role switching,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Confirm lane mapping, companion ports and role control",R04
-SRC-019,Ethernet,NEED-BSP,UNKNOWN,Ethernet controller and PHY configuration,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify RGMII and MGBE modes, clocks and MDIO",R04
-SRC-020,MIPI CSI,NEED-BSP,UNKNOWN,Camera development and virtual channels,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Verify lane and VC limits with DS and PDG,R05
-SRC-021,Display,NEED-BSP,UNKNOWN,Display configuration and head limits,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Check PHY versions, MST and supported modes",R05
-SRC-022,Module CAD,NEED-MCAD,UNKNOWN,3D assembly,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match physical revision and controlled drawing,R03
+SRC-014,Design review checklist,SCH,1.5,Status and Power,workbook,Status row 1 and Power 11–14,ACQUIRED_VERIFIED,Schematic and paired layout criteria acquired. Reconcile stale rows before use.,R01 R02 R03
+SRC-015,UPHY,DG,1.81,§7,34–37,7-1 to 7-6,PARTIAL,Hardware options available. Need BSP ODMDATA constraints.,R04
+SRC-016,Adaptation and bring-up,BRING,20230428,Checklist and FAQ,workbook,Checklist C1,PARTIAL,Need Jetson Linux release adaptation and flash procedures.,R04 R06
+SRC-017,PCIe,DG,1.81,§7.2,45–54,7-14 onward,PARTIAL,Need release-specific DT and supported controller modes.,R04
+SRC-018,USB and Type-C,DG,1.81,§§7.1 and 18.1,38–45 108,7-11 and 7-12,PARTIAL,Need USB role and companion port bindings and Type-C software matrix.,R04
+SRC-019,Ethernet,DG,1.81,§§7.3 and 8,55–64,7-21 onward,PARTIAL,"Need BSP PHY settings, clocks, MDIO and rate mapping.",R04
+SRC-020,MIPI CSI,DS,1.81,§5.15,40–45,5-4 and 5-5,PARTIAL,"Need camera BSP, aggregate limits and VC mapping.",R05
+SRC-021,Display,DG,1.81,§9,65–77,9-1,PARTIAL,"Need release-specific modes, MST, HDCP and DSC support.",R05
+SRC-022,Module CAD,STEP,20230131,SKU0 simplified geometry,archive,245-13701-0000-000_ASM,PARTIAL,Need commercial assembly applicability or matching target model.,R03
 SRC-023,Carrier CAD,NEED-CCAD,UNKNOWN,Reference assembly,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm reference carrier revision and datum system,R03
-SRC-024,Power management,NEED-BSP,UNKNOWN,Platform power and performance,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Match nvpmodel profiles to SKU and software version,R01 R07
-SRC-025,SI models and routing,NEED-SI,UNKNOWN,Model manifest plus PDG routing tables,UNKNOWN,UNKNOWN,NETWORK_BLOCKED,"Verify released models, stackup and routing constraints",R04 R05
-SRC-026,Reliability and environment,NEED-DS,UNKNOWN,"Operating, storage and qualification limits",UNKNOWN,UNKNOWN,NETWORK_BLOCKED,Confirm commercial limits and qualification evidence separately from Industrial,R03 R07
-SRC-001,Module data sheet,TB,1.2,Module capability,4,Table 1,SUPPORT_ONLY,64GB column only,R01 R02 R03 R07
-SRC-003,Complete pin list,AN,1.2,Connector differences,20–27,Table 14,SUPPORT_ONLY,Only 221 distinct changed contacts,R02 R06
-SRC-004,Pinmux workbook,GPIO,v2.1.13,compats_jetson_orins,N/A,Lines 130–136,SUPPORT_ONLY,Device strings do not resolve the production pinmux,R02 R06
-SRC-005,Power and sequencing,AN,1.2,Module Power and Input Voltage Rails,7,Tables 2–3,SUPPORT_ONLY,Ratings and sequencing missing,R01
-SRC-006,Module drawing,AN,1.2,Mechanical differences,8,Table 4 and Figure 4,SUPPORT_ONLY,No toleranced module drawing,R03
-SRC-007,Thermal guide,AN,1.2,TTP,6 and 8,Tables 1 and 4,SUPPORT_ONLY,Thermal solution and mounting limits missing,R03
-SRC-008,Connector specification,TB,1.2,Mechanical,4,Table 1,SUPPORT_ONLY,699-pin Molex Mirror Mezz family only,R02 R03
-SRC-010,Carrier schematic,TB,1.2,Developer Kit,17–18,Table 3,SUPPORT_ONLY,Kit features only,R01 R02 R06
-SRC-015,UPHY,AN,1.2,UPHY,9–10,Table 5,SUPPORT_ONLY,Unresolved controller count,R04
-SRC-016,Adaptation and bring-up,JP,1 rev 8 build 16780,supportedHardware.seriesIds,N/A,releases,SUPPORT_ONLY,Family discovery only,R04 R06
-SRC-016,Adaptation and bring-up,WIKI,wiki edit 2026-12-10,Supported,N/A,Available Combinations,SUPPORT_ONLY,No board-specific bring-up instructions,R04 R06
-SRC-017,PCIe,UEFI,r36.4.4,PcieDWControllerDxe/PcieControllerDt.c,N/A,FindFdtPcieControllerNode,SUPPORT_ONLY,Firmware context only,R04
-SRC-018,USB and Type-C,UEFI,r36.4.4,UsbPadCtlDxe/UsbPadCtlTegra234.c,N/A,InitUsb3PadX,SUPPORT_ONLY,No Type-C design evidence,R04
-SRC-019,Ethernet,UEFI,r36.4.4,EqosDeviceDxe/PhyMgbe.c,N/A,PhyMGBEConfig,SUPPORT_ONLY,No physical allocation,R04
-SRC-020,MIPI CSI,AN,1.2,Camera and CSI,5 and 12,Table 1 and CSI text,SUPPORT_ONLY,Confirm VC limits and PHY revisions,R05
-SRC-021,Display,AN,1.2,HDMI and DisplayPort,10–12,Table 6,SUPPORT_ONLY,Check reserved pins and controller limits,R05
-SRC-024,Power management,TB,1.2,Power Profiles,14,Prose,SUPPORT_ONLY,No BSP configuration authority,R01 R07
-SRC-026,Reliability and environment,AN,1.2,Temperature,6,Table 1 Note 1,SUPPORT_ONLY,Plate temperature only,R03 R07
+SRC-024,Power management,DS,1.81,§§1 and 3,9 17–18,1-2,PARTIAL,Need release-matched power profiles and nvpmodel.,R01 R07
+SRC-025,SI models and routing,DG,1.81,§§6–10 and 22–26,31–85 118–131,routing tables,PARTIAL,Need SI models and model use conditions.,R04 R05
+SRC-026,Reliability and environment,DS,1.81,§§7.1–7.2,48–52,7-1 to 7-6,ACQUIRED_VERIFIED,Commercial screening and reliability figures available. Product qualification still required.,R03 R07
+SRC-001,Module data sheet,TB,1.2,Module capability,4,Table 1,SUPPORT_ONLY,A05 baseline only. 64GB column only,R01 R02 R03 R07
+SRC-003,Complete pin list,AN,1.2,Connector differences,20–27,Table 14,SUPPORT_ONLY,A05 baseline only. Only 221 distinct changed contacts,R02 R06
+SRC-004,Pinmux workbook,GPIO,v2.1.13,compats_jetson_orins,N/A,Lines 130–136,SUPPORT_ONLY,A05 baseline only. Device strings do not resolve the production pinmux,R02 R06
+SRC-005,Power and sequencing,AN,1.2,Module Power and Input Voltage Rails,7,Tables 2–3,SUPPORT_ONLY,A05 baseline only. Ratings and sequencing missing,R01
+SRC-006,Module drawing,AN,1.2,Mechanical differences,8,Table 4 and Figure 4,SUPPORT_ONLY,A05 baseline only. No toleranced module drawing,R03
+SRC-007,Thermal guide,AN,1.2,TTP,6 and 8,Tables 1 and 4,SUPPORT_ONLY,A05 baseline only. Thermal solution and mounting limits missing,R03
+SRC-008,Connector specification,TB,1.2,Mechanical,4,Table 1,SUPPORT_ONLY,A05 baseline only. 699-pin Molex Mirror Mezz family only,R02 R03
+SRC-010,Carrier schematic,TB,1.2,Developer Kit,17–18,Table 3,SUPPORT_ONLY,A05 baseline only. Kit features only,R01 R02 R06
+SRC-015,UPHY,AN,1.2,UPHY,9–10,Table 5,SUPPORT_ONLY,A05 baseline only. Unresolved controller count,R04
+SRC-016,Adaptation and bring-up,JP,1 rev 8 build 16780,supportedHardware.seriesIds,N/A,releases,SUPPORT_ONLY,A05 baseline only. Family discovery only,R04 R06
+SRC-016,Adaptation and bring-up,WIKI,wiki edit 2026-12-10,Supported,N/A,Available Combinations,SUPPORT_ONLY,A05 baseline only. No board-specific bring-up instructions,R04 R06
+SRC-017,PCIe,UEFI,r36.4.4,PcieDWControllerDxe/PcieControllerDt.c,N/A,FindFdtPcieControllerNode,SUPPORT_ONLY,A05 baseline only. Firmware context only,R04
+SRC-018,USB and Type-C,UEFI,r36.4.4,UsbPadCtlDxe/UsbPadCtlTegra234.c,N/A,InitUsb3PadX,SUPPORT_ONLY,A05 baseline only. No Type-C design evidence,R04
+SRC-019,Ethernet,UEFI,r36.4.4,EqosDeviceDxe/PhyMgbe.c,N/A,PhyMGBEConfig,SUPPORT_ONLY,A05 baseline only. No physical allocation,R04
+SRC-020,MIPI CSI,AN,1.2,Camera and CSI,5 and 12,Table 1 and CSI text,SUPPORT_ONLY,A05 baseline only. Confirm VC limits and PHY revisions,R05
+SRC-021,Display,AN,1.2,HDMI and DisplayPort,10–12,Table 6,SUPPORT_ONLY,A05 baseline only. Check reserved pins and controller limits,R05
+SRC-024,Power management,TB,1.2,Power Profiles,14,Prose,SUPPORT_ONLY,A05 baseline only. No BSP configuration authority,R01 R07
+SRC-026,Reliability and environment,AN,1.2,Temperature,6,Table 1 Note 1,SUPPORT_ONLY,A05 baseline only. Plate temperature only,R03 R07
+SRC-003,Complete pin list,DG,1.81,§§2–3,4–9,3-2,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R02 R06
+SRC-005,Power and sequencing,DS,1.81,§§3 and 7,17–18 48–50,7-1 to 7-5,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R01
+SRC-006,Module drawing,DG,1.81,§3.3,11–12,3-1 and 3-2,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R03
+SRC-014,Design review checklist,LAYOUT,1.0,General and interface tabs,workbook,Revision_History row 3,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R01 R02 R03
+SRC-014,Design review checklist,BRING,20230428,Checklist and FAQ,workbook,Checklist C1,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R01 R02 R03
+SRC-018,USB and Type-C,DS,1.81,§4.11,31,USB modes,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R04
+SRC-019,Ethernet,DS,1.81,§§5.5–6,36,MGBE,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R04
+SRC-020,MIPI CSI,DG,1.81,§10,78–85,10-2 to 10-4,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R05
+SRC-021,Display,DS,1.81,§1,13,1-3,SUPPORT_ONLY,Complement to primary disposition. No independent release approval.,R05

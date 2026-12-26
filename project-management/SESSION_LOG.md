@@ -67,3 +67,24 @@ All 24 tests passed. ERC found zero violations. DRC returned 5 for the
 intentionally absent outline only. See the [review](../engineering/reviews/A07-P_STRUCTURE_REPORT.md).
 No new document acquisition, electrical implementation, physical tests or
 approvals. A05 is still blocked. Await further assignment.
+
+## A05-R2 · Offline engineering source integration · HIGH
+
+Started clean at fb70543 on work. Verified four uploads and four DG children
+outside Git. Updated the source catalog, coverage, risk map and target.
+Added DS, DG, MUX and STEP analyses, derived CSVs, tests, two validation
+records and the [integration report](../engineering/reviews/A05-R2_INTEGRATION_REPORT.md).
+All 18 file checks matched and 34 tests passed. Preserved the 50-page
+hierarchy. No VBA execution, vendor network attempt, design or physical tests.
+A05 remains BLOCKED. Await the remaining evidence and owner assignment.
+
+## A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED
+
+Started clean at 8a89d03 on work. Updated the target, added an identity
+matrix, ordering review, hardware applicability guide, PCN register,
+[report](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md) and
+[validation](../validation/A05R3_identification.json). Checked 18 file
+hashes and 38 tests. Found three release-index PCN references in addition
+to two owner leads. No PN or production assembly was qualified.
+A05 remains BLOCKED. No source acquisition, CAD edits or A06 work.
+Await primary identity evidence or a separate preliminary assignment.

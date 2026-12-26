@@ -1,4 +1,22 @@
-# A05 evidence boundaries
+# A05 evidence boundaries · A05-R2
+
+| Source | Current use | Limit |
+| --- | --- | --- |
+| DS 1.81 | Commercial product table, ratings, operating conditions, screening and module drawings | Date mismatch and absent attachment. No order code or FAB mapping. |
+| DG 1.81 | Module functions, sequencing, restrictions, routing and assembly guidance | Software support and manufacturer limits require separate authority. |
+| PIN 1.5 | All 699 identities with J62 and L53 exceptions | No manufacturer mating qualification. |
+| MUX 2.2 | Visible module static fields only | No recalculation, SKU confirmation or approval of kit choices. |
+| SCH 1.5, LAYOUT 1.0 and BRING 20230428 | Review prompts and reference examples | Reconcile older voltage rows with DS and DG. |
+| STEP 20230131 | Geometry comparison only | Simplified SKU0. Exact commercial fit unconfirmed. |
+
+Use the [conflict dispositions](../../engineering/reviews/A05R2_CONFLICT_MATRIX.csv)
+and [pin cross-check](../../engineering/requirements/A05R2_PINMUX_DISCREPANCIES.csv)
+in place of earlier uncertainty over H6, L6, L48, L49 and H48.
+Commercial L53 is reserved and D37 optional per DG Table 5-1. No new
+evidence establishes Thor compatibility or product approval.
+
+## Historical A05 assessment before the uploads
+
 
 Use the [target matrix](../../engineering/architecture/TARGET_MODULE.md)
 with the [catalog](A05_SOURCE_CATALOG.csv). The original A04 identifiers
@@ -15,7 +33,7 @@ A and B correspond to TB and AN. All page references below are printed pages.
 | LOCAL-ENV | Project tool provenance for R08 | No NVIDIA hardware evidence. |
 | NEED groups | See [queue](A05_REQUIRED_DOWNLOADS.md) for intended scope | The descriptions and requested sections are retrieval targets. Actual revisions, sections, access rights and supersession are unknown. |
 
-## R02 · disputed contacts
+### R02 · disputed contacts
 
 AN Tables 6, 11 and 14 are the only acquired location-specific evidence.
 The following labels reproduce discrepancies for investigation. **All five
@@ -34,7 +52,7 @@ SRC-002 unused-pin requirements and SRC-009 changes, then verify orientation
 and numbering with SRC-006 and SRC-008. Escalate any unresolved discrepancy
 to NVIDIA before creating a symbol. No inferred swaps or aliases.
 
-## Power and mechanical limits
+### Power and mechanical limits
 
 AN pp. 2, 6–7 list HV 7–20 V, MV nominal 5 V and SV nominal 3.3 V.
 The diagram and two-main-input prose leave the external SV obligation

@@ -1,0 +1,12 @@
+contact,PIN_row,MUX_row,module_label,DG_printed_page,finding,status,remaining_action,applicable_variant
+H6,78,181,RGMII_RD2,61,EQOS_RD2 on GP155. AN Table 11 wrong for this contact.,SOURCE_RECONCILED,Confirm FAB and changes before use,JAO commercial 64GB
+L6,89,134,GPIO02,86,GP114 can serve SD detect. AN Table 11 wrong for this contact.,SOURCE_RECONCILED,Confirm FAB and changes before use,JAO commercial 64GB
+L48,233,139,UART4_RX,102,GP119. UART input if selected. Workbook usage is GPIO.,SOURCE_RECONCILED,Confirm FAB and changes before use,JAO commercial 64GB
+L49,235,141,UART4_CTS,102,GP121. UART input if selected. Workbook usage is GPIO.,SOURCE_RECONCILED,Confirm FAB and changes before use,JAO commercial 64GB
+H48,389,absent,RSVD,7,BK115 H48 is package location for module F51. Legacy HDMI name gives no permission.,SOURCE_RECONCILED,Confirm FAB and changes before use,JAO commercial 64GB
+L41,400,1109,RSVD,7,VM_EN1_N matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB
+L42,401,1108,RSVD,7,VM_EN0_N matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB
+L44,402,1110,RSVD,7,VM_I2C_SCK matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB
+L45,403,1111,RSVD,7,VM_I2C_DAT matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB
+L47,404,1112,RSVD,7,VM_INT_N matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB
+L59,405,1113,RSVD,7,SAFETY_PROCESSOR_GPIO matches PIN legacy column E only. Do not enable.,REVIEW_REQUIRED,Hold reserved. Obtain NVIDIA clarification of workbook applicability,JAO commercial 64GB

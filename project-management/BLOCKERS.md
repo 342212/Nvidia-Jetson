@@ -37,3 +37,22 @@ remain open, including all five disputed contacts.
 No structural blocker. The [DRC report](../validation/kicad/A07-P/drc.json)
 retains one missing-outline error. Board geometry awaits approved mechanical
 requirements. The A05 evidence gaps still block A06 and full A07 acceptance.
+
+## A05-R2 · updated A05 blockers
+
+The four uploads supersede the earlier access gap for their specific content.
+No new network attempt. H6, L6, L48, L49 and H48 are reconciled in the
+[connector audit](../documentation/nvidia/A05R2_EMBEDDED_FILES.md).
+A05 remains blocked by production identity and change applicability,
+dynamic rail limits, controlled mechanical, thermal and connector evidence.
+See [remaining requests](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+and [disputed evidence](../engineering/reviews/A05R2_CONFLICT_MATRIX.csv).
+The simplified model, six legacy MUX labels and unverified caches require review.
+
+## A05-R3 · identity review
+
+The P3701-0005 software name is verified. Its commercial product mapping
+and both reported ordering numbers require primary evidence. No notice
+text or unit FAB was available. See the [commercial review](../engineering/architecture/COMMERCIAL_SKU_ANALYSIS.md).
+SKU0 fit remains unresolved. These gaps block revision-dependent release
+decisions while allowing independently scoped preliminary documentation.
