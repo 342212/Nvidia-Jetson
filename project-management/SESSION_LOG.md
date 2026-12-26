@@ -88,3 +88,36 @@ hashes and 38 tests. Found three release-index PCN references in addition
 to two owner leads. No PN or production assembly was qualified.
 A05 remains BLOCKED. No source acquisition, CAD edits or A06 work.
 Await primary identity evidence or a separate preliminary assignment.
+
+## A06-P · Preliminary engineering requirements database · HIGH · VERIFIED
+
+Started clean on work at c7bf918. Added the [normalized database](../engineering/requirements/database/README.md),
+Python generation and validation, [dashboard](../documentation/architecture/ORION_Requirements.html),
+[review](../engineering/reviews/A06-P_REQUIREMENTS_REVIEW.md) and A06P reports.
+Imported 77 limits and covered 30 topics. The 169 records include five
+excluded references. All 62 tests passed. SQLite and tracked outputs
+reproduced. Offline dashboard behavior was tested by loading the markup
+directly. No vendor acquisition, native edits, hardware tests or approvals.
+A05 remains BLOCKED. Stop and await the next assignment.
+
+## A06-C · Complete module connector contact database · HIGH · VERIFIED
+
+Started clean on work at e326d3a. Matched both uploads against earlier
+hashes. Added the [schema and regeneration procedure](../hardware/pinmux/connector/README.md),
+generation and validation scripts, offline [viewer](../documentation/architecture/ORION_Connector.html),
+[review](../engineering/reviews/A06-C_CONNECTOR_REVIEW.md) and A06C reports.
+Reconciled 699 positions and 93 physical pairs. Recorded 12 holds. All
+89 tests passed. Both viewer modes and deterministic regeneration passed.
+Controlled records stay local. No native changes, allocations or hardware
+tests. A05 remains BLOCKED. Await A06-V assignment.
+
+## A06-V · Independent module connector engineering review · EXTRA HIGH · VERIFIED
+
+Started clean on work at df22b38. Verified isolated KiCad 10.0.9 and source
+hashes. Added the independent reader and synthetic suite in scripts/verification,
+[three engineering reviews](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md)
+and seven A06V reports in validation. Controlled datasets stay outside Git.
+All 699 identities and 93 physical memberships agree. The register separates
+22 findings from contact matching. Detected 25/25 mutations. All 89 baseline
+and two new tests passed. No physical tests or native edits. Await separate
+assignment. Do not infer release from review completion.

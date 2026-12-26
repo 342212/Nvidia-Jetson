@@ -1,8 +1,12 @@
 # Current task
 
-**A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED**
+**A06-V · Independent module connector engineering review · EXTRA HIGH · VERIFIED**
 
-The [review](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
-establishes the commercial product. Ordering numbers, exact assembly,
-hardware revisions and applicable PCNs remain unverified. A05 is BLOCKED.
-A05-R2 and A07-P stay VERIFIED. A06 and full A07 remain NOT_STARTED.
+[Review](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md) complete on
+the A06-C snapshot at df22b38. All 699 IDs and 93 pair memberships agree.
+The [findings](../validation/A06V_findings.csv) and [gate decisions](../engineering/reviews/A06-V_SYMBOL_READINESS.md)
+withhold electrical and native release. No subsystem is in progress.
+
+A05 remains BLOCKED. A05-R3 is REVIEW_REQUIRED. A06-P, A06-C and A07-P
+remain VERIFIED in their limited scopes. Full A06 and A07 remain NOT_STARTED.
+Stop after A06-V.

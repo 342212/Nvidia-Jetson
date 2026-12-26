@@ -1,0 +1,23 @@
+requirement_id,depends_on,reason
+REQ-CAM-0201,REQ-CAM-0202,Distinguish ports from virtual channels
+REQ-DSP-0202,REQ-DSP-0201,Native mode
+REQ-ETH-0202,REQ-ETH-0201,Lane contention
+REQ-MEC-0202,REQ-CON-0201,Mating orientation
+REQ-PCIE-0201,REQ-SYS-0205,Available roles
+REQ-PWR-0201,REQ-PWR-0012,HV operating window
+REQ-PWR-0202,REQ-PWR-0013,MV operating window
+REQ-PWR-0204,REQ-PWR-0015,Backup voltage eligibility
+REQ-SEQ-0201,REQ-PWR-0201,HV validity
+REQ-SEQ-0201,REQ-PWR-0202,MV validity
+REQ-SEQ-0204,REQ-SEQ-0201,Release prerequisite
+REQ-SEQ-0204,REQ-SEQ-0203,Enable initial state
+REQ-SEQ-0205,REQ-SEQ-0204,Startup order
+REQ-SEQ-0206,REQ-SEQ-0205,Peripheral rail timing
+REQ-SPI-0056,REQ-SPI-0055,Initiator period
+REQ-SPI-0057,REQ-SPI-0055,Initiator period
+REQ-SPI-0064,REQ-SPI-0063,Target period
+REQ-SPI-0065,REQ-SPI-0063,Target period
+REQ-THM-0203,REQ-THM-0025,TTP operating domain
+REQ-USB-0201,REQ-MOD-0206,Recovery entry
+REQ-USB-0202,REQ-SYS-0205,UPHY eligibility
+REQ-USB-0202,REQ-USB-0201,Recovery companion

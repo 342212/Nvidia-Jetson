@@ -32,6 +32,9 @@ fp-info-cache
 *.csv
 !/project-management/TASKS.csv
 !/engineering/requirements/*.csv
+!/engineering/requirements/database/*.csv
+!/validation/A06P_*.csv
+/engineering/requirements/database/orion_requirements.sqlite
 !/engineering/risks/INITIAL_RISK_REGISTER.csv
 !/engineering/risks/A05_RISK_EVIDENCE.csv
 !/engineering/reviews/A05R2_CONFLICT_MATRIX.csv
@@ -86,3 +89,10 @@ credentials.local.*
 *.key
 *.p12
 *.pfx
+
+# A06-C controlled derivatives stay local, including CSVs and populated viewer.
+/hardware/pinmux/connector/*
+!/hardware/pinmux/connector/README.md
+!/hardware/pinmux/connector/schema.sql
+!/validation/A06C_*.csv
+!/validation/A06V_*.csv

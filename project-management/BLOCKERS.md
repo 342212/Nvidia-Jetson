@@ -56,3 +56,30 @@ and both reported ordering numbers require primary evidence. No notice
 text or unit FAB was available. See the [commercial review](../engineering/architecture/COMMERCIAL_SKU_ANALYSIS.md).
 SKU0 fit remains unresolved. These gaps block revision-dependent release
 decisions while allowing independently scoped preliminary documentation.
+
+## A06-P · preliminary database
+
+No database delivery blocker. The [19 scoped gaps](../engineering/requirements/database/engineering_gaps.csv)
+and [open dependencies](../validation/A06P_open_dependencies.csv) preserve
+outstanding holds. Dynamic current and inrush, timing, six disputed aliases,
+mating geometry, keepouts, model applicability and thermal requirements
+remain open. Ordering, FAB and PCN qualification still require A05 evidence.
+No automatic promotion to full A06 or design authorization.
+
+## A06-C · connector normalization
+
+No normalization blocker. [Twelve holds](../validation/A06C_discrepancies.csv)
+remain for independent review. Keep the six legacy aliases reserved and
+hold E26/E27 direction, J60, A61, L52, L55 and D37 as detailed in the
+[review](../engineering/reviews/A06-C_CONNECTOR_REVIEW.md). Controlled
+mating geometry, production applicability and MUX/BSP evidence remain
+outstanding. Do not promote candidates to approved pins.
+
+## A06-V · Review complete, implementation held
+
+No blocker to the independent audit. Keep [A06V-001 through 022](../validation/A06V_findings.csv)
+visible. Isolate both E26/E27 contacts, A61, J60, L52 and L55. Review D37,
+the SPI figure, selected modes, sequencing and generic DC applicability.
+Correct management-line traceability under a separate task. Require exact
+module/FAB and BSP evidence, NVIDIA clarifications and controlled mating
+drawings before the affected releases. Gate 7 permits planning only.

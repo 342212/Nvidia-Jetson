@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ORION-X64 · REV-A · Requirements</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#12273b;--blue:#155a85;--line:#d6e0e6;--mint:#146956;--soft:#edf3f7}
+body{margin:0;background:#f4f7f9;color:var(--ink);font:14px/1.5 system-ui,sans-serif}
+header{background:#10263b;color:#fff;border-top:4px solid #63dfbb}
+main,.mast{max-width:1540px;margin:auto;padding:22px 4%}
+.mast,.bar,nav,.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.mast,.bar{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,32px);letter-spacing:-.03em}
+h2{font-size:18px}header p{color:#bdd3e1}
+.brand,code,th,.tag,small{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.03em}
+.brand{color:#81e6ca;letter-spacing:.14em}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+article,section,dialog{background:white;border:1px solid var(--line);border-radius:10px}
+article{padding:15px 18px}article strong{display:block;font-size:25px;font-weight:650}
+small,th{color:#506677;text-transform:uppercase}
+nav{gap:4px;margin-bottom:12px}
+button,input,select{border:1px solid #baccd6;border-radius:6px;padding:9px 12px;color:var(--ink);background:white;font:inherit;max-width:100%}
+button{cursor:pointer;font-weight:600}button:hover{background:var(--soft)}
+button[aria-pressed=true],#export{background:var(--ink);color:white}
+nav button,.link{background:transparent;border:none}
+.link{color:var(--blue);text-align:left;padding:3px 0;font:600 13px monospace;white-space:nowrap}
+.link:hover{text-decoration:underline}
+section{overflow:hidden}.bar,.filters{padding:14px 18px;border-bottom:1px solid var(--line)}
+.filters{align-items:end;gap:10px}
+label{font-size:12px;color:#506677;flex:1;min-width:146px}
+input,select{font-size:14px;display:block;width:100%;margin-top:4px}
+label:first-child{flex:1.6}.scroll{overflow:auto;max-height:59vh}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:11px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--soft);z-index:1;white-space:nowrap}
+tr:hover{background:#f7fbfd}
+.tag{border-radius:4px;background:#e2edf7;color:#23547b;padding:3px 7px;white-space:nowrap;display:inline-block}
+.warn{background:#fff0db;color:#8f4b00}.good{color:var(--mint);background:#e3f5ef}
+.muted,footer{font-size:13px;color:#536a7b}footer{padding:15px 0}
+dialog{width:min(760px,94vw);max-height:90vh;padding:0;color:inherit}
+dialog::backdrop{background:#0b2039aa}
+dialog .bar{position:sticky;top:0;background:white}
+#detail{padding:18px;overflow-wrap:anywhere}
+h3{font-size:14px;margin:20px 0 4px;color:var(--blue)}
+#detail p{margin:6px 0}
+#detail .record{padding:8px 0;border-top:1px solid var(--line)}
+@media(max-width:840px){.metrics{grid-template-columns:1fr 1fr;gap:8px}article{padding:10px}label:first-child{flex-basis:100%}nav button{font-size:13px;padding:8px}td{min-width:120px}.bar,.filters{padding:10px}}
+</style>
+<header><div class="mast"><div><div class="brand">ORION-X64 &nbsp; / &nbsp; REV-A</div>
+<h1>Engineering requirements</h1><p>Jetson AGX Orin 64GB · Commercial carrier · KiCad 10.0.9</p></div>
+<div><div class="brand">A06-P &nbsp; / &nbsp; PRELIMINARY</div><p>Offline review · No design release</p></div></div></header>
+<main>
+<div class="metrics" id="metrics"></div>
+<nav aria-label="Views"><button>Inventory</button><button>Electrical limits</button><button>Subsystems</button><button>Open risks</button></nav>
+<section>
+<div class="filters">
+<label>Search<input id="search" type="search" placeholder="ID, signal, source or sheet"></label>
+<label>Subsystem<select id="sheet"></select></label>
+<label>Evidence<select id="evidence"></select></label>
+<label>Engineering<select id="status"></select></label>
+<label>Scope<select id="scope"><option value="JAO commercial 64GB">Commercial</option><option value="">All records</option><option>JAOi only</option><option>SKU0 model only</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="bar"><div><h2 id="heading"></h2><p id="count" class="muted" aria-live="polite"></p></div><button id="export">Export CSV ↓</button></div>
+<div class="scroll"><table><thead></thead><tbody></tbody></table></div>
+</section>
+<footer>Source coverage counts qualified acquisition requests. A sheet association identifies review scope only. All hardware remains an unverified prototype.</footer>
+</main>
+<dialog><div class="bar"><h2 id="title"></h2><button id="close">Close ×</button></div><div id="detail"></div></dialog>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const db=JSON.parse(document.querySelector("#data").textContent), stats=db.stats;
+const $=q=>document.querySelector(q), tabs=[...document.querySelectorAll("nav button")];
+function el(tag,text,cls){
+  const node=document.createElement(tag);
+  if(text!=null)node.textContent=text;
+  if(cls)node.className=cls;
+  return node;
+}
+const total=Object.values(stats.source_coverage).reduce((a,b)=>a+b,0);
+for(const [label,value,hint] of [
+  ["Source coverage",stats.source_coverage.ACQUIRED_VERIFIED+" / "+total,"Qualified source requests"],
+  ["Requirement review",stats.requirements,(stats.engineering.BLOCKED||0)+" blocked · "+(stats.engineering.APPROVED_FOR_DESIGN||0)+" approved"],
+  ["Implementation",db.sheets.filter(x=>x.implementation_status!=="UNIMPLEMENTED").length+" / "+stats.sheets,stats.mapped+" sheets with evidence"],
+  ["Physical verification",stats.engineering.VERIFIED_BY_TEST||0,"Requirements verified by test"]]){
+  const a=el("article");a.append(el("small",label),el("strong",value),el("p",hint,"muted"));$("#metrics").append(a);
+}
+function options(id,title,items){
+  $(id).add(new Option(title,""));
+  for(const [value,label] of items)$(id).add(new Option(label,value));
+}
+const pretty=s=>s.replace(/^SOURCE_/,"").replaceAll("_"," ").toLowerCase();
+options("#sheet","All sheets",db.sheets.map(s=>[s.subsystem_id,s.subsystem_id.slice(-2)+" · "+s.subsystem_name]));
+options("#evidence","All evidence",Object.keys(stats.evidence).map(x=>[x,pretty(x)]));
+options("#status","All states",Object.keys(stats.engineering).map(x=>[x,pretty(x)]));
+const related=(k,id)=>db[k].filter(x=>x.requirement_id===id);
+const sheets=id=>related("links",id).map(x=>db.sheets.find(y=>y.subsystem_id===x.subsystem_id));
+const sources=id=>related("refs",id).map(x=>[x.source_id,x.original_record_id].join(" ")).join(" · ");
+const lim=id=>related("refs",id).find(x=>x.original_record_id.startsWith("EL"))?.original_record_id;
+const button=(label,fn)=>{const b=el("button",label,"link");b.onclick=fn;return b};
+const tag=s=>el("span",pretty(s),"tag "+(s==="SOURCE_VERIFIED"?"good":/BLOCKED|CONFLICT|REVIEW|P0/.test(s)?"warn":""));
+function inspect(id){
+  const r=db.items.find(x=>x.requirement_id===id), d=$("#detail");
+  $("#title").textContent=id+" · "+r.title;d.replaceChildren();
+  const part=title=>d.append(el("h3",title)), line=text=>d.append(el("p",text,"record"));
+  d.append(tag(r.source_status)," ",tag(r.engineering_status),el("p",r.requirement_statement));
+  line([r.applicable_variant,r.requirement_type,r.priority,r.applicability_condition,r.operating_condition,r.value_class,r.tolerance,r.notes].filter(Boolean).join(" · "));
+  part("Verification plan");line(r.verification_method+" — "+r.acceptance_criteria);
+  part("Source references");
+  for(const s of related("refs",id))line([s.original_record_id,s.document_identifier,"rev "+s.revision,s.printed_page&&"p. "+s.printed_page,s.section,s.table&&"Table "+s.table,s.figure,pretty(s.evidence_status)].filter(Boolean).join(" · "));
+  part("Schematic associations");
+  if(!sheets(id).length)line("No direct sheet mapping");
+  for(const s of sheets(id))line(s.subsystem_id+" · "+s.schematic_filename+" · "+s.schematic_uuid);
+  part("Open dependencies");
+  const deps=related("dependencies",id);
+  if(!deps.length)line("No direct open dependency recorded");
+  for(const x of deps){
+    if(x.kind==="PREREQUISITE")d.append(button(x.dependency,()=>inspect(x.dependency)));
+    line([x.kind,x.dependency,x.status,x.detail].join(" · "));
+  }
+  for(const link of related("disputes",id)){
+    const c=db.conflicts.find(x=>x.conflict_id===link.conflict_id);
+    part(c.conflict_id+" · "+c.resolution_status);line(c.previous_claim);line(c.new_evidence);
+  }
+  const risk=db.risks.find(x=>x.risk_id===r.related_risk_id);
+  if(risk){part(risk.risk_id+" · "+risk.area);line(risk.closure_criterion)}
+  if(!$("dialog").open)$("dialog").showModal();
+  $("dialog").scrollTop=0;
+}
+$("#close").onclick=()=>$("dialog").close();
+let view=0, records=[];
+function reset(){
+  $("#search").value="";
+  document.querySelectorAll("select").forEach(x=>x.selectedIndex=0);
+}
+function render(){
+  tabs.forEach((t,i)=>t.setAttribute("aria-pressed",String(i===view)));
+  $(".filters").style.display=view<2?"flex":"none";
+  const matches=(sel,v)=>!$(sel).value||$(sel).value===v;
+  const term=$("#search").value.toLowerCase().trim();
+  records=view===2?db.sheets:view===3?db.risks:db.items.map(r=>({...r,
+    sheets:sheets(r.requirement_id).map(x=>x.subsystem_id+" "+x.subsystem_name).join(" · "),
+    references:sources(r.requirement_id),limit_id:lim(r.requirement_id)||""}))
+    .filter(r=>(!view||r.limit_id)&&matches("#scope",r.applicable_variant)&&matches("#status",r.engineering_status)
+    &&matches("#evidence",r.source_status)&&(!$("#sheet").value||r.sheets.includes($("#sheet").value))
+    &&Object.values(r).join(" ").toLowerCase().includes(term));
+  const headings=[
+    ["Requirement","Title / scope","Type","Evidence","Engineering","Sheets"],
+    ["Requirement","Limit","Parameter","Min","Typ","Max","Unit","Condition","Class","Scope"],
+    ["Sheet","Subsystem","Group","Mapped","Blocked","Implementation"],
+    ["Risk","Priority","Area","Impact","Closure criterion"]];
+  $("#heading").textContent=tabs[view].textContent;
+  $("#count").textContent=records.length+" records"+(view<2?" · Select an ID to inspect evidence and dependencies":view===3?" · "+stats.open_critical_risks+" critical":" · Select a sheet to filter the inventory");
+  $("#export").disabled=!records.length;
+  const tr=el("tr");tr.append(...headings[view].map(h=>el("th",h)));$("thead").replaceChildren(tr);
+  const body=$("tbody");body.replaceChildren();
+  for(const r of records){
+    const id=r.requirement_id, link=button(id,()=>inspect(id)), row=el("tr");
+    const title=el("div",r.title);title.append(el("p",r.applicable_variant+" · "+r.applicability_condition,"muted"));
+    const cells=view===0?[link,title,pretty(r.requirement_type),tag(r.source_status),tag(r.engineering_status),r.sheets||"—"]:
+      view===1?[link,r.limit_id,r.parameter,r.minimum_value,r.typical_value,r.maximum_value,r.unit,r.operating_condition,pretty(r.value_class),r.applicable_variant]:
+      view===2?[button(r.subsystem_id,()=>{reset();$("#sheet").value=r.subsystem_id;view=0;render()}),r.subsystem_name,r.functional_group,r.requirement_count,r.blocking_requirement_count,pretty(r.implementation_status)]:
+      [r.risk_id,tag(r.priority),r.area,r.impact,r.closure_criterion];
+    for(const cell of cells){const td=el("td");td.append(cell??"—");row.append(td)}
+    body.append(row);
+  }
+  $(".scroll").scrollTop=0;
+}
+tabs.forEach((t,i)=>t.onclick=()=>{view=i;render()});
+$(".filters").oninput=render;$("#reset").onclick=()=>{reset();render()};
+$("#export").onclick=()=>{
+  const quote=x=>'"'+String(x??"").replaceAll('"','""')+'"';
+  const rows=[Object.keys(records[0]),...records.map(r=>Object.values(r))];
+  const csv=rows.map(row=>row.map(quote).join(",")).join("\r\n")+"\r\n";
+  const a=el("a");a.download="ORION-X64-"+tabs[view].textContent.replaceAll(" ","_")+".csv";
+  a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+render();
+</script>
+</html>

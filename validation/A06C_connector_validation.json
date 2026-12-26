@@ -1,0 +1,145 @@
+{
+  "candidate_types": {
+    "bidirectional": 149,
+    "input": 119,
+    "open_collector": 1,
+    "output": 88,
+    "power_in": 295,
+    "unspecified": 47
+  },
+  "classification": {
+    "CAN": 4,
+    "DEBUG": 2,
+    "DISPLAY": 12,
+    "ETHERNET": 18,
+    "GPIO": 38,
+    "GROUND": 245,
+    "I2C": 14,
+    "I2S": 16,
+    "JTAG": 7,
+    "MIPI_CSI": 48,
+    "MODULE_ID": 2,
+    "MULTIFUNCTION": 8,
+    "PCIE": 99,
+    "POWER_CONTROL": 10,
+    "POWER_INPUT": 49,
+    "PRESENCE": 2,
+    "PWM": 2,
+    "RECOVERY": 1,
+    "REFERENCE_CLOCK": 25,
+    "RESERVED": 38,
+    "RESET": 3,
+    "RTC": 1,
+    "SDMMC": 6,
+    "SPI": 14,
+    "THERMAL": 3,
+    "UART": 16,
+    "USB_2": 8,
+    "USB_SUPERSPEED": 8
+  },
+  "configuration": {
+    "CONFIGURABLE": 229,
+    "FIXED_FUNCTION": 135,
+    "GROUND": 245,
+    "RESERVED": 38,
+    "SUPPLY": 50,
+    "UNCERTAIN": 2
+  },
+  "contacts_with_targeted_links": 413,
+  "dg_rail_list_checked": true,
+  "discrepancies": {
+    "QUARANTINED": 55,
+    "RECONCILED": 4,
+    "REVIEW_REQUIRED": 12
+  },
+  "distinct_requirements": 134,
+  "duplicate_ids": 0,
+  "electrical_approval": false,
+  "foreign_key_errors": 0,
+  "integrity": "ok",
+  "legacy_holds": [
+    "L41",
+    "L42",
+    "L44",
+    "L45",
+    "L47",
+    "L59"
+  ],
+  "mapped_identifiers": 389,
+  "mating_orientation_verified": false,
+  "matrix_exact": 695,
+  "matrix_exceptions": [
+    "A3",
+    "J62",
+    "L53",
+    "L63"
+  ],
+  "matrix_extra": 0,
+  "matrix_missing": 0,
+  "missing_fields_including_inapplicable": {
+    "active_level": 694,
+    "boot_state": 446,
+    "default_function": 699,
+    "default_pull": 607,
+    "electrical_direction": 290,
+    "logic_standard": 340,
+    "maximum_voltage": 650,
+    "minimum_voltage": 650,
+    "nominal_voltage": 478,
+    "power_off_state": 699,
+    "soc_package_ball": 321,
+    "unused_pin_instruction": 314,
+    "voltage_domain": 471
+  },
+  "mux": {
+    "ABSENT": 310,
+    "EXACT": 383,
+    "LEGACY_ONLY": 6
+  },
+  "mux_broken_names": 59,
+  "mux_slots_reference_only": 624,
+  "pair_contacts": 186,
+  "pair_count": 93,
+  "pair_families": {
+    "CSI_DPHY": 24,
+    "DISPLAY_AUX": 1,
+    "DISPLAY_TX": 4,
+    "REFERENCE_CLOCK": 12,
+    "UPHY": 48,
+    "USB_2": 4
+  },
+  "pair_options": {
+    "HDMI": 4,
+    "MGBE": 2,
+    "PCIE": 44,
+    "REFERENCE_CLOCK": 12,
+    "USB_SUPERSPEED": 6
+  },
+  "pair_status": {
+    "DIRECTION_HOLD": 1,
+    "SOURCE_MATCH_ONLY": 92
+  },
+  "physical_contacts": 699,
+  "physical_testing": false,
+  "power_and_ground": {
+    "GND": 245,
+    "PMIC_BBATT": 1,
+    "SYS_VIN_HV": 39,
+    "SYS_VIN_MV": 10
+  },
+  "power_outputs": 0,
+  "requirement_links": {
+    "CONDITIONAL": 1267,
+    "INVENTORY": 1398,
+    "SIGNAL": 754
+  },
+  "result": "PASS",
+  "scope": "A06-C commercial JAO 64GB normalization only",
+  "sources": {
+    "DG": "ec8bdadfe7a534cfe7e8eb0cd3a4cf0a103a7df5f5b09b40a2e553c4fa7726a0",
+    "MUX": "157112b28fd6c6ce5d1521a9ff0784518b549d74c384c834d7e5cc02fd84fc10",
+    "PIN": "c544f3a26dfaa51cf0fe6e88b5080eeb7967f7c2c11da1d274ced97f247e2682"
+  },
+  "unclassified": 0,
+  "uphy_allocated": false
+}

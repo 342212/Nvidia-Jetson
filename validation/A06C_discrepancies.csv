@@ -1,0 +1,18 @@
+issue,status,position,contacts,finding,action
+C021,REVIEW_REQUIRED,L55,1,PIN J202 vs DG 5-1 p16,Review release timing. Never assume active high drive.
+LEGACY_ALIAS,REVIEW_REQUIRED,L41,1,"PIN E400, MUX B1109, DG p7",Keep reserved pending NVIDIA confirmation
+LEGACY_ALIAS,REVIEW_REQUIRED,L42,1,"PIN E401, MUX B1108, DG p7",Keep reserved pending NVIDIA confirmation
+LEGACY_ALIAS,REVIEW_REQUIRED,L44,1,"PIN E402, MUX B1110, DG p7",Keep reserved pending NVIDIA confirmation
+LEGACY_ALIAS,REVIEW_REQUIRED,L45,1,"PIN E403, MUX B1111, DG p7",Keep reserved pending NVIDIA confirmation
+LEGACY_ALIAS,REVIEW_REQUIRED,L47,1,"PIN E404, MUX B1112, DG p7",Keep reserved pending NVIDIA confirmation
+LEGACY_ALIAS,REVIEW_REQUIRED,L59,1,"PIN E405, MUX B1113, DG p7",Keep reserved pending NVIDIA confirmation
+MATRIX_NOTE,RECONCILED,A3,1,PIN D178 and matrix B4,Retain both annotations
+MATRIX_NOTE,RECONCILED,J62,1,PIN D395 and matrix J63,Retain both annotations
+MATRIX_NOTE,RECONCILED,L53,1,PIN D406 and matrix L54,Retain both annotations
+MATRIX_NOTE,RECONCILED,L63,1,PIN D179 and matrix L64,Retain both annotations
+SOURCE_CONFLICT,REVIEW_REQUIRED,A61,1,PIN Bidir open-drain vs DG Input CMOS,Confirm physical revision and vendor interpretation
+SOURCE_CONFLICT,REVIEW_REQUIRED,D37,1,PIN lower endpoint 1.8 V vs DG and DS 1.85 V (C016),Confirm physical revision and vendor interpretation
+SOURCE_CONFLICT,REVIEW_REQUIRED,E26,1,PIN Output vs E27 Input and DG 7-14 input clock pair,Confirm physical revision and vendor interpretation
+SOURCE_CONFLICT,REVIEW_REQUIRED,J60,1,PIN Output vs DG Bidir,Confirm physical revision and vendor interpretation
+SOURCE_CONFLICT,REVIEW_REQUIRED,L52,1,PIN open-drain vs DG CMOS,Confirm physical revision and vendor interpretation
+TEMPLATE_OUTSIDE_CHOICES,QUARANTINED,,55,MUX AS outside E:J,Excluded from design

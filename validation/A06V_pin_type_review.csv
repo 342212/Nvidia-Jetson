@@ -1,0 +1,22 @@
+candidate,disposition,proposed,count,rationale
+bidirectional,ACCEPTABLE_FOR_PRELIMINARY_SYMBOL,bidirectional,8,Documented module direction only
+bidirectional,REVIEW_REQUIRED,bidirectional,2,AUX versus DDC pad mode
+bidirectional,REVIEW_REQUIRED,,137,Check module buffers and selected function before ERC
+bidirectional,REVIEW_REQUIRED,,2,"Check strap, buffer or sequence constraints"
+input,ACCEPTABLE_FOR_PRELIMINARY_SYMBOL,input,106,Documented module direction only
+input,BLOCKED,,1,"Critical direction, topology or drive hold"
+input,REVIEW_REQUIRED,,7,Check module buffers and selected function before ERC
+input,REVIEW_REQUIRED,,3,"Check strap, buffer or sequence constraints"
+input,REVIEW_REQUIRED,,2,"Unused clock, preserve exclusion"
+open_collector,REVIEW_REQUIRED,,1,Check module buffers and selected function before ERC
+output,ACCEPTABLE_FOR_PRELIMINARY_SYMBOL,output,67,Documented module direction only
+output,REVIEW_REQUIRED,,7,Check module buffers and selected function before ERC
+output,REVIEW_REQUIRED,,8,"Check strap, buffer or sequence constraints"
+output,REVIEW_REQUIRED,,6,"Unused clock, preserve exclusion"
+power_in,ACCEPTABLE_FOR_PRELIMINARY_SYMBOL,power_in,294,"Supply sink or return, verify every connection"
+power_in,REVIEW_REQUIRED,power_in,1,"Optional input, operating-limit hold"
+unspecified,BLOCKED,,5,"Critical direction, topology or drive hold"
+unspecified,CHANGE_RECOMMENDED,no_connect,37,Visible commercial exclusion with independent no-net check
+unspecified,CHANGE_RECOMMENDED,passive,2,"Internal continuity link, check both ends for shorts"
+unspecified,CHANGE_RECOMMENDED,passive,1,Mandatory strap with separate 0-ohm path check
+unspecified,REVIEW_REQUIRED,,2,Distinguish internal ground from floating ID and verify sensing

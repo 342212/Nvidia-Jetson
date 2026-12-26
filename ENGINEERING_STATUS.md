@@ -1,7 +1,7 @@
 # REV-A engineering status
 
-Phase A · A05 is BLOCKED. [Resume A05](project-management/NEXT_TASK.md)
-when remaining evidence is available. A06 remains unstarted.
+Phase A · A05 is BLOCKED. [Resume A05](documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+when remaining evidence is available. Full A06 remains NOT_STARTED and depends on A05.
 
 | Task | Verification boundary |
 | --- | --- |
@@ -24,6 +24,26 @@ REVIEW_REQUIRED. The [identity matrix](engineering/architecture/MODULE_IDENTITY_
 separates JAO 64GB from the P3701-0005 lead. No order code, FAB range
 or PCN applicability is verified. Family documentation can proceed under
 separate assignment. Coverage remains unchanged.
+
+[A06-P](engineering/reviews/A06-P_REQUIREMENTS_REVIEW.md) is VERIFIED
+for preliminary database generation. The [baseline](documentation/architecture/ORION_REQUIREMENTS_BASELINE.md)
+contains 164 commercial records and five excluded references. The
+[dashboard](documentation/architecture/ORION_Requirements.html) shows
+28 of 41 sheets with direct evidence. No requirements are approved for
+design. See the [rebuild instructions](engineering/requirements/database/README.md).
+
+[A06-C](engineering/reviews/A06-C_CONNECTOR_REVIEW.md) is VERIFIED for
+preliminary connector normalization. All 699 physical positions agree
+across PIN views. Twelve contact findings remain open, including one
+clock-pair direction conflict. [Rebuild locally](hardware/pinmux/connector/README.md)
+when the controlled database is absent.
+
+[A06-V](engineering/reviews/A06-V_INDEPENDENT_REVIEW.md) is VERIFIED for
+independent review only. The 699 commercial identities and 93 pair memberships
+agree. The [22 findings](validation/A06V_findings.csv) include six blocked
+pin types. [Gates 5, 8 and 10 fail](engineering/reviews/A06-V_SYMBOL_READINESS.md).
+Gate 9 lacks evidence. Only preliminary organization can proceed on separate
+assignment. No type, connection, footprint or manufacturing release.
 
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)

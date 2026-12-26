@@ -1,0 +1,11 @@
+source_id,title,revision,citations,requirements,verified_citations
+AN,Jetson T5000 and Jetson AGX Orin Series Interface Comparison and Migration,1.2,5,5,5
+BRING,Jetson AGX Orin Bringup Checklist,20230428,1,1,1
+DG,Jetson AGX Orin Series Modules Design Guide,1.81,111,105,102
+DS,NVIDIA Jetson AGX Orin Series Modules Data Sheet,1.81,71,71,71
+LAYOUT,Jetson AGX Orin Series Layout Checklist,1.0,1,1,1
+MUX,Orin Jetson Series Pinmux Config Template,2.2,10,10,4
+PIN,Jetson AGX Orin Series Pin Descriptions,1.5,18,18,18
+SCH,Jetson AGX Orin Series Schematic Checklist,1.5,1,1,1
+STEP,Jetson AGX Orin simplified module model,20230131,1,1,0
+TB,NVIDIA Jetson AGX Orin Series — A Giant Leap Forward for Robotics and Edge AI Applications,1.2,4,4,4

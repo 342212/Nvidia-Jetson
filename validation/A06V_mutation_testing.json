@@ -1,0 +1,157 @@
+{
+  "cases": [
+    {
+      "detected": true,
+      "discrepancies": 8,
+      "expected_field": "matrix",
+      "mutation": "horizontal mirror"
+    },
+    {
+      "detected": true,
+      "discrepancies": 12,
+      "expected_field": "matrix",
+      "mutation": "vertical mirror"
+    },
+    {
+      "detected": true,
+      "discrepancies": 12,
+      "expected_field": "matrix",
+      "mutation": "180 degree rotation"
+    },
+    {
+      "detected": true,
+      "discrepancies": 12,
+      "expected_field": "matrix",
+      "mutation": "row displacement"
+    },
+    {
+      "detected": true,
+      "discrepancies": 12,
+      "expected_field": "matrix",
+      "mutation": "column displacement"
+    },
+    {
+      "detected": true,
+      "discrepancies": 9,
+      "expected_field": "matrix",
+      "mutation": "transpose"
+    },
+    {
+      "detected": true,
+      "discrepancies": 14,
+      "expected_field": "position",
+      "mutation": "exchanged positions"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "position",
+      "mutation": "duplicate replacement"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "inventory",
+      "mutation": "missing ground"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "inventory",
+      "mutation": "missing supply"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "inventory",
+      "mutation": "missing populated contact"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "category",
+      "mutation": "supply as signal"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "candidate",
+      "mutation": "supply as driver"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "name",
+      "mutation": "industrial power leakage"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "gpio",
+      "mutation": "reserved to GPIO"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "pair",
+      "mutation": "pair side"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "pair",
+      "mutation": "pair lane"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "pair",
+      "mutation": "pair direction"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "direction",
+      "mutation": "wrong input direction"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "voltage",
+      "mutation": "wrong voltage"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "gpio",
+      "mutation": "duplicate unique GPIO"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "legacy",
+      "mutation": "wrong UART alias"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "variant",
+      "mutation": "wrong variant"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "sources",
+      "mutation": "missing citation"
+    },
+    {
+      "detected": true,
+      "discrepancies": 1,
+      "expected_field": "position",
+      "mutation": "package ball as position"
+    }
+  ],
+  "detected": 25,
+  "positive_control": true,
+  "total": 25
+}
