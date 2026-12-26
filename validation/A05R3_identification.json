@@ -1,0 +1,99 @@
+{
+  "task": "A05-R3",
+  "validation": "PASS",
+  "identity": "REVIEW_REQUIRED",
+  "product": "Jetson AGX Orin 64GB",
+  "confirmed_assembly": null,
+  "confirmed_order_codes": [],
+  "owner_order_leads": [
+    "900-13701-0050-000",
+    "900-13701-0050-0A0"
+  ],
+  "fab": null,
+  "hardware_revision": null,
+  "software_board_skus": [
+    "0000",
+    "0001",
+    "0004",
+    "0005",
+    "0008"
+  ],
+  "owner_pcn_leads": [
+    "PCN210100",
+    "PCN210341"
+  ],
+  "release_index_mentions": {
+    "PCN211461": [
+      "JetPack 7.2.1 releases[1]"
+    ],
+    "PCN211462": [
+      "JetPack 7.2.1 releases[1]"
+    ],
+    "PCN214041": [
+      "JetPack 5.1.7 releases[11]"
+    ]
+  },
+  "confirmed_applicable_notices": [],
+  "verified_categories": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-014",
+    "SRC-026"
+  ],
+  "p0_verified": 4,
+  "total_verified": 6,
+  "p0_categories": 9,
+  "categories": 26,
+  "step_applicability": "REVIEW_REQUIRED",
+  "matched_files": 18,
+  "source_warnings": [
+    "NEED-DS: unknown revision",
+    "NEED-PDG: unknown revision",
+    "NEED-PIN: unknown revision",
+    "NEED-MUX: unknown revision",
+    "NEED-MECH: unknown revision",
+    "NEED-THERM: unknown revision",
+    "NEED-CON: unknown revision",
+    "NEED-CHANGE: unknown revision",
+    "NEED-REF: unknown revision",
+    "NEED-CHECK: unknown revision",
+    "NEED-BSP: unknown revision",
+    "NEED-MCAD: unknown revision",
+    "NEED-CCAD: unknown revision",
+    "NEED-SI: unknown revision"
+  ],
+  "offline_identifier_matches": {
+    "TB": [],
+    "AN": [],
+    "SDK": [],
+    "JP": [
+      "PCN 214041",
+      "PCN211461",
+      "PCN211462"
+    ],
+    "GPIO": [
+      "P3701-0000",
+      "P3701-0001",
+      "P3701-0004",
+      "P3701-0005",
+      "P3701-0008"
+    ],
+    "GUIDE": [],
+    "UEFI": [],
+    "WIKI": [],
+    "DT": [
+      "P3701-0000",
+      "P3701-0008"
+    ],
+    "DS": [],
+    "DG": [],
+    "MUX": [],
+    "STEP": [],
+    "BRING": [],
+    "LAYOUT": [],
+    "PIN": [],
+    "SCH": []
+  }
+}

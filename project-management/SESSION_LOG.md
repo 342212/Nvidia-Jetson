@@ -77,3 +77,14 @@ records and the [integration report](../engineering/reviews/A05-R2_INTEGRATION_R
 All 18 file checks matched and 34 tests passed. Preserved the 50-page
 hierarchy. No VBA execution, vendor network attempt, design or physical tests.
 A05 remains BLOCKED. Await the remaining evidence and owner assignment.
+
+## A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED
+
+Started clean at 8a89d03 on work. Updated the target, added an identity
+matrix, ordering review, hardware applicability guide, PCN register,
+[report](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md) and
+[validation](../validation/A05R3_identification.json). Checked 18 file
+hashes and 38 tests. Found three release-index PCN references in addition
+to two owner leads. No PN or production assembly was qualified.
+A05 remains BLOCKED. No source acquisition, CAD edits or A06 work.
+Await primary identity evidence or a separate preliminary assignment.

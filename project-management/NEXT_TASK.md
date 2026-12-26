@@ -1,12 +1,11 @@
 # Next execution
 
-Await a new assignment. Recommended work is to resume A05 with the
-[remaining evidence](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
-First verify the commercial 64GB ordering code, assembly, FAB range,
-errata and PCN effectivity. Obtain the remaining power, mechanical,
-thermal and connector authority. Validate new originals offline against
-the [catalog](../documentation/nvidia/A05_SOURCE_CATALOG.csv).
+Await a separate assignment. Resume A05 with the actual R36.4.4 Quick
+Start table, DA-11090-001 v2.3, production ordering cross-reference
+and full [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).
+Check the affected products and revision cut-ins before qualifying any code.
+Use the [remaining source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
 
-A05 stays BLOCKED. See the [review](../engineering/reviews/A05-R2_INTEGRATION_REPORT.md)
-for separable A06 work if authorized later. A06 and full A07 are unstarted.
-Preserve the [A07-P project](../hardware/kicad/ORION-X64.kicad_pro).
+The [progression assessment](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
+identifies independent preparation possible without a purchased module.
+Full A06 still depends on A05. Preserve A07-P and its 50-page hierarchy.

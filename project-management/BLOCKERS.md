@@ -48,3 +48,11 @@ dynamic rail limits, controlled mechanical, thermal and connector evidence.
 See [remaining requests](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
 and [disputed evidence](../engineering/reviews/A05R2_CONFLICT_MATRIX.csv).
 The simplified model, six legacy MUX labels and unverified caches require review.
+
+## A05-R3 · identity review
+
+The P3701-0005 software name is verified. Its commercial product mapping
+and both reported ordering numbers require primary evidence. No notice
+text or unit FAB was available. See the [commercial review](../engineering/architecture/COMMERCIAL_SKU_ANALYSIS.md).
+SKU0 fit remains unresolved. These gaps block revision-dependent release
+decisions while allowing independently scoped preliminary documentation.

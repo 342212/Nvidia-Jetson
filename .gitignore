@@ -35,6 +35,7 @@ fp-info-cache
 !/engineering/risks/INITIAL_RISK_REGISTER.csv
 !/engineering/risks/A05_RISK_EVIDENCE.csv
 !/engineering/reviews/A05R2_CONFLICT_MATRIX.csv
+!/engineering/architecture/MODULE_IDENTITY_MATRIX.csv
 !/documentation/nvidia/A05_SOURCE_CATALOG.csv
 !/project-management/reports/A04-R_TASK_MATRIX.csv
 

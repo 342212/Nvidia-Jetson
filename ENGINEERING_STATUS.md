@@ -19,6 +19,12 @@ the open commercial crosswalk. See the [remaining requests](documentation/nvidia
 and [risk evidence](engineering/risks/A05_RISK_EVIDENCE.csv).
 All nine previously open risks remain open.
 
+[A05-R3](engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md) is
+REVIEW_REQUIRED. The [identity matrix](engineering/architecture/MODULE_IDENTITY_MATRIX.csv)
+separates JAO 64GB from the P3701-0005 lead. No order code, FAB range
+or PCN applicability is verified. Family documentation can proceed under
+separate assignment. Coverage remains unchanged.
+
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)
 and [50-page schematic](documentation/architecture/ORION-X64_Schematic_Structure.pdf)

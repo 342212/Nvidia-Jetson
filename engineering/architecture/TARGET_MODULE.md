@@ -1,9 +1,24 @@
 # ORION-X64 · REV-A target identification
 
-**Design target — NVIDIA Jetson AGX Orin 64GB production module, commercial variant.**
-A05 is blocked on the exact ordering-code and revision cross-reference.
-REV-A belongs to the carrier. No physical module, serial number, lot, PCB FAB
-or assembly revision has been identified. No BSP or component is selected.
+## A05-R3 · current identification
+
+| Field | Disposition |
+| --- | --- |
+| DESIGN TARGET | NVIDIA Jetson AGX Orin 64GB commercial production module, 64 GB LPDDR5 and 64 GB eMMC 5.1 per DS p. 9. REV-A identifies the carrier. |
+| DOCUMENTED ASSEMBLY | P3701 family software evidence. NVIDIA GPIO line 134 confirms the P3701-0005 compatible string. Its association with this commercial product remains an owner lead. Exact production assembly unverified. |
+| PROCUREMENT TARGET | No qualified ordering code. 900-13701-0050-000 and 900-13701-0050-0A0 are candidates for document review only. No purchasing authorization. |
+| PHYSICAL MODULE REVISION | Unknown. No physical unit record, FAB, lot, hardware revision or supported revision range confirmed. |
+| ENGINEERING APPLICABILITY | Use [subsystem evidence boundaries](MODULE_APPLICABILITY.md) for preliminary work. Hold release decisions that depend on the assembly, PCNs or BSP. |
+
+The [identity matrix](MODULE_IDENTITY_MATRIX.csv) keeps product specifications
+and compatible strings on separate rows. Preserve leading zeros in the
+four-digit board SKU. Board ID and SKU in these rows are parsed from
+software names. They are not EEPROM readings. P3737-0000 identifies the
+development carrier in these pairs. The shared carrier cannot establish
+identical module features. See [ordering review](COMMERCIAL_SKU_ANALYSIS.md)
+and [PCN screening](../requirements/PRODUCT_CHANGE_NOTICES.csv).
+
+## Supporting identification evidence
 
 | Identity field | Evidence and disposition |
 | --- | --- |

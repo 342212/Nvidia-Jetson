@@ -1,9 +1,8 @@
 # Current task
 
-**A05-R2 · HIGH · VERIFIED for offline integration**
+**A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED**
 
-The [integration report](../engineering/reviews/A05-R2_INTEGRATION_REPORT.md)
-records four owner files, four embedded workbooks and 699 contact identities.
-Parent A05 remains BLOCKED with 4/9 mandatory categories verified.
-A06 and full A07 remain NOT_STARTED. A07-P stays VERIFIED for structure only.
-Stop after this review.
+The [review](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
+establishes the commercial product. Ordering numbers, exact assembly,
+hardware revisions and applicable PCNs remain unverified. A05 is BLOCKED.
+A05-R2 and A07-P stay VERIFIED. A06 and full A07 remain NOT_STARTED.
