@@ -99,3 +99,14 @@ excluded references. All 62 tests passed. SQLite and tracked outputs
 reproduced. Offline dashboard behavior was tested by loading the markup
 directly. No vendor acquisition, native edits, hardware tests or approvals.
 A05 remains BLOCKED. Stop and await the next assignment.
+
+## A06-C · Complete module connector contact database · HIGH · VERIFIED
+
+Started clean on work at e326d3a. Matched both uploads against earlier
+hashes. Added the [schema and regeneration procedure](../hardware/pinmux/connector/README.md),
+generation and validation scripts, offline [viewer](../documentation/architecture/ORION_Connector.html),
+[review](../engineering/reviews/A06-C_CONNECTOR_REVIEW.md) and A06C reports.
+Reconciled 699 positions and 93 physical pairs. Recorded 12 holds. All
+89 tests passed. Both viewer modes and deterministic regeneration passed.
+Controlled records stay local. No native changes, allocations or hardware
+tests. A05 remains BLOCKED. Await A06-V assignment.

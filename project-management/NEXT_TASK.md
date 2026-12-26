@@ -1,12 +1,14 @@
 # Next execution
 
-Await a separate assignment. Recommended next action is an offline A05
-review of controlled production ordering evidence, the R36.4.4 Quick Start
-table, DA-11090-001 v2.3 and the full [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).
-Confirm applicable assemblies, FAB ranges and change cut-ins separately
-from software identity. The [remaining queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
-also requires dynamic power, connector, mechanical and thermal evidence.
+Await a separate assignment for **A06-V independent connector review**.
+Use the authorized DG 1.81 with embedded PIN 1.5 and MUX 2.2. Follow the
+[local rebuild procedure](../hardware/pinmux/connector/README.md).
+Independently verify identities, orientation, pair roles, reserved
+exceptions and [open discrepancies](../validation/A06C_discrepancies.csv).
+Review KiCad candidates before symbol implementation. No assignment follows
+automatically from normalization.
 
-If those sources remain unavailable, the [A06-P baseline](../documentation/architecture/ORION_REQUIREMENTS_BASELINE.md)
-identifies independent preliminary review scopes. Full A06 still depends
-on A05. Preserve the native hierarchy and stable requirement identifiers.
+Full A06 still depends on A05. Preserve A07-P. The [remaining queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+and [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv)
+require controlled ordering and FAB evidence, dynamic power, mechanical,
+thermal, mating and change applicability documentation.

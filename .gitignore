@@ -89,3 +89,9 @@ credentials.local.*
 *.key
 *.p12
 *.pfx
+
+# A06-C controlled derivatives stay local, including CSVs and populated viewer.
+/hardware/pinmux/connector/*
+!/hardware/pinmux/connector/README.md
+!/hardware/pinmux/connector/schema.sql
+!/validation/A06C_*.csv

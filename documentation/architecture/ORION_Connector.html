@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ORION-X64 · Connector review</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#112b40;--line:#d5e0e8;--accent:#137b75;--mono:ui-monospace,monospace}
+body{margin:0;background:#edf2f6;color:var(--navy);font:14px/1.5 system-ui,sans-serif}
+main,header{padding:20px 4vw}
+header{background:var(--navy);color:white;border-top:4px solid #62dfc0;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+small,h3,.mono{font:600 12px/1.6 var(--mono);letter-spacing:.04em}
+small{color:#83ebcf}h1{font-size:clamp(19px,2vw,26px);margin:2px 0}h2{font-size:19px;margin:0 0 6px}
+h3{color:#136f69;text-transform:uppercase;margin:15px 0 5px}
+p{margin:5px 0}header p{font:12px/1.6 var(--mono);color:#ffdba6}
+button,input,select,.load{font:inherit;border:1px solid #bdccd6;background:#fff;color:inherit;padding:8px 11px;border-radius:6px;max-width:100%}
+button,.load,summary{cursor:pointer}button:hover{border-color:var(--navy)}
+button:focus-visible{outline:3px solid #0878b8}
+.load{background:#8ce6cd;color:var(--navy);font-weight:650;display:inline-block}
+.load:focus-within{outline:2px solid orange}
+#file{width:1px;height:1px;opacity:0;position:absolute}
+#prompt{max-width:720px;padding:32px;margin:7vh auto}
+#prompt p{margin:15px 0}pre{overflow:auto;background:#eef5fa;padding:14px;font-size:13px}
+#message{color:#a21654;font-weight:bold}
+section,aside,article{background:white;border-radius:10px;border:1px solid var(--line)}
+.bar,.legend,.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar{margin-bottom:14px}#q{flex:1;min-width:165px}
+#stats{font:600 13px var(--mono);margin:0 0 14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(340px,1fr);gap:14px}
+aside{padding:17px;word-break:break-word;max-height:74vh;overflow:auto}
+.tools{padding:10px 14px;border-bottom:1px solid var(--line)}
+.tools button{padding:5px 10px}.push{margin-left:auto}
+.legend{padding:10px 14px;font-size:12px;column-gap:14px}
+.swatch{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+#frame{height:56vh;overflow:auto;background:#f7fafc;cursor:grab;touch-action:auto}
+#matrix{display:grid;gap:4px;padding:10px;width:max-content;user-select:none}
+.axis{font:600 12px var(--mono);display:grid;place-items:center;position:sticky;background:#e6eef3;border-radius:4px;z-index:2;top:0}
+.row{left:0;top:auto}
+.pin{padding:0;font:600 12px var(--mono);background:var(--paint);border:0;color:var(--fg);border-radius:5px}
+.pin.dim{opacity:.17}.pin.mate{box-shadow:0 0 0 3px #01a4c1}
+.pin.selected{outline:3px solid #081e30;outline-offset:1px;opacity:1}
+.pin.hold{background:#ad176f;color:white}.pin:hover{opacity:1;filter:brightness(.88)}
+.holdtext{background:#ffedf6;color:#94175c;border-radius:6px;padding:9px}
+.list{padding:8px 0;border-top:1px solid var(--line)}
+dl{display:grid;grid-template-columns:42% 58%;margin:0}
+dt,dd{margin:0;border-top:1px solid #e4edf2;padding:5px 3px}dt{color:#51667b}
+footer{color:#546575;font-size:12px;margin-top:14px}
+@media(max-width:900px){.layout{grid-template-columns:100%}aside{max-height:none}#frame{height:47vh}main{padding:12px}.pin{font-size:11px}}
+</style>
+<header><div><small>ORION-X64 &nbsp; / &nbsp; REV-A &nbsp; / &nbsp; A06-C</small>
+<h1>LOGICAL CONNECTOR MATRIX</h1>Jetson AGX Orin 64GB · Commercial module</div>
+<p>NOT A MANUFACTURING FOOTPRINT<br>ORIENTATION SUBJECT TO MATING DRAWING VERIFICATION</p>
+<label class="load">Load local data<input id="file" type="file" accept=".json"></label></header>
+<main>
+<div id="message" role="alert"></div>
+<article id="prompt">
+<small style="color:#14695e">OFFLINE REVIEW &nbsp; / &nbsp; CONTROLLED DATA</small>
+<h2>Open a verified connector inventory</h2>
+<p>Choose <b>connector.json</b> from your local <code>hardware/pinmux/connector/</code> directory. Data stays in this browser. This viewer checks the file against the digest from the validated build.</p>
+<p>Generate the data from authorized DG.pdf and MUX.xlsm files at the repository root.</p>
+<pre>python3 scripts/generation/build_connector_db.py --files /path/to/evidence</pre>
+<p>For an embedded copy, open <code>ORION_Connector.local.html</code> in the same output directory. Keep both populated files local.</p>
+</article>
+<div id="app" hidden>
+<div id="stats"></div>
+<div class="bar"><input type="search" id="q" aria-label="Search contacts" placeholder="Position, contact ID or signal">
+<select id="group" aria-label="Functional group"><option value="">All groups</option></select>
+<select id="filter" aria-label="Highlight"><option value="">All contacts</option><option>Power</option><option>Ground</option><option>Pairs</option><option>Reserved</option><option>Unresolved</option></select>
+<button id="clear">Reset</button><button id="save">Export counts ↓</button></div>
+<div class="layout"><section>
+<div class="tools"><b id="count" aria-live="polite"></b><span class="push"></span>
+<button id="minus" aria-label="Zoom out">−</button><span id="zoom"></span><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit width</button></div>
+<div id="frame"><div id="matrix"></div></div>
+<div class="legend" id="legend"></div>
+</section><aside id="info" aria-label="Contact inspector"></aside></div>
+<footer>PIN 1.5 matrix order · Scroll or drag to pan · Select a contact to highlight its differential mate · Counts-only CSV · All assignments require independent review</footer>
+</div></main>
+<script id="payload" type="application/json"></script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const node=(tag,label,cls)=>{const n=document.createElement(tag);n.textContent=label??"—";if(cls)n.className=cls;return n};
+const colors={Power:"#ba3a36",Ground:"#405163",PCIe:"#2962af",USB:"#087d90",Ethernet:"#147452",CSI:"#7846a8",GPIO:"#ffe090",Control:"#ffb461",Reserved:"#dce3e9",Shared:"#366e86",Other:"#b9cdda",Unresolved:"#ad176f"};
+const buckets={POWER_INPUT:"Power",RTC:"Power",GROUND:"Ground",PCIE:"PCIe",USB_2:"USB",USB_SUPERSPEED:"USB",ETHERNET:"Ethernet",MIPI_CSI:"CSI",GPIO:"GPIO",RESERVED:"Reserved",MULTIFUNCTION:"Shared",POWER_CONTROL:"Control",RESET:"Control",RECOVERY:"Control",THERMAL:"Control"};
+const digest="46dfe15465f18f6f91c91d39e10146324dc7056b5cec06de67a907776bbe15ab";
+let data,contacts,selected,buttons,shown,width=51;
+const by=(rows,id)=>rows.filter(r=>r.contact_id===id);
+const holds=id=>by(data.issues,id).filter(r=>r.status==="REVIEW_REQUIRED");
+const paint=c=>buckets[c.signal_category]||"Other";
+function select(c){
+  selected=c;const id=c.contact_id,box=$("#info"),pair=c.differential_pair_id;
+  const h=t=>box.append(node("h3",t)),p=(t,cls="list")=>box.append(node("p",t,cls));
+  buttons.forEach((b,x)=>{
+    b.classList.toggle("selected",x===c);
+    b.classList.toggle("mate",!!pair&&pair===x.differential_pair_id&&x!==c);
+    b.setAttribute("aria-pressed",String(x===c));
+  });
+  box.replaceChildren(node("div",id,"mono"),node("h2",c.module_signal_name));
+  p(c.signal_category+" · "+c.configuration_class+" · "+c.approval_status);
+  for(const issue of holds(id))p(issue.evidence+" · "+issue.action,"holdtext");
+  if(c.notes)p(c.notes);
+  const dl=node("dl","");box.append(dl);
+  for(const [label,value] of [["Group",c.functional_group],["Pinmux label",c.mux_match],["Module direction",c.electrical_direction],
+    ["KiCad candidate",c.candidate_type],["Voltage basis",c.voltage_basis],["Nominal V",c.nominal_voltage],
+    ["Min / max V",(c.minimum_voltage??"—")+" / "+(c.maximum_voltage??"—")],["Logic",c.logic_standard],
+    ["POR",c.boot_state],["Strap",c.strap],["SoC signal",c.soc_signal_name],["SoC ball",c.soc_package_ball],
+    ["GPIO",c.gpio_identifier],["Unused",c.unused_pin_instruction]])dl.append(node("dt",label),node("dd",value));
+  if(pair){
+    h("Pair · "+pair);
+    const r=data.pairs.find(x=>x.pair_id===pair);
+    p([r.positive_contact+" (+)",r.negative_contact+" (−)",r.interface_family,r.controller,r.verification_status].filter(Boolean).join(" · "));
+    for(const o of data.options.filter(x=>x.pair_id===pair))p([o.interface_family,o.controller,o.lane_index,o.source_reference].filter(Boolean).join(" · "));
+  }
+  h("Source evidence");
+  for(const s of by(data.sources,id)){
+    const doc=data.docs.find(d=>d.source_id===s.source_id);
+    p([s.source_id+" rev "+doc.revision,s.source_worksheet,s.source_cell,s.locator].filter(Boolean).join(" · "));
+  }
+  for(const x of by(data.issues,id).filter(x=>x.status==="QUARANTINED"))p("Excluded template value · "+x.evidence);
+  p("Original · "+c.original_signal_name+" / Matrix · "+c.matrix_label);
+  if(c.legacy_signal_name)p("Legacy only · "+c.legacy_signal_name);
+  h("Documented functions");
+  const choices=by(data.functions,id).filter(x=>x.disposition==="REFERENCE_ONLY");
+  if(!choices.length)p("No usable alternatives listed");
+  for(const x of choices)p(x.slot+" · "+x.function_name+" · "+x.source_cell);
+  h("Related requirements");
+  for(const l of by(data.links,id)){
+    const r=data.requirements.find(x=>x.requirement_id===l.requirement_id);
+    p(r.requirement_id+" · "+r.title+" · "+l.scope+" · "+r.engineering_status);
+  }
+  box.scrollTop=0;
+}
+function scale(w){
+  width=Math.max(34,Math.min(104,w));
+  $("#zoom").textContent=Math.round(width/51*100)+"%";
+  $("#matrix").style.gridTemplateColumns="30px repeat("+new Set(contacts.map(x=>x.matrix_column)).size+","+width+"px)";
+  $("#matrix").style.gridAutoRows=Math.round(width*.78)+"px";
+}
+function filter(){
+  const q=$("#q").value.trim().toUpperCase(),g=$("#group").value,f=$("#filter").value;
+  shown=[];
+  buttons.forEach((b,c)=>{
+    const found=(!g||g===c.functional_group)&&(!q||[c.contact_id,c.module_signal_name,c.soc_signal_name,c.gpio_identifier].some(x=>x&&x.includes(q)))&&
+      (!f||f===paint(c)||f==="Pairs"&&c.differential_pair_id||f==="Unresolved"&&holds(c.contact_id).length);
+    b.classList.toggle("dim",!found);if(found)shown.push(c);
+  });
+  $("#count").textContent=shown.length+" / "+contacts.length+" contacts";
+  $("#save").disabled=!shown.length;
+  const hit=shown.find(c=>[c.connector_position,c.contact_id,c.module_signal_name].includes(q))||shown[0];
+  if(hit&&(!selected||q||f||g||!$("#info h3"))){select(hit);buttons.get(hit).scrollIntoView({block:"nearest",inline:"nearest"})}
+  if(!hit)$("#info").replaceChildren(node("h2","No matching contacts"),node("p","Clear filters or change the search."));
+}
+function reset(){
+  for(const id of ["q","filter","group"])$("#"+id).value="";
+  filter();select(contacts.find(c=>c.connector_position==="H6")||contacts[0]);$("#frame").scrollTo(0,0);
+}
+async function load(text){
+  try{
+    if(!window.crypto.subtle)throw Error("Open this file in a browser with local Web Crypto support.");
+    const bytes=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text));
+    if([...new Uint8Array(bytes)].map(x=>x.toString(16).padStart(2,"0")).join("")!==digest)throw Error("Digest mismatch. Use connector.json from the matching validated build.");
+    data=JSON.parse(text);contacts=data.contacts;
+    $("#message").textContent="";$("#prompt").hidden=true;$("#app").hidden=false;
+    $("#stats").textContent=contacts.length+" physical contacts  ·  "+data.pairs.length+" pairs  ·  "+contacts.filter(x=>x.mux_match!=="ABSENT").length+" pinmux rows  ·  "+data.issues.filter(x=>x.status==="REVIEW_REQUIRED").length+" open reviews";
+    $("#group").length=1;
+    for(const g of [...new Set(contacts.map(x=>x.functional_group))].sort())$("#group").add(new Option(g,g));
+    const grid=$("#matrix");grid.replaceChildren();buttons=new Map();
+    const place=(b,row,col)=>{b.style.gridRow=row;b.style.gridColumn=col;grid.append(b)};
+    const rows=new Set(),cols=new Set();
+    for(const c of contacts){
+      if(!rows.has(c.matrix_row))place(node("span",c.connector_column,"axis row"),c.matrix_row,1);
+      if(!cols.has(c.matrix_column))place(node("span",c.connector_row,"axis"),1,c.matrix_column);
+      rows.add(c.matrix_row);cols.add(c.matrix_column);
+      const b=node("button",c.connector_position,"pin"),color=paint(c);
+      b.title=c.contact_id+" · "+c.module_signal_name;
+      b.style.setProperty("--paint",colors[color]);b.style.setProperty("--fg",["Control","GPIO","Reserved","Other"].includes(color)?"#12273b":"white");
+      if(holds(c.contact_id).length)b.classList.add("hold");
+      b.onclick=()=>select(c);buttons.set(c,b);place(b,c.matrix_row,c.matrix_column);
+    }
+    $("#legend").replaceChildren();
+    for(const [label,color]of Object.entries(colors)){
+      const item=node("span",label),dot=node("i","","swatch");dot.style.background=color;item.prepend(dot);$("#legend").append(item);
+    }
+    $("#fit").click();reset();
+  }catch(e){$("#message").textContent=e.message}
+}
+$("#file").onchange=async e=>{if(e.target.files[0])await load(await e.target.files[0].text())};
+$("#plus").onclick=()=>scale(width+8);$("#minus").onclick=()=>scale(width-8);
+$("#fit").onclick=()=>scale(Math.floor(($("#frame").clientWidth-100)/11));
+$("#clear").onclick=reset;
+for(const s of ["#q","#group","#filter"])$(s).oninput=filter;
+const frame=$("#frame");
+let drag;
+frame.onpointerdown=e=>{if(e.pointerType==="mouse")drag=[e.clientX,e.clientY,frame.scrollLeft,frame.scrollTop]};
+frame.onpointermove=e=>{
+  if(!drag||!e.buttons)return;
+  if(Math.hypot(e.clientX-drag[0],e.clientY-drag[1])>5){
+    frame.setPointerCapture(e.pointerId);frame.scrollTo(drag[2]+drag[0]-e.clientX,drag[3]+drag[1]-e.clientY);
+  }
+};
+frame.onpointerup=frame.onpointercancel=()=>drag=null;
+$("#save").onclick=()=>{
+  const counts=new Map();
+  for(const c of shown)counts.set(c.signal_category,(counts.get(c.signal_category)||0)+1);
+  const csv=["category,count",...[...counts].sort().map(r=>r.join(","))].join("\r\n")+"\r\n";
+  const a=node("a","");a.download="ORION-contact-counts.csv";a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+if($("#payload").textContent)load($("#payload").textContent);
+</script>
+</html>

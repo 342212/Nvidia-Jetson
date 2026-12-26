@@ -65,3 +65,12 @@ outstanding holds. Dynamic current and inrush, timing, six disputed aliases,
 mating geometry, keepouts, model applicability and thermal requirements
 remain open. Ordering, FAB and PCN qualification still require A05 evidence.
 No automatic promotion to full A06 or design authorization.
+
+## A06-C · connector normalization
+
+No normalization blocker. [Twelve holds](../validation/A06C_discrepancies.csv)
+remain for independent review. Keep the six legacy aliases reserved and
+hold E26/E27 direction, J60, A61, L52, L55 and D37 as detailed in the
+[review](../engineering/reviews/A06-C_CONNECTOR_REVIEW.md). Controlled
+mating geometry, production applicability and MUX/BSP evidence remain
+outstanding. Do not promote candidates to approved pins.

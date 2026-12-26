@@ -32,6 +32,12 @@ contains 164 commercial records and five excluded references. The
 28 of 41 sheets with direct evidence. No requirements are approved for
 design. See the [rebuild instructions](engineering/requirements/database/README.md).
 
+[A06-C](engineering/reviews/A06-C_CONNECTOR_REVIEW.md) is VERIFIED for
+preliminary connector normalization. All 699 physical positions agree
+across PIN views. Twelve contact findings remain open, including one
+clock-pair direction conflict. [Rebuild locally](hardware/pinmux/connector/README.md)
+for independent A06-V review. No pin, net or geometry approval.
+
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)
 and [50-page schematic](documentation/architecture/ORION-X64_Schematic_Structure.pdf)
