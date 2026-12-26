@@ -1,7 +1,7 @@
 # REV-A engineering status
 
 Phase A · A05 is BLOCKED. [Resume A05](project-management/NEXT_TASK.md)
-after official document access is restored. A06 remains unstarted.
+when remaining evidence is available. A06 remains unstarted.
 
 | Task | Verification boundary |
 | --- | --- |
@@ -11,10 +11,13 @@ after official document access is restored. A06 remains unstarted.
 | A04 | VERIFIED · source extraction only |
 | A04-R | VERIFIED · [repository and engineering audit](engineering/reviews/A04-R_REPOSITORY_AUDIT.md) |
 
-The [A05 acquisition report](documentation/nvidia/A05_ACQUISITION_REPORT.md)
-records all 26 categories and nine open risks. No mandatory P0 reference
-has been qualified. Commercial ordering code and physical applicability
-remain unconfirmed. See the [target matrix](engineering/architecture/TARGET_MODULE.md).
+[A05-R2](engineering/reviews/A05-R2_INTEGRATION_REPORT.md) is VERIFIED
+for offline integration. Four uploads and four embedded workbooks supplied
+699 connector identities. Source coverage is 4/9 P0 and 6/26 overall.
+The [target matrix](engineering/architecture/TARGET_MODULE.md) retains
+the open commercial crosswalk. See the [remaining requests](documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+and [risk evidence](engineering/risks/A05_RISK_EVIDENCE.csv).
+All nine previously open risks remain open.
 
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)

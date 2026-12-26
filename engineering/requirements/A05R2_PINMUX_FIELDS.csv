@@ -1,0 +1,17 @@
+source_id,revision,worksheet,header_rows,columns,purpose,data_kind,interpretation,module_variant
+MUX,2.2,Jetson_AGX_Orin,6-8,A:B,Module contact and label,STATIC,Join A to PIN column C. Never use package BK.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,C:D,Verilog and package ball names,STATIC,Cross-reference SoC identity separately.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,E:J,"Unused token, GPIO and up to four SFIO alternatives",STATIC,Blank choices do not grant a function.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,K:O,Allowed direction by GPIO or SFIO,STATIC,Check module buffers separately.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,P:T,Function groups and reset selection,STATIC,RSVD tokens are not permission to drive.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,U:AA,"DT name, rail, wake, strap, GTE and DPD",STATIC,V names domain. X flags straps. Check DG chapter 19.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AB:AD,"Category, pad type and pull strength",STATIC,Confirm voltage tolerance per pad before use.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AE,POR pad state,STATIC,Different from configured initial state.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AF:AK,"Pin group, SDMMC, pull, tristate, input, GPIO init",MIXED,Inspect formulas per cell. Cache may be stale.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AL:AR,"Usage, state, direction, wake, pull and tolerance checks",MIXED,AR combines checks. No pass inferred from booleans.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AS:AU,"Customer usage, direction and requested initial state",TEMPLATE,Prepopulated kit choices do not establish project defaults.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,AV:BA,"Wake, lock, mode, 3.3V tolerance, LPDR and EQOS loopback",TEMPLATE,No flags selected for carrier.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,BB:BE,Internal and external pull entries,TEMPLATE,Separate on-module and proposed external bias.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,BF:BG,Deep sleep request and block voltage,TEMPLATE,Block values may be on group rows.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,BH:BI,Customer notes and devkit use,CONTEXT,Kit context only.,JAO commercial 64GB
+MUX,2.2,Jetson_AGX_Orin,6-8,BJ:BL,"Package signal, location and true usage direction",CONTEXT,Separate namespace from connector.,JAO commercial 64GB

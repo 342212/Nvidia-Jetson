@@ -1,0 +1,223 @@
+{
+  "errors": [],
+  "warnings": [
+    "NEED-DS: unknown revision",
+    "NEED-PDG: unknown revision",
+    "NEED-PIN: unknown revision",
+    "NEED-MUX: unknown revision",
+    "NEED-MECH: unknown revision",
+    "NEED-THERM: unknown revision",
+    "NEED-CON: unknown revision",
+    "NEED-CHANGE: unknown revision",
+    "NEED-REF: unknown revision",
+    "NEED-CHECK: unknown revision",
+    "NEED-BSP: unknown revision",
+    "NEED-MCAD: unknown revision",
+    "NEED-CCAD: unknown revision",
+    "NEED-SI: unknown revision"
+  ],
+  "file_checks": {
+    "TB": "MATCH",
+    "AN": "MATCH",
+    "SDK": "MATCH",
+    "JP": "MATCH",
+    "GPIO": "MATCH",
+    "GUIDE": "MATCH",
+    "UEFI": "MATCH",
+    "WIKI": "MATCH",
+    "DT": "MATCH",
+    "LOCAL-ENV": "MATCH",
+    "DS": "MATCH",
+    "DG": "MATCH",
+    "MUX": "MATCH",
+    "STEP": "MATCH",
+    "BRING": "MATCH",
+    "LAYOUT": "MATCH",
+    "PIN": "MATCH",
+    "SCH": "MATCH"
+  },
+  "source_records": {
+    "ACQUIRED_VERIFIED": 17,
+    "NETWORK_BLOCKED": 14,
+    "ACQUIRED_REVIEW_REQUIRED": 1
+  },
+  "requirements": {
+    "ACQUIRED_VERIFIED": 6,
+    "PARTIAL": 14,
+    "NETWORK_BLOCKED": 6
+  },
+  "mapped_open_risks": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R10"
+  ],
+  "metadata_valid": true,
+  "original_conflicts": {
+    "RESOLVED": 14,
+    "PARTIAL": 1
+  },
+  "rows": {
+    "ELECTRICAL_LIMITS": 77,
+    "DESIGN_RULE_SOURCES": 30,
+    "PINMUX_FIELDS": 16,
+    "PINMUX_DISCREPANCIES": 11,
+    "conflicts": 23
+  },
+  "verified_categories": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-014",
+    "SRC-026"
+  ],
+  "verified_p0": 4,
+  "a05": "BLOCKED",
+  "publisher_authenticated": false,
+  "external_files_checked": true,
+  "embedded": {
+    "BRING": {
+      "parent": "DG",
+      "name": "Jetson_AGX_Orin_Bringup_Checklist.nvxlsx",
+      "bytes": 27747,
+      "sha256": "8f78abb4db39fbbb480f4c3ecf52c6e6831ec118cb6cafea2b95ffa876359c32",
+      "sheets": [
+        "Checklist",
+        "FAQ"
+      ]
+    },
+    "LAYOUT": {
+      "parent": "DG",
+      "name": "Jetson_AGX_Orin_Series_Layout_Checklist.nvxlsx",
+      "bytes": 52440,
+      "sha256": "698393c875c799b2a9955fd5c69425798b958fe2783294ee8a1e7f946cb2ece3",
+      "sheets": [
+        "Status",
+        "General",
+        "USB_PCIe",
+        "Display",
+        "Camera",
+        "SDMMC_Audio",
+        "Ethernet",
+        "I2C_SPI_UART_CAN",
+        "Revision_History"
+      ]
+    },
+    "PIN": {
+      "parent": "DG",
+      "name": "Jetson_AGX_Orin_Series_Pin_Descriptions.nvxlsx",
+      "bytes": 93663,
+      "sha256": "c544f3a26dfaa51cf0fe6e88b5080eeb7967f7c2c11da1d274ced97f247e2682",
+      "sheets": [
+        "Readme_Legend_Revision_History",
+        "Jetson_AGX_Orin_DG",
+        "Jetson_AGX_Orin_Pin_Matrix"
+      ]
+    },
+    "SCH": {
+      "parent": "DG",
+      "name": "Jetson_AGX_Orin_Series_Schematic_Checklist.nvxlsx",
+      "bytes": 254697,
+      "sha256": "dadb2b8525de0ec8ca1a38b773ece41e8feb648e9b5744ed365b92b4842cb25a",
+      "sheets": [
+        "Status",
+        "High_Priority",
+        "General",
+        "Power",
+        "USB_PEX_MGBE",
+        "GBE_RGMII",
+        "SDMMC",
+        "Disp_Cam",
+        "Audio",
+        "I2C_SPI_CAN_UART",
+        "Debug_Strapping",
+        "Module_Signal_Term",
+        "Pins_EMI_ESD",
+        "Revision History"
+      ]
+    }
+  },
+  "pdf": {
+    "DG": {
+      "pages_read": 146,
+      "file_annotations": 0,
+      "name_tree_files": 4,
+      "title": "Jetson AGX Orin Series Modules Design Guide"
+    },
+    "DS": {
+      "pages_read": 57,
+      "file_annotations": 0,
+      "name_tree_files": 0,
+      "title": "Jetson AGX Orin Series Modules Data Sheet"
+    }
+  },
+  "input_bytes": {
+    "DS": 862936,
+    "DG": 3763814,
+    "MUX": 2333558,
+    "STEP": 850660
+  },
+  "workbook": {
+    "defined_names": 197,
+    "broken_names": 59,
+    "vba": true,
+    "external_relationships": 0
+  },
+  "worksheets": {
+    "E2421_E2425_SLT_Pinmux_Config": {
+      "visibility": "hidden",
+      "range": "A1:BH1138",
+      "formulas": 24234,
+      "nonempty_formula_caches": 24234,
+      "error_cells": 22398
+    },
+    "Customer-Readme": {
+      "visibility": "visible",
+      "range": "A10:G38",
+      "formulas": 1,
+      "nonempty_formula_caches": 1,
+      "error_cells": 0
+    },
+    "Jetson_AGX_Orin": {
+      "visibility": "visible",
+      "range": "A1:BL1138",
+      "formulas": 1532,
+      "nonempty_formula_caches": 1469,
+      "error_cells": 0
+    },
+    "T234_Chip_Down_Pinmux_Template": {
+      "visibility": "hidden",
+      "range": "A1:BI1138",
+      "formulas": 24327,
+      "nonempty_formula_caches": 24327,
+      "error_cells": 21967
+    }
+  },
+  "connector": {
+    "unique": 699,
+    "matrix_unique": 699,
+    "missing": 0,
+    "duplicates": 0,
+    "label_differences": [
+      "A3",
+      "J62",
+      "L53",
+      "L63"
+    ],
+    "mux_contacts": 389,
+    "mux_legacy_labels": [
+      "L41",
+      "L42",
+      "L44",
+      "L45",
+      "L47",
+      "L59"
+    ]
+  }
+}

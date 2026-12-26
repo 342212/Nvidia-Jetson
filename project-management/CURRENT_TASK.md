@@ -1,8 +1,9 @@
 # Current task
 
-**A07-P — Native KiCad 10 project initialization · HIGH · VERIFIED**
+**A05-R2 · HIGH · VERIFIED for offline integration**
 
-The [structure report](../engineering/reviews/A07-P_STRUCTURE_REPORT.md)
-records 50 native pages, the empty board, local libraries and checks.
-The missing-outline DRC error remains open by design. Stop here.
-A05 remains BLOCKED, A06 and full A07 remain NOT_STARTED.
+The [integration report](../engineering/reviews/A05-R2_INTEGRATION_REPORT.md)
+records four owner files, four embedded workbooks and 699 contact identities.
+Parent A05 remains BLOCKED with 4/9 mandatory categories verified.
+A06 and full A07 remain NOT_STARTED. A07-P stays VERIFIED for structure only.
+Stop after this review.

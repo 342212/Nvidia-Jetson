@@ -1,16 +1,12 @@
 # Next execution
 
-A07-P ended after structural verification. Await a new assignment.
-The project structure does not satisfy full A07 acceptance.
+Await a new assignment. Recommended work is to resume A05 with the
+[remaining evidence](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
+First verify the commercial 64GB ordering code, assembly, FAB range,
+errata and PCN effectivity. Obtain the remaining power, mechanical,
+thermal and connector authority. Validate new originals offline against
+the [catalog](../documentation/nvidia/A05_SOURCE_CATALOG.csv).
 
-**Resume A05 · HIGH · BLOCKED** until network access changes or authorized
-documents arrive. Use the [queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
-and [target matrix](../engineering/architecture/TARGET_MODULE.md). Check the
-commercial ordering table, assembly and change notices first. Validate
-content, record source revisions and hashes and rerun the source checks.
-Do not advance to A06 on a metadata-only pass.
-
-A06–A09 remain unstarted. Their dependencies and acceptance checks are
-proposals. The [audit matrix](reports/A04-R_TASK_MATRIX.csv) and
-[initial risks](../engineering/risks/INITIAL_RISK_REGISTER.csv) are historical
-snapshots. See the [A05 risk mapping](../engineering/risks/A05_RISK_EVIDENCE.csv).
+A05 stays BLOCKED. See the [review](../engineering/reviews/A05-R2_INTEGRATION_REPORT.md)
+for separable A06 work if authorized later. A06 and full A07 are unstarted.
+Preserve the [A07-P project](../hardware/kicad/ORION-X64.kicad_pro).

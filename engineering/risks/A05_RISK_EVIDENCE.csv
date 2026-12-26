@@ -1,31 +1,45 @@
 risk_id,priority,source_id,evidence_location,evidence_status,remaining_verification,dependent_tasks
-R01,P0,AN,p7 Tables 2–3 and p2 Figure 1,SUPPORT_ONLY,HV 7–20 V and MV 5 V nominal shown. SV 3.3 V nominal role unresolved. D37 input-only backup 1.85–5.5 V nominal for non-rechargeable cells. Do not infer required or optional supplies.,A06 and Power tree
-R01,P0,NEED-DS,SRC-001 electrical and absolute maximum tables,NETWORK_BLOCKED,"Verify every rail tolerance, ramp, peak and sustained current, transients, inrush, IO limits and off-state behavior.",A06 and Regulator sizing
-R01,P0,NEED-PDG,SRC-005 power diagrams and control timing,NETWORK_BLOCKED,"Verify startup, shutdown, fault sequencing, discharge, required vs optional supplies, enables, reset and handshake windows.",A06 and Power sequencing
-R01,P0,NEED-CHANGE,SRC-009 revision applicability,NETWORK_BLOCKED,Screen supply and startup changes against physical unit.,A06 and Power review
-R02,P0,TB,p4 Table 1 Mechanical,SUPPORT_ONLY,Connector family only. Do not select a mating part.,A06 and Connector library
-R02,P0,AN,"Tables 6, 11 and 14 pp10, 17, 25–27",SUPPORT_ONLY,Reconcile H6 L6 L48 L49 H48. No contact assignment from this source.,A06 and Symbol and UART review
-R02,P0,NEED-PIN,SRC-003 connector pin list and unused pin notes,NETWORK_BLOCKED,"Require all 699 contacts, indexing convention, view, voltage domains, boot state, reserved, NC and disputed rows.",A06 and Symbol verification
-R02,P0,NEED-CON,SRC-008 manufacturer mating chart and PCB drawing,NETWORK_BLOCKED,"Verify mating P/N against NVIDIA, orientation, stack height, land geometry, mask and tolerances.",A06 and Footprint verification
-R02,P0,NEED-CHANGE,SRC-009 affected assemblies,NETWORK_BLOCKED,Check revised contacts and compatibility notices.,A06 and Library release
-R03,P0,AN,p6 Table 1 Note 1 and p8 Table 4 Figure 4,SUPPORT_ONLY,Plate temperature and reference geometry only. No load or drill approval.,A06 and Thermal and mechanical design
-R03,P0,NEED-MECH,"SRC-006 module datum, section and keepout views",NETWORK_BLOCKED,"Verify dimensions, mating height, tolerances, hole locations, fastener type, screw access, torque and keepouts.",A06 and Mechanical integration
-R03,P0,NEED-THERM,SRC-007 TTP interface and mounting instructions,NETWORK_BLOCKED,"Verify pressure, preload, interface material, cooling, temperature maxima, ambient limits and derating.",A06 and Cooling design
-R03,P0,NEED-DS,SRC-026 environmental and qualification tables,NETWORK_BLOCKED,"Check commercial operating and storage limits, shock and vibration and test conditions.",A06 and Qualification planning
-R04,P1,AN,p5 Table 1 and pp9–10 Table 5,SUPPORT_ONLY,C0 vs USB P0 and C7 vs MGBE sharing. Reconcile four controllers in prose with five identifiers.,A06 and Lane allocation
-R04,P1,TB,"History ii, Figure 3 p3 and I/O p13",SUPPORT_ONLY,UFS removed in history despite residual references.,A06 and Storage definition
-R04,P1,NEED-PDG,SRC-015 controller and lane matrices,NETWORK_BLOCKED,"Verify allowed simultaneous PCIe modes, USB SuperSpeed ports, Ethernet allocation and storage interfaces.",A06 and High speed design
-R04,P1,NEED-BSP,SRC-016–019 adaptation and controller DT sections,NETWORK_BLOCKED,"Confirm selected release, ODMDATA, endpoint, NVMe, XFI and companion restrictions.",A06 and BSP configuration
-R05,P1,TB,Tables 1 and 2 pp4 and 13,SUPPORT_ONLY,D-PHY 2.1 vs 1.2 and C-PHY 2.0 vs 1.1 conflict. Confirm VC count.,A06 and CSI architecture
-R05,P1,AN,"p5 Table 1, pp10–12 Table 6 and CSI paragraph",SUPPORT_ONLY,Do not transfer Thor virtual-channel counts. Check MST and HDMI/eDP mode bounds.,A06 and Display and camera
-R05,P1,NEED-DS,SRC-001 CSI and display capability tables,NETWORK_BLOCKED,"Identify PHY revisions, lane groupings, VC totals, heads, display interfaces and pixel limits.",A06 and CSI and display design
-R05,P1,NEED-BSP,SRC-020–021 camera framework and display configuration,NETWORK_BLOCKED,Match driver limits to hardware modes and BSP.,A06 and Camera and display integration
-R06,P1,AN,pp13–19 Tables 7–13,SUPPORT_ONLY,"Resolve UART count and debug, DP AUX sharing, blank DMIC entries and strap conflicts.",A06 and Peripheral allocation
-R06,P1,NEED-MUX,SRC-004 production pad and boot worksheets,NETWORK_BLOCKED,Verify UART SPI I2C CAN PWM DMIC GPIO I2S debug strap and reset functions and voltage domains.,A06 and Pinmux generation
-R06,P1,GUIDE,Pinmux Lookup Tool and PWM guidance,SUPPORT_ONLY,Header numbering cannot replace the production workbook.,A06 and GPIO validation
-R07,P2,TB,Table 1 p4 and Memory & Storage p10,SUPPORT_ONLY,Check 204.8 GB/s and printed 6400 Gbps per pin against authoritative data.,A06 and Performance assumptions
-R07,P2,AN,p4 Table 1 Memory,SUPPORT_ONLY,Clarify reported 204 GB/s precision.,A06 and Memory budget
-R07,P2,NEED-DS,SRC-001 memory characteristics,NETWORK_BLOCKED,Require confirmed transfer units and bandwidth conditions.,A06 and Performance requirements
-R08,P2,LOCAL-ENV,A04-R_environment.json audit.binding_probe and library_packages,SUPPORT_ONLY,Repeat exact checks per environment. Confirm component models before assembly verification. Vendor documents cannot prove local readiness.,A07 and A08
-R10,P3,SDK,productCategories Jetson Linux,SUPPORT_ONLY,Retain versioned hashes. Index pointers can change.,Source continuity
-R10,P3,NEED-CHANGE,SRC-009 effective dates and replacement documents,NETWORK_BLOCKED,"Obtain authorized storage and refresh path for all controlled revisions, licensing and supersession history.",A05 refresh
+R01,P0,AN,p7 Tables 2–3 and p2 Figure 1,SUPPORT_ONLY,Historical A05. HV 7–20 V and MV 5 V nominal shown. SV 3.3 V nominal role unresolved. D37 input-only backup 1.85–5.5 V nominal for non-rechargeable cells. Do not infer required or optional supplies.,A06 and Power tree
+R01,P0,NEED-DS,SRC-001 electrical and absolute maximum tables,NETWORK_BLOCKED,"Historical A05. Verify every rail tolerance, ramp, peak and sustained current, transients, inrush, IO limits and off-state behavior.",A06 and Regulator sizing
+R01,P0,NEED-PDG,SRC-005 power diagrams and control timing,NETWORK_BLOCKED,"Historical A05. Verify startup, shutdown, fault sequencing, discharge, required vs optional supplies, enables, reset and handshake windows.",A06 and Power sequencing
+R01,P0,NEED-CHANGE,SRC-009 revision applicability,NETWORK_BLOCKED,Historical A05. Screen supply and startup changes against physical unit.,A06 and Power review
+R02,P0,TB,p4 Table 1 Mechanical,SUPPORT_ONLY,Historical A05. Connector family only. Do not select a mating part.,A06 and Connector library
+R02,P0,AN,"Tables 6, 11 and 14 pp10, 17, 25–27",SUPPORT_ONLY,Historical A05. Reconcile H6 L6 L48 L49 H48. No contact assignment from this source.,A06 and Symbol and UART review
+R02,P0,NEED-PIN,SRC-003 connector pin list and unused pin notes,NETWORK_BLOCKED,"Historical A05. Require all 699 contacts, indexing convention, view, voltage domains, boot state, reserved, NC and disputed rows.",A06 and Symbol verification
+R02,P0,NEED-CON,SRC-008 manufacturer mating chart and PCB drawing,NETWORK_BLOCKED,"Historical A05. Verify mating P/N against NVIDIA, orientation, stack height, land geometry, mask and tolerances.",A06 and Footprint verification
+R02,P0,NEED-CHANGE,SRC-009 affected assemblies,NETWORK_BLOCKED,Historical A05. Check revised contacts and compatibility notices.,A06 and Library release
+R03,P0,AN,p6 Table 1 Note 1 and p8 Table 4 Figure 4,SUPPORT_ONLY,Historical A05. Plate temperature and reference geometry only. No load or drill approval.,A06 and Thermal and mechanical design
+R03,P0,NEED-MECH,"SRC-006 module datum, section and keepout views",NETWORK_BLOCKED,"Historical A05. Verify dimensions, mating height, tolerances, hole locations, fastener type, screw access, torque and keepouts.",A06 and Mechanical integration
+R03,P0,NEED-THERM,SRC-007 TTP interface and mounting instructions,NETWORK_BLOCKED,"Historical A05. Verify pressure, preload, interface material, cooling, temperature maxima, ambient limits and derating.",A06 and Cooling design
+R03,P0,NEED-DS,SRC-026 environmental and qualification tables,NETWORK_BLOCKED,"Historical A05. Check commercial operating and storage limits, shock and vibration and test conditions.",A06 and Qualification planning
+R04,P1,AN,p5 Table 1 and pp9–10 Table 5,SUPPORT_ONLY,Historical A05. C0 vs USB P0 and C7 vs MGBE sharing. Reconcile four controllers in prose with five identifiers.,A06 and Lane allocation
+R04,P1,TB,"History ii, Figure 3 p3 and I/O p13",SUPPORT_ONLY,Historical A05. UFS removed in history despite residual references.,A06 and Storage definition
+R04,P1,NEED-PDG,SRC-015 controller and lane matrices,NETWORK_BLOCKED,"Historical A05. Verify allowed simultaneous PCIe modes, USB SuperSpeed ports, Ethernet allocation and storage interfaces.",A06 and High speed design
+R04,P1,NEED-BSP,SRC-016–019 adaptation and controller DT sections,NETWORK_BLOCKED,"Historical A05. Confirm selected release, ODMDATA, endpoint, NVMe, XFI and companion restrictions.",A06 and BSP configuration
+R05,P1,TB,Tables 1 and 2 pp4 and 13,SUPPORT_ONLY,Historical A05. D-PHY 2.1 vs 1.2 and C-PHY 2.0 vs 1.1 conflict. Confirm VC count.,A06 and CSI architecture
+R05,P1,AN,"p5 Table 1, pp10–12 Table 6 and CSI paragraph",SUPPORT_ONLY,Historical A05. Do not transfer Thor virtual-channel counts. Check MST and HDMI/eDP mode bounds.,A06 and Display and camera
+R05,P1,NEED-DS,SRC-001 CSI and display capability tables,NETWORK_BLOCKED,"Historical A05. Identify PHY revisions, lane groupings, VC totals, heads, display interfaces and pixel limits.",A06 and CSI and display design
+R05,P1,NEED-BSP,SRC-020–021 camera framework and display configuration,NETWORK_BLOCKED,Historical A05. Match driver limits to hardware modes and BSP.,A06 and Camera and display integration
+R06,P1,AN,pp13–19 Tables 7–13,SUPPORT_ONLY,"Historical A05. Resolve UART count and debug, DP AUX sharing, blank DMIC entries and strap conflicts.",A06 and Peripheral allocation
+R06,P1,NEED-MUX,SRC-004 production pad and boot worksheets,NETWORK_BLOCKED,Historical A05. Verify UART SPI I2C CAN PWM DMIC GPIO I2S debug strap and reset functions and voltage domains.,A06 and Pinmux generation
+R06,P1,GUIDE,Pinmux Lookup Tool and PWM guidance,SUPPORT_ONLY,Historical A05. Header numbering cannot replace the production workbook.,A06 and GPIO validation
+R07,P2,TB,Table 1 p4 and Memory & Storage p10,SUPPORT_ONLY,Historical A05. Check 204.8 GB/s and printed 6400 Gbps per pin against authoritative data.,A06 and Performance assumptions
+R07,P2,AN,p4 Table 1 Memory,SUPPORT_ONLY,Historical A05. Clarify reported 204 GB/s precision.,A06 and Memory budget
+R07,P2,NEED-DS,SRC-001 memory characteristics,NETWORK_BLOCKED,Historical A05. Require confirmed transfer units and bandwidth conditions.,A06 and Performance requirements
+R08,P2,LOCAL-ENV,A04-R_environment.json audit.binding_probe and library_packages,SUPPORT_ONLY,Historical A05. Repeat exact checks per environment. Confirm component models before assembly verification. Vendor documents cannot prove local readiness.,A07 and A08
+R10,P3,SDK,productCategories Jetson Linux,SUPPORT_ONLY,Historical A05. Retain versioned hashes. Index pointers can change.,Source continuity
+R10,P3,NEED-CHANGE,SRC-009 effective dates and replacement documents,NETWORK_BLOCKED,"Historical A05. Obtain authorized storage and refresh path for all controlled revisions, licensing and supersession history.",A05 refresh
+R01,P0,DS,§3 pp17–18 and 7-1 to 7-5 pp48–50,SUPPORT_ONLY,Partial. Main rails known. Need dynamic load envelope and fault tests.,A06 and power budget
+R01,P0,DG,Table 5-1 and §5.1 pp16–23,SUPPORT_ONLY,Partial. Check timing and power-good behavior on every exit path.,Power sequencing
+R01,P0,SCH,Power 11 and 14,SUPPORT_ONLY,Older ranges differ. Confirm corrections before relying on checklist.,Power review
+R02,P0,PIN,C2:C700 and matrix B2:L66,SUPPORT_ONLY,Identity gap resolved. Need mating part and mirrored geometry plus revision check.,A06 and connector library
+R02,P0,DG,§3 pp8–13 and §19 p112,SUPPORT_ONLY,Open. Confirm manufacturer drawing and J62 exception on actual assembly.,Module integration
+R03,P0,DS,§7.3 pp53–56,SUPPORT_ONLY,"Partial. Verify controlled tolerances, cooling and mounting load.",Mechanical and thermal
+R03,P0,STEP,SKU0 geometry and README,SUPPORT_ONLY,Open. Confirm SKU match and full clearance including shell.,Mechanical fit
+R04,P1,DG,Tables 7-4 to 7-6 p37 and §7.2 p45,SUPPORT_ONLY,Partial. Verify BSP combinations and storage boot support.,A06 and high-speed interfaces
+R05,P1,DS,pp13 38 40–45,SUPPORT_ONLY,"Partial. Verify VC fan-in, sinks and display features per release.",Camera and display
+R06,P1,MUX,Jetson_AGX_Orin 127 134 139 141 181 191–192 1108–1113,SUPPORT_ONLY,Partial. Reconcile six aliases. Validate strap levels and calculations before configuration.,A06 and pinmux
+R06,P1,DG,pp90 95 102 112–117,SUPPORT_ONLY,"Partial. Reconcile buffered outputs, AUX and reserved exceptions against actual mux.",Peripheral review
+R07,P2,DS,pp8 12 30,SUPPORT_ONLY,Rate source gap resolved. Review model and benchmark before closing performance risk.,Performance budget
+R08,P2,LOCAL-ENV,A04-R preflight repeated in R2,SUPPORT_ONLY,No new hardware source needed. Recheck exact build every session and verify model assets later.,Full A07 and library validation
+R10,P3,DG,§1.2 p2 and notice,SUPPORT_ONLY,"Open. Recheck parent hashes, rights, retention and publisher release on reuse.",All future source work

@@ -1,0 +1,31 @@
+rule_id,source_id,revision,applicable_variant,topic,section,printed_page,table_or_figure,classification,review_point
+DG01,DG,1.81,JAO commercial 64GB,Module connections,§§2–3.1,4–9,Fig 3-2,MANDATORY,Mirror the carrier view against the mating pin order. Reconcile all 699 IDs before symbol work.
+DG02,DG,1.81,JAO commercial 64GB,Carrier board requirements,§4,14–15,reference design notes,CONDITIONAL,Check dependencies on reference hardware and firmware before reusing a reference circuit.
+DG03,DG,1.81,JAO commercial 64GB,Power architecture,§5,16–18,5-1,MANDATORY,Commercial uses HV and MV. L53 reserved. D37 optional input only. Remove power and discharge before handling.
+DG04,DG,1.81,JAO commercial 64GB,Power sequencing,§§5.1–5.5,19–30,Figs 5-2 to 5-5,MANDATORY,Check both main inputs before releasing power bad. Gate associated carrier rails on carrier permission and eliminate back-drive on shutdown.
+DG05,DG,1.81,JAO commercial 64GB,Reset management,§5.1.1,19–20,Fig 5-2 notes,CONDITIONAL,If the carrier is late hold peripheral reset low until ready.
+DG06,DG,1.81,JAO commercial 64GB,Force recovery,§18.1,108,USB recovery,CONDITIONAL,Sample recovery low at startup. USB2 recovery requires USB0. SuperSpeed adds port 1.
+DG07,DG,1.81,JAO commercial 64GB,Boot configuration,§19,112–113,Fig 19-1,MANDATORY,Preserve strap levels at power-on. J62 is explicitly grounded for all variants.
+DG08,DG,1.81,JAO commercial 64GB,PCI Express,§§7.2–7.2.1,45–54,7-14 and routing tables,CONDITIONAL,"Check clocks, sidebands and coupling per controller. Endpoint mode limited to C5 or C7."
+DG09,DG,1.81,JAO commercial 64GB,UPHY lane configurations,§7,34–37,7-1 to 7-6,MANDATORY,Use one published option per independent block. Check resource collisions before allocation.
+DG10,DG,1.81,JAO commercial 64GB,USB 2.0,§§7.1 and 7.1.1,38–41,7-11,CONDITIONAL,Check total capacitive loading and routing for actual speed. Resolve DS device-mode restriction first.
+DG11,DG,1.81,JAO commercial 64GB,USB SuperSpeed,§§7.1.2–7.1.3,41–45,7-12 and 7-13,RECOMMENDED,Review channel budget including interconnect. Include observation points for initial boards where applicable.
+DG12,DG,1.81,JAO commercial 64GB,USB Type-C,§§5.2 and 7.1,24 and 38–40,reference circuits,REFERENCE_EXAMPLE,P3737 is an example. Replication and firmware conditions apply if following its PD controller implementation.
+DG13,DG,1.81,JAO commercial 64GB,Ethernet,§§7.3 and 8,55–64,7-21 and RGMII table,CONDITIONAL,"Separate MGBE0 from RGMII. Check management, reference clocks and shared block availability."
+DG14,DG,1.81,JAO commercial 64GB,DisplayPort,§§9.1 and 13,65–71 and 95,9-1 p65 and 13-2,OPTIONAL,Evaluate DP or eDP on the shared output. Exclude simultaneous DP2 AUX and I2C.
+DG15,DG,1.81,JAO commercial 64GB,HDMI,§§9 and 9.2,65 and 72–77,9-1 and §9.2,CONDITIONAL,Shared output alternative. Prevent driving an unpowered module and verify DDC and sink support.
+DG16,DG,1.81,JAO commercial 64GB,MIPI CSI,§10,78–85,10-1 to 10-4,CONDITIONAL,Validate D-PHY lane or C-PHY trio grouping and clock associations per sensor mode.
+DG17,DG,1.81,JAO commercial 64GB,SDMMC,§11,86–89,11-1 to 11-3,OPTIONAL,Check SD card detection on L6 and SDIO routing. Both SD card subsections are printed 11.1.
+DG18,DG,1.81,JAO commercial 64GB,I2C,§13,94–98,13-1 and 13-2,CONDITIONAL,"Account for on-module pulls, occupied addresses, AUX sharing and tolerance settings."
+DG19,DG,1.81,JAO commercial 64GB,SPI,§14,99–101,14-1 and §14.1,CONDITIONAL,"Check module direction, alternate functions and routing against initiator or target timing."
+DG20,DG,1.81,JAO commercial 64GB,UART,§15,102–104,15-1 notes 2–3,CONDITIONAL,Reserve debug separately. Buffered strap outputs have GPIO restrictions. Verify alternatives in MUX.
+DG21,DG,1.81,JAO commercial 64GB,CAN,§16,105–106,16-1,CONDITIONAL,"Verify the two controller signal pairs, I/O type and external bus interface requirements separately."
+DG22,DG,1.81,JAO commercial 64GB,GPIO,§§20–21,114–117,21-1,CONDITIONAL,"Check rail-enable behavior, strap interaction and initial pulls for each selected pad."
+DG23,DG,1.81,JAO commercial 64GB,PWM,§17,107,17-1,OPTIONAL,Distinguish GP_PWM3 fan control from the tachometer input. Verify pad type.
+DG24,DG,1.81,JAO commercial 64GB,Audio,§12,90–93,12-1,OPTIONAL,Check I2S and DMIC pin sharing. DMIC2 uses GPIO14 and GPIO13 alternatives.
+DG25,DG,1.81,JAO commercial 64GB,Debug interfaces,§18.2,109–111,§§18.2.1–2,OPTIONAL,Review JTAG access and UART3 debug separately from user ports.
+DG26,DG,1.81,JAO commercial 64GB,PCB routing requirements,§§6 and 22–26,31–33 and 118–131,§6.4 and §22.3,RECOMMENDED,"Budget flight time across dielectrics and review return paths, via geometry, stackup and wireless coexistence."
+DG27,DG,1.81,JAO commercial 64GB,Mechanical integration,§§3.2–3.4,10–13,3-1 and 3-2,REFERENCE_EXAMPLE,Standoff examples depend on connector height and tolerances. Recalculate before adopting dimensions.
+DG28,DG,1.81,JAO commercial 64GB,Thermal integration,§§1.1 and 17 and 19,1 and 107 and 112,17-1 and J62,MANDATORY,Respect thermal shutdown strap and obtain the separate thermal guide. Fan example alone cannot qualify cooling.
+DG29,DG,1.81,JAO commercial 64GB,Unused pin requirements,§21,116–117,21-1 and 21-2,CONDITIONAL,Apply the specific MPIO or SFIO row and explicit exceptions. Avoid blanket termination rules.
+DG30,DG,1.81,JAO commercial 64GB,Design review recommendations,§1.2,2,SCH LAYOUT BRING,RECOMMENDED,"Trace schematic, layout and bring-up checks to the actual build. Resolve conflicts with current device limits."

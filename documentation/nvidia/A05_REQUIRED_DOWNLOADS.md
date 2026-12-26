@@ -1,6 +1,52 @@
-# A05 · prioritized acquisition queue
+# A05 · remaining evidence after offline integration
 
-All 26 requirements remain open. Links below are official entry points supplied by the owner or cited by NVIDIA. The cloud proxy denied them before HTTP. No live vendor landing page or file behind these links was verified. The [NVIDIA wiki](https://github.com/NVIDIA/edk2-nvidia/wiki/Combos) was reachable and points to the Jetson Linux archive. The data sheet search link is embedded in TB PDF page 4.
+A05-R2 qualified 4/9 P0 and 6/26 overall for documentary content.
+Keep the project blocked pending complete P0 evidence and exact commercial
+identity. Do not reacquire the verified files solely for a historical NEED
+entry. Check revision applicability and corrections before use.
+
+## Outstanding request list
+
+First obtain an NVIDIA commercial ordering and assembly crosswalk, FAB
+support and production effectivity for the intended 64GB module. The
+following entries are open scopes, and a single controlled release may
+satisfy several. For P3737 obtain the matching reference carrier specification
+as well as the design package. For BSP entries obtain the target release's
+Jetson Linux Developer Guide, software features, supported hardware tables
+and release notes. For SRC-008 include Molex 2028280001-AS-000 referenced
+by DG p. 8 and the exact approved mating pair's current documentation.
+
+| Priority | ID | Evidence | Remaining need |
+| --- | --- | --- | --- |
+| P0 | SRC-005 | Power and sequencing | Require rail current versus time, inrush and transient limits. Resolve checklist discrepancies. |
+| P0 | SRC-006 | Module drawing | Obtain revision-specific datum, keepouts, mechanical stack and load drawings. |
+| P0 | SRC-007 | Thermal guide | TTP limits only. Obtain Thermal Design Guide and mounting limits. |
+| P0 | SRC-008 | Connector specification | Obtain Supported Component List and Molex mating specification, drawings and application guide. |
+| P0 | SRC-009 | Errata and PCNs | Reconcile notices against ordering code, lot and FAB |
+| P1 | SRC-010 | Carrier schematic | Obtain native or PDF reference for exact carrier revision |
+| P1 | SRC-011 | Reference design package | Match design package and module variant |
+| P1 | SRC-012 | Carrier BOM | Check matching BOM and connector references |
+| P1 | SRC-013 | Reference layout and stackup | Confirm whether stackup is released and applicable |
+| P1 | SRC-015 | UPHY | Hardware options available. Need BSP ODMDATA constraints. |
+| P1 | SRC-016 | Adaptation and bring-up | Need Jetson Linux release adaptation and flash procedures. |
+| P1 | SRC-017 | PCIe | Need release-specific DT and supported controller modes. |
+| P1 | SRC-018 | USB and Type-C | Need USB role and companion port bindings and Type-C software matrix. |
+| P1 | SRC-019 | Ethernet | Need BSP PHY settings, clocks, MDIO and rate mapping. |
+| P1 | SRC-020 | MIPI CSI | Need camera BSP, aggregate limits and VC mapping. |
+| P1 | SRC-021 | Display | Need release-specific modes, MST, HDCP and DSC support. |
+| P2 | SRC-022 | Module CAD | Need commercial assembly applicability or matching target model. |
+| P2 | SRC-023 | Carrier CAD | Confirm reference carrier revision and datum system |
+| P2 | SRC-024 | Power management | Need release-matched power profiles and nvpmodel. |
+| P2 | SRC-025 | SI models and routing | Need SI models and model use conditions. |
+
+Also obtain corrections for C016–C023, the MUX compatibility statement
+and the Orin TRM pad descriptions. Retain [source evidence](A05R2_EMBEDDED_FILES.md)
+outside the repository. This was an offline pass.
+
+## A05 historical search destinations and acceptance questions
+
+The following is the previous queue, retained for provenance only. Current
+status comes from [coverage](../../engineering/requirements/SOURCE_COVERAGE.csv).
 
 Use the commercial Jetson AGX Orin 64GB production variant unless marked **kit**. Confirm the ordering code, assembly and applicable revisions first. Search the indicated host for the linked title or topic. The descriptions are requests, not claims of separate publications. Reuse a single controlled file where it covers multiple items.
 
@@ -8,7 +54,7 @@ Save authorized originals outside Git under `/workspace/a05/incoming/<group>/` u
 
 P0 gaps prevent full A05 acceptance. P1 and P2 gaps constrain later engineering. The final column names the work that depends on each item. Source acquisition does not authorize that work.
 
-## P0 · mandatory
+### P0 · mandatory
 
 | ID | Official search destination and scope | Group / expected format | Risks | Dependent work and reason |
 | --- | --- | --- | --- | --- |
@@ -22,7 +68,7 @@ P0 gaps prevent full A05 acceptance. P1 and P2 gaps constrain later engineering.
 | SRC-008 | [Molex mating pair drawings and application specification](https://www.molex.com/) | CON / PDF/CAD | R02 R03 | Identify exact mating pair from NVIDIA before using manufacturer data |
 | SRC-009 | [Hardware errata and product change notices](https://developer.nvidia.com/embedded/jetson-agx-orin) | CHANGE / PDF/HTML | R01 R02 R03 R10 | Reconcile notices against ordering code, lot and FAB |
 
-## P1 · implementation
+### P1 · implementation
 
 | ID | Official search destination and scope | Group / expected format | Risks | Dependent work and reason |
 | --- | --- | --- | --- | --- |
@@ -39,7 +85,7 @@ P0 gaps prevent full A05 acceptance. P1 and P2 gaps constrain later engineering.
 | SRC-020 | [Jetson Linux Developer Guide — MIPI CSI](https://docs.nvidia.com/jetson/) | BSP / HTML | R05 | Verify lane and VC limits with DS and PDG |
 | SRC-021 | [Jetson Linux Developer Guide — Display](https://docs.nvidia.com/jetson/) | BSP / HTML | R05 | Check PHY versions, MST and supported modes |
 
-## P2 · engineering support
+### P2 · engineering support
 
 | ID | Official search destination and scope | Group / expected format | Risks | Dependent work and reason |
 | --- | --- | --- | --- | --- |
