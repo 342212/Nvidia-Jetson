@@ -1,7 +1,7 @@
 # REV-A engineering status
 
 Phase A · A05 is BLOCKED. [Resume A05](project-management/NEXT_TASK.md)
-when remaining evidence is available. A06 remains unstarted.
+when remaining evidence is available. Full A06 remains NOT_STARTED and depends on A05.
 
 | Task | Verification boundary |
 | --- | --- |
@@ -24,6 +24,13 @@ REVIEW_REQUIRED. The [identity matrix](engineering/architecture/MODULE_IDENTITY_
 separates JAO 64GB from the P3701-0005 lead. No order code, FAB range
 or PCN applicability is verified. Family documentation can proceed under
 separate assignment. Coverage remains unchanged.
+
+[A06-P](engineering/reviews/A06-P_REQUIREMENTS_REVIEW.md) is VERIFIED
+for preliminary database generation. The [baseline](documentation/architecture/ORION_REQUIREMENTS_BASELINE.md)
+contains 164 commercial records and five excluded references. The
+[dashboard](documentation/architecture/ORION_Requirements.html) shows
+28 of 41 sheets with direct evidence. No requirements are approved for
+design. See the [rebuild instructions](engineering/requirements/database/README.md).
 
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)

@@ -1,0 +1,170 @@
+requirement_id,verification_method,acceptance_criteria
+REQ-AUD-0201,Design review,GPIO14 has no competing assignment.
+REQ-AUD-0202,Design review,GPIO13 has no competing assignment.
+REQ-CAM-0201,Design review,Per-link count stays within 16. Total sensors independently qualified.
+REQ-CAM-0202,Design review,No more than six active ports.
+REQ-CAM-0203,Design review,Grouping matches one documented configuration.
+REQ-CAM-0204,Design review,Grouping matches one documented configuration.
+REQ-CAM-0205,Design review,Neither leg connected.
+REQ-CAN-0045,Source review,Reference identifies CAN0_DIN at typ 3.3 V in the stated context.
+REQ-CAN-0145,Source review,Reference identifies CAN0_DOUT at typ 3.3 V in the stated context.
+REQ-CAN-0201,Design review,Peer matches signal direction and 3.3 V domain.
+REQ-CAN-0202,Design review,Peer matches signal direction and 3.3 V domain.
+REQ-CLK-0201,Design review,Both pins have no connection.
+REQ-CON-0201,Design review,Independent mating overlay pairs every contact correctly.
+REQ-CON-0202,Design review,Exactly 699 distinct contacts agree with no omissions.
+REQ-CON-0210,Design review,Module label agrees with PIN independently of mux choice.
+REQ-CON-0211,Design review,Module label agrees with PIN independently of mux choice.
+REQ-CON-0212,Design review,Module label agrees with PIN independently of mux choice.
+REQ-CON-0213,Design review,Module label agrees with PIN independently of mux choice.
+REQ-CON-0214,Design review,No function allocated.
+REQ-CON-0215,Design review,No function allocated.
+REQ-CON-0216,Design review,No function allocated.
+REQ-CON-0217,Design review,No function allocated.
+REQ-CON-0218,Design review,No function allocated.
+REQ-CON-0219,Design review,No function allocated.
+REQ-CON-0220,Design review,No function allocated.
+REQ-DSP-0201,Design review,No concurrent native HDMI and DP assignments.
+REQ-DSP-0202,Design review,Link is DP and sink support verified.
+REQ-DSP-0203,Design review,No back-drive path exists with module off.
+REQ-ETH-0042,Source review,Reference identifies RGMII_RD2 at typ 1.8 V in the stated context.
+REQ-ETH-0201,Design review,Configuration contains at most one of these controllers.
+REQ-ETH-0202,Design review,Line rate justified separately from 2.5/5/10 Gbps throughput mode.
+REQ-ETH-0203,Design review,Inventory distinguishes RGMII from MGBE0.
+REQ-GPIO-0009,Limit analysis,"Stress analysis stays within min -0.5 V, max VDD + 0.5 V and uses separate operating limits."
+REQ-GPIO-0010,Limit analysis,"Stress analysis stays within min -0.5 V, max 3.63 V and uses separate operating limits."
+REQ-GPIO-0016,Limit analysis,VOL under IOL 1 mA meets max 0.15 * VDD V.
+REQ-GPIO-0017,Limit analysis,VOH under IOH -1 mA meets min 0.75 * VDD V.
+REQ-GPIO-0018,Limit analysis,"VIL under Input low meets min -0.5 V, max 0.25 * VDD V."
+REQ-GPIO-0019,Limit analysis,"VIH under Input high meets min 0.70 * VDD V, max VDD + 0.5 V."
+REQ-GPIO-0020,Limit analysis,"VIL under Input low meets min -0.5 V, max 0.25 * VDD V."
+REQ-GPIO-0021,Limit analysis,"VIH under Input high meets min 0.75 * VDD V, max 3.63 V."
+REQ-GPIO-0022,Limit analysis,VOL under IOL 1 mA meets max 0.15 * VDD V.
+REQ-GPIO-0024,Limit analysis,VOH under IOH -1 mA meets min 0.85 * VDD V.
+REQ-GPIO-0043,Source review,Reference identifies GPIO02 at typ 1.8 V in the stated context.
+REQ-GPIO-0201,Design review,No conflicting GPIO02 role.
+REQ-GPIO-0202,Design review,Review demonstrates no unintended high state.
+REQ-GPIO-0203,Design review,Every open MPIO is eligible.
+REQ-I2C-0023,Limit analysis,I2C VOL under IOL 3.3 mA meets max 0.3 * VDD V.
+REQ-I2C-0201,Design review,At most one function selected.
+REQ-I2C-0202,Design review,No address collision on the same segment.
+REQ-I2C-0203,Design review,No address collision on the same segment.
+REQ-I2C-0204,Design review,No address collision on the same segment.
+REQ-I2C-0205,Design review,Calculation includes on-module 1.5 kΩ.
+REQ-MEC-0201,Design review,Under-module placement area empty.
+REQ-MEC-0202,Design review,Stack review confirms required standoffs and spacers.
+REQ-MEC-0203,Design review,Reference is separated from shell and cover measurements.
+REQ-MEC-0204,Design review,Drawing comparison uses the same two surfaces.
+REQ-MEC-0205,CAD comparison,Kernel bounds include shell. No clearance signoff.
+REQ-MOD-0027,Limit analysis,"Storage ambient under Climate-controlled storage meets min 18 °C, max 30 °C."
+REQ-MOD-0028,Limit analysis,"Humidity under Storage meets min 30 %RH, max 70 %RH."
+REQ-MOD-0029,Limit analysis,Storage life under Stated duration from NVIDIA shipment. Packed and unpowered meets max 5 years.
+REQ-MOD-0030,Limit analysis,"Transport under Limited time per note 1 meets min -40 °C, max 85 °C."
+REQ-MOD-0037,Limit analysis,Main rails before insertion or removal under Disconnect and discharge. No hot plug meets max <0.6 V.
+REQ-MOD-0201,Design review,No SV rail is applied to L53.
+REQ-MOD-0202,Design review,J62 has the documented ground path.
+REQ-MOD-0203,Design review,Carrier loading does not change the sampled state.
+REQ-MOD-0204,Design review,Connection comparison shows no differences.
+REQ-MOD-0205,Design review,Firmware release matches reference supervisor.
+REQ-MOD-0206,Design review,Strap is low through reset exit.
+REQ-PCB-0201,Design review,Budget includes every routed segment.
+REQ-PCB-0202,Design review,Reference is GND throughout.
+REQ-PCIE-0201,Design review,Endpoint controller belongs to the supported set.
+REQ-PCIE-0202,Design review,At most one role occupies the lane.
+REQ-PWR-0001,Limit analysis,"Stress analysis stays within min -0.5 V, max 22.5 V and uses separate operating limits."
+REQ-PWR-0002,Limit analysis,"Stress analysis stays within min -0.5 V, max 6.0 V and uses separate operating limits."
+REQ-PWR-0003,Source review,Commercial baseline has no dependence on this Industrial rating.
+REQ-PWR-0004,Limit analysis,"Stress analysis stays within min -0.3 V, max 5.5 V and uses separate operating limits."
+REQ-PWR-0005,Limit analysis,Stress analysis stays within max 5.4 A and uses separate operating limits.
+REQ-PWR-0006,Limit analysis,Stress analysis stays within max 6.0 A and uses separate operating limits.
+REQ-PWR-0007,Source review,Commercial baseline has no dependence on this Industrial rating.
+REQ-PWR-0008,Limit analysis,"Stress analysis stays within min -0.3 uA, max 50 uA and uses separate operating limits."
+REQ-PWR-0012,Limit analysis,"SYS_VIN_HV under Connector per §3.1. Main input for indicated variant meets min 7 V, typ 12 V, max 20 V."
+REQ-PWR-0013,Limit analysis,"SYS_VIN_MV under Connector per §3.1. Main input for indicated variant meets min 4.75 V, typ 5 V, max 5.25 V."
+REQ-PWR-0014,Source review,Commercial baseline has no dependence on this Industrial rating.
+REQ-PWR-0015,Limit analysis,"PMIC_BBATT under Connector per §3.1. Optional RTC input only meets min 1.85 V, typ 3.3 V, max 5.5 V."
+REQ-PWR-0026,Source review,Reference identifies Module power at max 60 W in the stated context.
+REQ-PWR-0201,Design review,Carrier power map includes the required input.
+REQ-PWR-0202,Design review,Carrier power map includes the required input.
+REQ-PWR-0203,Design review,No charging path relies on D37 as an output.
+REQ-PWR-0204,Design review,Source belongs to neither unsupported class.
+REQ-PWR-0205,Design review,Service procedure isolates both rails.
+REQ-SEQ-0031,Source review,Reference identifies SYS_RESET_N at typ 1.8 V in the stated context.
+REQ-SEQ-0032,Source review,Reference identifies VDDIN_PWR_BAD_N at typ 5 V in the stated context.
+REQ-SEQ-0033,Source review,Reference identifies CARRIER_POWER_ON at typ 3.3 V in the stated context.
+REQ-SEQ-0034,Limit analysis,MV stable to HV ramp under Minimum delay after MV stabilizes. Also pp27–28 notes meets min 1 ms.
+REQ-SEQ-0035,Source review,Commercial baseline has no dependence on this Industrial rating.
+REQ-SEQ-0036,Limit analysis,MV before restart under Strict discharge threshold after shutdown meets max <100 mV.
+REQ-SEQ-0038,Source review,Reference identifies MODULE_POWER_ON at typ 5 V in the stated context.
+REQ-SEQ-0039,Source review,Reference identifies PERIPHERAL_RESET_N at typ 1.8 V in the stated context.
+REQ-SEQ-0040,Source review,Reference identifies FORCE_RECOVERY_N at typ 1.8 V in the stated context.
+REQ-SEQ-0041,Source review,Reference identifies POWER_BTN_N at typ 3.3 V in the stated context.
+REQ-SEQ-0046,Source review,Confirm min 50 ms and edge definitions against the original diagram before use.
+REQ-SEQ-0047,Source review,Confirm max 5 ms and edge definitions against the original diagram before use.
+REQ-SEQ-0048,Source review,"Confirm min 17 ms, max 50 ms and edge definitions against the original diagram before use."
+REQ-SEQ-0049,Source review,Confirm max ≤0 to 25 us and edge definitions against the original diagram before use.
+REQ-SEQ-0050,Source review,Confirm max 760 us and edge definitions against the original diagram before use.
+REQ-SEQ-0051,Source review,Confirm max 1.4 ms and edge definitions against the original diagram before use.
+REQ-SEQ-0052,Source review,Confirm min 10 ms and edge definitions against the original diagram before use.
+REQ-SEQ-0201,Design review,No release precedes either valid supply.
+REQ-SEQ-0202,Design review,Open-drain interface has no active high drive.
+REQ-SEQ-0203,Design review,Waveform starts low before the rising edge.
+REQ-SEQ-0204,Design review,Enable edge follows power-good release.
+REQ-SEQ-0205,Design review,No affected rail starts before permission.
+REQ-SEQ-0206,Design review,Reset remains asserted throughout the delay.
+REQ-SEQ-0207,Design review,No carrier-driven module current path remains after the falling edge.
+REQ-SPI-0053,Limit analysis,SCK under SPI initiator meets max 81.6 MHz.
+REQ-SPI-0054,Limit analysis,FSI SPI SCK under SPI initiator meets max 40 MHz.
+REQ-SPI-0055,Limit analysis,"tSCP under SPI initiator with Fsck in MHz. Apply both period and frequency constraints meets min 1000/Fsck(max) ns, max 1000/Fsck(min) ns."
+REQ-SPI-0056,Limit analysis,"tCH under SPI initiator meets min 0.45*tSCP ns, max 0.55*tSCP ns."
+REQ-SPI-0057,Limit analysis,"tCL under SPI initiator meets min 0.45*tSCP ns, max 0.55*tSCP ns."
+REQ-SPI-0058,Limit analysis,tCSS under SPI initiator chip select meets min 2 ns.
+REQ-SPI-0059,Limit analysis,tCSH under SPI initiator chip select meets min 3 ns.
+REQ-SPI-0060,Limit analysis,tCS under SPI initiator chip select meets min 10 ns.
+REQ-SPI-0061,Limit analysis,SCK under SPI target meets max 51 MHz.
+REQ-SPI-0062,Limit analysis,FSI SPI SCK under SPI target meets max 26 MHz.
+REQ-SPI-0063,Limit analysis,tSCP under SPI target with Fsck in MHz. Apply both period and frequency constraints meets min 20 ns.
+REQ-SPI-0064,Limit analysis,"tCH under SPI target meets min 0.45*tSCP ns, max 0.55*tSCP ns."
+REQ-SPI-0065,Limit analysis,"tCL under SPI target meets min 0.45*tSCP ns, max 0.55*tSCP ns."
+REQ-SPI-0066,Limit analysis,tCSS under SPI target chip select meets min 1*tSCP ns.
+REQ-SPI-0067,Limit analysis,tCSH under SPI target chip select meets min 1*tSCP ns.
+REQ-SPI-0068,Limit analysis,tCS under SPI target chip select meets min 1*tSCP ns.
+REQ-SPI-0069,Limit analysis,tCRT under SPI initiator meets min 0.1 V/ns.
+REQ-SPI-0070,Limit analysis,tCFT under SPI initiator meets min 0.1 V/ns.
+REQ-SPI-0071,Limit analysis,tSU MISO under SPI initiator meets min 2 ns.
+REQ-SPI-0072,Limit analysis,tHD MISO under SPI initiator meets min 3 ns.
+REQ-SPI-0073,Limit analysis,tDD MOSI under SPI initiator meets max 6 ns.
+REQ-SPI-0074,Limit analysis,tSU MOSI under SPI target meets min 4 ns.
+REQ-SPI-0075,Limit analysis,tHD MOSI under SPI target meets min 2 ns.
+REQ-SPI-0076,Limit analysis,"tDD MISO under SPI target meets min 2.5 ns, max 17 ns."
+REQ-SPI-0077,Limit analysis,tHO MISO under SPI target meets min 2 ns.
+REQ-SPI-0201,Design review,Interface voltage is compatible in selected direction.
+REQ-SYS-0201,Design review,Production crosswalk confirms exact ordering code and applicable revision.
+REQ-SYS-0202,Design review,Product table confirms this capacity.
+REQ-SYS-0203,Design review,Product table confirms this capacity.
+REQ-SYS-0204,Design review,No workload throughput guarantee is derived.
+REQ-SYS-0205,Design review,Each block matches a single table column.
+REQ-TEST-0201,Design review,Each TX line has access including suitable connector pins.
+REQ-TEST-0202,Design review,Normal-mode state is low.
+REQ-TEST-0203,Design review,Normal-mode state is low.
+REQ-TEST-0204,Design review,Each applicable check has evidence or an open issue.
+REQ-TEST-0205,Design review,Each applicable check has evidence or an open issue.
+REQ-TEST-0206,Design review,Each applicable check has evidence or an open issue.
+REQ-THM-0011,Limit analysis,"Stress analysis stays within min -25 °C, max 80 °C and uses separate operating limits."
+REQ-THM-0025,Limit analysis,"TTP under Plate surface only meets min -25 °C, max 80 °C."
+REQ-THM-0201,Design review,PWM function matches the module entry.
+REQ-THM-0202,Design review,Tach function is NV_THERM_FAN_TACH0.
+REQ-THM-0203,Design review,Guide matched to target assembly and cooling conditions.
+REQ-UART-0044,Source review,Reference identifies UART4_RX at typ 1.8 V in the stated context.
+REQ-UART-0144,Source review,Reference identifies UART4_CTS at typ 1.8 V in the stated context.
+REQ-UART-0201,Design review,No input role for a listed pad.
+REQ-UART-0202,Design review,Inventory distinguishes four general UARTs and one debug interface.
+REQ-USB-0201,Design review,Recovery data pair resolves to USB0.
+REQ-USB-0202,Design review,SuperSpeed path uses port 1 alongside USB0.
+REQ-USB-0203,Design review,Role matrix supported by DS and qualified BSP.
+REQ-USB-0204,Design review,No simultaneous independent device ports.
+REQ-USB-0205,Load calculation,Total passive and active loading is at most 10 pF.
+REQ-USB-0206,Load calculation,Total passive and active loading is at most 150 pF.
+REQ-USB-0207,Load calculation,Total passive and active loading is at most 600 pF.
+REQ-USB-0208,Design review,Circuit comparison has no deviations.
+REQ-USB-0209,Design review,Unused contacts have no connections.

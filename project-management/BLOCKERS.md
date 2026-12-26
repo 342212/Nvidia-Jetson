@@ -56,3 +56,12 @@ and both reported ordering numbers require primary evidence. No notice
 text or unit FAB was available. See the [commercial review](../engineering/architecture/COMMERCIAL_SKU_ANALYSIS.md).
 SKU0 fit remains unresolved. These gaps block revision-dependent release
 decisions while allowing independently scoped preliminary documentation.
+
+## A06-P · preliminary database
+
+No database delivery blocker. The [19 scoped gaps](../engineering/requirements/database/engineering_gaps.csv)
+and [open dependencies](../validation/A06P_open_dependencies.csv) preserve
+outstanding holds. Dynamic current and inrush, timing, six disputed aliases,
+mating geometry, keepouts, model applicability and thermal requirements
+remain open. Ordering, FAB and PCN qualification still require A05 evidence.
+No automatic promotion to full A06 or design authorization.

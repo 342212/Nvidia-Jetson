@@ -1,11 +1,12 @@
 # Next execution
 
-Await a separate assignment. Resume A05 with the actual R36.4.4 Quick
-Start table, DA-11090-001 v2.3, production ordering cross-reference
-and full [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).
-Check the affected products and revision cut-ins before qualifying any code.
-Use the [remaining source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md).
+Await a separate assignment. Recommended next action is an offline A05
+review of controlled production ordering evidence, the R36.4.4 Quick Start
+table, DA-11090-001 v2.3 and the full [notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).
+Confirm applicable assemblies, FAB ranges and change cut-ins separately
+from software identity. The [remaining queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+also requires dynamic power, connector, mechanical and thermal evidence.
 
-The [progression assessment](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
-identifies independent preparation possible without a purchased module.
-Full A06 still depends on A05. Preserve A07-P and its 50-page hierarchy.
+If those sources remain unavailable, the [A06-P baseline](../documentation/architecture/ORION_REQUIREMENTS_BASELINE.md)
+identifies independent preliminary review scopes. Full A06 still depends
+on A05. Preserve the native hierarchy and stable requirement identifiers.

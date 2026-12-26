@@ -88,3 +88,14 @@ hashes and 38 tests. Found three release-index PCN references in addition
 to two owner leads. No PN or production assembly was qualified.
 A05 remains BLOCKED. No source acquisition, CAD edits or A06 work.
 Await primary identity evidence or a separate preliminary assignment.
+
+## A06-P · Preliminary engineering requirements database · HIGH · VERIFIED
+
+Started clean on work at c7bf918. Added the [normalized database](../engineering/requirements/database/README.md),
+Python generation and validation, [dashboard](../documentation/architecture/ORION_Requirements.html),
+[review](../engineering/reviews/A06-P_REQUIREMENTS_REVIEW.md) and A06P reports.
+Imported 77 limits and covered 30 topics. The 169 records include five
+excluded references. All 62 tests passed. SQLite and tracked outputs
+reproduced. Offline dashboard behavior was tested by loading the markup
+directly. No vendor acquisition, native edits, hardware tests or approvals.
+A05 remains BLOCKED. Stop and await the next assignment.

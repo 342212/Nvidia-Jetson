@@ -1,0 +1,97 @@
+{
+  "associations": 214,
+  "atomic_limit_rows": 79,
+  "commercial": 164,
+  "commercial_engineering": {
+    "BLOCKED": 45,
+    "PRELIMINARY": 118,
+    "REVIEW_REQUIRED": 1
+  },
+  "commercial_types": {
+    "CONDITIONAL": 77,
+    "DERIVED": 6,
+    "MANDATORY": 36,
+    "OPTIONAL": 2,
+    "PROJECT_TARGET": 1,
+    "RECOMMENDED": 9,
+    "REFERENCE_ONLY": 33
+  },
+  "conflicts": {
+    "PARTIAL": 5,
+    "RESOLVED": 14,
+    "REVIEW_REQUIRED": 4
+  },
+  "cycles": 0,
+  "dependency_edges": 22,
+  "domains": {
+    "AUD": 2,
+    "CAM": 5,
+    "CAN": 4,
+    "CLK": 1,
+    "CON": 13,
+    "DSP": 3,
+    "ETH": 4,
+    "GPIO": 14,
+    "I2C": 6,
+    "MEC": 5,
+    "MOD": 11,
+    "PCB": 2,
+    "PCIE": 2,
+    "PWR": 18,
+    "SEQ": 24,
+    "SPI": 26,
+    "SYS": 5,
+    "TEST": 6,
+    "THM": 5,
+    "UART": 4,
+    "USB": 9
+  },
+  "engineering": {
+    "BLOCKED": 46,
+    "PRELIMINARY": 122,
+    "REVIEW_REQUIRED": 1
+  },
+  "evidence": {
+    "SOURCE_CONFLICT": 7,
+    "SOURCE_PARTIAL": 9,
+    "SOURCE_VERIFIED": 153
+  },
+  "foreign_key_errors": 0,
+  "gaps": 19,
+  "guide_topics": 30,
+  "integrity_check": "ok",
+  "limits": 77,
+  "mapped": 28,
+  "open_critical_risks": 3,
+  "open_risks": 9,
+  "physical_testing": "NOT_PERFORMED",
+  "references": {
+    "SOURCE_CONFLICT": 7,
+    "SOURCE_PARTIAL": 9,
+    "SOURCE_VERIFIED": 207
+  },
+  "requirements": 169,
+  "result": "PASS",
+  "sheets": 41,
+  "source_coverage": {
+    "ACQUIRED_VERIFIED": 6,
+    "NETWORK_BLOCKED": 6,
+    "PARTIAL": 14
+  },
+  "traceability_rows": 322,
+  "types": {
+    "CONDITIONAL": 77,
+    "DERIVED": 6,
+    "MANDATORY": 36,
+    "OPTIONAL": 2,
+    "PROJECT_TARGET": 1,
+    "RECOMMENDED": 9,
+    "REFERENCE_ONLY": 38
+  },
+  "unmapped_commercial": 18,
+  "variants": {
+    "JAO commercial 64GB": 164,
+    "JAOi only": 4,
+    "SKU0 model only": 1
+  }
+}

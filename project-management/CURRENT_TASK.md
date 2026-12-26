@@ -1,8 +1,11 @@
 # Current task
 
-**A05-R3 · Production module identification · HIGH · REVIEW_REQUIRED**
+**A06-P · Preliminary engineering requirements database · HIGH · VERIFIED**
 
-The [review](../engineering/reviews/A05-R3_IDENTIFICATION_REPORT.md)
-establishes the commercial product. Ordering numbers, exact assembly,
-hardware revisions and applicable PCNs remain unverified. A05 is BLOCKED.
-A05-R2 and A07-P stay VERIFIED. A06 and full A07 remain NOT_STARTED.
+[Review](../engineering/reviews/A06-P_REQUIREMENTS_REVIEW.md) and
+[rebuild instructions](../engineering/requirements/database/README.md)
+cover the independently authorized database work. All 77 source limits
+and 30 guide topics are represented. No design approval or hardware tests.
+
+A05 remains BLOCKED. A05-R3 is REVIEW_REQUIRED. A07-P is VERIFIED.
+Full A06 and A07 remain NOT_STARTED. Stop after A06-P.

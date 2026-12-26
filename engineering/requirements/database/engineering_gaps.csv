@@ -1,0 +1,20 @@
+gap_id,title,closure_evidence,coverage_id,related_risk_id
+CSI,Camera aggregation,"Confirm aggregate sensor count for chosen modes, deserializer and BSP.",SRC-020,R05
+CURRENT,Dynamic rail current,Obtain HV and MV load profiles versus time and operating mode.,SRC-005,R01
+DISPLAY,Display revisions,Verify link features against sink and BSP.,SRC-021,R05
+ETH,Ethernet modes,Confirm physical line rate versus media and BSP capability.,SRC-019,R04
+FAB,Hardware revision,Confirm assembly and supported FAB range independently of P3701-0005 software evidence.,SRC-009,R02
+HEAT,Cooling design,"Obtain applicable thermal guide, interface pressure and workload conditions.",SRC-007,R03
+KEEP,Keepouts and loading,"Obtain assembly datums, exclusion volumes, spring access and mounting loads.",SRC-006,R03
+LANES,UPHY combinations,"Confirm release-specific controller, role and sharing support.",SRC-015,R04
+MATE,Mating geometry,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification.",SRC-008,R02
+MODEL,SKU0 height references,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.,SRC-022,R03
+MUX,Reserved pad aliases,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.,SRC-004,R06
+ORDER,Order code,Resolve 900-13701-0050-000 vs 900-13701-0050-0A0 with a production crosswalk. Neither is confirmed.,SRC-009,R02
+PAD,Pinmux release,Resolve workbook defined names and validate alternate functions against matching BSP.,SRC-004,R06
+PCN,Change notices,Review affected products and cut-ins for all five PCN leads and obtain current errata.,SRC-009,R02
+REF,P3737 circuit reuse,Obtain controlled reference design and applicable firmware before copying implementations.,SRC-011,R01
+SIGNAL,Routing models,"Obtain channel models, stack parameters and validation criteria.",SRC-025,R04
+SURGE,Inrush and transients,Obtain startup inrush and transient envelope including allowed droop and duration.,SRC-005,R01
+TIMING,Sequence interpretation,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation.",SRC-005,R01
+USB,Device modes,Reconcile device role restrictions and BSP support.,SRC-018,R04

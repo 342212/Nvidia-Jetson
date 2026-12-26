@@ -1,0 +1,175 @@
+requirement_id,kind,dependency,status,detail
+REQ-AUD-0201,GAP,PAD,BLOCKS_SCHEMATIC,Resolve workbook defined names and validate alternate functions against matching BSP.
+REQ-AUD-0202,GAP,PAD,BLOCKS_SCHEMATIC,Resolve workbook defined names and validate alternate functions against matching BSP.
+REQ-CAM-0201,CONFLICT,C011,PARTIAL,Obtain BSP and sensor aggregation limits
+REQ-CAM-0201,GAP,CSI,BLOCKS_COMPONENT_SELECTION,"Confirm aggregate sensor count for chosen modes, deserializer and BSP."
+REQ-CAM-0201,GAP,CSI,BLOCKS_SCHEMATIC,"Confirm aggregate sensor count for chosen modes, deserializer and BSP."
+REQ-CAM-0201,PREREQUISITE,REQ-CAM-0202,PRELIMINARY,Distinguish ports from virtual channels
+REQ-CAM-0202,CONFLICT,C011,PARTIAL,Obtain BSP and sensor aggregation limits
+REQ-CON-0201,GAP,MATE,BLOCKS_COMPONENT_SELECTION,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-CON-0201,GAP,MATE,BLOCKS_FOOTPRINT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-CON-0201,GAP,MATE,BLOCKS_LAYOUT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-CON-0215,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0215,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0215,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0216,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0216,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0216,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0217,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0217,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0217,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0218,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0218,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0218,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0219,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0219,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0219,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0220,CONFLICT,C020,REVIEW_REQUIRED,Request SKU-specific confirmation
+REQ-CON-0220,GAP,MUX,BLOCKS_SCHEMATIC,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-CON-0220,GAP,MUX,BLOCKS_SOURCE_QUALIFICATION,Reconcile L41 L42 L44 L45 L47 L59 against SKU-specific documentation. Retain reserved status.
+REQ-DSP-0201,CONFLICT,C023,PARTIAL,Confirm revision-specific features in BSP and errata
+REQ-DSP-0202,CONFLICT,C023,PARTIAL,Confirm revision-specific features in BSP and errata
+REQ-DSP-0202,GAP,DISPLAY,BLOCKS_COMPONENT_SELECTION,Verify link features against sink and BSP.
+REQ-DSP-0202,PREREQUISITE,REQ-DSP-0201,PRELIMINARY,Native mode
+REQ-ETH-0202,CONFLICT,C018,PARTIAL,Check PHY modes and software
+REQ-ETH-0202,GAP,ETH,BLOCKS_COMPONENT_SELECTION,Confirm physical line rate versus media and BSP capability.
+REQ-ETH-0202,PREREQUISITE,REQ-ETH-0201,PRELIMINARY,Lane contention
+REQ-GPIO-0201,GAP,PAD,BLOCKS_SCHEMATIC,Resolve workbook defined names and validate alternate functions against matching BSP.
+REQ-MEC-0201,GAP,KEEP,BLOCKS_LAYOUT,"Obtain assembly datums, exclusion volumes, spring access and mounting loads."
+REQ-MEC-0201,GAP,KEEP,BLOCKS_MANUFACTURING,"Obtain assembly datums, exclusion volumes, spring access and mounting loads."
+REQ-MEC-0201,GAP,MATE,BLOCKS_COMPONENT_SELECTION,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0201,GAP,MATE,BLOCKS_FOOTPRINT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0201,GAP,MATE,BLOCKS_LAYOUT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0202,GAP,KEEP,BLOCKS_LAYOUT,"Obtain assembly datums, exclusion volumes, spring access and mounting loads."
+REQ-MEC-0202,GAP,KEEP,BLOCKS_MANUFACTURING,"Obtain assembly datums, exclusion volumes, spring access and mounting loads."
+REQ-MEC-0202,GAP,MATE,BLOCKS_COMPONENT_SELECTION,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0202,GAP,MATE,BLOCKS_FOOTPRINT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0202,GAP,MATE,BLOCKS_LAYOUT,"Obtain controlled mating drawings, orientation, contact tolerances and stack specification."
+REQ-MEC-0202,PREREQUISITE,REQ-CON-0201,BLOCKED,Mating orientation
+REQ-MEC-0203,CONFLICT,C019,REVIEW_REQUIRED,Obtain target CAD and toleranced keepout
+REQ-MEC-0203,GAP,MODEL,BLOCKS_LAYOUT,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MEC-0203,GAP,MODEL,BLOCKS_MANUFACTURING,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MEC-0204,CONFLICT,C019,REVIEW_REQUIRED,Obtain target CAD and toleranced keepout
+REQ-MEC-0204,GAP,MODEL,BLOCKS_LAYOUT,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MEC-0204,GAP,MODEL,BLOCKS_MANUFACTURING,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MEC-0205,CONFLICT,C019,REVIEW_REQUIRED,Obtain target CAD and toleranced keepout
+REQ-MEC-0205,GAP,MODEL,BLOCKS_LAYOUT,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MEC-0205,GAP,MODEL,BLOCKS_MANUFACTURING,Reconcile 16.29 mm including shell with 16.0 nominal and 15.29 cover span using qualified CAD.
+REQ-MOD-0202,CONFLICT,C022,PARTIAL,Obtain Thermal Design Guide
+REQ-MOD-0204,GAP,REF,BLOCKS_SCHEMATIC,Obtain controlled reference design and applicable firmware before copying implementations.
+REQ-MOD-0205,GAP,REF,BLOCKS_SCHEMATIC,Obtain controlled reference design and applicable firmware before copying implementations.
+REQ-PCB-0201,GAP,SIGNAL,BLOCKS_PHYSICAL_VALIDATION,"Obtain channel models, stack parameters and validation criteria."
+REQ-PCB-0201,GAP,SIGNAL,BLOCKS_ROUTING,"Obtain channel models, stack parameters and validation criteria."
+REQ-PCIE-0201,GAP,LANES,BLOCKS_ROUTING,"Confirm release-specific controller, role and sharing support."
+REQ-PCIE-0201,GAP,LANES,BLOCKS_SCHEMATIC,"Confirm release-specific controller, role and sharing support."
+REQ-PCIE-0201,PREREQUISITE,REQ-SYS-0205,BLOCKED,Available roles
+REQ-PWR-0005,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0005,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0005,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0005,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0005,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0006,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0006,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0006,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0006,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0006,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0012,CONFLICT,C016,REVIEW_REQUIRED,Seek errata and actual transient envelope
+REQ-PWR-0012,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0012,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0012,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0012,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0012,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0013,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0013,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0013,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0013,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0013,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0015,CONFLICT,C016,REVIEW_REQUIRED,Seek errata and actual transient envelope
+REQ-PWR-0026,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0026,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0026,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0026,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0026,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0201,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0201,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0201,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0201,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0201,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0201,PREREQUISITE,REQ-PWR-0012,BLOCKED,HV operating window
+REQ-PWR-0202,GAP,CURRENT,BLOCKS_COMPONENT_SELECTION,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0202,GAP,CURRENT,BLOCKS_SCHEMATIC,Obtain HV and MV load profiles versus time and operating mode.
+REQ-PWR-0202,GAP,SURGE,BLOCKS_COMPONENT_SELECTION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0202,GAP,SURGE,BLOCKS_PHYSICAL_VALIDATION,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0202,GAP,SURGE,BLOCKS_SCHEMATIC,Obtain startup inrush and transient envelope including allowed droop and duration.
+REQ-PWR-0202,PREREQUISITE,REQ-PWR-0013,BLOCKED,MV operating window
+REQ-PWR-0204,PREREQUISITE,REQ-PWR-0015,PRELIMINARY,Backup voltage eligibility
+REQ-SEQ-0032,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0032,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0032,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0046,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0046,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0046,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0047,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0047,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0047,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0048,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0048,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0048,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0049,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0049,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0049,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0050,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0050,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0050,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0051,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0051,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0051,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0052,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0052,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0052,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0201,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0201,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0201,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0201,PREREQUISITE,REQ-PWR-0201,BLOCKED,HV validity
+REQ-SEQ-0201,PREREQUISITE,REQ-PWR-0202,BLOCKED,MV validity
+REQ-SEQ-0202,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0204,CONFLICT,C021,PARTIAL,Confirm timing references and fault cases
+REQ-SEQ-0204,GAP,TIMING,BLOCKS_PHYSICAL_VALIDATION,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0204,GAP,TIMING,BLOCKS_SCHEMATIC,"Confirm thresholds, edge references, fault behavior and ambiguous reset annotation."
+REQ-SEQ-0204,PREREQUISITE,REQ-SEQ-0201,BLOCKED,Release prerequisite
+REQ-SEQ-0204,PREREQUISITE,REQ-SEQ-0203,PRELIMINARY,Enable initial state
+REQ-SEQ-0205,PREREQUISITE,REQ-SEQ-0204,BLOCKED,Startup order
+REQ-SEQ-0206,PREREQUISITE,REQ-SEQ-0205,PRELIMINARY,Peripheral rail timing
+REQ-SPI-0056,PREREQUISITE,REQ-SPI-0055,PRELIMINARY,Initiator period
+REQ-SPI-0057,PREREQUISITE,REQ-SPI-0055,PRELIMINARY,Initiator period
+REQ-SPI-0064,PREREQUISITE,REQ-SPI-0063,PRELIMINARY,Target period
+REQ-SPI-0065,PREREQUISITE,REQ-SPI-0063,PRELIMINARY,Target period
+REQ-SYS-0201,GAP,FAB,BLOCKS_MANUFACTURING,Confirm assembly and supported FAB range independently of P3701-0005 software evidence.
+REQ-SYS-0201,GAP,FAB,BLOCKS_SOURCE_QUALIFICATION,Confirm assembly and supported FAB range independently of P3701-0005 software evidence.
+REQ-SYS-0201,GAP,ORDER,BLOCKS_COMPONENT_SELECTION,Resolve 900-13701-0050-000 vs 900-13701-0050-0A0 with a production crosswalk. Neither is confirmed.
+REQ-SYS-0201,GAP,ORDER,BLOCKS_MANUFACTURING,Resolve 900-13701-0050-000 vs 900-13701-0050-0A0 with a production crosswalk. Neither is confirmed.
+REQ-SYS-0201,GAP,ORDER,BLOCKS_SOURCE_QUALIFICATION,Resolve 900-13701-0050-000 vs 900-13701-0050-0A0 with a production crosswalk. Neither is confirmed.
+REQ-SYS-0201,GAP,PCN,BLOCKS_MANUFACTURING,Review affected products and cut-ins for all five PCN leads and obtain current errata.
+REQ-SYS-0201,GAP,PCN,BLOCKS_SOURCE_QUALIFICATION,Review affected products and cut-ins for all five PCN leads and obtain current errata.
+REQ-SYS-0205,GAP,LANES,BLOCKS_ROUTING,"Confirm release-specific controller, role and sharing support."
+REQ-SYS-0205,GAP,LANES,BLOCKS_SCHEMATIC,"Confirm release-specific controller, role and sharing support."
+REQ-THM-0011,CONFLICT,C022,PARTIAL,Obtain Thermal Design Guide
+REQ-THM-0025,CONFLICT,C022,PARTIAL,Obtain Thermal Design Guide
+REQ-THM-0025,GAP,HEAT,BLOCKS_COMPONENT_SELECTION,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0025,GAP,HEAT,BLOCKS_LAYOUT,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0025,GAP,HEAT,BLOCKS_PHYSICAL_VALIDATION,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0203,CONFLICT,C022,PARTIAL,Obtain Thermal Design Guide
+REQ-THM-0203,GAP,HEAT,BLOCKS_COMPONENT_SELECTION,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0203,GAP,HEAT,BLOCKS_LAYOUT,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0203,GAP,HEAT,BLOCKS_PHYSICAL_VALIDATION,"Obtain applicable thermal guide, interface pressure and workload conditions."
+REQ-THM-0203,PREREQUISITE,REQ-THM-0025,BLOCKED,TTP operating domain
+REQ-UART-0201,GAP,PAD,BLOCKS_SCHEMATIC,Resolve workbook defined names and validate alternate functions against matching BSP.
+REQ-USB-0201,CONFLICT,C017,REVIEW_REQUIRED,Obtain BSP role matrix and clarification
+REQ-USB-0201,PREREQUISITE,REQ-MOD-0206,PRELIMINARY,Recovery entry
+REQ-USB-0202,CONFLICT,C017,REVIEW_REQUIRED,Obtain BSP role matrix and clarification
+REQ-USB-0202,PREREQUISITE,REQ-SYS-0205,BLOCKED,UPHY eligibility
+REQ-USB-0202,PREREQUISITE,REQ-USB-0201,PRELIMINARY,Recovery companion
+REQ-USB-0203,CONFLICT,C017,REVIEW_REQUIRED,Obtain BSP role matrix and clarification
+REQ-USB-0203,GAP,USB,BLOCKS_SCHEMATIC,Reconcile device role restrictions and BSP support.
+REQ-USB-0204,CONFLICT,C017,REVIEW_REQUIRED,Obtain BSP role matrix and clarification
+REQ-USB-0208,GAP,REF,BLOCKS_SCHEMATIC,Obtain controlled reference design and applicable firmware before copying implementations.
