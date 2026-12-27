@@ -1,0 +1,31 @@
+unit_id,unit_index,display_identifier,functional_name,functional_description,primary_subsystem,secondary_subsystem,physical_contact_count,differential_pair_count,restricted_contact_count,left_pin_count,right_pin_count,top_pin_count,bottom_pin_count,proposed_width_mm,proposed_height_mm,target_sheet,engineering_status
+MAIN,1,U1A,Main power,Separate HV and MV input banks,SUB-02,SUB-08,49,0,0,25,24,0,0,45.72,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+GND1,2,U1B,Ground 1,Individual returns in matrix order,SUB-02,SUB-01,49,0,0,25,24,0,0,35.56,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+GND2,3,U1C,Ground 2,Individual returns in matrix order,SUB-02,SUB-01,49,0,0,25,24,0,0,35.56,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+GND3,4,U1D,Ground 3,Individual returns in matrix order,SUB-02,SUB-01,49,0,0,25,24,0,0,35.56,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+GND4,5,U1E,Ground 4,Individual returns in matrix order,SUB-02,SUB-01,49,0,0,25,24,0,0,35.56,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+GND5,6,U1F,Ground 5,Individual returns in matrix order,SUB-02,SUB-01,49,0,0,25,24,0,0,35.56,88.9,hardware/kicad/sheets/02_Module_Power.kicad_sch,REVIEW_REQUIRED
+STANDBY,7,U1G,Standby & RTC,"Backup, button and sleep handshake",SUB-03,SUB-36 SUB-11,4,0,4,2,2,0,0,53.34,25.4,hardware/kicad/sheets/03_Module_Control.kicad_sch,REVIEW_REQUIRED
+SEQUENCE,8,U1H,Sequencing,"Enable, fault and shutdown interlocks",SUB-11,SUB-03 SUB-12,5,0,5,4,1,0,0,60.96,30.48,hardware/kicad/sheets/11_Power_Sequencing.kicad_sch,REVIEW_REQUIRED
+RESET,9,U1I,Reset & boot,"Reset, watchdog and recovery",SUB-04,SUB-05 SUB-24,4,0,4,2,2,0,0,66.04,25.4,hardware/kicad/sheets/04_Reset_Recovery.kicad_sch,REVIEW_REQUIRED
+SPECIAL,10,U1J,ID & exceptions,"Identification, presence and mandatory strap",SUB-01,SUB-05 SUB-39,5,0,5,2,3,0,0,35.56,27.94,hardware/kicad/sheets/01_Module_Connector.kicad_sch,REVIEW_REQUIRED
+RESERVED,11,U1K,Reserved,Commercial exclusions and historical aliases,SUB-01,SUB-05,37,0,37,16,21,0,0,35.56,76.2,hardware/kicad/sheets/01_Module_Connector.kicad_sch,REVIEW_REQUIRED
+UPHY0,12,U1L,UPHY block 0,Physical receive and transmit lanes,SUB-01,SUB-14 SUB-19,32,16,0,16,16,0,0,48.26,60.96,hardware/kicad/sheets/01_Module_Connector.kicad_sch,REVIEW_REQUIRED
+UPHY1,13,U1M,UPHY block 1,Physical receive and transmit lanes,SUB-01,SUB-14,32,16,0,16,16,0,0,48.26,60.96,hardware/kicad/sheets/01_Module_Connector.kicad_sch,REVIEW_REQUIRED
+UPHY2,14,U1N,UPHY block 2,Physical receive and transmit lanes,SUB-01,SUB-14 SUB-17,32,16,0,16,16,0,0,45.72,60.96,hardware/kicad/sheets/01_Module_Connector.kicad_sch,REVIEW_REQUIRED
+CLOCK,15,U1O,Reference clocks,"Clock pairs, unused clocks and direction hold",SUB-13,SUB-01 SUB-14 SUB-17,24,12,10,8,16,0,0,58.42,63.5,hardware/kicad/sheets/13_PCIe_Clocking.kicad_sch,REVIEW_REQUIRED
+PCIE,16,U1P,PCIe controls,"Requests, resets and shared wake",SUB-14,SUB-13 SUB-01,19,0,19,10,9,0,0,60.96,45.72,hardware/kicad/sheets/14_PCIe_Expansion.kicad_sch,REVIEW_REQUIRED
+CAM0,17,U1Q,CSI 0-3,D-PHY resources with C-PHY alternatives,SUB-26,SUB-27,24,12,24,24,0,0,0,35.56,86.36,hardware/kicad/sheets/26_MIPI_CSI.kicad_sch,REVIEW_REQUIRED
+CAM1,18,U1R,CSI 4-7,D-PHY resources with C-PHY alternatives,SUB-26,SUB-27,24,12,24,24,0,0,0,35.56,86.36,hardware/kicad/sheets/26_MIPI_CSI.kicad_sch,REVIEW_REQUIRED
+DISPLAY,19,U1S,Display,"Shared transmitter, AUX, HPD and CEC",SUB-25,SUB-32,12,5,4,4,8,0,0,53.34,38.1,hardware/kicad/sheets/25_DisplayPort.kicad_sch,REVIEW_REQUIRED
+USB,20,U1T,USB 2.0,Dedicated pairs and optional power controls,SUB-19,SUB-21 SUB-24,10,4,9,6,4,0,0,35.56,38.1,hardware/kicad/sheets/19_USB_Architecture.kicad_sch,REVIEW_REQUIRED
+ETH,21,U1U,Ethernet,"RGMII and management, no serial lanes",SUB-17,SUB-01 SUB-18,18,0,18,11,7,0,0,55.88,48.26,hardware/kicad/sheets/17_Ethernet_PHY.kicad_sch,REVIEW_REQUIRED
+UART,22,U1V,Serial ports,User ports with boot-strap review,SUB-30,SUB-05 SUB-29,16,0,16,9,7,0,0,40.64,48.26,hardware/kicad/sheets/30_UART.kicad_sch,REVIEW_REQUIRED
+SPI,23,U1W,SPI,Bus controls and direction-dependent data,SUB-31,SUB-33,14,0,14,5,9,0,0,45.72,43.18,hardware/kicad/sheets/31_SPI.kicad_sch,REVIEW_REQUIRED
+I2C,24,U1X,I2C,Dedicated and repurposed AUX buses,SUB-32,SUB-25 SUB-12,14,0,14,8,6,0,0,50.8,45.72,hardware/kicad/sheets/32_I2C.kicad_sch,REVIEW_REQUIRED
+CAN,25,U1Y,CAN,Two controller interfaces,SUB-28,SUB-33,4,0,4,2,2,0,0,40.64,25.4,hardware/kicad/sheets/28_CAN_Interfaces.kicad_sch,REVIEW_REQUIRED
+GPIO,26,U1Z,GPIO & clocks,"GPIO, programmable clocks, PWM and auxiliary pads",SUB-33,SUB-34 SUB-35 SUB-40,40,0,40,21,19,0,0,43.18,86.36,hardware/kicad/sheets/33_GPIO_Expansion.kicad_sch,REVIEW_REQUIRED
+AUDIO,27,U1AA,Audio,I2S and related GPIO alternatives,SUB-34,SUB-33,16,0,16,8,8,0,0,43.18,40.64,hardware/kicad/sheets/34_Audio.kicad_sch,REVIEW_REQUIRED
+STORAGE,28,U1AB,Storage,"Dedicated SD command, clock and data",SUB-35,SUB-33,6,0,6,6,0,0,0,35.56,33.02,hardware/kicad/sheets/35_SD_Card.kicad_sch,REVIEW_REQUIRED
+DEBUG,29,U1AC,Debug,"JTAG, selectors and debug UART",SUB-37,SUB-30 SUB-41,9,0,2,6,3,0,0,53.34,33.02,hardware/kicad/sheets/37_Debug_JTAG.kicad_sch,REVIEW_REQUIRED
+THERMAL,30,U1AD,Fan & alerts,Fan control and monitoring alerts,SUB-38,SUB-39 SUB-11,4,0,4,3,1,0,0,53.34,27.94,hardware/kicad/sheets/38_Fan_Control.kicad_sch,REVIEW_REQUIRED

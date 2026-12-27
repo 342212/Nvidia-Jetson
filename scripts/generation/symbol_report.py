@@ -233,20 +233,28 @@ def unit_page(b, plan, u):
     for i, (label, color) in enumerate([("Preliminary", TEAL), ("Review or quarantine", AMBER), ("Blocked", RED)]):
         b.rect(x, 678+i*24, 9, 9, color)
         b.text(x+17, 687+i*24, label, 12, color, True)
-    b.text(x, 765, "Planning scale varies by unit. Inspect JSON for evidence.", 11, DIM)
+    b.text(x, 761, "PIN 1.5   /   DG 1.81   /   MUX 2.2   /   A06-V", 11, DIM, True)
+    b.text(x, 779, "Use contact ID in the local viewer for exact source cells.", 11, DIM)
 
 
 def inspect(path, plan, detailed):
     pdf = fitz.open(path)
     if len(pdf) != (37 if detailed else 7):
         raise ValueError("page count")
-    labels = 0
+    labels = isolated = blocked = checked_pairs = 0
     for i, page in enumerate(pdf):
         if page.get_images() or not page.get_drawings():
             raise ValueError("non-vector page")
         words = page.get_text("words")
         if any(x < 5 or y < 4 or right > W-5 or bottom > H-4 for x, y, right, bottom, *_ in words):
             raise ValueError(("page clipping", i+1))
+        text = page.get_text()
+        if f"C02-A    /    {i+1:02}" not in text or "NOT A NATIVE KICAD SYMBOL" not in text:
+            raise ValueError(("pagination", i+1))
+        for j, (x, y, end, bottom, word, *_) in enumerate(words):
+            for a, b, c, d, other, *_ in words[:j]:
+                if min(end, c)-max(x, a) > .5 and min(bottom, d)-max(y, b) > .35*min(d-b, bottom-y):
+                    raise ValueError(("text collision", i+1, word, other))
         if i >= 7:
             u = plan["unit_registry"][i-7]
             if u["display_identifier"]+"   /   "+u["functional_name"] not in page.get_text():
@@ -254,7 +262,22 @@ def inspect(path, plan, detailed):
             rows = [r for r in plan["contact_ownership"] if r["unit_id"] == u["unit_id"]]
             w, h = u["proposed_width_mm"], u["proposed_height_mm"]
             scale = min(621/h, 694/(w+16), 11)
-            for r in rows:
+            if "PIN 1.5" not in text or "A06-V" not in text:
+                raise ValueError(("missing source annotation", i+1))
+            if h*scale > 642 or (w+16)*scale > 720:
+                raise ValueError("drawing outside reserved area")
+            markers = [g for g in page.get_drawings() if g["fill"] and
+                       abs(g["rect"].width-.65*scale) < .01 and abs(g["rect"].height-.84*scale) < .01]
+            if len(markers) != len(rows):
+                raise ValueError(("missing pin marker", i+1))
+            for r, marker in zip(rows, markers):
+                color = "".join(f"{round(v*255):02X}" for v in marker["fill"])
+                expected = RED if r["review_disposition"] == "BLOCKED" else AMBER if r["restriction"] else TEAL
+                if "#"+color != expected:
+                    raise ValueError(("restriction color", i+1))
+                isolated += expected != TEAL
+                blocked += expected == RED
+                checked_pairs += r["pair_polarity"] == "P"
                 y = 453+(r["y_mm"]-h/2)*scale
                 x = 403+(-1 if r["candidate_pin_side"] == "left" else 1)*w*scale/2
                 for key, offset in (("connector_position", -.42), ("display_name", .5)):
@@ -263,7 +286,7 @@ def inspect(path, plan, detailed):
                                for a, top, end, bottom, word, *_ in words):
                         raise ValueError((r["connector_position"], key, i+1))
                 labels += 1
-    return labels
+    return dict(pages=len(pdf), contacts=labels, isolated=isolated, blocked=blocked, pairs=checked_pairs)
 
 
 def render(plan, public, private, stage):
@@ -280,9 +303,14 @@ def render(plan, public, private, stage):
             for u in plan["unit_registry"]:
                 unit_page(book, plan, u)
         book.c.save()
-        count = inspect(path, plan, populated)
+        result = inspect(path, plan, populated)
+        if not populated:
+            summary_pages = result["pages"]
+        count = result["contacts"]
         if populated and count != 699:
             raise ValueError("PDF coverage")
-    return dict(summary_vector_pages=7, detailed_vector_pages=37, unit_pages=30,
+    return dict(summary_vector_pages=summary_pages, detailed_vector_pages=result["pages"],
+                unit_pages=result["pages"]-summary_pages, rendered_isolations=result["isolated"],
+                rendered_blocks=result["blocked"], rendered_pairs=result["pairs"],
                 matched_numbers_and_labels=count, clipping=0, label_collisions=0, grid_mm=2.54,
                 pin_length_mm=5.08, native_font_verified=False, native_export=False)

@@ -20,7 +20,7 @@ section{display:flex;flex-direction:column;min-width:0;overflow:hidden}
 .tools{padding:14px 19px;justify-content:space-between;flex-wrap:wrap;background:#f9fbfc;border-bottom:1px solid #dce4ea}
 .tools h1{margin:0}#view{flex:1;overflow:auto;background-image:radial-gradient(#c7d4dd .85px,transparent .9px);background-size:16px 16px;background-color:#f3f7fa;position:relative}
 #view.drawing{overflow:hidden}#scene{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
-#scene:active{cursor:grabbing}.pin{cursor:pointer}.pin:hover rect,.pin:focus rect{fill:#d8edea}
+#scene:active{cursor:grabbing}.pin{cursor:pointer}.pin:hover rect,.pin:focus rect{stroke:#086f70;stroke-width:.1}
 #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:18px;align-content:start}
 .card{text-align:left;box-shadow:0 2px 2px #16395409;border-radius:8px;padding:15px;min-width:0}
 .card strong,.entry strong{color:#08706e;font:700 13px monospace}.card b{display:block;font-size:15px;margin:10px 0}
@@ -68,7 +68,7 @@ function matches(r){
  return (!f||f===r.restriction||f===r.review_disposition)&&(!q||r.connector_position===q||r.signal_name.includes(q)||r.related_finding_ids.includes(q)||r.pair_id?.includes(q)||r.contact_id===q)
  &&(mode!==2||r.restriction)&&(mode!==3||r.pair_id)&&(mode!==4||r.unit_id==='MAIN'||r.unit_id.startsWith('GND')||r.connector_position==='D37')
 }
-function selectUnit(uid,k=null){current=units.find(u=>u.unit_id===uid);selected=pins().find(r=>r.connector_position===k)||null;render()}
+function selectUnit(uid,k=null){const keep=current?.unit_id===uid&&k&&box;current=units.find(u=>u.unit_id===uid);selected=pins().find(r=>r.connector_position===k)||null;render();if(keep){box=keep;apply()}}
 function makeButton(text,fn,cls='entry'){let b=document.createElement('button');b.className=cls;b.innerHTML=text;b.onclick=fn;return b}
 function render(){
  $('status').textContent=data?'Local dataset  /  699 contacts':'Summary  /  Load architecture.json for pins';
@@ -113,8 +113,8 @@ function inspect(u){
  if(r){
  let pair=pairs().find(p=>p.pair_id===r.pair_id);
  d.innerHTML+='<h3>Contact ownership</h3><h2>'+esc(r.connector_position)+' · '+esc(r.signal_name)+'</h2><p>'+r.candidate_pin_side+' · '+r.candidate_pin_order+' / '+esc(r.band)+'</p><div class="warn">'+esc(r.restriction||'PLANNING ONLY')+'<br>Connection denied</div><p>Candidate '+esc(r.candidate_pin_type)+'<br>'+esc(short(r.review_disposition))+'</p><small>'+esc(r.review_reason)+(r.review_proposal?' · proposed '+esc(r.review_proposal):'')+'</small>';
- if(pair){d.innerHTML+='<h3>Physical pair</h3><b>'+esc(pair.controller)+' · '+esc(pair.direction_status)+'</b><br>';for(let key of ['positive','negative']){let pos=pair[key].slice(9);d.append(makeButton(key+' '+pos,()=>selectUnit(u.unit_id,pos),'mate'))}
- d.insertAdjacentHTML('beforeend','<p><code>'+esc(pair.alternatives)+'</code></p>')}
+ if(pair){d.innerHTML+='<h3>Physical pair</h3><b>'+esc(pair.controller)+' · '+esc(pair.direction_status)+'</b><br>';for(let key of ['positive','negative']){let pos=pair[key].replace(/^ORIN-PIN-/,'');d.append(makeButton(key+' '+pos,()=>selectUnit(u.unit_id,pos),'mate'))}
+ d.insertAdjacentHTML('beforeend','<p><code>'+esc(JSON.parse(pair.alternatives).map(([family,controller,lane])=>family+' · '+controller+(lane===null?'':' · lane '+lane)).join(' / ')||'No other pair option recorded')+'</code></p>')}
  let src=Object.entries(JSON.parse(r.source_reference)).map(([key,v])=>'<p><b>'+key+'</b> '+esc(v.join(' · '))+'</p>').join('');
  d.insertAdjacentHTML('beforeend','<h3>Source references</h3>'+src+'<details><summary>Alternate records</summary><code>'+esc(r.alternate_function_reference)+'</code></details><h3>Findings</h3>'+findings(meta.findings.filter(f=>r.related_finding_ids.includes(f.finding_id))))
  }else if(data){
@@ -137,12 +137,12 @@ function draw(u){
   const start=prev[sg],sep=start&&y-start>3;prev[sg]=y;
   let reach=Math.max(8,r.display_name.length*1.16+4),fill=active?'#98dcf0':r.restriction?'#fff3de':'#fff';
   const fade=(!matches(r)&&!active&&(mode>1||$('filter').value||$('query').value))?.42:1;
-  body.push(`<g class="pin" data-pos="${r.connector_position}" tabindex="0" role="button" opacity="${fade}" aria-label="${r.connector_position} ${esc(r.signal_name)}"><title>${esc(r.band+' / '+r.restriction+' / '+r.review_disposition)}</title>
+  body.push(`<g class="pin" data-active="${Boolean(active)}" data-pos="${r.connector_position}" tabindex="0" role="button" opacity="${fade}" aria-label="${r.connector_position} ${esc(r.signal_name)}"><title>${esc(r.band+' / '+r.restriction+' / '+r.review_disposition)}</title>
   <rect x="${l?.32:w-reach-.32}" y="${y-1.12}" width="${reach}" height="2.24" fill="${fill}"/>
   <path d="M${r.x_mm} ${y} H${x}" stroke="${active?'#00729d':'#27495c'}" stroke-width=".17"/>
   <circle cx="${r.x_mm}" cy="${y}" r=".24" fill="#28475a"/>
   <text x="${x-2.54*sg}" y="${y-.44}" text-anchor="middle" font-size="1.48" fill="#214159">${r.connector_position}</text>
-  <text x="${x+sg*1.6}" y="${y+.54}" font-size="1.55" text-anchor="middle" fill="#142f44">${esc(r.display_name)}</text>
+  <text x="${x+sg*1.6}" y="${y+.54}" font-size="1.55" text-anchor="${anchor}" fill="#142f44">${esc(r.display_name)}</text>
   <text x="${x+sg*.75}" y="${y+.46}" font-size="1.1" fill="${color}" text-anchor="middle">${sym}</text>
   ${r.pair_polarity==='P'?`<path d="M${x-5.6*sg} ${y} h${-.6*sg} v2.54 h${.6*sg}" stroke="#007e97" fill="none" stroke-width=".23"/>`:''}
   ${sep?`<path d="M${x+sg*.7} ${y-2.54} h${sg*(w/2-1.4)}" stroke="#90a9b8" stroke-width=".16"/>`:''}</g>`)
@@ -150,7 +150,7 @@ function draw(u){
  home=[-8,-2,w+16,h+4];box=[...home];
  v.innerHTML='<svg id="scene" xmlns="http://www.w3.org/2000/svg" font-family="monospace" viewBox="'+box.join(' ')+'">'+body.join('')+'</svg>';
  const svg=$('scene');
- svg.querySelectorAll('.pin').forEach(el=>{let go=()=>{if(!clickGuard)selectUnit(u.unit_id,el.dataset.pos)};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter')go()}});
+ svg.querySelectorAll('.pin').forEach(el=>{let go=()=>{if(!clickGuard)selectUnit(u.unit_id,el.dataset.pos)};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter'){clickGuard=false;go()}}});
  svg.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?1.16:.86)};svg.onpointerdown=e=>{clickGuard=false;drag=[e.clientX,e.clientY,box[0],box[1]]};
  svg.onpointermove=e=>{if(!drag||!e.buttons)return;let f=svg.getScreenCTM().a,dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.abs(dx)+Math.abs(dy)>3){clickGuard=true;svg.setPointerCapture(e.pointerId);box[0]=drag[2]-dx/f;box[1]=drag[3]-dy/f;apply()}};
  svg.onpointerup=()=>{drag=null}
