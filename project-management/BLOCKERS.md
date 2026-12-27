@@ -92,3 +92,13 @@ additional quarantines require explicit disposition and enforcement. The
 [release conditions](../engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md#remaining-release-conditions)
 retain variant, pinmux, electrical and mating evidence gaps. No implementation
 or purchasing authority.
+
+## C02-V · Review complete, native and hardware release withheld
+
+The two A06V-012 management rate edges are corrected. All historical findings
+remain traceable. Keep 178 classifications under review, six critical blocks
+and the separate 55 pinmux quarantines. A wired NC can be split into isolated
+XML nodes. Require verified source and ERC checks before considering a
+restricted preview. See [remaining blockers](../validation/C02V_remaining_blockers.csv)
+and [readiness](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md).
+No production netlist, qualified footprint or hardware tests.

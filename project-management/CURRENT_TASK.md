@@ -1,13 +1,13 @@
 # Current task
 
-**C02-A · Professional multi-unit symbol architecture · EXTRA HIGH · VERIFIED**
+**C02-V · Electrical pin-type qualification and connection restriction enforcement · EXTRA HIGH · VERIFIED**
 
-The [recovery and acceptance review](../engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md)
-records 30 proposed units, 699 unique positions, 93 adjacent pairs and
-279 isolated contacts on 20 existing sheets. Verification covers planning
-and software only. No native change, electrical approval or active task.
+The [qualification review](../engineering/reviews/C02-V_ELECTRICAL_QUALIFICATION.md)
+covers 699 policy records, 40 candidate changes, 178 continuing reviews,
+six critical blocks and 55 separate quarantines. All 279 isolations remain.
+Two management rate edges were removed. See the [gate decisions](../validation/C02V_gate_assessment.csv).
 
-[A06-V restrictions](../engineering/reviews/A06-V_SYMBOL_READINESS.md) remain
-in force. A05 is BLOCKED. A05-R3 is REVIEW_REQUIRED. A06-P, A06-C, A06-V and
-A07-P retain their limited scopes. Full A06 and A07 remain NOT_STARTED.
-Stop after C02-A.
+Verification covers software, synthetic ERC and review only. No production
+netlist or physical test exists. No native preview or production release.
+A05 remains BLOCKED and A05-R3 remains REVIEW_REQUIRED. Full A06 and A07
+remain NOT_STARTED. No task is in progress. Stop after C02-V.

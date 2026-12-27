@@ -1,0 +1,124 @@
+{
+  "architecture": {
+    "assigned_protocols": 0,
+    "connection_permissions": 0,
+    "duplicates": 0,
+    "findings": 22,
+    "hidden": 0,
+    "isolated": 279,
+    "official": 699,
+    "owned": 699,
+    "pairs": 93,
+    "stacked": 0,
+    "unassigned": 0,
+    "unexpected": 0,
+    "unique": 699,
+    "units": 30
+  },
+  "architecture_sha256": "5e5b964dcd4438a4fcd96d5a43767b01579a6c7cfa35370542d4fba761462b0a",
+  "baseline": "f8fc2ed3c808ab10c1b69c62b1ecfe1249e05839",
+  "blocked": [
+    "A61",
+    "E26",
+    "E27",
+    "J60",
+    "L52",
+    "L55"
+  ],
+  "changed_types": 40,
+  "dispositions": {
+    "APPROVED_FOR_ARCHITECTURE": 475,
+    "APPROVED_FOR_RESTRICTED_SYMBOL": 40,
+    "ELECTRICAL_BLOCKED": 6,
+    "REVIEW_REQUIRED": 178
+  },
+  "ground_banks": [
+    49,
+    49,
+    49,
+    49,
+    49
+  ],
+  "hardware_release": false,
+  "hashes": {
+    "DG": "ec8bdadfe7a534cfe7e8eb0cd3a4cf0a103a7df5f5b09b40a2e553c4fa7726a0",
+    "DS": "052d20bca6e86fe801c897eeb334959a8e847327300eee300ee8ccc8bf878e6f",
+    "MUX": "157112b28fd6c6ce5d1521a9ff0784518b549d74c384c834d7e5cc02fd84fc10",
+    "PIN": "c544f3a26dfaa51cf0fe6e88b5080eeb7967f7c2c11da1d274ced97f247e2682",
+    "SCH": "dadb2b8525de0ec8ca1a38b773ece41e8feb648e9b5744ed365b92b4842cb25a"
+  },
+  "isolated": 279,
+  "mandatory": {
+    "DIRECT_GND": 245,
+    "DIRECT_SYS_VIN_HV": 39,
+    "DIRECT_SYS_VIN_MV": 10,
+    "SERIES_ONLY_GND": 1
+  },
+  "native_generation": false,
+  "nonaccepted": 224,
+  "overlap": 0,
+  "physical_tests": false,
+  "policy_sha256": "5e089abc0448faa4b776120be88036e10b4945fe1b8c0bc067fc2622b2c891a1",
+  "previous": {
+    "bidirectional": 149,
+    "input": 119,
+    "open_collector": 1,
+    "output": 88,
+    "power_in": 295,
+    "unspecified": 47
+  },
+  "production_netlist": "UNAVAILABLE",
+  "quarantine": {
+    "MIPI_CSI": 48,
+    "USB_2": 7
+  },
+  "review_groups": {
+    "INTERFACE_REVIEW": 6,
+    "INTERNAL_GROUND_ID": 1,
+    "INTERNAL_OPEN_ID": 1,
+    "MODE_REVIEW_CAN": 4,
+    "MODE_REVIEW_DEBUG": 2,
+    "MODE_REVIEW_DISPLAY": 2,
+    "MODE_REVIEW_ETHERNET": 18,
+    "MODE_REVIEW_GPIO": 38,
+    "MODE_REVIEW_I2C": 14,
+    "MODE_REVIEW_I2S": 16,
+    "MODE_REVIEW_PCIE": 19,
+    "MODE_REVIEW_POWER_CONTROL": 4,
+    "MODE_REVIEW_PWM": 2,
+    "MODE_REVIEW_REFERENCE_CLOCK": 1,
+    "MODE_REVIEW_RESET": 1,
+    "MODE_REVIEW_SDMMC": 6,
+    "MODE_REVIEW_SPI": 14,
+    "MODE_REVIEW_THERMAL": 3,
+    "MODE_REVIEW_UART": 9,
+    "RTC_LIMIT_HOLD": 1,
+    "STRAP_REVIEW": 8,
+    "UNUSED_CLOCK": 8
+  },
+  "revised": {
+    "bidirectional": 149,
+    "input": 119,
+    "no_connect": 37,
+    "open_collector": 1,
+    "output": 88,
+    "passive": 3,
+    "power_in": 295,
+    "unspecified": 7
+  },
+  "targets": 20,
+  "traceability": {
+    "after": 3417,
+    "before": 3419,
+    "distinct_requirements": 134,
+    "line_rate_remaining": {
+      "CONDITIONAL": 4
+    },
+    "scopes": {
+      "CONDITIONAL": 1267,
+      "INVENTORY": 1398,
+      "SIGNAL": 752
+    },
+    "targeted": 413
+  }
+}

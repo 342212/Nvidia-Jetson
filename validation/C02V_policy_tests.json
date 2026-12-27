@@ -1,0 +1,289 @@
+{
+  "all_matched": true,
+  "cases": [
+    {
+      "case": "active_high",
+      "expected": "ACTIVE_HIGH",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "additional_load",
+      "expected": "STRAP_BRANCH",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "approval",
+      "expected": "UNAUTHORIZED_APPROVAL",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "clock_override_E26",
+      "expected": "DIRECTION_OVERRIDE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "clock_override_E27",
+      "expected": "DIRECTION_OVERRIDE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "commercial_power",
+      "expected": "RESERVED_USE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "critical_net",
+      "expected": "BLOCKED_USE",
+      "observed": "FAIL",
+      "passed": 6
+    },
+    {
+      "case": "direct_ground",
+      "expected": "GROUND_BYPASS",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "duplicate_pin",
+      "expected": "DUPLICATE_TERMINAL",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "floating",
+      "expected": "FLOATING_STRAP",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "industrial_rail",
+      "expected": "INDUSTRIAL_SUPPLY",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "industrial_variant",
+      "expected": "VARIANT_MIX",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "legacy_alias",
+      "expected": "LEGACY_PROMOTION",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "loop_drive",
+      "expected": "LOOP_DRIVE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "loop_missing_end",
+      "expected": "LOOP_TOPOLOGY",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "loop_short",
+      "expected": "LOOP_BYPASS",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "loop_unused",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 1
+    },
+    {
+      "case": "missing_GND",
+      "expected": "MISSING_RETURN",
+      "observed": "FAIL",
+      "passed": 245
+    },
+    {
+      "case": "missing_SYS_VIN_HV",
+      "expected": "MISSING_SUPPLY",
+      "observed": "FAIL",
+      "passed": 39
+    },
+    {
+      "case": "missing_SYS_VIN_MV",
+      "expected": "MISSING_SUPPLY",
+      "observed": "FAIL",
+      "passed": 10
+    },
+    {
+      "case": "missing_evidence",
+      "expected": "UNAVAILABLE",
+      "observed": "INSUFFICIENT_EVIDENCE",
+      "passed": 1
+    },
+    {
+      "case": "missing_resistor",
+      "expected": "MISSING_RESISTOR",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "no_ground_node",
+      "expected": "MISSING_GROUND_PATH",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "no_production_netlist",
+      "expected": "UNAVAILABLE",
+      "observed": "INSUFFICIENT_EVIDENCE",
+      "passed": 1
+    },
+    {
+      "case": "not_fitted",
+      "expected": "MISSING_RESISTOR",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "obsolete_role",
+      "expected": "LEGACY_PROMOTION",
+      "observed": "FAIL",
+      "passed": 6
+    },
+    {
+      "case": "one_terminal",
+      "expected": "RESISTOR_TERMINALS",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "open_reserved",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 1
+    },
+    {
+      "case": "parallel_bypass",
+      "expected": "GROUND_BYPASS",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "promotion",
+      "expected": "TYPE_OVERRIDE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "push_pull_fault",
+      "expected": "ACTIVE_HIGH",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "quarantined_template",
+      "expected": "PINMUX_QUARANTINE",
+      "observed": "FAIL",
+      "passed": 55
+    },
+    {
+      "case": "reference_loop",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 1
+    },
+    {
+      "case": "reserved_attachment",
+      "expected": "RESERVED_USE",
+      "observed": "FAIL",
+      "passed": 37
+    },
+    {
+      "case": "reserved_gpio",
+      "expected": "RESERVED_USE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "reverse_resistor",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 1
+    },
+    {
+      "case": "role_selection",
+      "expected": "UNSUPPORTED_SELECTION",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "rtc_interval",
+      "expected": "RTC_RANGE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "rtc_source",
+      "expected": "RTC_SOURCE",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "series_resistor",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 1
+    },
+    {
+      "case": "unrelated_signal",
+      "expected": "MISSING_GROUND_PATH",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "valid_GND",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 245
+    },
+    {
+      "case": "valid_SYS_VIN_HV",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 39
+    },
+    {
+      "case": "valid_SYS_VIN_MV",
+      "expected": "SYNTHETIC_PASS",
+      "observed": "SYNTHETIC_PASS",
+      "passed": 10
+    },
+    {
+      "case": "wrong_domain",
+      "expected": "WRONG_DOMAIN",
+      "observed": "FAIL",
+      "passed": 1
+    },
+    {
+      "case": "wrong_value",
+      "expected": "RESISTANCE",
+      "observed": "FAIL",
+      "passed": 1
+    }
+  ],
+  "expected_rejections": 427,
+  "outcomes": {
+    "FAIL": 427,
+    "INSUFFICIENT_EVIDENCE": 2,
+    "SYNTHETIC_PASS": 299
+  },
+  "production_verified": false,
+  "total": 728
+}

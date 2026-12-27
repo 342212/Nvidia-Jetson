@@ -1,0 +1,1661 @@
+{
+  "cases": 91,
+  "clean": 33,
+  "configuration": {
+    "arguments": "--format json --severity-all --exit-code-violations",
+    "connectivity_check": "kicadxml node count and pin types per case",
+    "erc": "KiCad factory project defaults",
+    "exclusions": [],
+    "ignored_checks": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "included_severities": [
+      "error",
+      "warning",
+      "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "libraries": "Isolated generic one-pin symbols",
+    "overrides": [],
+    "project": {}
+  },
+  "experiments": [
+    {
+      "case": "input-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        },
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "input-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "input"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "output-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "output-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "output"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "bidirectional-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "bidirectional-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "bidirectional"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "tri_state-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "tri_state-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "tri_state"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "passive-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "passive"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "passive-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "power_in-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        },
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "power_in-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "power_in"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "power_out-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "power_out-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "power_out"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "open_collector-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "open_collector-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "open_collector"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "open_emitter-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "open_emitter-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "open_emitter"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "unspecified-open",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "unspecified-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "unspecified"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "no_connect-open",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "no_connect"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "no_connect-marked",
+      "exit_code": 0,
+      "marker": true,
+      "pins": [
+        "no_connect"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        1
+      ]
+    },
+    {
+      "case": "input-input",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "input"
+      ],
+      "violations": [
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-output",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "input",
+        "output"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-bidirectional",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "input",
+        "bidirectional"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-tri_state",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "input",
+        "tri_state"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-passive",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "input",
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-power_out",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "input",
+        "power_out"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-open_collector",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        },
+        {
+          "description": "Pins of type Unspecified and Input are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "input-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "input",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        },
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "output-output",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "output"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Output and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-bidirectional",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "output",
+        "bidirectional"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-tri_state",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "tri_state"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Tri-state and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-passive",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "output",
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-power_out",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "power_out"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Output and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-open_collector",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open collector and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open emitter and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "output-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "bidirectional-bidirectional",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "bidirectional"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-tri_state",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "tri_state"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-passive",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-power_out",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "power_out"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Bidirectional and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-open_collector",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "open_collector"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open emitter and Bidirectional are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Bidirectional are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "bidirectional-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "bidirectional",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "tri_state-tri_state",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "tri_state"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-passive",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Tri-state and Power input are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        },
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-power_out",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "power_out"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Tri-state and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-open_collector",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open collector and Tri-state are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open emitter and Tri-state are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Tri-state are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "tri_state-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "tri_state",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "passive-passive",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "passive",
+        "passive"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "passive",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-power_out",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "passive",
+        "power_out"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-open_collector",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "passive",
+        "open_collector"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-open_emitter",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "passive",
+        "open_emitter"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "passive",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Passive are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "passive-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "passive",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "power_in-power_in",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "power_in"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_in-power_out",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "power_out"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_in-open_collector",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_in-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_in-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Power input are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        },
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_in-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_in",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        },
+        {
+          "description": "Input Power pin not driven by any Output Power pins",
+          "rule": "power_pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "power_out-power_out",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out",
+        "power_out"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Power output and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_out-open_collector",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open collector and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_out-open_emitter",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out",
+        "open_emitter"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Open emitter and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_out-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Power output are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "power_out-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "power_out",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "open_collector-open_collector",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "open_collector",
+        "open_collector"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "open_collector-open_emitter",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "open_collector",
+        "open_emitter"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "open_collector-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_collector",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Open collector are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "open_collector-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_collector",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "open_emitter-open_emitter",
+      "exit_code": 0,
+      "marker": false,
+      "pins": [
+        "open_emitter",
+        "open_emitter"
+      ],
+      "violations": [],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "open_emitter-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_emitter",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Open emitter are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "open_emitter-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_emitter",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "unspecified-unspecified",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "unspecified",
+        "unspecified"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Unspecified and Unspecified are connected",
+          "rule": "pin_to_pin",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "unspecified-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "unspecified",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin not connected",
+          "rule": "pin_not_connected",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "no_connect-no_connect",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "no_connect",
+        "no_connect"
+      ],
+      "violations": [
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Pin with 'no connection' type is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        },
+        {
+          "description": "Wires not connected to anything",
+          "rule": "wire_dangling",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "marked-wire",
+      "exit_code": 5,
+      "marker": true,
+      "pins": [
+        "input",
+        "output"
+      ],
+      "violations": [
+        {
+          "description": "A pin with a \"no connection\" flag is connected",
+          "rule": "no_connect_connected",
+          "severity": "warning"
+        }
+      ],
+      "xml_net_sizes": [
+        2
+      ]
+    },
+    {
+      "case": "two-sinks-and-input",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "open_collector",
+        "input",
+        "open_collector"
+      ],
+      "violations": [
+        {
+          "description": "Input pin not driven by any Output pins",
+          "rule": "pin_not_driven",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        3
+      ]
+    },
+    {
+      "case": "two-drivers-and-load",
+      "exit_code": 5,
+      "marker": false,
+      "pins": [
+        "output",
+        "passive",
+        "output"
+      ],
+      "violations": [
+        {
+          "description": "Pins of type Output and Output are connected",
+          "rule": "pin_to_pin",
+          "severity": "error"
+        }
+      ],
+      "xml_net_sizes": [
+        3
+      ]
+    }
+  ],
+  "kicad": "10.0.9",
+  "severity": {
+    "error": 48,
+    "warning": 29
+  }
+}

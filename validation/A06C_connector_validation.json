@@ -131,7 +131,7 @@
   "requirement_links": {
     "CONDITIONAL": 1267,
     "INVENTORY": 1398,
-    "SIGNAL": 754
+    "SIGNAL": 752
   },
   "result": "PASS",
   "scope": "A06-C commercial JAO 64GB normalization only",

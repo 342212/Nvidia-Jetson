@@ -103,3 +103,10 @@ credentials.local.*
 /engineering/architecture/symbol/architecture.json
 /engineering/architecture/symbol/architecture.sqlite
 !/validation/C02A_*.csv
+
+# C02-V. Tracked CSVs in this directory contain column headers only.
+/hardware/pinmux/electrical_policy/*
+!/hardware/pinmux/electrical_policy/schema.sql
+!/hardware/pinmux/electrical_policy/README.md
+!/hardware/pinmux/electrical_policy/*.csv
+!/validation/C02V_*.csv

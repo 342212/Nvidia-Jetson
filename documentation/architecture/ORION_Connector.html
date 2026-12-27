@@ -83,7 +83,7 @@ const $=s=>document.querySelector(s);
 const node=(tag,label,cls)=>{const n=document.createElement(tag);n.textContent=label??"—";if(cls)n.className=cls;return n};
 const colors={Power:"#ba3a36",Ground:"#405163",PCIe:"#2962af",USB:"#087d90",Ethernet:"#147452",CSI:"#7846a8",GPIO:"#ffe090",Control:"#ffb461",Reserved:"#dce3e9",Shared:"#366e86",Other:"#b9cdda",Unresolved:"#ad176f"};
 const buckets={POWER_INPUT:"Power",RTC:"Power",GROUND:"Ground",PCIE:"PCIe",USB_2:"USB",USB_SUPERSPEED:"USB",ETHERNET:"Ethernet",MIPI_CSI:"CSI",GPIO:"GPIO",RESERVED:"Reserved",MULTIFUNCTION:"Shared",POWER_CONTROL:"Control",RESET:"Control",RECOVERY:"Control",THERMAL:"Control"};
-const digest="46dfe15465f18f6f91c91d39e10146324dc7056b5cec06de67a907776bbe15ab";
+const digest="2f014e47dfdba2f4fcf34c4f4833e64f59ebf43ba64f2a7ea83f2347c7587999";
 let data,contacts,selected,buttons,shown,width=51;
 const by=(rows,id)=>rows.filter(r=>r.contact_id===id);
 const holds=id=>by(data.issues,id).filter(r=>r.status==="REVIEW_REQUIRED");
