@@ -125,12 +125,19 @@ def validate(plan, authority):
     require(len(set(ids)) == len(ids) and all(re.fullmatch("[A-Z][A-Z0-9_]*", s) for s in ids),
             "invalid unit identifier")
     by_pos = {r["connector_position"]: r for r in pins}
-    require(len(by_pos) == len(pins) == 699 and by_pos.keys() == official.keys(), "contact conservation")
+    missing = official.keys() - by_pos.keys()
+    extra = by_pos.keys() - official.keys()
+    duplicates = len(pins) - len(by_pos)
+    require(not (missing or extra or duplicates) and len(pins) == 699, "contact conservation")
     require(len({r["contact_id"] for r in pins}) == len(pins), "duplicate ownership")
     require(plan["findings"] == findings, "finding schedule")
     holds = {r["contact_id"]: r for r in plan["unit_exceptions"]}
     pairs = {p["pair_id"]: p for p in plan["unit_pair_mapping"]}
     require(len(pairs) == len(plan["unit_pair_mapping"]) == 93, "pair inventory")
+    require(set(pairs) == {x["pair"]["key"] for x in official.values() if x["pair"]}, "pair identity")
+    selections = sum(bool(r.get(field)) for rows in (pins, pairs.values()) for r in rows
+                     for field in ("carrier_net", "customer_selected_function", "selected_protocol"))
+    require(not selections, "electrical assignment")
     counts = Counter()
     grouped = defaultdict(list)
     referenced = set()
@@ -156,14 +163,20 @@ def validate(plan, authority):
                     (uid, restriction, d["status"], r["related_finding_ids"], "DENIED"), k + " hold")
         if k in SPECIAL:
             require(f"A06V-{SPECIAL[k]:03}" in issues and must_hold, k + " specific hold")
+        require((restriction == "TEMPLATE_QUARANTINE") == bool(x["outside"]), k + " quarantine")
         if x["outside"]:
             require({"A06V-010", "A06V-022"} <= set(issues), k + " template")
+        if x["pair"] and any(o[1] == "UNUSED" for o in x["pair"]["options"]):
+            require(restriction == "UNUSED_CLOCK", k + " unused")
+        if k in ("H40", "K40"):
+            require(uid == "SPECIAL" and restriction == ("INTERNAL_GROUND_ID" if k == "H40"
+                    else "INTERNAL_OPEN_ID"), k + " identification")
         if k in LEGACY or k == "L53":
             require(uid == "RESERVED" and restriction == ("COMMERCIAL_OPEN" if k == "L53"
                     else "LEGACY_OPEN"), k + " exclusion")
-        if name == "RSVD":
+        if name == "RSVD" and k not in LEGACY | {"L53"}:
             require((uid, restriction) == ("SPECIAL", "MANDATORY_0R_GROUND") if k == "J62"
-                    else uid == "RESERVED" and restriction.endswith("_OPEN"), "reserved policy " + k)
+                    else (uid, restriction) == ("RESERVED", "RESERVED_OPEN"), "reserved policy " + k)
         if k in ("A3", "L63"):
             require(uid == "SPECIAL" and restriction == "PRESENCE_LOOP", k + " loop")
         if name == "GND":
@@ -175,7 +188,8 @@ def validate(plan, authority):
         elif k in ("E26", "E27"):
             require(uid == "CLOCK" and restriction == "DIRECTION_HOLD", k)
         if d["status"] == "BLOCKED":
-            require(restriction in ("DIRECTION_HOLD", "DRIVE_HOLD"), k + " blocked")
+            expected = "DIRECTION_HOLD" if k in ("E26", "E27", "J60") else "DRIVE_HOLD"
+            require(restriction == expected, k + " blocked")
         pair = x["pair"] or {}
         require((r["pair_id"], r["pair_polarity"]) == (pair.get("key"), pair.get("side")), k + " polarity")
         if pair:
@@ -187,6 +201,9 @@ def validate(plan, authority):
             if pair["family"] == "UPHY":
                 require(uid == pair["controller"], k + " physical block")
             if pair["side"] == "P":
+                require(p["source_reference"] == p["positive"] + " / " + p["negative"] + " sources",
+                        k + " pair evidence")
+                require(p["negative"].removeprefix("ORIN-PIN-") in by_pos, k + " negative")
                 mate = by_pos[p["negative"].removeprefix("ORIN-PIN-")]
                 require(mate["unit_id"] == uid and mate["candidate_pin_side"] == r["candidate_pin_side"]
                         and mate["candidate_pin_order"] == r["candidate_pin_order"] + 1 and
@@ -199,21 +216,31 @@ def validate(plan, authority):
     require(len(holds) == len(plan["unit_exceptions"]) == sum(bool(r["restriction"]) for r in pins),
             "hold inventory")
     verify_layout(plan, grouped, sheets)
+    endpoints = {(r["unit_id"], r["x_mm"], r["y_mm"]) for r in pins}
     return {"official": len(official), "owned": len(pins), "unique": len(by_pos),
-            "unassigned": 0, "duplicates": 0, "unexpected": 0, "pairs": len(pairs),
+            "unassigned": len(missing), "duplicates": duplicates, "unexpected": len(extra), "pairs": len(pairs),
             "isolated": len(holds), "findings": len(referenced), "units": len(units),
-            "hidden": 0, "stacked": 0, "connection_permissions": 0, "assigned_protocols": 0}
+            "hidden": sum(not r["visible"] for r in pins), "stacked": len(pins)-len(endpoints),
+            "connection_permissions": sum(r["connection_permission"] != "DENIED" for r in pins),
+            "assigned_protocols": selections}
 
 
 def verify_layout(plan, grouped, sheets):
     dims, mappings, decisions = [
         {r["unit_id"]: r for r in plan[t]} for t in ("unit_dimensions", "unit_sheet_mapping", "unit_review_status")]
-    require(len(grouped) == len(dims) == len(mappings) == len(decisions) == 30, "empty or missing unit")
+    for table in ("unit_registry", "unit_dimensions", "unit_sheet_mapping", "unit_review_status"):
+        require(len(plan[table]) == len(grouped) == 30
+                and {r["unit_id"] for r in plan[table]} == set(grouped), "empty or missing unit")
+    require(len({(r["unit_id"], r["interface"]) for r in plan["unit_interfaces"]}) ==
+            len(plan["unit_interfaces"]) and all(r["unit_id"] in grouped for r in plan["unit_interfaces"]),
+            "interface keys")
     surfaces = defaultdict(list)
     for i, unit in enumerate(plan["unit_registry"], 1):
         uid = unit["unit_id"]
         expected = "U1" + ("A" if i > 26 else "") + chr(65+(i-1) % 26)
         require(unit["unit_index"] == i and unit["display_identifier"] == expected, uid + " identifier")
+        require(unit["engineering_status"] == "REVIEW_REQUIRED", uid + " release")
+        require(set(unit["secondary_subsystem"].split()) <= sheets.keys(), uid + " secondary sheet")
         items = grouped[uid]
         require(items and len(items) == unit["physical_contact_count"] and
                 sum(r["pair_polarity"] == "P" for r in items) == unit["differential_pair_count"], uid + " count")
