@@ -268,6 +268,10 @@ def populate(db, inputs, review):
         insert(db, "unresolved_properties", (cid, "RELEASE", "Independent review, variant and implementation evidence"))
     history = {("ORIN-PIN-"+r["position"], r["requirement"], r["scope"]): r
                for r in arch.csv_rows(review/"links.csv")}
+    removed = {edge for edge, item in history.items() if item["review"] == "MANAGEMENT_NOT_LINE_RATE"}
+    require(removed == {("ORIN-PIN-"+k, "REQ-ETH-0202", "SIGNAL") for k in ("H51", "K49")}
+            and set(links) == set(history)-removed and len(links) == len(set(links)),
+            "Rebuild connector mappings for C02-V or investigate traceability drift")
     for link in links:
         prior = history[link]
         parent = parents[link[1]]

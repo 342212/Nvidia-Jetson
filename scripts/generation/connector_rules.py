@@ -192,8 +192,10 @@ def requirement_links(pin, mux, name, category, options):
             add("I2C", 202, 205)
         if name.startswith("I2C2_"):
             add("I2C", 203, 204)
-    if category == "ETHERNET":
-        add("ETH", 202 if pin["A"].startswith("MGBE") else 203)
+    # DG 55–57. MGBE MDC/MDIO are management signals. Only the UPHY
+    # alternative below carries a conditional serial line-rate constraint.
+    if category == "ETHERNET" and not pin["A"].startswith("MGBE"):
+        add("ETH", 203)
     if pos == "H6":
         add("ETH", 42)
     if pos == "L6":
