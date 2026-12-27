@@ -96,3 +96,10 @@ credentials.local.*
 !/hardware/pinmux/connector/schema.sql
 !/validation/A06C_*.csv
 !/validation/A06V_*.csv
+
+# C02-A public unit summaries and empty contact-level CSV schemas only
+!/engineering/architecture/symbol/unit_*.csv
+!/engineering/architecture/symbol/contact_ownership.csv
+/engineering/architecture/symbol/architecture.json
+/engineering/architecture/symbol/architecture.sqlite
+!/validation/C02A_*.csv

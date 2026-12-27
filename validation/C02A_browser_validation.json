@@ -1,0 +1,13 @@
+{
+  "chromium": "156.0.8078.79",
+  "units": 30,
+  "svg_contacts": 699,
+  "isolated": 279,
+  "javascript_errors": [],
+  "outside_requests": [],
+  "verified_widths": [
+    1440,
+    960,
+    390
+  ]
+}

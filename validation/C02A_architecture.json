@@ -1,0 +1,92 @@
+{
+  "audit": {
+    "assigned_protocols": 0,
+    "connection_permissions": 0,
+    "duplicates": 0,
+    "findings": 22,
+    "hidden": 0,
+    "isolated": 279,
+    "official": 699,
+    "owned": 699,
+    "pairs": 93,
+    "stacked": 0,
+    "unassigned": 0,
+    "unexpected": 0,
+    "unique": 699,
+    "units": 30
+  },
+  "baseline": "eba0ca4aa95408035fe2805ee3736e3d5b791d86",
+  "comparison": {
+    "A": {
+      "contacts": 699,
+      "max_contacts": 80,
+      "max_height": 157.48,
+      "max_width": 66.04,
+      "minority_contacts": 8,
+      "mixed_exclusions": 0,
+      "pairs": 93,
+      "split_block_excess": 3,
+      "units": 28
+    },
+    "B": {
+      "contacts": 699,
+      "max_contacts": 49,
+      "max_height": 106.68,
+      "max_width": 66.04,
+      "minority_contacts": 301,
+      "mixed_exclusions": 9,
+      "pairs": 93,
+      "split_block_excess": 21,
+      "units": 16
+    },
+    "C": {
+      "contacts": 699,
+      "max_contacts": 49,
+      "max_height": 88.9,
+      "max_width": 66.04,
+      "minority_contacts": 0,
+      "mixed_exclusions": 0,
+      "pairs": 93,
+      "split_block_excess": 0,
+      "units": 30
+    }
+  },
+  "digest": "5e5b964dcd4438a4fcd96d5a43767b01579a6c7cfa35370542d4fba761462b0a",
+  "dispositions": {
+    "ACCEPTABLE_FOR_PRELIMINARY_SYMBOL": 475,
+    "BLOCKED": 6,
+    "CHANGE_RECOMMENDED": 40,
+    "REVIEW_REQUIRED": 178
+  },
+  "library": "ORION-X64:Jetson_AGX_Orin_64GB",
+  "native_release": false,
+  "pairs_by_unit": {
+    "CAM0": 12,
+    "CAM1": 12,
+    "CLOCK": 12,
+    "DISPLAY": 5,
+    "UPHY0": 16,
+    "UPHY1": 16,
+    "UPHY2": 16,
+    "USB": 4
+  },
+  "reference": "U1",
+  "restrictions": {
+    "COMMERCIAL_OPEN": 1,
+    "DIRECTION_HOLD": 3,
+    "DRIVE_HOLD": 3,
+    "INTERFACE_REVIEW": 6,
+    "INTERNAL_GROUND_ID": 1,
+    "INTERNAL_OPEN_ID": 1,
+    "LEGACY_OPEN": 6,
+    "MANDATORY_0R_GROUND": 1,
+    "MODE_REVIEW": 153,
+    "PRESENCE_LOOP": 2,
+    "RESERVED_OPEN": 30,
+    "RTC_LIMIT_HOLD": 1,
+    "STRAP_REVIEW": 8,
+    "TEMPLATE_QUARANTINE": 55,
+    "UNUSED_CLOCK": 8
+  },
+  "status": "VERIFIED_PLANNING_ONLY"
+}
