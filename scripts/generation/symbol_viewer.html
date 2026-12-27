@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>ORION-X64 · Symbol architecture</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#183249;font:14px system-ui,sans-serif}
+header,.tools,.bar,nav,.row{display:flex;align-items:center;gap:10px}header{padding:16px 23px;background:#102b41;color:white;flex-wrap:wrap}
+header b{letter-spacing:2px;font-size:17px}header span{color:#9cded3;font-size:12px;font-weight:600;letter-spacing:1px}
+header small{color:#f9dc96;font-size:11px}button,input,select,.load{border:1px solid #ccd7df;border-radius:5px;padding:8px 10px;font:inherit;color:inherit;background:white;cursor:pointer}
+button:hover,.load:hover{background:#e5f3f1}button.active,.load{background:#096b69;color:white;border-color:#096b69}
+.load{margin-left:auto;white-space:nowrap}.load:hover{color:#0e5e5a}input{width:100%;cursor:text}
+nav{background:#fff;border-bottom:1px solid #ccd7df;padding:10px 18px;flex-wrap:wrap}
+nav button{border:none}#status{margin-left:auto;font-size:12px;color:#426276}
+main{display:grid;grid-template-columns:243px minmax(0,1fr) 295px;height:calc(100dvh - 124px);min-height:520px}
+aside,article{overflow:auto;padding:16px;background:white}aside{border-right:1px solid #cfdbe2}article{border-left:1px solid #cfdbe2}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:22px;letter-spacing:-.6px}h2{font-size:16px}h3{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:#536d80;margin-top:18px}
+p{line-height:1.55}small,.sub{font-size:12px;color:#526d80;line-height:1.5}.sub{margin:4px 0 12px}
+section{display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.tools{padding:14px 19px;justify-content:space-between;flex-wrap:wrap;background:#f9fbfc;border-bottom:1px solid #dce4ea}
+.tools h1{margin:0}#view{flex:1;overflow:auto;background-image:radial-gradient(#c7d4dd .85px,transparent .9px);background-size:16px 16px;background-color:#f3f7fa;position:relative}
+#view.drawing{overflow:hidden}#scene{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#scene:active{cursor:grabbing}.pin{cursor:pointer}.pin:hover rect,.pin:focus rect{fill:#d8edea}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:18px;align-content:start}
+.card{text-align:left;box-shadow:0 2px 2px #16395409;border-radius:8px;padding:15px;min-width:0}
+.card strong,.entry strong{color:#08706e;font:700 13px monospace}.card b{display:block;font-size:15px;margin:10px 0}
+.meter{height:6px;background:#e2ebf1;border-radius:3px;overflow:hidden;margin:13px 0 8px;display:flex}
+.meter i{background:#177a78}.meter em{background:#cf8533}
+.entry{display:block;border:none;width:100%;text-align:left;padding:8px 6px;font-size:13px;margin:2px 0}
+.entry.active strong,.entry.active small{color:#fff}.entry small{float:right}
+aside select{width:100%;margin:7px 0 0;font-size:13px}.bar{justify-content:space-between;flex-wrap:wrap;padding:9px 15px;border-top:1px solid #cedbe3;background:#fff;font-size:12px}
+.row{justify-content:space-between;margin:7px 0}.well{padding:12px;background:#eef5f7;border-radius:6px;overflow-wrap:anywhere;margin:9px 0}
+code{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}article{overflow-wrap:anywhere}article button{font-size:12px;margin:3px 2px}
+.warn{color:#9b450a;background:#fff1df;padding:8px;font-weight:600;font-size:12px;border-left:3px solid #df8b33}
+#actions{display:flex;gap:4px}#actions button{padding:5px 10px}#actions[hidden]{display:none}
+#count{padding:12px 2px;font-size:12px;color:#536d80}summary{cursor:pointer;font-weight:600;font-size:12px;margin:10px 0}
+@media(max-width:1020px){main{grid-template-columns:205px minmax(0,1fr)}article{grid-column:1/-1;max-height:270px}section,aside{min-height:490px}main{height:auto;grid-template-rows:65vh auto}}
+@media(max-width:650px){main{display:block}aside,article{min-height:0;max-height:260px}section{height:74vh}nav{gap:1px;padding:5px}header{padding:12px}.load{margin:0}#status{width:100%}}
+</style></head>
+<body><header><b>ORION-X64</b><span>PRELIMINARY SYMBOL ARCHITECTURE</span>
+<small>NOT A NATIVE KICAD SYMBOL &nbsp; · &nbsp; ELECTRICAL APPROVAL PENDING</small>
+<label class="load">Load local JSON<input hidden id="file" type="file" accept=".json"></label></header>
+<nav id="modes"><span id="status" role="status"></span></nav>
+<main><aside><input id="query" aria-label="Find contact or signal" placeholder="Search unit, pin or signal">
+<select aria-label="Functional group" id="group"><option value="">All functional groups</option></select>
+<select aria-label="Electrical restriction" id="filter"><option value="">All dispositions</option></select>
+<div id="count"></div><div id="list"></div></aside>
+<section><div class="tools"><h1 id="title"></h1><div id="actions" hidden><button id="less" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="more" aria-label="Zoom in">+</button></div></div>
+<div id="view"></div><div class="bar"><span style="color:#126964">● Preliminary</span><span style="color:#965005">◆ Review / isolation</span><span style="color:#b53636">■ Blocked</span><span>U1 · REV-A · mm</span></div></section>
+<article id="detail"></article></main>
+<script>
+'use strict';
+const meta=__PUBLIC__, embedded=__PRIVATE__;
+const $=id=>document.getElementById(id), units=meta.unit_registry, mappings=meta.unit_sheet_mapping;
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short=x=>x.replaceAll('_',' ').toLowerCase();
+const buttons=['Overview','Unit detail','Restricted','Pairs','Power & ground'];
+const groupNames=['Supply & returns','Management','Identity','Physical lanes','Camera & display','Ports & buses','Auxiliary'];
+function family(u){return groupNames[[6,9,11,16,19,25,30].findIndex(n=>u.unit_index<=n)]}
+let data=embedded,mode=0,current=null,selected=null,box,home,drag,clickGuard=false;
+const pins=()=>data?.contact_ownership||[], pairs=()=>data?.unit_pair_mapping||[];
+function pick(id,value){$(id).add(new Option(value.replaceAll('_',' '),value))}
+groupNames.forEach(n=>pick('group',n));
+[...Object.keys(meta.dispositions),...Object.keys(meta.restrictions)].forEach(n=>pick('filter',n));
+buttons.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{mode=i;current=null;selected=null;$('query').value='';$('group').value='';$('filter').value='';if(i===1)current=units[0];render()};$('modes').insertBefore(b,$('status'))});
+function matches(r){
+ const q=$('query').value.trim().toUpperCase(),f=$('filter').value;
+ return (!f||f===r.restriction||f===r.review_disposition)&&(!q||r.connector_position===q||r.signal_name.includes(q)||r.related_finding_ids.includes(q)||r.pair_id?.includes(q)||r.contact_id===q)
+ &&(mode!==2||r.restriction)&&(mode!==3||r.pair_id)&&(mode!==4||r.unit_id==='MAIN'||r.unit_id.startsWith('GND')||r.connector_position==='D37')
+}
+function selectUnit(uid,k=null){current=units.find(u=>u.unit_id===uid);selected=pins().find(r=>r.connector_position===k)||null;render()}
+function makeButton(text,fn,cls='entry'){let b=document.createElement('button');b.className=cls;b.innerHTML=text;b.onclick=fn;return b}
+function render(){
+ $('status').textContent=data?'Local dataset  /  699 contacts':'Summary  /  Load architecture.json for pins';
+ [...$('modes').querySelectorAll('button')].forEach((b,i)=>b.classList.toggle('active',i===mode));
+ let q=$('query').value.trim().toUpperCase(),g=$('group').value;
+ let result=pins().filter(matches),show=units.filter(u=>(!g||family(u)===g)&&
+ (mode!==2||u.restricted_contact_count)&&(mode!==3||u.differential_pair_count)&&
+ (mode!==4||u.unit_index<=7)&&
+ ((!$('filter').value&&(!q||[u.display_identifier,u.unit_id,u.functional_name].some(s=>s.toUpperCase().includes(q))))||result.some(r=>r.unit_id===u.unit_id)));
+ let matchesHere=result.filter(r=>show.some(u=>u.unit_id===r.unit_id));
+ let list=$('list');list.replaceChildren();
+ $('count').textContent=show.length+' units'+(data?'  /  '+matchesHere.length+' matching contacts':'');
+ let prev='';
+ show.forEach(u=>{if(prev!==family(u)){let h=document.createElement('h3');h.textContent=prev=family(u);list.append(h)}
+ list.append(makeButton('<small>'+u.physical_contact_count+'</small><strong>'+u.display_identifier+'</strong> '+esc(u.functional_name),()=>selectUnit(u.unit_id),'entry'+(current===u?' active':'')))});
+ $('actions').hidden=!current||!data;
+ let v=$('view');v.replaceChildren();v.className='';
+ $('title').textContent=current?current.display_identifier+'  /  '+current.functional_name:buttons[mode]+'  ·  '+show.length+' units';
+ if(current&&data){draw(current);inspect(current);return}
+ let cards=document.createElement('div');cards.id='cards';v.append(cards);
+ if(!data){let tip=document.createElement('div');tip.className='well';tip.textContent='Controlled labels stay local. Load the matching architecture.json to inspect pin drawings and evidence.';v.prepend(tip)}
+ for(let u of current?[current]:show){
+  let s=mappings[u.unit_index-1],n=u.physical_contact_count,h=u.restricted_contact_count;
+  let card=makeButton('<div class="row"><strong>'+u.display_identifier+'</strong><small>PAGE '+s.page+'</small></div><b>'+esc(u.functional_name)+'</b><small>'+n+' pins · '+u.differential_pair_count+' pairs · '+h+' isolated</small><div class="meter"><i style="width:'+((n-h)*2)+'%"></i><em style="width:'+(h*2)+'%"></em></div><small>'+u.proposed_width_mm+' × '+u.proposed_height_mm+' mm</small>',()=>selectUnit(u.unit_id),'card');
+  cards.append(card)
+ }
+ if(!show.length)cards.textContent='No matching units.';
+ if(current){inspect(current);return}
+ let a=meta.audit,t=$('detail');
+ t.innerHTML='<h2>Jetson AGX Orin 64GB</h2><div class="sub">Commercial module · one reference</div><div class="well"><b>'+a.unique+' / '+a.official+' contacts</b><p>'+a.pairs+' adjacent pairs · '+a.units+' units<br>'+a.duplicates+' duplicates · '+a.unassigned+' missing<br>'+a.isolated+' isolated · '+a.findings+' findings</p></div><div class="warn">Gate 8 closed · no connections</div>';
+ if(data&&(q||mode>1||$('filter').value||g)){
+  t.innerHTML+='<h3>Matching contacts</h3>';
+  matchesHere.sort((a,b)=>Number(b.connector_position===q)-Number(a.connector_position===q)).forEach(r=>t.append(makeButton('<strong>'+r.connector_position+'</strong> '+esc(r.signal_name),()=>selectUnit(r.unit_id,r.connector_position))))
+ }else{
+  t.innerHTML+='<h3>Review dispositions</h3>'+Object.entries(meta.dispositions).map(([k,n])=>'<div class="row"><small>'+short(k)+'</small><b>'+n+'</b></div>').join('')+'<h3>Engineering findings</h3>'+findings(meta.findings)
+ }
+}
+function findings(items){return items.map(f=>'<details><summary>'+f.finding_id+' · '+f.severity+' · '+esc(f.affected_field)+'</summary><p>'+esc(f.recommended_correction)+'</p><small>'+esc(f.source_reference)+'</small></details>').join('')}
+function inspect(u){
+ let s=mappings[u.unit_index-1],d=$('detail'),r=selected;
+ d.innerHTML='<h2>'+esc(u.functional_name)+'</h2><p>'+esc(u.functional_description)+'</p><div class="well"><b>'+u.display_identifier+' · '+u.physical_contact_count+' pins · '+u.differential_pair_count+' pairs</b><br>'+u.proposed_width_mm+' × '+u.proposed_height_mm+' mm<br>'+u.left_pin_count+' left / '+u.right_pin_count+' right<br>'+u.restricted_contact_count+' isolated<br>Page '+s.page+' · '+esc(s.target_sheet.split('/').pop().slice(0,-10).replaceAll('_',' '))+'</div>';
+ if(r){
+ let pair=pairs().find(p=>p.pair_id===r.pair_id);
+ d.innerHTML+='<h3>Contact ownership</h3><h2>'+esc(r.connector_position)+' · '+esc(r.signal_name)+'</h2><p>'+r.candidate_pin_side+' · '+r.candidate_pin_order+' / '+esc(r.band)+'</p><div class="warn">'+esc(r.restriction||'PLANNING ONLY')+'<br>Connection denied</div><p>Candidate '+esc(r.candidate_pin_type)+'<br>'+esc(short(r.review_disposition))+'</p><small>'+esc(r.review_reason)+(r.review_proposal?' · proposed '+esc(r.review_proposal):'')+'</small>';
+ if(pair){d.innerHTML+='<h3>Physical pair</h3><b>'+esc(pair.controller)+' · '+esc(pair.direction_status)+'</b><br>';for(let key of ['positive','negative']){let pos=pair[key].slice(9);d.append(makeButton(key+' '+pos,()=>selectUnit(u.unit_id,pos),'mate'))}
+ d.insertAdjacentHTML('beforeend','<p><code>'+esc(pair.alternatives)+'</code></p>')}
+ let src=Object.entries(JSON.parse(r.source_reference)).map(([key,v])=>'<p><b>'+key+'</b> '+esc(v.join(' · '))+'</p>').join('');
+ d.insertAdjacentHTML('beforeend','<h3>Source references</h3>'+src+'<details><summary>Alternate records</summary><code>'+esc(r.alternate_function_reference)+'</code></details><h3>Findings</h3>'+findings(meta.findings.filter(f=>r.related_finding_ids.includes(f.finding_id))))
+ }else if(data){
+ d.innerHTML+='<h3>Inspect a contact</h3><small>Click a pin or select a row. Drag to pan and scroll to zoom.</small>';
+ pins().filter(r=>r.unit_id===u.unit_id&&matches(r)).forEach(r=>d.append(makeButton('<strong>'+r.connector_position+'</strong> '+esc(r.signal_name),()=>selectUnit(u.unit_id,r.connector_position))))
+ }
+ d.scrollTop=0
+}
+function draw(u){
+ const v=$('view'),w=u.proposed_width_mm,h=u.proposed_height_mm;
+ v.className='drawing';
+ const body=['<rect width="'+w+'" height="'+h+'" rx=".5" fill="#fff" stroke="#1c4157" stroke-width=".25"/>',
+ '<rect width="'+w+'" height="8" fill="#173c55"/>',
+ '<text x="2" y="3.4" font-size="2.05" font-weight="bold" fill="white">'+u.display_identifier+' · '+u.unit_id+'</text>',
+ '<text x="2" y="6.3" fill="#a2ded6" font-size="1.45">'+u.physical_contact_count+' PINS / '+u.restricted_contact_count+' HELD</text>'];
+ const prev={};
+ pins().filter(r=>r.unit_id===u.unit_id).forEach(r=>{
+  const l=r.candidate_pin_side==='left',sg=l?1:-1,x=l?0:w,y=r.y_mm,anchor=l?'start':'end',active=selected&&(selected===r||selected.pair_id&&selected.pair_id===r.pair_id);
+  const color=r.review_disposition==='BLOCKED'?'#b52c30':r.restriction?'#a85511':'#116c67',sym=r.review_disposition==='BLOCKED'?'■':r.restriction?'◆':'●';
+  const start=prev[sg],sep=start&&y-start>3;prev[sg]=y;
+  let reach=Math.max(8,r.display_name.length*1.16+4),fill=active?'#98dcf0':r.restriction?'#fff3de':'#fff';
+  const fade=(!matches(r)&&!active&&(mode>1||$('filter').value||$('query').value))?.42:1;
+  body.push(`<g class="pin" data-pos="${r.connector_position}" tabindex="0" role="button" opacity="${fade}" aria-label="${r.connector_position} ${esc(r.signal_name)}"><title>${esc(r.band+' / '+r.restriction+' / '+r.review_disposition)}</title>
+  <rect x="${l?.32:w-reach-.32}" y="${y-1.12}" width="${reach}" height="2.24" fill="${fill}"/>
+  <path d="M${r.x_mm} ${y} H${x}" stroke="${active?'#00729d':'#27495c'}" stroke-width=".17"/>
+  <circle cx="${r.x_mm}" cy="${y}" r=".24" fill="#28475a"/>
+  <text x="${x-2.54*sg}" y="${y-.44}" text-anchor="middle" font-size="1.48" fill="#214159">${r.connector_position}</text>
+  <text x="${x+sg*1.6}" y="${y+.54}" font-size="1.55" text-anchor="middle" fill="#142f44">${esc(r.display_name)}</text>
+  <text x="${x+sg*.75}" y="${y+.46}" font-size="1.1" fill="${color}" text-anchor="middle">${sym}</text>
+  ${r.pair_polarity==='P'?`<path d="M${x-5.6*sg} ${y} h${-.6*sg} v2.54 h${.6*sg}" stroke="#007e97" fill="none" stroke-width=".23"/>`:''}
+  ${sep?`<path d="M${x+sg*.7} ${y-2.54} h${sg*(w/2-1.4)}" stroke="#90a9b8" stroke-width=".16"/>`:''}</g>`)
+ });
+ home=[-8,-2,w+16,h+4];box=[...home];
+ v.innerHTML='<svg id="scene" xmlns="http://www.w3.org/2000/svg" font-family="monospace" viewBox="'+box.join(' ')+'">'+body.join('')+'</svg>';
+ const svg=$('scene');
+ svg.querySelectorAll('.pin').forEach(el=>{let go=()=>{if(!clickGuard)selectUnit(u.unit_id,el.dataset.pos)};el.onclick=go;el.onkeydown=e=>{if(e.key==='Enter')go()}});
+ svg.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?1.16:.86)};svg.onpointerdown=e=>{clickGuard=false;drag=[e.clientX,e.clientY,box[0],box[1]]};
+ svg.onpointermove=e=>{if(!drag||!e.buttons)return;let f=svg.getScreenCTM().a,dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.abs(dx)+Math.abs(dy)>3){clickGuard=true;svg.setPointerCapture(e.pointerId);box[0]=drag[2]-dx/f;box[1]=drag[3]-dy/f;apply()}};
+ svg.onpointerup=()=>{drag=null}
+}
+function apply(){$('scene').setAttribute('viewBox',box.join(' '))}
+function zoom(f){if(box[2]*f<home[2]/10||box[2]*f>home[2]*2)return;box=[box[0]+box[2]*(1-f)/2,box[1]+box[3]*(1-f)/2,box[2]*f,box[3]*f];apply()}
+$('fit').onclick=()=>{box=[...home];apply()};$('more').onclick=()=>zoom(.8);$('less').onclick=()=>zoom(1.25);
+for(let id of ['query','filter','group'])$(id).oninput=()=>{current=null;selected=null;render()};
+$('file').onchange=async e=>{try{
+ const raw=await e.target.files[0].arrayBuffer(),hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',raw))].map(x=>x.toString(16).padStart(2,'0')).join('');
+ if(hash!==meta.digest)throw Error('digest');data=JSON.parse(new TextDecoder().decode(raw));$('modes').querySelector('button').click()
+ }catch(err){$('status').textContent='File rejected · use matching architecture.json'}};
+render()
+</script></body></html>
