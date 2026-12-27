@@ -134,3 +134,15 @@ all 699 positions and 93 physical pairs, 279 visible holds and 22 findings.
 Chromium and 37-page vector checks passed. All 128 tests passed including
 the 91 baseline tests. The native project remains unchanged. No physical
 tests or electrical release. Stopped at C02-A.
+
+## C02-V · Electrical qualification and connection policy · EXTRA HIGH · VERIFIED
+
+Started on clean work at f8fc2ed. Confirmed isolated KiCad 10.0.9, original
+hashes and the C02-A plan. Pushed verified checkpoints bdb69ba (policy),
+fba4be4 (candidate and mapping review) and e58040f (ERC and custom checks).
+The [review](../engineering/reviews/C02-V_ELECTRICAL_QUALIFICATION.md)
+and [reproduction guide](../hardware/pinmux/electrical_policy/README.md)
+cover 699 positions, 93 pairs and 279 retained isolations. Private policy
+builds matched byte for byte. All 146 repository tests passed. All 728
+synthetic policy outcomes matched. Measured 91 generic ERC cases. No
+production circuit, physical test or native edit. Stop at C02-V.

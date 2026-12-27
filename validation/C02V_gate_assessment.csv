@@ -1,0 +1,12 @@
+gate,scope,result,basis,release_condition
+5,Electrical classification,FAIL,40 revised candidates and 178 open reviews and 6 blocked types,Resolve conflicts and approve configured types with evidence
+6,Power and ground,PASS_WITH_RESTRICTIONS,294 direct terminals and one separate J62 path specified only,Demonstrate every return and supplied rail plus voltage sequence and actual resistor
+7,Preliminary organization,PASS_WITH_RESTRICTIONS,699 contacts and 93 pairs conserved in 30 visible units,Keep 279 positions isolated and deny wiring
+8,Native generation,FAIL,Restrictions modeled but no independent generator or complete isolation proof,Separate assignment and verified isolation and native type controls
+9,Footprint,INSUFFICIENT_EVIDENCE,No verified mating geometry or orientation,Obtain approved mating drawings and check reference alignment
+10,Electrical implementation,FAIL,No connection permissions or validated circuit,Resolve type and variant and mode holds then verify actual hardware design
+A,Non-electrical architecture,PASS_WITH_RESTRICTIONS,Existing C02-A planning material alone,Maintain visibility and hold enforcement
+B,Restricted native preview,INSUFFICIENT_EVIDENCE,ERC and XML alone can miss forbidden wiring,Qualify source inspection and preview containment on generic fixtures before authorization
+C,Production electrical symbol,FAIL,Gate 5 and Gate 8 unresolved,Review all types and validate resulting library independently
+D,Schematic integration,FAIL,Gate 10 unresolved and production netlist absent,Verify approved circuits and real connectivity separately
+E,Physical connector footprint,INSUFFICIENT_EVIDENCE,Gate 9 unresolved,Controlled drawings and orientation evidence required

@@ -1,0 +1,18 @@
+scope,findings,remaining_evidence,enforcement
+Clock pair E26 E27,A06V-001,Corrected C7 directions by mode and state plus termination,Hold both legs and prohibit drive
+A61,A06V-002,Configured buffer and POR bias and powered-off limits,No driver or pull assignment
+D37,A06V-003,Current FAB limits and actual loaded voltage interval and transient margin,Optional input held
+J60,A06V-004,SC7 and POR buffer direction by state,No carrier drive
+L52,A06V-005 A06V-017,Output stage and shutdown timing and off-state load,No inferred push-pull or added bias
+L55,A06V-006 A06V-013 A06V-017,Shared assertion and worst-case sink and sequence evidence,Forbid active high and additional pull-up
+J62,A06V-007,Native connectivity and fitted resistor inspection,Require sole 0 ohm path to GND
+Commercial exclusions,A06V-008 A06V-009 A06V-018,Source wire inspection and variant regression,Keep all 37 open and six old aliases unavailable
+Presence and IDs,A06V-018,Chosen carrier topology and graph including internal paths,No active drive or short across loop
+Pinmux,A06V-010 A06V-011 A06V-022,Corrected choices and named ranges plus qualified BSP,Keep 55 template values quarantined
+Management,A06V-012,Timing and role evidence for MDC and MDIO,Two project rate edges removed and regression required
+Modes and power states,A06V-014 A06V-015 A06V-016 A06V-017,Buffer choices pulls parent conditions off-state and power fault matrix,No release from generic ERC compatibility
+Mechanical,A06V-019,Supported mating drawings and validated view transform,No footprint
+Production variant,A06V-020,Commercial ordering code FAB PCNs and BSP applicability,No production release
+SPI,A06V-021,NVIDIA resolution of diagram versus table,Preserve contact mapping and hold wiring
+Native preview,C02-V,Fail-closed source checks for wired NC and hidden or suppressed violations,No native generation
+Physical implementation,C02-V,Approved electrical definition and real connectivity and physical validation,No release or manufacturing

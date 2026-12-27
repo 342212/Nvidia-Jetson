@@ -8,6 +8,11 @@ A06-C · REV-A · preliminary evidence for independent A06-V review
 
 ## Rebuild locally
 
+The current build incorporates the [C02-V management correction](../../../engineering/reviews/C02-V_ELECTRICAL_QUALIFICATION.md#association-changes).
+It produces 3,417 links. Preserve private snapshots before refreshing.
+For the historical A06-V inputs pinned by C02-A, use the
+[isolated baseline procedure](../electrical_policy/README.md#rebuild).
+
 The original spreadsheets, populated contact tables, database and viewer payload
 remain local under the [source handling policy](../../../documentation/nvidia/A05R2_EMBEDDED_FILES.md#retention).
 The tracked inputs are the [schema](schema.sql), [rules](../../../scripts/generation/connector_rules.py),

@@ -11,3 +11,14 @@ Verified for planning only. No electrical decision or native release.
 
 Index future records from engineering/decisions/ here with their date,
 rationale, supporting evidence and review status.
+
+## C02-V · 2026-12-27 · Commercial electrical review overlay
+
+Use the existing physical inventory with [separate policy records](hardware/pinmux/electrical_policy/README.md).
+The [candidate decisions](engineering/reviews/C02-V_PIN_TYPE_DECISIONS.md)
+document NVIDIA evidence, the 37 commercial open positions, the separate
+J62 obligation and two presence terminals. Correct the two management
+rate links in the generator. Preserve the SPI discrepancy for NVIDIA.
+[Measured ERC behavior](engineering/reviews/C02-V_CONNECTION_RESTRICTIONS.md#measured-erc-behavior)
+requires separate source and graph checks. Verified review only. No
+native generation, electrical integration or production approval.

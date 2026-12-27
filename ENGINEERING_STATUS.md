@@ -57,6 +57,14 @@ one owner. All 93 physical pairs stay adjacent. All 279 restricted positions
 remain isolated, including 55 extra quarantines. The 128 software tests
 passed. Native generation remains blocked. No subsystem is in progress.
 
+[C02-V](engineering/reviews/C02-V_ELECTRICAL_QUALIFICATION.md) is VERIFIED
+for electrical review and synthetic policy checks only. The
+[policy](hardware/pinmux/electrical_policy/README.md) retains 279 isolations
+and all historical findings. It records 40 revised candidate types, 178
+pending classifications and six blocks. The two incorrect Ethernet management
+links were removed. All 146 tests passed. The [gate assessment](validation/C02V_gate_assessment.csv)
+withholds both restricted native preview and production release.
+
 No design has been approved, physically tested or released.
 Resolve [open risks](engineering/risks/INITIAL_RISK_REGISTER.csv)
 before affected decisions. Use the [exact version checks](VALIDATION.md)
