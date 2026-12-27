@@ -1,12 +1,13 @@
 # Current task
 
-**A06-V · Independent module connector engineering review · EXTRA HIGH · VERIFIED**
+**C02-A · Professional multi-unit symbol architecture · EXTRA HIGH · VERIFIED**
 
-[Review](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md) complete on
-the A06-C snapshot at df22b38. All 699 IDs and 93 pair memberships agree.
-The [findings](../validation/A06V_findings.csv) and [gate decisions](../engineering/reviews/A06-V_SYMBOL_READINESS.md)
-withhold electrical and native release. No subsystem is in progress.
+The [recovery and acceptance review](../engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md)
+records 30 proposed units, 699 unique positions, 93 adjacent pairs and
+279 isolated contacts on 20 existing sheets. Verification covers planning
+and software only. No native change, electrical approval or active task.
 
-A05 remains BLOCKED. A05-R3 is REVIEW_REQUIRED. A06-P, A06-C and A07-P
-remain VERIFIED in their limited scopes. Full A06 and A07 remain NOT_STARTED.
-Stop after A06-V.
+[A06-V restrictions](../engineering/reviews/A06-V_SYMBOL_READINESS.md) remain
+in force. A05 is BLOCKED. A05-R3 is REVIEW_REQUIRED. A06-P, A06-C, A06-V and
+A07-P retain their limited scopes. Full A06 and A07 remain NOT_STARTED.
+Stop after C02-A.

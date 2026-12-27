@@ -1,12 +1,13 @@
 # Next execution
 
-No task is assigned. A separate **C02-A preliminary symbol organization plan**
-is feasible under [gate 7](../engineering/reviews/A06-V_SYMBOL_READINESS.md).
-Limit that work to grouping, ownership, visible exceptions and proposed tests.
-No native generation, footprint, connections or lane allocation.
+No further task is assigned. Recommend a separately authorized independent
+review of the [pin-type proposals and exclusion rules](../engineering/reviews/A06-V_SYMBOL_READINESS.md)
+against the [hold schedule](../engineering/architecture/symbol/C02A_SELECTED_ARCHITECTURE.md#hold-schedule).
+Determine how unresolved contacts, mandatory paths and no-connect rules
+must be enforced before any native generation. Gate 8 remains failed.
 
-Keep [critical holds](../engineering/reviews/A06-V_CRITICAL_FINDINGS.md)
-and [link corrections](../validation/A06V_findings.csv) open for separate review.
-For a rerun use the [controlled replay procedure](../engineering/reviews/A06-V_INDEPENDENT_REVIEW.md#reproduction-and-validation).
+Use the [private rebuild procedure](../engineering/architecture/symbol/README.md)
+if the populated evidence is missing. Preserve the [critical holds](../engineering/reviews/A06-V_CRITICAL_FINDINGS.md)
+and [link corrections](../validation/A06V_findings.csv) pending separate review.
 Full A06 depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
 and [change notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).

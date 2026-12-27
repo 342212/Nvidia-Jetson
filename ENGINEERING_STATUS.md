@@ -42,8 +42,7 @@ when the controlled database is absent.
 independent review only. The 699 commercial identities and 93 pair memberships
 agree. The [22 findings](validation/A06V_findings.csv) include six blocked
 pin types. [Gates 5, 8 and 10 fail](engineering/reviews/A06-V_SYMBOL_READINESS.md).
-Gate 9 lacks evidence. Only preliminary organization can proceed on separate
-assignment. No type, connection, footprint or manufacturing release.
+Gate 9 lacks evidence. No type, connection, footprint or manufacturing release.
 
 [A07-P](engineering/reviews/A07-P_STRUCTURE_REPORT.md) is VERIFIED for
 organization only. The [native project](hardware/kicad/ORION-X64.kicad_pro)
@@ -51,7 +50,14 @@ and [50-page schematic](documentation/architecture/ORION-X64_Schematic_Structure
 contain no electrical implementation. ERC found no violations. DRC retains
 one expected missing-outline error. Full A07 still requires A03 and A06.
 
-No design has been
-approved, physically tested or released. Resolve [open risks](engineering/risks/INITIAL_RISK_REGISTER.csv)
+[C02-A](engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md) is VERIFIED
+for preliminary organization under Gate 7. The [plan](engineering/architecture/symbol/README.md)
+maps one U1 to 30 units on 20 existing sheets. All 699 contacts have exactly
+one owner. All 93 physical pairs stay adjacent. All 279 restricted positions
+remain isolated, including 55 extra quarantines. The 128 software tests
+passed. Native generation remains blocked. No subsystem is in progress.
+
+No design has been approved, physically tested or released.
+Resolve [open risks](engineering/risks/INITIAL_RISK_REGISTER.csv)
 before affected decisions. Use the [exact version checks](VALIDATION.md)
 before engineering work. The default system KiCad is 9.0.2.

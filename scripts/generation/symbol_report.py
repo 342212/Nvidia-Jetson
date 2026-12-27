@@ -266,7 +266,18 @@ def inspect(path, plan, detailed):
                 raise ValueError(("missing source annotation", i+1))
             if h*scale > 642 or (w+16)*scale > 720:
                 raise ValueError("drawing outside reserved area")
-            markers = [g for g in page.get_drawings() if g["fill"] and
+            sheet = plan["unit_sheet_mapping"][i-7]
+            if (f"SHEET   /   {sheet['page']}     {u['primary_subsystem']}" not in text
+                    or Path(sheet["target_sheet"]).stem.replace("_", " ") not in text
+                    or u["functional_description"] not in text):
+                raise ValueError(("unit annotation", i+1))
+            drawings = page.get_drawings()
+            brackets = [g["rect"] for g in drawings if abs((g["width"] or 0)-1.3) < .01
+                        and abs(g["rect"].height-2.54*scale) < .01]
+            if len(brackets) != u["differential_pair_count"]:
+                raise ValueError(("pair brackets", i+1))
+            checked_pairs += len(brackets)
+            markers = [g for g in drawings if g["fill"] and
                        abs(g["rect"].width-.65*scale) < .01 and abs(g["rect"].height-.84*scale) < .01]
             if len(markers) != len(rows):
                 raise ValueError(("missing pin marker", i+1))
@@ -277,9 +288,16 @@ def inspect(path, plan, detailed):
                     raise ValueError(("restriction color", i+1))
                 isolated += expected != TEAL
                 blocked += expected == RED
-                checked_pairs += r["pair_polarity"] == "P"
                 y = 453+(r["y_mm"]-h/2)*scale
-                x = 403+(-1 if r["candidate_pin_side"] == "left" else 1)*w*scale/2
+                sign = 1 if r["candidate_pin_side"] == "left" else -1
+                x = 403-sign*w*scale/2
+                box = marker["rect"]
+                if (abs((box.x0+box.x1)/2 - (x+sign*.825*scale)) > .01
+                        or abs((box.y0+box.y1)/2-y) > .01):
+                    raise ValueError(("misplaced restriction", i+1))
+                if r["pair_polarity"] == "P" and not any(
+                        abs(b.x0-(x-sign*6.08*scale)) < .01 and abs(b.y0-y) < .01 for b in brackets):
+                    raise ValueError(("misplaced pair bracket", i+1))
                 for key, offset in (("connector_position", -.42), ("display_name", .5)):
                     if not any(word == r[key] and a < 760 and abs((a if x < 403 else end)-x) < 6*scale
                                and abs(bottom-y-offset*scale) < .65*scale
@@ -309,6 +327,10 @@ def render(plan, public, private, stage):
         count = result["contacts"]
         if populated and count != 699:
             raise ValueError("PDF coverage")
+    with fitz.open(stage / (TITLE+".pdf")) as summary, fitz.open(private / (TITLE+".pdf")) as detail:
+        for i, page in enumerate(summary):
+            if page.get_pixmap().samples != detail[i].get_pixmap().samples:
+                raise ValueError(("summary rendering mismatch", i+1))
     return dict(summary_vector_pages=summary_pages, detailed_vector_pages=result["pages"],
                 unit_pages=result["pages"]-summary_pages, rendered_isolations=result["isolated"],
                 rendered_blocks=result["blocked"], rendered_pairs=result["pairs"],

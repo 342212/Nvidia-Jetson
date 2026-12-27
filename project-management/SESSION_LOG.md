@@ -121,3 +121,16 @@ All 699 identities and 93 physical memberships agree. The register separates
 22 findings from contact matching. Detected 25/25 mutations. All 89 baseline
 and two new tests passed. No physical tests or native edits. Await separate
 assignment. Do not infer release from review completion.
+
+## C02-A · Recovered multi-unit architecture · EXTRA HIGH · VERIFIED
+
+Resumed on work from eba0ca4. Preserved the original files and private
+outputs with hashes before edits. Verified checkpoints bdb7e0b for recovery,
+0b8b713 for the viewer and reports, and 5cc4df1 for automated tests on
+remote work. See the [recovery ledger](../engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md)
+and [reproduction steps](../engineering/architecture/symbol/README.md).
+The ownership JSON is unchanged. Verified 30 units on 20 existing sheets,
+all 699 positions and 93 physical pairs, 279 visible holds and 22 findings.
+Chromium and 37-page vector checks passed. All 128 tests passed including
+the 91 baseline tests. The native project remains unchanged. No physical
+tests or electrical release. Stopped at C02-A.

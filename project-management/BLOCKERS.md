@@ -83,3 +83,12 @@ the SPI figure, selected modes, sequencing and generic DC applicability.
 Correct management-line traceability under a separate task. Require exact
 module/FAB and BSP evidence, NVIDIA clarifications and controlled mating
 drawings before the affected releases. Gate 7 permits planning only.
+
+## C02-A · Preliminary architecture verified
+
+No planning blocker. [Gate 8 remains failed](../engineering/reviews/A06-V_SYMBOL_READINESS.md).
+The six blocked classifications, 40 recommended changes, 178 reviews and 55
+additional quarantines require explicit disposition and enforcement. The
+[release conditions](../engineering/reviews/C02-A_SYMBOL_ARCHITECTURE_REVIEW.md#remaining-release-conditions)
+retain variant, pinmux, electrical and mating evidence gaps. No implementation
+or purchasing authority.
