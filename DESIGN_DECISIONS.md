@@ -22,3 +22,11 @@ rate links in the generator. Preserve the SPI discrepancy for NVIDIA.
 [Measured ERC behavior](engineering/reviews/C02-V_CONNECTION_RESTRICTIONS.md#measured-erc-behavior)
 requires separate source and graph checks. Verified review only. No
 native generation, electrical integration or production approval.
+
+## C02-S · 2026-12-28 · Preserve source evidence independently
+
+Keep source attachment findings when XML drops a connection or ERC is clean.
+[Native evidence](engineering/reviews/C02-S_ERC_EVIDENCE.md) demonstrates
+both cases. Reject stale runs and withhold electrical qualification on
+unsupported semantics. This is a verification method decision only.
+Gate 8 remains failed pending separate review.

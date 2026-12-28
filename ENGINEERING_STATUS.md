@@ -69,3 +69,10 @@ No design has been approved, physically tested or released.
 Resolve [open risks](engineering/risks/INITIAL_RISK_REGISTER.csv)
 before affected decisions. Use the [exact version checks](VALIDATION.md)
 before engineering work. The default system KiCad is 9.0.2.
+
+[C02-S](engineering/reviews/C02-S_SOURCE_VERIFICATION.md) is VERIFIED for
+software and synthetic fixtures. KiCad 10.0.9 loaded all 57 cases and all
+expectations matched. Repository discovery passed 119 tests. The same 46
+controlled tests skipped before and after C02-S. Production remains
+structurally inspected only with 50 empty pages. Gate 8 remains failed.
+See [independent review needs](engineering/reviews/C02-S_VERIFICATION_LIMITATIONS.md).

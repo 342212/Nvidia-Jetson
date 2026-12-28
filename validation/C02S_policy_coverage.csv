@@ -1,0 +1,13 @@
+policy,fixture_ids,cases,scope,matched
+CONDITIONAL_CONNECTION,F42,1,Synthetic topology only,True
+ELECTRICAL_BLOCKED,F41,1,Synthetic topology only,True
+FIRMWARE_DEPENDENT,F42,1,Synthetic topology only,True
+INTERNAL_CONNECTION,F54,1,Synthetic topology only,True
+MODE_DEPENDENT,F42,1,Synthetic topology only,True
+MUST_CONNECT,F37,1,Synthetic topology only,True
+MUST_CONNECT_GROUND,F36,1,Synthetic topology only,True
+MUST_CONNECT_SUPPLY,F06,1,Synthetic topology only,True
+MUST_CONNECT_THROUGH_COMPONENT,F15 F16 F17 F18 F39,5,Synthetic topology only,True
+MUST_REMAIN_UNCONNECTED,F01 F02 F03 F04 F05 F24 F32 F46 F53,9,Synthetic topology only,True
+OPTIONAL_CONNECTION,F48,1,Synthetic topology only,True
+REVIEW_HOLD,F42,1,Synthetic topology only,True
