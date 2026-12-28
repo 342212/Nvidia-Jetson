@@ -1,0 +1,18 @@
+{
+  "first": {
+    "Inspection.kicad_sym": "1b977cd54219466563e969b6f1a7ebe005867ebe4c0fa655c9ea5dcbe5571307",
+    "Preview.kicad_pro": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "Preview.kicad_sch": "14a2ced5236765e2e4f502b6a94999aa5af66fc9514957e2758f282bbc6ed690",
+    "sym-lib-table": "1177bec8e949c4e12328c66df6639ded285109bc066b8662f77803778af94042"
+  },
+  "identical": true,
+  "inventory": "ac663822609de422b3d4f1dc44748057bcb56a97722139b8f74476f5a772a1b5",
+  "qualifying_capture": "957090b472e4548f604889b811978a71f06d71efe0b6c1076854b07643455f3c",
+  "scope": "Native source bytes",
+  "second": {
+    "Inspection.kicad_sym": "1b977cd54219466563e969b6f1a7ebe005867ebe4c0fa655c9ea5dcbe5571307",
+    "Preview.kicad_pro": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "Preview.kicad_sch": "14a2ced5236765e2e4f502b6a94999aa5af66fc9514957e2758f282bbc6ed690",
+    "sym-lib-table": "1177bec8e949c4e12328c66df6639ded285109bc066b8662f77803778af94042"
+  }
+}

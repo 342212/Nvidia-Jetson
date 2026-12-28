@@ -58,6 +58,14 @@ def inspect(model, libraries, policy):
                               ("alternates", "ALTERNATE_CHANGE"), ("style", "STYLE_CHANGE")):
                 if a[n][key] != b[n][key]:
                     issue(rule, "Pin "+n+" differs in "+key, number=n)
+    # A declared unit schedule is an inventory, not just a selection filter.
+    representatives = {s["ref"]: s for s in model["symbols"]}
+    for ref, spec in policy.get("symbols", {}).items():
+        for unit in sorted(set(spec.get("units", []))):
+            if ref in representatives and (ref, unit) not in seen:
+                model["findings"].append(diagnostic(
+                    representatives[ref], "UNPLACED_UNIT", f"{ref} lacks required unit {unit}",
+                    "Check every placement against the declared inventory"))
     for pin in model["objects"]:
         if pin["kind"] == "pin" and pin["selected"]:
             model["findings"].append(diagnostic(pin, "ALTERNATE_SELECTED", pin["selected"],

@@ -1,0 +1,11 @@
+id,priority,fixtures,expected,before,implementation,correction,regression,after
+SV01,P0,P_driver_dnp R_dnp_return,Fitted external peer,Strict grid success on DNP destination,pin_policy_checker.py,Exclude virtual NC same-reference and unpopulated peers from positive proof,test_unpopulated_endpoints,MANDATORY_OPEN WRONG_DESTINATION
+SV02,P0,E_value,Value identity across channels,Strict grid success on altered XML value,reconcile.py,Compare component value to instance property,test_altered_component_value,NETLIST_ONLY_DISCREPANCY
+SV03,P0,G_duplicate,Withhold on repeated conductor,Strict grid success,connectivity_graph.py,Index undirected endpoint pair within sheet,test_duplicate_segment,DUPLICATE_SEGMENT
+SV04,P1,R_junction_stub,Reject open secondary branch,Source success despite stub,pin_policy_checker.py,Count strap wire incidence and free tails,test_loose_strap,RESISTOR_BYPASS
+SV05,P2,I_unplaced,All scheduled units present,Membership checked only for placed units,library_integrity.py,Check reverse inventory difference,test_required_units,UNPLACED_UNIT
+SV06,P2,G_bare_pin,Unresolved pin at segment interior,Source merged pin with unsplit trunk,connectivity_graph.py,Require explicit junction or split for pin contact,test_interior_pin,UNSPLIT_BRANCH
+SV07,P2,G_conflict,Competing same-page labels unresolved,Source success,connectivity_graph.py,Compare local and global net names per sheet,test_label_conflict,CONFLICTING_LABELS
+SV08,P2,U_wire_field U_lib_field,Reject unknown electrical semantics,Source success despite native rejection,schematic_reader.py,Inspect nested wire and embedded symbol keys,test_unknown_semantics,UNSUPPORTED_FEATURE
+SV09,P2,U_dynamic_power,Unresolved dynamic reference,Literal interpolation treated as global power name,schematic_reader.py,Reject missing or interpolated supply values,test_unknown_semantics,UNSUPPORTED_FEATURE
+SV10,P2,H_distributed H_common,Distinguish missing page evidence from foreign identity,Identity change reported on native projection,reconcile.py,Identify exact single-page UUID subset and retain hold,test_distributed_uuid_coverage,REVIEW_REQUIRED with terminal mismatch retained for H_common

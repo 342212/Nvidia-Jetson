@@ -1,0 +1,20 @@
+id,scope,assessment,evidence,preview_relevance,condition
+A,Generic multi-unit verification,PASS_WITH_RESTRICTIONS,L_base and eight mutations,Direct,Use frozen grammar and independent inventory with full evidence
+B,Restricted module preview,INSUFFICIENT_EVIDENCE,C02-V Gate 8 and H_common,Direct,Require independently evaluated containment generator and separate approval
+C,Production implementation,FAIL,C02-V Gates 5 8 9 10,Excluded,Resolve all hardware and electrical holds
+S01,Bus expansion aliases and entries,DETECTED_UNSUPPORTED,U_bus U_alias U_entry,Excluded,Reject every bus object
+S02a,Simple global power,SUPPORTED_WITH_RESTRICTIONS,U_global_supply,Excluded,Static names only and no proof of drive
+S02b,Hidden local and dynamic supplies,DETECTED_UNSUPPORTED,U_hidden_supply U_local_supply U_dynamic_power,Direct,No hidden or implicit supply
+S03a,Duplicate overlapping and ambiguous conductors,DETECTED_UNSUPPORTED,G_duplicate G_overlap G_anchored_cross G_unsplit G_zero G_bare_pin,Excluded,No conductive geometry
+S03b,Exact transforms,SUPPORTED_AND_VERIFIED,T00-T14,Direct,Require independently checked endpoints on grid
+S03c,Near contact native discrepancy,SUPPORTED_WITH_RESTRICTIONS,T15 T16 I_near,Direct,Reject native disagreement and enforce grid spacing
+S04a,Inheritance and alternate bodies,DETECTED_UNSUPPORTED,U_inherit U_style,Excluded,Single explicit body
+S04b,Interpolated labels and unknown fields,DETECTED_UNSUPPORTED,U_text U_field U_wire_field U_lib_field,Direct,Enforce closed input grammar
+S04c,Distributed and common pins,SUPPORTED_WITH_RESTRICTIONS,H_common H_distributed,Direct,No cross-sheet common pins and no reliance on partial UUIDs
+S05,ERC profile and exclusions,SUPPORTED_WITH_RESTRICTIONS,E_severity E_exclude,Direct,Require reviewed settings and unsuppressed evidence
+S06,Run provenance,SUPPORTED_WITH_RESTRICTIONS,H_stale E_config E_embedded E_xml E_erc E_stale_lib,Direct,Trust acquisition and compare all input hashes
+S07,XML projections,SUPPORTED_WITH_RESTRICTIONS,I_marker_wire I_dup I_nc_type I_unplaced,Direct,Preserve source checks independently of exports
+S08,Controlled regressions,SUPPORTED_AND_VERIFIED,C02SV_controlled_regressions.json,Direct,Use pinned authorized inputs only
+S09,Dynamic roles and internal ties,DETECTED_UNSUPPORTED,P_conditional P_software P_mode P_internal,Direct,Retain holds until independent evidence
+S10,Independent cases,SUPPORTED_WITH_RESTRICTIONS,C02SV_independent_results.csv,Direct,Finite software tests only
+S11,Empty production structure,SUPPORTED_AND_VERIFIED,validate_kicad_structure.py,Direct,Inspection only

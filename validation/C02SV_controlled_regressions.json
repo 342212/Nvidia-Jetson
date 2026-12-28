@@ -1,0 +1,377 @@
+{
+  "original_sources_sha256": {
+    "TB.pdf": "6b9fe50c2d00a4e3fc5354da9f703e8033ed031f21b7c07381a2d043d2bab83c",
+    "MUX.xlsm": "157112b28fd6c6ce5d1521a9ff0784518b549d74c384c834d7e5cc02fd84fc10",
+    "DS.pdf": "052d20bca6e86fe801c897eeb334959a8e847327300eee300ee8ccc8bf878e6f",
+    "DG.pdf": "ec8bdadfe7a534cfe7e8eb0cd3a4cf0a103a7df5f5b09b40a2e553c4fa7726a0",
+    "AN.pdf": "e056abab4bbd3f99732fc12834774778f1c4262b21bb068d78a1b5c6161805ac"
+  },
+  "private_snapshots_sha256": {
+    "history/source/hardware/pinmux/connector/orion_connector.sqlite": "5aec52cc8bb076f39e33d4137416432830af57e3d3ff944267c386658c493aff",
+    "current/hardware/pinmux/connector/orion_connector.sqlite": "178274c710fecbea1de0bec7a61f6d65a232e97c686678b441b3fe08050f1a51",
+    "history/review/baseline.json": "18aacaa73a2d8015601c60f273b939a71124452ce492dc052c29dfb253fdbebf",
+    "history/review/fields.json": "ebe62145d01b6b124ba5ccc4f464abd2790451fb550f2e953eceb0fe2fed8263",
+    "history/review/links.csv": "9668a91baed47ffcaf6f3d9dd1068f512807afe0b5ee40fadf7849420b6bff80",
+    "architecture/architecture.sqlite": "db2e0c1861b45478e991ab05f0edbb0f5232a733c90212bd70388f318ad18870",
+    "policy/electrical_policy.sqlite": "5e089abc0448faa4b776120be88036e10b4945fe1b8c0bc067fc2622b2c891a1"
+  },
+  "historical": "f8fc2ed3c808ab10c1b69c62b1ecfe1249e05839",
+  "corrected": "d1d1a337790e8afb215a5d7fc122393bff85b7c4",
+  "historical_links": 3419,
+  "corrected_links": 3417,
+  "pre_review": {
+    "before": {
+      "passed": 119,
+      "skipped": 46
+    },
+    "after": {
+      "passed": 165,
+      "skipped": 0
+    }
+  },
+  "controlled_tests": [
+    {
+      "test": "test_fixtures (test_connection_policy.ConnectionTests.test_fixtures)",
+      "requires": [
+        "C02V_POLICY"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_production_denied (test_connection_policy.ConnectionTests.test_production_denied)",
+      "requires": [
+        "C02V_POLICY"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_split_nc_requires_erc (test_connection_policy.ConnectionTests.test_split_nc_requires_erc)",
+      "requires": [
+        "C02V_POLICY"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_actual_domain (test_electrical_policy.PolicyTests.test_actual_domain)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_actual_links (test_electrical_policy.PolicyTests.test_actual_links)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_all_decisions (test_electrical_policy.PolicyTests.test_all_decisions)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_approval (test_electrical_policy.PolicyTests.test_approval)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_duplicate (test_electrical_policy.PolicyTests.test_duplicate)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_l52_direction_separate (test_electrical_policy.PolicyTests.test_l52_direction_separate)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_role_evidence (test_electrical_policy.PolicyTests.test_missing_role_evidence)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_source (test_electrical_policy.PolicyTests.test_missing_source)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_quarantine (test_electrical_policy.PolicyTests.test_quarantine)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_type_override (test_electrical_policy.PolicyTests.test_type_override)",
+      "requires": [
+        "C02V_POLICY",
+        "C02A_PLAN",
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_battery_grouping (test_symbol_architecture.ControlledTests.test_battery_grouping)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_changed_review (test_symbol_architecture.ControlledTests.test_changed_review)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_commercial_exclusion (test_symbol_architecture.ControlledTests.test_commercial_exclusion)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_connection (test_symbol_architecture.ControlledTests.test_connection)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_conservation (test_symbol_architecture.ControlledTests.test_conservation)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_direction_conflict (test_symbol_architecture.ControlledTests.test_direction_conflict)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_duplicate_owner (test_symbol_architecture.ControlledTests.test_duplicate_owner)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_empty_unit (test_symbol_architecture.ControlledTests.test_empty_unit)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_grid (test_symbol_architecture.ControlledTests.test_grid)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_ground_count (test_symbol_architecture.ControlledTests.test_ground_count)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_hidden_supply (test_symbol_architecture.ControlledTests.test_hidden_supply)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_industrial_supply (test_symbol_architecture.ControlledTests.test_industrial_supply)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_invalid_identifier (test_symbol_architecture.ControlledTests.test_invalid_identifier)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_invalid_target (test_symbol_architecture.ControlledTests.test_invalid_target)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_j62 (test_symbol_architecture.ControlledTests.test_j62)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_legacy_alias (test_symbol_architecture.ControlledTests.test_legacy_alias)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_loop_terminals (test_symbol_architecture.ControlledTests.test_loop_terminals)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_finding (test_symbol_architecture.ControlledTests.test_missing_finding)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_hold (test_symbol_architecture.ControlledTests.test_missing_hold)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_pair_source (test_symbol_architecture.ControlledTests.test_missing_pair_source)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_position (test_symbol_architecture.ControlledTests.test_missing_position)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_missing_source (test_symbol_architecture.ControlledTests.test_missing_source)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_overlap (test_symbol_architecture.ControlledTests.test_overlap)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_overlapping_sheets (test_symbol_architecture.ControlledTests.test_overlapping_sheets)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_pair_polarity (test_symbol_architecture.ControlledTests.test_pair_polarity)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_pair_separation (test_symbol_architecture.ControlledTests.test_pair_separation)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_pair_spacing (test_symbol_architecture.ControlledTests.test_pair_spacing)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_protocol_assignment (test_symbol_architecture.ControlledTests.test_protocol_assignment)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_reproducibility (test_symbol_architecture.ControlledTests.test_reproducibility)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_reserved_promotion (test_symbol_architecture.ControlledTests.test_reserved_promotion)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_sheet_escape (test_symbol_architecture.ControlledTests.test_sheet_escape)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_template_quarantine (test_symbol_architecture.ControlledTests.test_template_quarantine)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    },
+    {
+      "test": "test_unexpected_position (test_symbol_architecture.ControlledTests.test_unexpected_position)",
+      "requires": [
+        "C02A_REVIEW"
+      ],
+      "restored": true
+    }
+  ],
+  "policy_sweep_cases": 728
+}

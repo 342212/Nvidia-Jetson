@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engineering preview · Synthetic 699</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#edf2f6;color:#15304a;font:15px/1.5 system-ui,sans-serif}
+header{background:#112a42;color:white;display:flex;align-items:center;justify-content:space-between;padding:16px 3%;gap:1em;flex-wrap:wrap}
+b,small,code,th{font:600 12px/1.5 monospace;letter-spacing:.06em}
+header b{color:#8ce0db}header strong{font-size:21px;letter-spacing:-.04em;margin-right:16px}
+a{font-weight:600;color:#11616e;text-underline-offset:4px}
+header a{color:#d7e6f6;margin-right:20px;font-size:14px}
+aside{background:#fee7d5;color:#702609;text-align:center;padding:7px 10px;font-size:13px;font-weight:650}
+main{display:grid;grid-template-columns:272px minmax(330px,1fr) 290px;gap:18px;margin:22px auto;max-width:1600px;padding:0 2%}
+section{background:white;padding:18px;border:1px solid #d5e0e9;border-radius:10px;min-width:0}
+input,select,button{font:inherit;color:inherit;width:100%;background:white;text-align:left;border:1px solid #b7c9d8;border-radius:6px;padding:8px;margin:4px 0}
+button{cursor:pointer;display:flex;align-items:center;gap:10px;border:0;margin:1px 0;font-size:13px;font-weight:600}
+button code{color:#536d80;min-width:44px}
+button:hover{background:#e8f2f4}button[aria-current=true]{color:white;background:#155d69}button[aria-current=true] code{color:#c1f6f1}
+h1{font-size:clamp(19px,2vw,28px);letter-spacing:-.03em;margin:4px 0}
+p{margin:4px 0 10px;color:#50697e;font-size:14px}
+nav{overflow:auto;max-height:calc(100vh - 355px);min-height:180px}
+#drawing{text-align:center}img{display:block;width:100%;max-height:calc(100vh - 340px);min-height:250px;object-fit:contain}
+table{width:100%;font:13px monospace;border-collapse:collapse}
+th,td{padding:6px 2px;text-align:left;border-bottom:1px solid #e1e8ef}
+td:last-child{font-size:11px;font-weight:bold}
+.HOLD{color:#a44c0d}.REVIEW{color:#6d46ab}.BLOCK{color:#ab1936}.CANDIDATE{color:#366072}
+tr.match{background:#e4f5f1}hr{border:0;border-top:1px solid #dee8ef;margin:14px 0}
+@media(max-width:1100px){main{grid-template-columns:245px 1fr}#contacts{grid-column:2}}
+@media(max-width:730px){main{display:block;margin:10px auto}section{margin-bottom:10px;padding:12px}nav{max-height:140px;min-height:32px}header a{margin-right:10px}img{min-height:0}header b{display:block}}
+</style>
+<header><div><strong>Synthetic 699</strong><b>ENGINEERING PREVIEW</b></div>
+<div><a href="evidence/Preview.pdf">Full sheet PDF</a><a href="images/overview.png">Overview</a><a href="reports/C02G_erc_dispositions.csv">ERC ledger</a></div></header>
+<aside>ELECTRICALLY UNQUALIFIED &nbsp;·&nbsp; DO NOT CONNECT &nbsp;·&nbsp; NOT FOR MANUFACTURING</aside>
+<main>
+<section><small>UNIT INDEX</small>
+<input id="search" type="search" aria-label="Find unit or pin" placeholder="Unit, signal or S001…">
+<select id="status" aria-label="Contact status"><option value="">All positions</option><option>HOLD</option><option>REVIEW</option><option>BLOCK</option><option>CANDIDATE</option></select>
+<p id="count" aria-live="polite"></p><nav id="list" aria-label="Matching units"></nav>
+<hr><small>CONTAINMENT</small><p>699 isolated contacts · 93 pairs<br>245 returns · 279 restrictions</p>
+<a href="evidence/erc.json">856 open ERC errors</a>
+</section>
+<section id="drawing"><small id="location"></small><h1 id="title"></h1>
+<a id="source"><img id="symbol" alt="">Open native SVG</a>
+<hr><p>KiCad 10.0.9 · One component on one sheet. All contacts are isolated, including candidates.</p>
+</section>
+<section id="contacts"><small>CONTACTS</small><p id="summary"></p>
+<table><thead><tr><th>ID</th><th>NAME</th><th>STATUS</th></tr></thead><tbody id="rows"></tbody></table></section>
+</main>
+<script>
+const units=/*INVENTORY*/;
+const el=id=>document.getElementById(id);
+let selected=1;
+function update(){
+  const query=el("search").value.trim().toUpperCase(), status=el("status").value;
+  const matches=(u,p)=>(!status || p.status===status) &&
+    [u.ref,u.title,p.name,p.id,p.role].some(s=>s.includes(query));
+  const found=units.filter(u=>u.pins.some(p=>matches(u,p)));
+  const current=found.find(u=>u.unit===selected)||found[0];
+  el("count").textContent=found.length+" of 30 units";
+  el("list").replaceChildren();
+  el("rows").replaceChildren();
+  el("source").hidden=!current;
+  el("location").textContent=el("summary").textContent="";
+  if(!current){el("title").textContent="No matching contacts";return}
+  selected=current.unit;
+  for(const u of found){
+    const b=document.createElement("button"), ref=document.createElement("code");
+    ref.textContent=u.ref;
+    b.append(ref,u.title);
+    b.setAttribute("aria-current",String(current===u));
+    b.onclick=()=>{selected=u.unit;update();el("list").querySelector('[aria-current=true]').focus({preventScroll:true})};
+    el("list").append(b);
+  }
+  el("location").textContent=current.ref+"  /  UNIT "+selected+" OF 30";
+  el("title").textContent=current.title;
+  el("symbol").alt=current.ref+" native KiCad symbol";
+  el("source").href=el("symbol").src="evidence/units/SYNTHETIC_699_PREVIEW_unit"+selected+".svg";
+  const pins=current.pins;
+  el("summary").textContent=pins.length+" positions · "+pins.filter(p=>p.status!=="CANDIDATE").length+" restricted";
+  for(const p of pins){
+    const tr=el("rows").insertRow();
+    if((query||status) && matches(current,p)) tr.className="match";
+    tr.insertCell().textContent=p.id;
+    tr.insertCell().textContent=p.name;
+    const td=tr.insertCell();
+    td.textContent=td.className=p.status;
+  }
+}
+el("search").oninput=el("status").onchange=update;
+update();
+</script>
+</html>

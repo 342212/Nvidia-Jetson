@@ -1,0 +1,35 @@
+file,cli,command,exit,sha256,result
+erc.json,10.0.9,kicad-cli sch erc --format json --severity-all --exit-code-violations -o erc.json Preview.kicad_sch,5,56162276a194281d69c94c2ec10b62fe5fc0edc15e0a38b20283f83bd160557b,EXPECTED_OPEN_ERRORS
+net.xml,10.0.9,kicad-cli sch export netlist --format kicadxml -o net.xml Preview.kicad_sch,0,e9576832553060d8152b9185929d6ae8dca4d638dd1ba164c548e2b3a11b01b7,PASS
+bom.csv,10.0.9,kicad-cli sch export bom -o bom.csv Preview.kicad_sch,0,74a5eef9c33640030b19ef71c990490f44ff0468297dec8617383ddca32a98c5,PASS
+Preview.pdf,10.0.9,kicad-cli sch export pdf -e --exclude-pdf-property-popups -o Preview.pdf Preview.kicad_sch,0,5e03e31994a30af044771da794086eeca6150b8d6e43719d47039b1c719f09c1,PASS
+units/SYNTHETIC_699_PREVIEW_unit1.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,96d2dd4ff852711b0beb3f6469eff68076f4742ed2935c85b025dfc6b40b9daa,PASS
+units/SYNTHETIC_699_PREVIEW_unit2.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,82ccc12ce44c47f4c6332b7fdfacab0704cc2c4402068c879e2cbd9916de38c1,PASS
+units/SYNTHETIC_699_PREVIEW_unit3.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,5f60d6e460593f1616a574e68676f36a45f1111374ccc11010422ef8e049f3c7,PASS
+units/SYNTHETIC_699_PREVIEW_unit4.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,ec115085724a8c70d34e72dd944e024b6b6490f068aa4199f8463b80f8f206df,PASS
+units/SYNTHETIC_699_PREVIEW_unit5.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,a7d206bda4b6a4fec822a566e5be927d21d8e50450e5ec3c241f0d2280aab908,PASS
+units/SYNTHETIC_699_PREVIEW_unit6.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,d374b888be2eabb7a1e0f4edf9033cd39a5ad83cb864d2fa7d542e615ee3883d,PASS
+units/SYNTHETIC_699_PREVIEW_unit7.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,1a51782b594811c67c148481dbfe8cb1683cd2ae8baea26c6d45c7b71ddadcdd,PASS
+units/SYNTHETIC_699_PREVIEW_unit8.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,5f52b8c880b71b6bd3d0df832b41ead1e3518379c0b7cf72c6b49f4c76abcfc0,PASS
+units/SYNTHETIC_699_PREVIEW_unit9.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,7994ccdf952985d87ed7a8a7954b473081c70199649e2253017300ead6fa9c7b,PASS
+units/SYNTHETIC_699_PREVIEW_unit10.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,bbbaafc13a53df6b82c0931685d152d1facd9b77b1521d7f0f3cda3b3079ad0a,PASS
+units/SYNTHETIC_699_PREVIEW_unit11.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,fe7b7824092681ac8730cf97263b3a9970b822108f8b5f2b549bb9817bbac061,PASS
+units/SYNTHETIC_699_PREVIEW_unit12.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,e5f0538bfe9a38862cb756db9f79f6805e32d5b9aba88af34db6c5a6bc3d048f,PASS
+units/SYNTHETIC_699_PREVIEW_unit13.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,65c0ee336bf55a8c0c570ba8d003693d9563d54019289d4ab54ddeaedfcaed47,PASS
+units/SYNTHETIC_699_PREVIEW_unit14.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,a0936c60613608852d08727b3e6572ad8191ad92cf03806be20d40cb6f43d568,PASS
+units/SYNTHETIC_699_PREVIEW_unit15.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,f9c7e95e29285ff52eead282b79d469624f65f54c1bef2173fbebeb03a36da32,PASS
+units/SYNTHETIC_699_PREVIEW_unit16.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,a5b6710d2e4e3f437f4fede6f6b6966670d77100cd9c5393758533aefb1d2236,PASS
+units/SYNTHETIC_699_PREVIEW_unit17.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,9a5321ab2c4be83f18bc354ed78a75fb2892e07fbd54422a63a71351aba67ea7,PASS
+units/SYNTHETIC_699_PREVIEW_unit18.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,bf7a6da976ebda4e6386ed2c217ccdfd16924a6493516f086083a59a7f2aa9c7,PASS
+units/SYNTHETIC_699_PREVIEW_unit19.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,928672c670e49dbc00c50226403a113f2a27e5614e95ae227439572c5f944a73,PASS
+units/SYNTHETIC_699_PREVIEW_unit20.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,1152b2acdf6ff1e0935d9d015a07dafccfb9be4f0c9dd142567335f93ac07b52,PASS
+units/SYNTHETIC_699_PREVIEW_unit21.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,f3de3d4ec1d1004e983bccef420318b814ef969331a397e8f27166308c454a76,PASS
+units/SYNTHETIC_699_PREVIEW_unit22.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,fae7c14bda3d1189bef90611f2e6eca5f9a001facf92e0a946ad325f9683b52f,PASS
+units/SYNTHETIC_699_PREVIEW_unit23.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,cc94833a0f24ccdc305138eb0dbc0beccbc5613fd4d1c9727c3f417f97ec9d0f,PASS
+units/SYNTHETIC_699_PREVIEW_unit24.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,f6f0a0cb20ec6975384fb312d99cc4ea25a45b8d3bc6815e944c9785c714376a,PASS
+units/SYNTHETIC_699_PREVIEW_unit25.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,99b0cb5ae2aaa6811c6d60d050f615f9873f75656904fc37655d507bf4ce6cfb,PASS
+units/SYNTHETIC_699_PREVIEW_unit26.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,68ea9ffa76336177a638b607dfea20eb46bed37f5b429d1c6b6d61d63b8921aa,PASS
+units/SYNTHETIC_699_PREVIEW_unit27.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,534e5dc207041db852aa64e6d9b385ccac388720620513125bf457c71ca6c265,PASS
+units/SYNTHETIC_699_PREVIEW_unit28.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,150dacce9daf104bf1c56c5bc8ffe3bd811268844596707cdfb6cb6545a7c864,PASS
+units/SYNTHETIC_699_PREVIEW_unit29.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,ac20f5c9b245ce4d29d9122b4880c7e41edc8d6c7def6807519aaebbe040ee6a,PASS
+units/SYNTHETIC_699_PREVIEW_unit30.svg,10.0.9,kicad-cli sym export svg -s SYNTHETIC_699_PREVIEW -o units Inspection.kicad_sym,0,a715bc48b108ac6bf5b54da209d596e7913edd3cfe9afb6c9eeefe8d54fbfd37,PASS

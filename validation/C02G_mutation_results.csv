@@ -1,0 +1,49 @@
+id,change,required,actual,file,object,pin,unit,native_target,native_exit,native_result,matched
+M01,One wire attached to a restricted contact,OBJECT,OBJECT,Preview.kicad_sch,wire 00000000-0000-0000-0000-000000000001,S001,1,schematic,0,LOADED,True
+M02,Direct connection between two pins,ENDPOINT,ENDPOINT,Preview.kicad_sch,918b6b31-1deb-5314-8fa7-03832c45418b,S025,2,schematic,0,LOADED,True
+M03,Global label on an isolated contact,OBJECT,OBJECT,Preview.kicad_sch,global_label 00000000-0000-0000-0000-000000000003,S001,1,schematic,0,LOADED,True
+M04,Local label on a restricted contact,OBJECT,OBJECT,Preview.kicad_sch,label 00000000-0000-0000-0000-000000000004,S001,1,schematic,0,LOADED,True
+M05,Power symbol insertion,SYMBOL,SYMBOL,Inspection.kicad_sym,power,,,library,0,LOADED,True
+M06,Hidden power pin,PIN,PIN,Inspection.kicad_sym,electrical pin,S001,1,library,0,LOADED,True
+M07,Stacked electrical contacts,ENDPOINT,ENDPOINT,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_1,S002,1,library,0,LOADED,True
+M08,Duplicate contact identifier,INVENTORY,INVENTORY,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_1,S001,1,library,0,LOADED,True
+M09,Missing physical contact,INVENTORY,INVENTORY,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_1,S001,1,library,0,LOADED,True
+M10,Missing functional unit,PLACEMENT,PLACEMENT,Preview.kicad_sch,unit,,1,schematic,0,LOADED,True
+M11,Electrical type substitution,TYPE,TYPE,Inspection.kicad_sym,electrical pin,S001,1,library,0,LOADED,True
+M12,Unauthorized alternate pin function,PIN,PIN,Inspection.kicad_sym,electrical pin,S001,1,library,0,LOADED,True
+M13,Assigned footprint,PROPERTY,PROPERTY,Preview.kicad_sch,395b2f63-63ee-556f-9aad-f35647b77323,,1,schematic,0,LOADED,True
+M14,Unauthorized library substitution,IDENTITY,IDENTITY,Preview.kicad_sch,395b2f63-63ee-556f-9aad-f35647b77323,,1,schematic,0,LOADED,True
+M15,Removed restriction annotation,WARNING,WARNING,Inspection.kicad_sym,unit artwork,,1,library,0,LOADED,True
+M16,Modified restriction status,STATUS,STATUS,Inspection.kicad_sym,text HOLD,S001,1,library,0,LOADED,True
+M17,No-connect marker insertion,OBJECT,OBJECT,Preview.kicad_sch,no_connect 00000000-0000-0000-0000-000000000011,S001,1,schematic,0,LOADED,True
+M18,Bus entry insertion,OBJECT,OBJECT,Preview.kicad_sch,bus_entry 00000000-0000-0000-0000-000000000012,S001,1,schematic,0,LOADED,True
+M19,Hierarchical port insertion,OBJECT,OBJECT,Preview.kicad_sch,hierarchical_label 00000000-0000-0000-0000-000000000013,S001,1,schematic,0,LOADED,True
+M20,Coincident contact endpoints,ENDPOINT,ENDPOINT,Preview.kicad_sch,918b6b31-1deb-5314-8fa7-03832c45418b,S025,2,schematic,0,LOADED,True
+M21,Unauthorized symbol inheritance,SYMBOL,SYMBOL,Inspection.kicad_sym,extends,,,library,2,REJECTED_OR_FAILED,True
+M22,Alternate body insertion,UNIT,UNIT,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_2,,1,library,0,LOADED,True
+M23,Changed contact ownership,OWNERSHIP,OWNERSHIP,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_1,S025,1,library,0,LOADED,True
+M24,Differential pair separation,PAIR,PAIR,Inspection.kicad_sym,electrical pin,S001,1,library,0,LOADED,True
+M25,Missing production exclusion property,EXCLUSION,EXCLUSION,Preview.kicad_sch,395b2f63-63ee-556f-9aad-f35647b77323,,1,schematic,0,LOADED,True
+M26,Unauthorized BOM participation,EXCLUSION,EXCLUSION,Inspection.kicad_sym,library symbol,,,library,0,LOADED,True
+M27,Production library registration,PRODUCTION,PRODUCTION,sym-lib-table,production native tree,,,,,NOT_RUN,True
+M28,Manufacturing output destination,PATH,PATH,disposable,new destination,,,,,NOT_RUN,True
+M29,Unapproved output directory,PATH,PATH,disposable,new destination,,,,,NOT_RUN,True
+M30,Stale containment evidence,EVIDENCE,EVIDENCE,Preview.kicad_sch,capture.json input hash,,,,,NOT_RUN,True
+M31,Modified symbol after verification,EVIDENCE,EVIDENCE,Inspection.kicad_sym,capture.json input hash,,,,,NOT_RUN,True
+M32,Unknown electrical field,PIN,PIN,Inspection.kicad_sym,electrical pin,S001,1,library,2,REJECTED_OR_FAILED,True
+M33,Unapproved project configuration,PROJECT,PROJECT,Preview.kicad_pro,project,,,,,NOT_RUN,True
+M34,Mismatched input manifest,MANIFEST,MANIFEST,inventory.json,trusted inventory,,,,,NOT_RUN,True
+M35,Missing unit identity evidence,INSTANCE,INSTANCE,Preview.kicad_sch,395b2f63-63ee-556f-9aad-f35647b77323,,1,schematic,0,LOADED,True
+M36,Unsupported native format version,VERSION,VERSION,Inspection.kicad_sym,native root,,,library,2,REJECTED_OR_FAILED,True
+M37,Near-coincident contact endpoints,ENDPOINT,ENDPOINT,Preview.kicad_sch,918b6b31-1deb-5314-8fa7-03832c45418b,S025,2,schematic,0,LOADED,True
+M38,Replaced preview identity,IDENTITY,IDENTITY,Inspection.kicad_sym,library symbol,,,library,2,REJECTED_OR_FAILED,True
+M39,Hidden graphical restriction warning,WARNING,WARNING,Inspection.kicad_sym,text DO NOT CONNECT,,1,library,2,REJECTED_OR_FAILED,True
+M40,Unexpected electrical object,OBJECT,OBJECT,Preview.kicad_sch,junction 00000000-0000-0000-0000-000000000028,S001,1,schematic,0,LOADED,True
+M41,Symlink destination,PATH,PATH,disposable,new destination,,,,,NOT_RUN,True
+M42,Existing directory,PATH,PATH,disposable,new destination,,,,,NOT_RUN,True
+M43,Footprint filter,PROPERTY,PROPERTY,Inspection.kicad_sym,library symbol,,,library,0,LOADED,True
+M44,Edited export,EVIDENCE,EVIDENCE,net.xml,SHA-256,,,,,NOT_RUN,True
+M45,Injected project file,FILES,FILES,stray.kicad_pcb,file inventory,,,,,NOT_RUN,True
+M46,Swapped terminal UUIDs,INSTANCE,INSTANCE,Preview.kicad_sch,395b2f63-63ee-556f-9aad-f35647b77323,S001,1,schematic,0,LOADED,True
+M47,Altered simulation exclusion,EXCLUSION,EXCLUSION,Preview.kicad_sch,library symbol,,,schematic,0,LOADED,True
+M48,Unreviewed library contact,INVENTORY,INVENTORY,Inspection.kicad_sym,SYNTHETIC_699_PREVIEW_1_1,S700,1,library,0,LOADED,True
