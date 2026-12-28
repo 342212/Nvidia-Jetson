@@ -137,3 +137,12 @@ do not grant personnel approval. The [remaining blockers](../validation/C02B_rem
 include cross-sheet identity, type and mode evidence, production variant,
 drive, sequencing, mechanical and physical validation. All 699 positions
 remain denied. Gate 8 stays failed.
+
+## C02-C · Inspection verified, physical evidence insufficient
+
+C02-C.1 resolves the worksheet defect. [Open evidence](../validation/C02C_remaining_blockers.csv)
+includes 178 reviews, six electrical blocks, 55 quarantines, all production
+gates and independent personnel disposition. No wiring permission.
+The [C03 handoff](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+identifies the missing approved mating pair, land pattern, alignment,
+stack and tolerance documentation. No connector or height selected.

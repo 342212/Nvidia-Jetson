@@ -201,3 +201,19 @@ Two identical builds and fresh extraction passed native inspection with
 699 singleton terminals. Retained 1,076 unsuppressed ERC errors. Passed
 198 tests, zero skips. Production unchanged. No physical testing,
 independent personnel approval or electrical release. Stop after C02-B.
+
+## C02-C · Independent native Orin symbol inspection · EXTRA HIGH · VERIFIED
+
+Started from clean work at 37dafa7. Confirmed isolated KiCad CLI, bindings
+and libraries at 10.0.9. Rechecked ZIP integrity and compared the 699
+positions individually to official, historical and corrected evidence.
+[Inspection](../engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md)
+checkpoint 340bddd. The GUI save cycle preserved all active endpoints.
+The default frame crossed the captions and title area. Corrected and
+regression-tested worksheet layout at 5e42ea8. Both checkpoints matched
+remote work after push. Two identical native builds, archive replay and
+independent relocated exports passed. All 1,076 errors reconciled and
+all 199 tests passed without skips. Production guard passed. See the
+[private kit results](../validation/C02C_portability_results.json) and
+[C03 contract](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md).
+No personnel approval, hardware test or manufacturing release. Stop after C02-C.

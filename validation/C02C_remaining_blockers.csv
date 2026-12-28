@@ -1,0 +1,15 @@
+scope,status,missing_evidence,enforcement
+Personnel review,REVIEW_REQUIRED,Independent human disposition of restricted kit and unresolved evidence,No personnel approval claimed
+Commercial applicability,BLOCKED,64GB order code to assembly and FAB crosswalk plus PCNs errata and BSP applicability,No production integration
+Gate 5,FAIL,178 electrical reviews and six critical direction or drive blocks,No type release
+Critical holds,BLOCKED,E26/E27 direction and termination plus A61 POR bias and J60 sleep direction and L52 output stage and L55 shared sink limits,Preserve all six blocks
+Restricted paths,BLOCKED,D37 voltage and transient resolution plus sole J62 series path and verified presence and ID topology,No wiring
+Pinmux and roles,BLOCKED,55 corrected template defaults plus mode and strap evidence and generated firmware verification,No alternate or lane selection
+Gate 8,FAIL,Production library qualification and authorization plus annotation that tracks the actual reference,Private one-sheet inspection only
+Distributed placement,INSUFFICIENT_EVIDENCE,Unit association and UUID evidence across planned production sheets,Single U1 sheet only
+Gate 9 identification,INSUFFICIENT_EVIDENCE,NVIDIA Supported Components List plus exact approved Molex module and carrier MPNs and compatible height pair,No connector selection
+Gate 9 footprint,INSUFFICIENT_EVIDENCE,Molex 2028280001-AS-000 plus approved part drawings specifications and recommended PCB land pattern with process limits,No physical footprint
+Gate 9 alignment,INSUFFICIENT_EVIDENCE,P3737 reference layout and assembly package plus controlled datum and view transform for every occupied and void position,No placement or mirroring
+Gate 9 stack,INSUFFICIENT_EVIDENCE,FAB-specific drawings and Thermal Design Guide plus worst-case seating and keepout and load checks,No mechanical release
+Gate 10,FAIL,Reviewed electrical topology ratings rail sequencing state matrix and physical test results,All 699 connections denied
+Physical validation,NOT_STARTED,Hardware reviews and physical testing,No ordering fabrication or manufacturing

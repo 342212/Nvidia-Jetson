@@ -97,5 +97,24 @@ no other findings. Neither result is a clean electrical release.
 There were 699 singleton nets and no shared nets, electrical connections,
 footprints, BOM rows or unauthorized markers. Board and simulation
 exclusions were present. No P0 or P1 **implementation** defect was found.
-Existing electrical risks remain. A P2 worksheet collision in the default
-editor view requires a layout correction independent of the pin definitions.
+Existing electrical risks remain. The P2 layout correction
+in C02-C.1 leaves every library pin unchanged.
+
+## Final dispositions
+
+| Scope | Result | Boundary |
+| --- | --- | --- |
+| A · Native structure | PASS | One locked logical component on one inspection sheet |
+| B · Contact mapping | PASS | Commercial logical identities and held exceptions, no physical transform |
+| C · Graphical quality | PASS_WITH_RESTRICTIONS | [Worksheet fixed](C02-C_GRAPHICAL_REVIEW.md). Use unit zoom, static headings and separate domain evidence |
+| D · Native portability | PASS | [Linux KiCad 10.0.9 tests](C02-C_PORTABILITY_REVIEW.md) with disposable copies |
+| E · Electrical isolation | PASS | All active contacts open, actual diagnostics retained |
+| F · Restricted preview | PASS_WITH_RESTRICTIONS | C02-C.1 private inspection only |
+| G · Production symbol | FAIL | Gates 5, 8 and 10 remain failed. No release, integration or wiring |
+| H · Physical footprint evidence | INSUFFICIENT_EVIDENCE | Gate 9 awaits the [connector evidence](../architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md) |
+
+The [remaining blockers](../../validation/C02C_remaining_blockers.csv)
+require source and engineering decisions. All 199 automated tests passed,
+including the new default worksheet regression. The production check
+reported 50 sheets, 804 distinct UUIDs and an empty board. No hardware
+test was performed and no manufacturing or procurement is authorized.

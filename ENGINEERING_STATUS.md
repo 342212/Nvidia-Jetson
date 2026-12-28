@@ -101,3 +101,14 @@ reload passed. The 198 tests passed with no skips. General ERC failed
 with 1,076 expected open and undriven errors. No personnel sign-off or
 production integration. Gates 5, 8 and 10 stay failed. Gate 9 lacks
 evidence. No active subsystem.
+
+[C02-C](engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md) is VERIFIED
+for independent software inspection. All 699 active contacts, 30 units,
+93 pairs and 279 holds matched. Desktop save and reopen preserved active
+ownership. The [worksheet correction](engineering/reviews/C02-C_GRAPHICAL_REVIEW.md)
+in private C02-C.1 preserves the C02-B.1 library and original ZIP.
+199 tests passed without skips. All 1,076 expected ERC errors remain.
+Restricted preview only. Production gates 5, 8 and 10 remain failed.
+[Gate 9 evidence](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+is insufficient. No physical verification or personnel approval. C03 has
+not started.

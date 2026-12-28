@@ -1,11 +1,10 @@
 # Current task
 
-**C02-B · Actual NVIDIA module native preview · EXTRA HIGH · VERIFIED**
+**C02-C · Independent native Orin symbol inspection · EXTRA HIGH · VERIFIED**
 
-[Private graphical inspection](../engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
-only. One standalone U1 with all 699 commercial positions, zero connections
-and 279 visible restrictions. Both builds and a fresh archive extraction
-passed containment. The 1,076 native ERC errors remain open. All 198 tests
-passed. [Reproduction](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md)
-requires private inputs. No independent personnel sign-off or production
-release. Gate 8 stays FAIL. No active subsystem.
+[Inspection and decisions](../engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md)
+cover the private one-sheet preview only. C02-C.1 corrects worksheet
+clearance. All 699 contacts remain isolated. The GUI round trip
+preserved active ownership. All 199 tests passed, and 1,076 expected
+native ERC errors remain visible. No physical testing or personnel
+approval. No production release or active subsystem.

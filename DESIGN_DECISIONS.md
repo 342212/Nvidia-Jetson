@@ -60,3 +60,14 @@ Preserve [all holds](engineering/reviews/C02-B_ELECTRICAL_RESTRICTIONS.md)
 and retain actual ERC failures. The single sheet does not qualify the
 planned 20-sheet arrangement. No interface or engineering gate changed.
 Keep populated derivatives outside Git.
+
+## C02-C · 2026-12-28 · Preserve the canonical kit and correct the worksheet
+
+Retain the original C02-B ZIP unchanged. Use private C02-C.1 for inspection
+because the KiCad 10.0.9 default A1 worksheet intersected the title, legend
+and U1K. Change only sheet positions among the native files. Compare
+active unit membership after GUI serialization and recheck diagnostics
+against the new coordinates. See [graphical findings](engineering/reviews/C02-C_GRAPHICAL_REVIEW.md)
+and [portable replay](engineering/reviews/C02-C_PORTABILITY_REVIEW.md).
+No electrical decision changed. The [C03 contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+keeps mating part numbers, land pattern, coordinate transform and stack open.
