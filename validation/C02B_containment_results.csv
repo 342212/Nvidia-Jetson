@@ -1,0 +1,34 @@
+rule,expected,observed,result,evidence
+Source and snapshot digests,12,12,PASS,C02SV_controlled_regressions.json
+Historical graph,3419,3419,PASS,C02B_preview_summary.json
+Corrected graph,3417,3417,PASS,C02B_preview_summary.json
+Private source builds,2,2,PASS,C02B_determinism.json
+Matched project files,4,4,PASS,C02B_determinism.json
+Matched commercial pins,699,699,PASS,Private reports/contacts.csv
+Unique endpoints,699,699,PASS,Native source and independent C02-S projection
+Unit owners,30,30,PASS,Private XML units and sheet paths
+Logical components,1,1,PASS,Private XML component and UUID set
+Embedded and library contact differences,0,0,PASS,Closed native tree check
+Adjacent differential pairs,93,93,PASS,Private manifest and geometry
+Individual ordinary grounds,245,245,PASS,Five 49-member banks
+Visible restrictions,279,279,PASS,Private source and drawing comparison
+Pinmux quarantines,55,55,PASS,Private reports/contacts.csv
+Critical blocks,6,6,PASS,Private reports/contacts.csv
+Commercial open pin types,37,37,PASS,Private reports/contacts.csv
+Wires buses labels ports junctions power objects and markers,0,0,PASS,Closed native schematic and source verifier
+Hidden stacked common inherited or alternate pins,0,0,PASS,Closed native library and cache
+XML singleton nets,699,699,PASS,Private evidence/net.xml
+Intentional connections,0,0,PASS,Source graph and private XML
+Footprints and placements,0,0,PASS,Native properties and XML board exclusion
+BOM components,0,0,PASS,Private evidence/bom.csv
+ERC exclusions,0,0,PASS,Private evidence/erc.json
+Unconnected errors,662,662,PASS,Private reports/erc.csv
+Undriven input errors,119,119,PASS,Private reports/erc.csv
+Undriven power input errors,295,295,PASS,Private reports/erc.csv
+Unexplained diagnostics,0,0,PASS,Private reports/erc.csv
+General ERC errors,0,1076,FAIL,Unmodified native report
+Strict C02-S classification,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,Isolated opens retained
+Mutations rejected in memory,18,18,PASS,Ten library changes and eight extra objects
+Production drift,0,0,PASS,C02-G production digest and Git baseline
+Native SVGs,30,30,PASS,C02B_visual_validation.json
+Extracted ZIP reload and export,1,1,PASS,C02B_preview_summary.json

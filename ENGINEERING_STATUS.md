@@ -92,3 +92,12 @@ tests passed with controlled inputs available. Native ERC retains 856 errors.
 The [recommendation](engineering/reviews/C02-G_PREVIEW_AUTHORIZATION_RECOMMENDATION.md)
 requires a separate owner decision. Gate 8 stays FAIL. No actual module
 symbol, footprint, wiring, manufacturing approval or production change.
+
+[C02-B](engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md) is VERIFIED
+for the owner-authorized private commercial 64GB graphical preview.
+One U1 has 30 locked units and 699 isolated positions on one A1 sheet.
+All 279 restrictions remain visible. Independent containment and archive
+reload passed. The 198 tests passed with no skips. General ERC failed
+with 1,076 expected open and undriven errors. No personnel sign-off or
+production integration. Gates 5, 8 and 10 stay failed. Gate 9 lacks
+evidence. No active subsystem.

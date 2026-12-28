@@ -128,3 +128,12 @@ owner authorization, independent review of the boundary and a private
 module profile with new page-fit evidence. The synthetic geometry cannot
 fit the planned 49-contact banks. No cross-sheet qualification. Preserve
 all C02-V holds, Gate 8 FAIL and the existing manufacturing prohibition.
+
+## C02-B · Private inspection verified, production release withheld
+
+No missing controlled regression dependencies. Owner authorization covered
+private generation only. Independent software checks and archive replay
+do not grant personnel approval. The [remaining blockers](../validation/C02B_remaining_blockers.csv)
+include cross-sheet identity, type and mode evidence, production variant,
+drive, sequencing, mechanical and physical validation. All 699 positions
+remain denied. Gate 8 stays failed.

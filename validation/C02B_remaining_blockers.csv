@@ -1,0 +1,13 @@
+scope,status,missing_evidence,enforcement
+Independent personnel review,REVIEW_REQUIRED,Independent reviewer acceptance of the preview and evidence,No sign-off claimed
+Gate 5,FAIL,178 classification reviews and six critical direction or drive blocks,No type release
+Gate 8,FAIL,Independent production library qualification and release authorization,Keep private and outside production
+Distributed placement,INSUFFICIENT_EVIDENCE,Strict UUID and ownership evidence for the planned 20 sheets,Only one inspection sheet verified
+Gate 9,INSUFFICIENT_EVIDENCE,Controlled mating drawings and connector selection orientation transform and reference alignment,No footprint or placement
+Gate 10,FAIL,Validated electrical topology state matrix ratings power sequencing and physical tests,All 699 connection permissions denied
+Commercial applicability,BLOCKED,Ordering code FAB PCNs BSP and mode selection,No production integration
+Critical types,BLOCKED,E26 E27 directions and termination A61 POR bias J60 sleep direction L52 shutdown stage L55 shared sink limits,Preserve all six blocks
+Power and presence,BLOCKED,D37 voltage and transient resolution J62 sole zero-ohm path and presence-loop topology and IDs,No circuit or path implemented
+Exclusions,BLOCKED,Commercial open regression and corrected firmware template choices,Keep 37 open and preserve 55 quarantines
+Interfaces,BLOCKED,Management timing SPI source conflict straps mode evidence firmware and off-state limits,No protocol selection UPHY allocation or drive
+Physical validation,NOT_STARTED,Reviewed production engineering and physical verification,No ordering fabrication or manufacturing

@@ -1,0 +1,110 @@
+{
+  "baseline": "de9d95a0eee2f56709fc11a340c399fa0c69418b",
+  "blocked_permissions": 699,
+  "board_excluded": true,
+  "bom_entries": 0,
+  "branch": "work",
+  "capture": "4d902e5e67501e0d63e8afa5bab44ed921d9be469f535ead422b3c889b655fac",
+  "classifications": {
+    "ACCEPTABLE_FOR_PRELIMINARY_SYMBOL": 475,
+    "BLOCKED": 6,
+    "CHANGE_RECOMMENDED": 40,
+    "REVIEW_REQUIRED": 178
+  },
+  "cli": "10.0.9",
+  "connections": 0,
+  "contacts": 699,
+  "contained": true,
+  "corrected_links": 3417,
+  "electrical_release": false,
+  "erc": {
+    "pin_not_connected": 662,
+    "pin_not_driven": 119,
+    "power_pin_not_driven": 295
+  },
+  "erc_errors": 1076,
+  "erc_exit": 5,
+  "excluded": 0,
+  "exports": {
+    "ORION-AGX-Orin-Overview.png": "8f12f087762254410117b5a7230a4a9443e8584083daf6f56da4327b2e2f3ed3",
+    "ORION-AGX-Orin-Preview.pdf": "99649e6c3df9f30bd2fdb2074de48293479852b99527f67ce47dbab2301a2f21",
+    "ORION-AGX-Orin-Units.zip": "3065c3a8fb7995c6d7ad7d7d183fb072f993d113a4c653c97c43f1938bd79a30"
+  },
+  "footprint": null,
+  "ground_banks": [
+    49,
+    49,
+    49,
+    49,
+    49
+  ],
+  "historical_links": 3419,
+  "manifest": "099fa933123d47668bc9466e24107eaebfe46168044ae59728500f1812ea4ba7",
+  "native": {
+    "ORION-AGX-Orin-Preview.kicad_pro": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "ORION-AGX-Orin-Preview.kicad_sch": "9bc04695e3d3116b061cffcd7171493a9af03f827c8131cb36eba73bab5eb662",
+    "ORION-AGX-Orin-Preview.kicad_sym": "dad1c7372ffdd9c3517a6372ae066b739e8a7b450471cd79f38be52bc9c2024b",
+    "sym-lib-table": "d44f05b71b81223afd1b1c3d3377b95fb72dd048b977b3df687ee55e12a02535"
+  },
+  "pairs": 93,
+  "personnel_approval": false,
+  "portability": {
+    "archive_sha256": "20f862b0333e0cb91356338659b9fb58c810e0a53e2702af1813ff146bd22660",
+    "checksums": 62,
+    "export_replay": true,
+    "extracted_capture": "fe5f793429d6b8a8d8b02d1e943e9cc15fcf072fc041e0f95bb60a72e0cd0dbf",
+    "files": 63,
+    "native_reload": true
+  },
+  "production_gates": {
+    "10": "FAIL",
+    "5": "FAIL",
+    "8": "FAIL",
+    "9": "INSUFFICIENT_EVIDENCE"
+  },
+  "production_native_sha256": "c0685f02e9e68b8d016d5d9d9d964271a9ce03987879f99c25b5b27a66471aef",
+  "profile": "C02-B.1",
+  "quarantine": 55,
+  "representation": {
+    "bidirectional": 149,
+    "input": 119,
+    "no_connect": 37,
+    "open_collector": 1,
+    "output": 88,
+    "passive": 3,
+    "power_in": 295,
+    "unspecified": 7
+  },
+  "restricted": 279,
+  "restrictions": {
+    "COMMERCIAL_OPEN": 1,
+    "DIRECTION_HOLD": 3,
+    "DRIVE_HOLD": 3,
+    "INTERFACE_REVIEW": 6,
+    "INTERNAL_GROUND_ID": 1,
+    "INTERNAL_OPEN_ID": 1,
+    "LEGACY_OPEN": 6,
+    "MANDATORY_0R_GROUND": 1,
+    "MODE_REVIEW": 153,
+    "PRESENCE_LOOP": 2,
+    "RESERVED_OPEN": 30,
+    "RTC_LIMIT_HOLD": 1,
+    "STRAP_REVIEW": 8,
+    "TEMPLATE_QUARANTINE": 55,
+    "UNUSED_CLOCK": 8
+  },
+  "scope": "Private single-sheet graphical inspection only",
+  "singleton_nets": 699,
+  "snapshots_verified": 7,
+  "source_exit": 1,
+  "source_findings": 0,
+  "source_status": "REVIEW_REQUIRED",
+  "sources_verified": 5,
+  "task": "C02-B",
+  "tests": {
+    "failed": 0,
+    "passed": 198,
+    "skipped": 0
+  },
+  "units": 30
+}
