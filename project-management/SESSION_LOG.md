@@ -217,3 +217,16 @@ all 199 tests passed without skips. Production guard passed. See the
 [private kit results](../validation/C02C_portability_results.json) and
 [C03 contract](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md).
 No personnel approval, hardware test or manufacturing release. Stop after C02-C.
+
+## C03-A · HIGH · BLOCKED for physical release
+
+Started from clean work b40097d. Verified the KiCad 10.0.9 paths and
+checked five accessible uploads. Published and verified 8d0a52e for
+[NVIDIA candidates](../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md),
+2c59a2f for [orientation](../mechanical/connector/C03A_ORIENTATION_ANALYSIS.md)
+and 0b0324e for [stack bounds](../mechanical/connector/C03A_STACKUP_CALCULATIONS.md)
+and footprint inputs. The simplified STEP recesses reconcile the
+illustrated notch datum. All 55 targeted tests passed. Native projects
+and private archives unchanged. The [readiness record](../validation/C03A_footprint_readiness.csv)
+retains the installed MPN, inaccessible supplier and P3737 evidence,
+process, electrical and stack holds. No hardware testing. Stop after C03-A.

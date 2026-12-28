@@ -1,0 +1,19 @@
+id,missing_parameter,unit,required_source,verification,blocks
+M01,Contact pitch and row step and stagger,mm,Molex recommended PCB drawing,Compare terminal centers and keyed voids,XY grid
+M02,Terminal diameter or profile and height,mm,Molex sales drawings,Check tolerances and solder interface,Joint
+M03,Copper size shape and tolerances,mm,Molex PCB land pattern,Check exact suffix and process,Copper
+M04,Mask opening registration and web,mm,Molex application and fabricator,Check mask strategy and capability,Mask
+M05,Paste apertures and stencil thickness,mm,Molex application and assembler,Check alloy paste volume and reflow,Paste
+M06,Seating plane and coplanarity,mm,Molex drawing and product specification,Reconcile profiles with assembled heights,Z datum
+M07,True position key offsets and fiducials,mm,Molex drawings and assembly guide,Relate notch to termination-side reference,Origin
+M08,View axes and orientation,degree,Molex and P3737 layout,Reconcile all 699 sites and 16 voids,Handedness
+M09,Body and mechanical envelope tolerances,mm,Molex product drawings,Confirm free versus seated bounds for each mate,Courtyard
+M10,Stack tolerance and minimum contact overlap,mm,Molex mating table and specification,Reconcile DG ±0.15 and ±0.2 cases,Seating
+M11,Maximum compression and force,mm and N,Molex performance and installation limits,Calculate compliance over board span,Reliability
+M12,Carrier flatness thickness and warp,mm,Board process and Molex requirements,Validate loaded board deflection,Fit
+M13,Hole axes and supports relative to footprint,mm,FAB drawings and P3737 assembly,Transform from module datums without copying module holes,Alignment
+M14,Under-module protrusion map and exclusion volumes,mm,Controlled MCAD and keepouts,Sweep component tolerances or exclude all for short stack,Interference
+M15,Fastener engagement washer height and preload,mm and N,Hardware stack drawings,Check thread depth load path and strain,Mounting
+M16,Cooling stack thickness pressure and chassis clearance,mm and Pa,Mechanical assembly and cooler constraints,Check TIM compression and service access,Thermal
+M17,Placement tolerances assembly and rework clearances,mm and degree,Assembler and Molex application,Verify process window and tool access,Assembly
+M18,Connector model origin axes and rotation,mm and degree,Exact supplier STEP and model drawing,Overlay keyed mechanical and inspection datums,3D alignment

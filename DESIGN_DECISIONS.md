@@ -71,3 +71,14 @@ against the new coordinates. See [graphical findings](engineering/reviews/C02-C_
 and [portable replay](engineering/reviews/C02-C_PORTABILITY_REVIEW.md).
 No electrical decision changed. The [C03 contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
 keeps mating part numbers, land pattern, coordinate transform and stack open.
+
+## C03-A · 2026-12-28 · Retain two carrier candidates and withhold geometry
+
+[SCL and DG evidence](engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md)
+supports 5 and 8 mm nominal PCB separation options. The shorter case
+prohibits components beneath the module. Neither option establishes
+an installed part number or a qualified tolerance chain. Treat the
+DG drawing reflection separately from the supplier PCB view. The
+[contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+records unresolved mating, assembly, cooling and fabrication interfaces.
+No change to electrical or production approvals.

@@ -1,18 +1,14 @@
 # Next execution
 
-No follow-on assignment. Stop after C02-C. Preserve the
-[private inspection result](../engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md)
-and [remaining blockers](../validation/C02C_remaining_blockers.csv).
-Keep populated data and editable inspection files outside Git and production.
-No wiring, footprint, integration, manufacturing or procurement authorized.
+Stop after C03-A. No C03-B implementation assigned. Preserve C02-C.1
+privately and keep all 699 electrical permissions denied.
 
-If C03 is assigned separately, start from the
-[connector interface contract](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md).
-Gate 9 evidence is insufficient. No physical work has begun.
+For a separately authorized C03-A resolution, obtain the [source list](../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md),
+including P3737 A05 split into accessible files, plus target assembly
+evidence. Reconcile [open dimensions](../validation/C03A_missing_dimensions.csv)
+against the [input contract](../engineering/architecture/connector/C03B_FOOTPRINT_INPUT_CONTRACT.md).
+The drawing reflection cannot determine PCB orientation. No footprint,
+placement, wiring, manufacturing or procurement authorized.
 
-For controlled recovery use the [reproduction guide](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md).
-Preserve historical and corrected links separately, all
-[C02-V restrictions](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md)
-and [outstanding evidence](../validation/C02V_remaining_blockers.csv).
-Full A06 still depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+Full A06 depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
 and [change notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).

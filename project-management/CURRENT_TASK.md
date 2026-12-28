@@ -1,10 +1,8 @@
 # Current task
 
-**C02-C · Independent native Orin symbol inspection · EXTRA HIGH · VERIFIED**
+**C03-A · Physical connector identification and mechanical interface qualification · HIGH · BLOCKED**
 
-[Inspection and decisions](../engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md)
-cover the private one-sheet preview only. C02-C.1 corrects worksheet
-clearance. All 699 contacts remain isolated. The GUI round trip
-preserved active ownership. All 199 tests passed, and 1,076 expected
-native ERC errors remain visible. No physical testing or personnel
-approval. No production release or active subsystem.
+[Evidence review](../engineering/reviews/C03-A_MECHANICAL_EVIDENCE.md)
+delivered. Both carrier candidates are NVIDIA-listed. Installed MPN,
+manufacturer pairing and Gate 9 remain open. See the [readiness record](../validation/C03A_footprint_readiness.csv).
+No native, electrical or physical implementation. No active subsystem.

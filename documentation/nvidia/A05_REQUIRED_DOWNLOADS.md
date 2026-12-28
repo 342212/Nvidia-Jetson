@@ -5,6 +5,15 @@ Keep the project blocked pending complete P0 evidence and exact commercial
 identity. Do not reacquire the verified files solely for a historical NEED
 entry. Check revision applicability and corrections before use.
 
+## C03-A acquisition update
+
+[Source evidence](../../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md)
+now includes the NVIDIA series SCL dated 20220316 and TDG 1.3.
+SRC-007 still needs applicable assembly limits. SRC-008 needs verified
+manufacturer documents and mating confirmation. P3737 A05 was supplied
+but exceeded the attachment transfer ceiling. Obtain its separate members.
+Historical counts above remain specific to A05-R2.
+
 ## Outstanding request list
 
 First obtain an NVIDIA commercial ordering and assembly crosswalk, FAB
@@ -20,8 +29,8 @@ by DG p. 8 and the exact approved mating pair's current documentation.
 | --- | --- | --- | --- |
 | P0 | SRC-005 | Power and sequencing | Require rail current versus time, inrush and transient limits. Resolve checklist discrepancies. |
 | P0 | SRC-006 | Module drawing | Obtain revision-specific datum, keepouts, mechanical stack and load drawings. |
-| P0 | SRC-007 | Thermal guide | TTP limits only. Obtain Thermal Design Guide and mounting limits. |
-| P0 | SRC-008 | Connector specification | Obtain Supported Component List and Molex mating specification, drawings and application guide. |
+| P0 | SRC-007 | Thermal guide | TDG 1.3 obtained. Verify exact cooling hardware and mounting limits. |
+| P0 | SRC-008 | Connector specification | SCL obtained. Confirm applicability and obtain Molex mating specification, drawings and application guide. |
 | P0 | SRC-009 | Errata and PCNs | Reconcile notices against ordering code, lot and FAB |
 | P1 | SRC-010 | Carrier schematic | Obtain native or PDF reference for exact carrier revision |
 | P1 | SRC-011 | Reference design package | Match design package and module variant |

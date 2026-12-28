@@ -112,3 +112,11 @@ Restricted preview only. Production gates 5, 8 and 10 remain failed.
 [Gate 9 evidence](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
 is insufficient. No physical verification or personnel approval. C03 has
 not started.
+
+[C03-A](engineering/reviews/C03-A_MECHANICAL_EVIDENCE.md) is BLOCKED
+for physical qualification. SCL 20220316 and TDG 1.3 were inspected.
+NVIDIA lists 204843-0001 and 203456-0003 as carrier options. No selection.
+The 699 occupied sites and 16 voids agree in NVIDIA evidence. Only the
+drawing relationship is established. Gate 9 lacks the installed MPN,
+Molex qualification, as-fitted P3737 copper and stack proof. All 55
+targeted tests passed. No hardware change or physical test. C03-B held.

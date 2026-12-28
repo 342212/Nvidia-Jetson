@@ -63,7 +63,9 @@ unknown. Filenames alone have no qualification weight.
 * [NVIDIA downloads](https://developer.nvidia.com/embedded/downloads).
   The supplied P3737 A05 20250205 ZIP exceeded the 32 MiB attachment
   transfer limit. Its contents, hash, release and revision differences
-  cannot be certified. Request individual BOM, schematic, native layout
+  cannot be certified. Two candidate paths on the NVIDIA download host
+  returned 404 and a tunnel denial respectively. Neither supplied an archive.
+  Request individual BOM, schematic, native layout
   or numbered copper export, assembly and mechanical drawings. Trace
   the fitted reference and suffix from schematic to BOM, then to footprint,
   side, rotation, pad names, registration, stack and mounting hardware.

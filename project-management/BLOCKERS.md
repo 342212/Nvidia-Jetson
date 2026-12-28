@@ -146,3 +146,13 @@ gates and independent personnel disposition. No wiring permission.
 The [C03 handoff](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
 identifies the missing approved mating pair, land pattern, alignment,
 stack and tolerance documentation. No connector or height selected.
+
+## C03-A · Physical qualification blocked
+
+The 32 MiB transfer ceiling prevented access to the supplied P3737
+A05 ZIP. Request separately accessible schematic, BOM, layout and
+assembly/mechanical files. The network policy denied the official
+Molex and NVIDIA endpoints. Obtain the [specific evidence](../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md)
+privately, including exact commercial assembly and FAB. The [remaining
+dimensions](../validation/C03A_missing_dimensions.csv) prevent Gate 9
+release. No C03-B work authorized.
