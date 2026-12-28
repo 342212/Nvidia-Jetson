@@ -12,6 +12,12 @@ ROOT_TAGS = GRAPHICS | set("""version generator generator_version uuid paper tit
     hierarchical_label bus bus_entry bus_alias group embedded_fonts embedded_files
     sheet_instances_intentionally_blank""".split())
 OBJECTS = {"junction", "no_connect", "label", "global_label", "hierarchical_label", "bus_entry"}
+SYMBOL_FIELDS = set("""symbol property power pin_names pin_numbers in_bom on_board
+    exclude_from_sim embedded_fonts embedded_files units_locked extends""".split())
+
+
+def unknown_fields(item, known):
+    return sorted({x[0] for x in item if isinstance(x, list)} - known)
 
 
 def sha(path):
@@ -104,6 +110,10 @@ def read(root, project=None):
                         limit(base, "Bus or interpolated label")
                 add(obj)
             elif kind in ("wire", "bus"):
+                for tag in unknown_fields(item, {"pts", "stroke", "uuid"}):
+                    limit(base, "Unknown segment field "+tag)
+                if unknown_fields(one(item, "pts"), {"xy"}):
+                    limit(base, "Unknown segment geometry")
                 points = [point(x) for x in fields(one(item, "pts"), "xy")]
                 if len(points) != 2 or points[0] == points[1]:
                     raise ValueError("Invalid segment "+base["id"])
@@ -152,12 +162,16 @@ def read(root, project=None):
                 if local is None:
                     limit(sym, "Missing embedded definition "+key)
                     continue
+                for tag in unknown_fields(local, SYMBOL_FIELDS):
+                    limit(sym, "Unknown embedded symbol field "+tag)
                 if ref.endswith("?") or fields(local, "extends") or fields(item, "convert") or fields(item, "body_style"):
                     limit(sym, "Unannotated, inherited or alternate body")
                 for tag in ("exclude_from_erc", "excluded_from_erc", "exclude_from_bom"):
                     if fields(item, tag) and one(item, tag)[1:] != ["no"]:
                         limit(sym, tag)
                 for block in fields(local, "symbol"):
+                    for tag in unknown_fields(block, GRAPHICS | {"pin", "unit_name"}):
+                        limit(sym, "Unknown symbol unit field "+tag)
                     for pin in fields(block, "pin"):
                         keys = {x[0] for x in pin if isinstance(x, list)}
                         if keys - {"at", "length", "hide", "name", "number", "alternate", "uuid"}:
@@ -165,6 +179,8 @@ def read(root, project=None):
                 definition = definitions(local)
                 sym["definition"] = definition
                 sym["power"] = bool(fields(local, "power"))
+                if sym["power"] and (not info.get("Value") or "${" in info["Value"]):
+                    limit(sym, "Missing or interpolated power reference")
                 if fields(local, "pin") or not definition or any(p["style"] > 1 for p in definition):
                     limit(sym, "Unsupported pin layout or alternate body")
                 active = [p for p in definition if p["unit"] in (0, unit) and p["style"] in (0, 1)]

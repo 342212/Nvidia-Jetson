@@ -15,6 +15,7 @@ def connect(model):
     parent = dict(zip(nodes, nodes))
     anchors, wires, labels = defaultdict(list), defaultdict(list), defaultdict(list)
     ports = defaultdict(set)
+    segments = {}
 
     def find(a):
         while parent[a] != a:
@@ -33,6 +34,11 @@ def connect(model):
         path, kind = n["sheet"], n["kind"]
         anchors[path, n["xy"]].append(i)
         if kind == "wire":
+            key = path, tuple(sorted((n["xy"], n["end"])))
+            if key in segments:
+                model["findings"].append(diagnostic(n, "DUPLICATE_SEGMENT",
+                    "Coincident conductors", "Keep one physical segment", "unsupported", [segments[key]]))
+            segments[key] = i
             anchors[path, n["end"]].append(i)
             wires[path].append(i)
         if kind.endswith("label"):
@@ -64,8 +70,8 @@ def connect(model):
         if len(through) > 1 and not any(nodes[i]["kind"] == "junction" for i in points):
             model["findings"].append(diagnostic(nodes[group[0]], "AMBIGUOUS_CROSSING", str(xy),
                                                  "Inspect crossing with anchored object", "unsupported"))
-        if through and any(nodes[i]["kind"] == "wire" for i in points) and not any(
-                nodes[i]["kind"] == "junction" for i in points):
+        if through and not any(nodes[i]["kind"] == "junction" for i in points) and any(
+                nodes[i]["kind"] in ("pin", "sheet_pin", "wire") for i in points):
             model["findings"].append(diagnostic(nodes[group[0]], "UNSPLIT_BRANCH", str(xy),
                 "Split trunk or add junction before relying on branch", "unsupported", through))
             join(points)
@@ -78,5 +84,16 @@ def connect(model):
         if n["kind"] != "no_connect":
             n["net"] = find(i)
             nets[n["net"]].append(i)
+    # Different names at hierarchy boundaries can be intentional. Do not
+    # silently pick a winner among competing net labels on one sheet.
+    named = {}
+    for obj in nodes.values():
+        if obj["kind"] not in ("label", "global_label"):
+            continue
+        first = named.setdefault((obj["net"], obj["sheet"]), obj)
+        if first["name"] != obj["name"]:
+            model["findings"].append(diagnostic(obj, "CONFLICTING_LABELS",
+                f'{first["name"]} and {obj["name"]}', "Resolve the conflicting net names",
+                "unsupported", [first["id"]]))
     model["nets"] = {key: sorted(group) for key, group in sorted(nets.items())}
     return nodes

@@ -34,27 +34,44 @@ def compare_xml(path, model, nodes):
     differences = []
     source, exported = Counter(), Counter()
     locations = defaultdict(set)
+    values = {}
+    stamps = defaultdict(Counter)
     root = model["sheets"][0]["sheet"]
     units, members = defaultdict(list), defaultdict(list)
     types = {}
     for s in model["symbols"]:
         if not s.get("power"):
             source[s["ref"], s["lib"], s["uuid"]] += 1
-            locations[s["ref"]].add(s["sheet"].removeprefix(root)+"/")
+            location = s["sheet"].removeprefix(root)+"/"
+            locations[s["ref"]].add(location)
+            stamps[s["ref"], location][s["ref"], s["lib"], s["uuid"]] += 1
+            values[s["ref"]] = s["properties"].get("Value", "")
     for p in nodes.values():
         if p["kind"] == "pin" and not p["power"]:
             units[p["ref"], unit_name(p["unit"])].append(p["number"])
             types[p["ref"], p["number"]] = p["type"]
+    projections = []
     for c in doc.findall("components/comp"):
         ref = c.attrib["ref"]
         lib = c.find("libsource").attrib
-        if c.find("sheetpath").get("tstamps") not in locations[ref]:
+        location = c.find("sheetpath").get("tstamps")
+        if location not in locations[ref]:
             differences.append(ref+" sheet path")
-        for uid in c.findtext("tstamps", "").split():
-            exported[ref, lib["lib"]+":"+lib["part"], uid] += 1
+        if c.findtext("value") != values.get(ref):
+            differences.append(ref+" component value")
+        component = Counter((ref, lib["lib"]+":"+lib["part"], uid)
+                            for uid in c.findtext("tstamps", "").split())
+        exported.update(component)
+        if len(locations[ref]) > 1 and component and component == stamps[ref, location]:
+            # Native XML can list every unit but only the UUIDs from one page.
+            # Record the omitted pages separately and withhold verification.
+            projections.append(ref)
         for u in c.findall("units/unit"):
             members[ref, u.attrib["name"]].extend(p.attrib["num"] for p in u.findall("pins/pin"))
-    if source != exported:
+    omitted_pages = Counter()
+    for ref in projections:
+        omitted_pages.update({k: v for k, v in (source-exported).items() if k[0] == ref})
+    if source != exported + omitted_pages:
         differences.append("component identity or instance UUID")
     for key in sorted(units.keys() | members.keys()):
         if sorted(units[key]) != sorted(members[key]):
@@ -94,6 +111,7 @@ def compare_xml(path, model, nodes):
            for p in nodes.values() if p["kind"] == "pin"):
         differences.append("missing isolated marker flag")
     return dict(nets=nets, marked=sorted(marked), marker_omissions=omitted, differences=differences,
+                omitted_unit_uuids=sorted(omitted_pages.elements()),
                 nc_split=split, singletons=[g[0] for g in nets if len(g) == 1])
 
 
@@ -134,6 +152,9 @@ def verify(schematic, project=None, libraries=None, policy_path=None, netlist=No
         xml = model["xml"] = compare_xml(netlist, model, nodes)
         if xml["nc_split"] or xml["marker_omissions"]:
             classes.add("EXPECTED_EXPORT_DIFFERENCE")
+        if xml["omitted_unit_uuids"]:
+            classes.add("EXPECTED_EXPORT_DIFFERENCE")
+            flag("REVIEW_REQUIRED", "Cross-sheet component UUID coverage incomplete")
         if xml["differences"]:
             flag("NETLIST_ONLY_DISCREPANCY", ", ".join(xml["differences"]), "violation")
     setup = evidence.configuration(project) if project else None

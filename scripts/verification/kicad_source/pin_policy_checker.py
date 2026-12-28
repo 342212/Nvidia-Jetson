@@ -1,7 +1,7 @@
 """Evaluate native topology separately from mode, firmware and release."""
 import json
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from check_connection_policy import policies
 from .schematic_reader import diagnostic
 
@@ -32,6 +32,23 @@ def load(path):
     return policy
 
 
+def branched(objects):
+    """A dedicated series connection cannot contain a tap or a loose tail."""
+    degree = Counter()
+    endpoints = set()
+    for obj in objects:
+        key = obj["sheet"], obj["xy"]
+        if obj["kind"] == "wire":
+            degree[key] += 1
+            degree[obj["sheet"], obj["end"]] += 1
+        elif obj["kind"] in {"pin", "sheet_pin", "label", "global_label", "hierarchical_label"}:
+            endpoints.add(key)
+            if obj["kind"] == "pin":
+                degree[key] += 1
+    return any(count > 2 or count == 1 and point not in endpoints
+               for point, count in degree.items())
+
+
 def check(model, nodes, policy):
     symbols = policy.get("symbols", {})
     pins, terminals = {}, defaultdict(dict)
@@ -41,6 +58,10 @@ def check(model, nodes, policy):
     for s in model["symbols"]:
         assignments[s["ref"]] = s
     root = model["sheets"][0]
+
+    def populated(pin, other_than):
+        return (pin["kind"] == "pin" and not pin["power"] and pin["ref"] != other_than
+                and pin["type"] != "no_connect" and not assignments[pin["ref"]]["dnp"])
 
     def issue(obj, rule, note, related=(), category="violation"):
         model["findings"].append(diagnostic(obj, rule, note,
@@ -98,8 +119,8 @@ def check(model, nodes, policy):
         mandatory = any(r.startswith("MUST_CONNECT") for r in rules)
         if mandatory and marks:
             issue(p, "MANDATORY_MARKER", "Required contact marked unused", marks)
-        if mandatory and not any(not q["power"] for q in peers):
-            issue(p, "MANDATORY_OPEN", "Missing external terminal", related)
+        if mandatory and not any(populated(q, ref) for q in peers):
+            issue(p, "MANDATORY_OPEN", "Missing fitted external terminal", related)
         if rule.get("type", p["type"]) != p["type"]:
             issue(p, "DIRECTION_OVERRIDE", "Electrical type differs from policy", related)
         if related and ("MUST_REMAIN_UNCONNECTED" in rules or p["type"] == "no_connect"):
@@ -117,7 +138,7 @@ def check(model, nodes, policy):
             issue(p, "FORBIDDEN_DRIVER", "Driver on restricted net", related)
         if "MUST_CONNECT_THROUGH_COMPONENT" in rules:
             destination = rule.get("destination") or "GND"
-            if destination in names(net) or len(peers) > 1:
+            if destination in names(net) or len(peers) > 1 or branched(nodes[i] for i in nets[net]):
                 issue(p, "RESISTOR_BYPASS", "Bypass or branch on dedicated strap", related)
                 if len(peers) > 1:
                     continue
@@ -130,7 +151,7 @@ def check(model, nodes, policy):
                 issue(p, "RESISTANCE", "Expected zero ohms", related)
             other = set(ends.values())-{net}
             if len(ends) != 2 or len(other) != 1 or names(next(iter(other))) != {destination} or not any(
-                    nodes[i]["kind"] == "pin" and not nodes[i]["power"] and nodes[i]["ref"] != r["ref"]
+                    populated(nodes[i], r["ref"])
                     for end in other for i in nets[end]):
                 issue(p, "WRONG_DESTINATION", "Incorrect or missing resistor destination", related)
         elif rules & {"MUST_CONNECT_GROUND", "MUST_CONNECT_SUPPLY"}:
