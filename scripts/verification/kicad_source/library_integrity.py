@@ -15,16 +15,22 @@ def inspect(model, libraries, policy):
             if key in catalog:
                 raise ValueError("Duplicate library symbol "+key)
             catalog[key] = (definitions(symbol), bool(fields(symbol, "power")))
-    seen = set()
+    instances = {(p["sheet"], p["symbol_uuid"], p["number"]): p
+                 for p in model["objects"] if p["kind"] == "pin"}
+    seen, identities = set(), {}
     for sym in model["symbols"]:
         ref, unit = sym["ref"], sym["unit"]
 
-        def issue(code, message, category="violation"):
-            model["findings"].append(diagnostic(sym, code, message, "Compare with approved unit and library", category))
+        def issue(code, message, category="violation", number=None):
+            obj = instances.get((sym["sheet"], sym["uuid"], number), sym)
+            model["findings"].append(diagnostic(obj, code, message, "Compare with approved unit and library", category))
 
         if (ref, unit) in seen:
             issue("DUPLICATE_UNIT", "Reference and unit reused")
         seen.add((ref, unit))
+        identity = (sym["lib"], sym["properties"].get("Value"), sym["dnp"])
+        if identities.setdefault(ref, identity) != identity:
+            issue("UNIT_IDENTITY", "Units disagree on library, value or population")
         target = policy.get("symbols", {}).get(ref, {})
         if target.get("library", sym["lib"]) != sym["lib"]:
             issue("LIBRARY_SUBSTITUTION", "Unexpected library ID")
@@ -37,6 +43,8 @@ def inspect(model, libraries, policy):
             issue("UNKNOWN_BASELINE", "No approved baseline for "+sym["lib"], "missing")
             continue
         expected, power = catalog[sym["lib"]]
+        if not expected or len({p["number"] for p in expected}) != len(expected):
+            issue("INVALID_BASELINE", "No unique physical inventory", "unsupported")
         if sym.get("power") != power:
             issue("POWER_SUBSTITUTION", "Power symbol status differs")
         a, b = ({p["number"]: p for p in pins} for pins in (actual, expected))
@@ -49,7 +57,7 @@ def inspect(model, libraries, policy):
                               ("hidden", "VISIBILITY_CHANGE"), ("unit", "UNIT_CHANGE"),
                               ("alternates", "ALTERNATE_CHANGE"), ("style", "STYLE_CHANGE")):
                 if a[n][key] != b[n][key]:
-                    issue(rule, "Pin "+n+" differs in "+key)
+                    issue(rule, "Pin "+n+" differs in "+key, number=n)
     for pin in model["objects"]:
         if pin["kind"] == "pin" and pin["selected"]:
             model["findings"].append(diagnostic(pin, "ALTERNATE_SELECTED", pin["selected"],

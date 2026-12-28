@@ -45,13 +45,15 @@ def connect(model):
         if kind == "sheet_pin":
             labels["port", n["child"], n["name"]].append(i)
             ports[n["child"], n["name"]].add(kind)
+        if kind == "pin" and n["common"]:
+            labels["common", n["ref"], n["number"]].append(i)
         if kind == "pin" and n["power"]:
             labels[None, n["value"]].append(i)
         if kind == "pin" and n["hidden"] and n["type"] == "power_in":
             labels[None, n["name"]].append(i)
     for key, group in labels.items():
         join(group)
-        if len(key) == 3 and len(ports[key[1:]]) != 2:
+        if key[0] == "port" and len(key) == 3 and len(ports[key[1:]]) != 2:
             model["findings"].append(diagnostic(nodes[group[0]], "UNMATCHED_PORT", key[2],
                                                  "Check parent pin and child label", "unsupported"))
     for (path, xy), group in anchors.items():
@@ -62,7 +64,12 @@ def connect(model):
         if len(through) > 1 and not any(nodes[i]["kind"] == "junction" for i in points):
             model["findings"].append(diagnostic(nodes[group[0]], "AMBIGUOUS_CROSSING", str(xy),
                                                  "Inspect crossing with anchored object", "unsupported"))
-        if points:
+        if through and any(nodes[i]["kind"] == "wire" for i in points) and not any(
+                nodes[i]["kind"] == "junction" for i in points):
+            model["findings"].append(diagnostic(nodes[group[0]], "UNSPLIT_BRANCH", str(xy),
+                "Split trunk or add junction before relying on branch", "unsupported", through))
+            join(points)
+        elif points:
             join(points+through)
         for i in set(group)-set(points):
             nodes[i]["attached"] = sorted(set(group+through)-{i})

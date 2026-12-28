@@ -17,10 +17,19 @@ def load(path):
         records = policies(path)
         pins = {}
         for n, p in records.items():
-            pins[n] = dict(rules=p["connection_policy"].split(), type=p["reviewed_candidate_type"],
+            pins[n] = dict(rules=p["connection_policy"].split()+["NO_RELEASE"], type=p["reviewed_candidate_type"],
                            destination=p.get("path", {}).get("destination"))
         return {"symbols": {"U1": {"library": "ORION-X64:Jetson_AGX_Orin_64GB", "pins": pins}}}
-    return json.loads(path.read_text())
+    policy = json.loads(path.read_text())
+    if not isinstance(policy.get("symbols"), dict) or policy.keys()-{"symbols", "resistors", "erc"}:
+        raise ValueError("Expected symbols and optional resistors/erc policy")
+    for sym in policy["symbols"].values():
+        if sym.keys()-{"pins", "units", "library"}:
+            raise ValueError("Unknown symbol policy field")
+        for pin in sym.get("pins", {}).values():
+            if pin.keys()-{"rules", "destination", "type", "forbid_drive"} or not isinstance(pin["rules"], list):
+                raise ValueError("Unknown or invalid pin policy field")
+    return policy
 
 
 def check(model, nodes, policy):
@@ -37,6 +46,7 @@ def check(model, nodes, policy):
         model["findings"].append(diagnostic(obj, rule, note,
             "Inspect the listed source objects and enforce the approved contact rule", category, related))
 
+    start = len(model["findings"])
     for n in nodes.values():
         if n["kind"] == "no_connect":
             attached = [nodes[i] for i in n["attached"]]
@@ -44,7 +54,7 @@ def check(model, nodes, policy):
             if not targets:
                 issue(n, "ORPHAN_MARKER", "No pin at exact marker location", n["attached"])
             if any(x["kind"] not in ("pin", "no_connect") for x in attached) or len(targets) > 1:
-                issue(n, "CONNECTED_MARKER", "Marker on conductive geometry", n["attached"])
+                issue(targets[0] if targets else n, "CONNECTED_MARKER", "Marker on conductive geometry", n["attached"]+[n["id"]])
             for p in targets:
                 markers[p["id"]].append(n["id"])
         if n["kind"] == "pin":
@@ -69,9 +79,13 @@ def check(model, nodes, policy):
         ref, number, net = p["ref"], p["number"], p["net"]
         rule = symbols.get(ref, {}).get("pins", {}).get(number, {})
         rules = set(rule.get("rules", []))
-        related = [i for i in nets[net] if i != p["id"]]
+        related = [i for i in nets[net] if i != p["id"] and not
+                   (p["common"] and nodes[i].get("common") and nodes[i]["ref"] == ref and
+                    nodes[i]["number"] == number)]
         peers = [nodes[i] for i in related if nodes[i]["kind"] == "pin"]
         marks = markers[p["id"]]
+        p["markers"] = sorted(marks)
+        p["attached"] = bool(related)
         if rules-RULES:
             issue(p, "UNKNOWN_POLICY", str(sorted(rules-RULES)), category="unsupported")
         if p["hidden"]:
@@ -84,7 +98,7 @@ def check(model, nodes, policy):
         mandatory = any(r.startswith("MUST_CONNECT") for r in rules)
         if mandatory and marks:
             issue(p, "MANDATORY_MARKER", "Required contact marked unused", marks)
-        if mandatory and not peers:
+        if mandatory and not any(not q["power"] for q in peers):
             issue(p, "MANDATORY_OPEN", "Missing external terminal", related)
         if rule.get("type", p["type"]) != p["type"]:
             issue(p, "DIRECTION_OVERRIDE", "Electrical type differs from policy", related)
@@ -94,16 +108,19 @@ def check(model, nodes, policy):
             issue(p, "HELD_CONNECTION", "No electrical release", related)
         if related and rules & {"CONDITIONAL_CONNECTION", "MODE_DEPENDENT", "FIRMWARE_DEPENDENT"}:
             issue(p, "MODE_UNVERIFIED", "External mode or firmware evidence required", related, "missing")
+        if related and "OPTIONAL_CONNECTION" in rules and len(rules) == 1:
+            issue(p, "OPTIONAL_USE", "Active optional function requires approval", related, "missing")
         if related and "INTERNAL_CONNECTION" in rules:
             issue(p, "INTERNAL_PATH", "Verify internal paths independently", related, "missing")
         if rule.get("forbid_drive") and any(q["type"] in ("output", "power_out", "bidirectional",
                 "open_collector", "open_emitter", "tri_state") for q in peers):
             issue(p, "FORBIDDEN_DRIVER", "Driver on restricted net", related)
         if "MUST_CONNECT_THROUGH_COMPONENT" in rules:
-            destination = rule.get("destination", "GND")
+            destination = rule.get("destination") or "GND"
             if destination in names(net) or len(peers) > 1:
                 issue(p, "RESISTOR_BYPASS", "Bypass or branch on dedicated strap", related)
-                continue
+                if len(peers) > 1:
+                    continue
             r = assignments.get(peers[0]["ref"]) if peers else None
             if not r or r["lib"] not in policy.get("resistors", ["Device:R"]) or r["dnp"]:
                 issue(p, "MISSING_RESISTOR", "Require a populated series resistor", related)
@@ -112,9 +129,13 @@ def check(model, nodes, policy):
             if not re.fullmatch(r"0+(?:\.0+)?(?:R|Ω)?|0+R0+", r["properties"].get("Value", ""), re.I):
                 issue(p, "RESISTANCE", "Expected zero ohms", related)
             other = set(ends.values())-{net}
-            if len(ends) != 2 or len(other) != 1 or destination not in names(next(iter(other))):
+            if len(ends) != 2 or len(other) != 1 or names(next(iter(other))) != {destination} or not any(
+                    nodes[i]["kind"] == "pin" and not nodes[i]["power"] and nodes[i]["ref"] != r["ref"]
+                    for end in other for i in nets[end]):
                 issue(p, "WRONG_DESTINATION", "Incorrect or missing resistor destination", related)
         elif rules & {"MUST_CONNECT_GROUND", "MUST_CONNECT_SUPPLY"}:
             destination = rule.get("destination") or ("GND" if "MUST_CONNECT_GROUND" in rules else None)
-            if not destination or destination not in names(net):
+            if not destination or names(net) != {destination}:
                 issue(p, "WRONG_DOMAIN", "Check supply or ground net", related)
+    for finding in model["findings"][start:]:
+        finding["channel"] = "policy"

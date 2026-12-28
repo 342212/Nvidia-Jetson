@@ -23,7 +23,11 @@ def opt(obj, key, fallback=""):
 
 
 def props(obj):
-    return {p[1]: p[2] for p in fields(obj, "property")}
+    items = fields(obj, "property")
+    result = {p[1]: p[2] for p in items}
+    if len(result) != len(items):
+        raise ValueError("Duplicate property")
+    return result
 
 
 def definitions(symbol):
@@ -78,6 +82,8 @@ def read(root, project=None):
         model["files"][file] = sha(path)
         sheet = parent or "/"+value(tree, "uuid")
         context = dict(file=file, sheet=sheet, uuid=value(tree, "uuid"))
+        if any(s["sheet"] == sheet for s in model["sheets"]):
+            raise ValueError("Duplicate sheet instance")
         model["sheets"].append(context)
         libs = {s[1]: s for s in fields(one(tree, "lib_symbols"), "symbol")}
         if len(libs) != len(fields(one(tree, "lib_symbols"), "symbol")):
@@ -135,14 +141,27 @@ def read(root, project=None):
                 sym = dict(base, ref=ref, unit=unit, lib=lib, properties=info, xy=origin,
                            rotation=rot, mirror=mirror, dnp=opt(item, "dnp") == "yes")
                 model["symbols"].append(sym)
+                if sym["id"] in ids or unit < 1:
+                    raise ValueError("Invalid unit or duplicated symbol UUID")
+                ids.add(sym["id"])
+                known = set("""lib_id lib_name at mirror unit convert body_style exclude_from_sim
+                    in_bom on_board dnp fields_autoplaced uuid property pin instances
+                    exclude_from_erc excluded_from_erc exclude_from_bom""".split())
+                for tag in sorted({x[0] for x in item if isinstance(x, list)} - known):
+                    limit(sym, "Unknown instance field "+tag)
                 if local is None:
                     limit(sym, "Missing embedded definition "+key)
                     continue
                 if ref.endswith("?") or fields(local, "extends") or fields(item, "convert") or fields(item, "body_style"):
                     limit(sym, "Unannotated, inherited or alternate body")
                 for tag in ("exclude_from_erc", "excluded_from_erc", "exclude_from_bom"):
-                    if opt(item, tag) == "yes":
+                    if fields(item, tag) and one(item, tag)[1:] != ["no"]:
                         limit(sym, tag)
+                for block in fields(local, "symbol"):
+                    for pin in fields(block, "pin"):
+                        keys = {x[0] for x in pin if isinstance(x, list)}
+                        if keys - {"at", "length", "hide", "name", "number", "alternate", "uuid"}:
+                            limit(sym, "Unknown pin field")
                 definition = definitions(local)
                 sym["definition"] = definition
                 sym["power"] = bool(fields(local, "power"))
@@ -166,8 +185,18 @@ def read(root, project=None):
                     obj = dict(base, **pin, ref=ref, lib=lib, symbol_uuid=uuid, selected=alt)
                     obj.update(kind="pin", id=base["id"]+":"+str(index), uuid=pid, unit=unit, xy=end,
                                common=pin["unit"] == 0, power=sym["power"], value=info.get("Value", ""))
+                    if rec:
+                        if sheet+"#"+pid in ids:
+                            raise ValueError("Duplicate pin UUID "+pid)
+                        ids.add(sheet+"#"+pid)
+                        if any(isinstance(a, list) and a[0] not in ("uuid", "alternate") for a in rec):
+                            limit(obj, "Unknown instance pin field")
                     if alt:
                         obj["type"] = next((a[1] for a in pin["alternates"] if a[0] == alt), "unknown")
+                    if obj["type"] not in {"passive", "input", "output", "bidirectional", "tri_state",
+                            "open_collector", "open_emitter", "power_in", "power_out", "free",
+                            "unspecified", "no_connect"}:
+                        limit(obj, "Unknown electrical type")
                     if obj["hidden"] and obj["type"] in ("power_in", "power_out"):
                         limit(obj, "Implicit hidden supply")
                     if sym["power"] and any("local" in x for x in fields(local, "power")):
