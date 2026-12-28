@@ -81,3 +81,67 @@ class ProfileTests(unittest.TestCase):
     def test_held_input(self):
         item = next(p for p in self.pins if p["id"]=="L55")
         self.assertEqual((item["type"],badge(item)),("input",("BLOCK","block")))
+
+
+@unittest.skipUnless(os.getenv("C02B_NATIVE") and os.getenv("C02B_MANIFEST"), "Private inspection output required")
+class ContainmentTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from check_orin_private_preview import preflight, inspect
+        from validate_kicad_structure import read_tree
+        cls.units = preflight(os.environ["C02B_MANIFEST"])
+        cls.folder = os.environ["C02B_NATIVE"]
+        inspect(cls.folder,cls.units)
+        cls.library = read_tree(Path(cls.folder)/spec.LIBRARY,"kicad_symbol_lib","20251024")[3]
+
+    def test_reject_private_library_mutations(self):
+        from copy import deepcopy
+        from check_orin_private_preview import check_definition
+        from validate_kicad_structure import fields, one
+        for case in ("promote","alias","quarantine","pair","overlap","legacy","hidden","missing","warning","footprint"):
+            with self.subTest(case=case):
+                lib = deepcopy(self.library)
+                units = fields(lib,"symbol")
+                pin = {one(p,"number")[1]:p for unit in units for p in fields(unit,"pin")}
+                if case=="promote":
+                    pin["E26"][1]="input"
+                elif case=="alias":
+                    one(pin["L53"],"name")[1]="OTHER"
+                elif case=="quarantine":
+                    next(t for u in units for t in fields(u,"text") if t[1]=="QUAR")[1]="OK"
+                elif case=="pair":
+                    one(pin["E26"],"number")[1],one(pin["E27"],"number")[1]="E27","E26"
+                elif case=="overlap":
+                    a,b = fields(units[1],"pin")[:2]
+                    one(a,"at")[1:]=one(b,"at")[1:]
+                elif case=="legacy":
+                    pin["L41"][1]="passive"
+                elif case=="hidden":
+                    pin["J62"].append(["hide","yes"])
+                elif case=="missing":
+                    units[1].remove(fields(units[1],"pin")[-1])
+                elif case=="warning":
+                    fields(units[0],"text")[2][1]=""
+                else:
+                    lib.append(["property","Footprint","unexpected"])
+                with self.assertRaises((ValueError,IndexError)):
+                    check_definition(lib,self.units)
+
+    def test_reject_sheet_changes(self):
+        from unittest.mock import patch
+        from check_orin_private_preview import inspect, read_tree
+        for token in ("wire","no_connect","label","junction","bus","power","sheet","unknown"):
+            def altered(path,kind,version):
+                tree = read_tree(path,kind,version)
+                if kind=="kicad_sch":
+                    tree.insert(-1,[token])
+                return tree
+            with self.subTest(token=token),patch("check_orin_private_preview.read_tree",altered):
+                with self.assertRaisesRegex(ValueError,"Forbidden schematic"):
+                    inspect(self.folder,self.units)
+
+    def test_diagnostic_projection(self):
+        from collections import Counter
+        from orin_native_evidence import expected_erc
+        self.assertEqual(Counter(t for _,t in expected_erc(self.units)),
+                         {"pin_not_connected":662,"power_pin_not_driven":295,"pin_not_driven":119})

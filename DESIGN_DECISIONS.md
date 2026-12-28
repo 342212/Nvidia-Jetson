@@ -49,3 +49,14 @@ evidence. Keep strict C02-S REVIEW_REQUIRED on open errors. Only the
 may pass for the tested isolated case. A real module would require owner
 authorization and its own reviewed controlled profile and page fit.
 No approval of the planned 20-sheet arrangement or change to Gate 8.
+
+## C02-B · 2026-12-28 · Private single-sheet commercial inspection
+
+The owner authorized one private graphical inspection component and its
+disposable reproducibility copies. Use the [separate profile](engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
+and [commercial manifest checks](engineering/reviews/C02-B_CONTACT_CONSERVATION.md)
+without changing synthetic C02-G acceptance or production libraries.
+Preserve [all holds](engineering/reviews/C02-B_ELECTRICAL_RESTRICTIONS.md)
+and retain actual ERC failures. The single sheet does not qualify the
+planned 20-sheet arrangement. No interface or engineering gate changed.
+Keep populated derivatives outside Git.

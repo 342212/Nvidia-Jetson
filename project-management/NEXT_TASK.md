@@ -1,14 +1,13 @@
 # Next execution
 
-No follow-on task assigned. Await a separate owner decision on the
-[restricted single-sheet recommendation](../engineering/reviews/C02-G_PREVIEW_AUTHORIZATION_RECOMMENDATION.md).
-Review the [mandatory blockers](../validation/C02G_remaining_blockers.csv)
-before any new work. C02-G permits synthetic inspection only. Gate 8
-remains failed. No real symbol, footprint or electrical work authorized.
+No follow-on assignment. Stop after C02-B. Preserve the
+[private inspection result](../engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
+and [remaining blockers](../validation/C02B_remaining_blockers.csv).
+Keep populated data and editable inspection files outside Git and production.
+No wiring, footprint, integration, manufacturing or procurement authorized.
 
-See [C02-G reproduction](../documentation/RESTRICTED_PREVIEW_GENERATOR.md)
-and [controlled recovery](../hardware/pinmux/electrical_policy/README.md).
-Keep the historical review and corrected graph separate. Preserve the
+For controlled recovery use the [reproduction guide](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md).
+Preserve historical and corrected links separately, all
 [C02-V restrictions](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md)
 and [outstanding evidence](../validation/C02V_remaining_blockers.csv).
 Full A06 still depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)

@@ -136,4 +136,7 @@ if __name__ == "__main__":
     parser.add_argument("manifest")
     parser.add_argument("destination")
     args = parser.parse_args()
+    from check_orin_private_preview import inspect, preflight
+    reviewed = preflight(args.manifest)
     write_files(args.destination, generate(inputs(args.manifest)))
+    inspect(args.destination, reviewed)

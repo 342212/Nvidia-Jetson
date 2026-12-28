@@ -187,3 +187,17 @@ errors were reconciled. All 48 negative cases matched. All 185 repository
 tests passed with controlled inputs restored. No production changes,
 hardware tests or electrical release. No real preview authorized.
 Gate 8 remains failed. Stop after C02-G.
+
+## C02-B · Actual private module preview · EXTRA HIGH · VERIFIED
+
+Clean work baseline de9d95a. Verified isolated KiCad 10.0.9, five original
+sources, seven snapshots, historical review, corrected graph, ownership and
+policy. Pushed d26141e for the [profile](../scripts/verification/orin_preview_profile.py)
+and manifest validation, 8f76e41 for variable layout and 014c1b8 for
+independent source and export verification. [Review](../engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
+and [commands](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md)
+cover the private kit, viewer, validation records and portable replay.
+Two identical builds and fresh extraction passed native inspection with
+699 singleton terminals. Retained 1,076 unsuppressed ERC errors. Passed
+198 tests, zero skips. Production unchanged. No physical testing,
+independent personnel approval or electrical release. Stop after C02-B.

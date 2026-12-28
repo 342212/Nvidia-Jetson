@@ -1,0 +1,326 @@
+{
+  "body_height_range_mm": [
+    33.02,
+    99.06
+  ],
+  "contact_label_positions": 699,
+  "grid_mm": 1.27,
+  "image_crops": 11,
+  "labels": 2217,
+  "maximum_span_mm": 116.84,
+  "method": "Native source to PDF contact names and numbers, word bounds, SVG stroke labels and viewport checks",
+  "native_svg_inspection": "All 30 rendered in Chromium and reviewed in five groups",
+  "oversize_or_missing_labels": 0,
+  "page": "A1 landscape",
+  "pdf_pages": 1,
+  "pin_length_mm": 5.08,
+  "pin_text_mm": 1.27,
+  "pitch_mm": 2.54,
+  "sheet_mm": [
+    841,
+    594
+  ],
+  "svg_count": 30,
+  "units": [
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1A",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1B",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1C",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1D",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1E",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 49,
+      "height_mm": 99.06,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 151,
+      "unit": "U1F",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 4,
+      "height_mm": 35.56,
+      "overlaps": 0,
+      "pdf_words": 38,
+      "svg_labels": 16,
+      "unit": "U1G",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 5,
+      "height_mm": 40.64,
+      "overlaps": 0,
+      "pdf_words": 38,
+      "svg_labels": 19,
+      "unit": "U1H",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 4,
+      "height_mm": 35.56,
+      "overlaps": 0,
+      "pdf_words": 37,
+      "svg_labels": 16,
+      "unit": "U1I",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 5,
+      "height_mm": 38.1,
+      "overlaps": 0,
+      "pdf_words": 44,
+      "svg_labels": 19,
+      "unit": "U1J",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 37,
+      "height_mm": 86.36,
+      "overlaps": 0,
+      "pdf_words": 171,
+      "svg_labels": 115,
+      "unit": "U1K",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 32,
+      "height_mm": 71.12,
+      "overlaps": 0,
+      "pdf_words": 121,
+      "svg_labels": 100,
+      "unit": "U1L",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 32,
+      "height_mm": 71.12,
+      "overlaps": 0,
+      "pdf_words": 121,
+      "svg_labels": 100,
+      "unit": "U1M",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 32,
+      "height_mm": 71.12,
+      "overlaps": 0,
+      "pdf_words": 121,
+      "svg_labels": 100,
+      "unit": "U1N",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 24,
+      "height_mm": 73.66,
+      "overlaps": 0,
+      "pdf_words": 96,
+      "svg_labels": 76,
+      "unit": "U1O",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 19,
+      "height_mm": 55.88,
+      "overlaps": 0,
+      "pdf_words": 81,
+      "svg_labels": 61,
+      "unit": "U1P",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 24,
+      "height_mm": 96.52,
+      "overlaps": 0,
+      "pdf_words": 96,
+      "svg_labels": 76,
+      "unit": "U1Q",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 24,
+      "height_mm": 96.52,
+      "overlaps": 0,
+      "pdf_words": 96,
+      "svg_labels": 76,
+      "unit": "U1R",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 12,
+      "height_mm": 48.26,
+      "overlaps": 0,
+      "pdf_words": 59,
+      "svg_labels": 40,
+      "unit": "U1S",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 10,
+      "height_mm": 48.26,
+      "overlaps": 0,
+      "pdf_words": 54,
+      "svg_labels": 34,
+      "unit": "U1T",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 18,
+      "height_mm": 58.42,
+      "overlaps": 0,
+      "pdf_words": 77,
+      "svg_labels": 58,
+      "unit": "U1U",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 16,
+      "height_mm": 58.42,
+      "overlaps": 0,
+      "pdf_words": 72,
+      "svg_labels": 52,
+      "unit": "U1V",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 14,
+      "height_mm": 53.34,
+      "overlaps": 0,
+      "pdf_words": 65,
+      "svg_labels": 46,
+      "unit": "U1W",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 14,
+      "height_mm": 55.88,
+      "overlaps": 0,
+      "pdf_words": 65,
+      "svg_labels": 46,
+      "unit": "U1X",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 4,
+      "height_mm": 33.02,
+      "overlaps": 0,
+      "pdf_words": 35,
+      "svg_labels": 16,
+      "unit": "U1Y",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 40,
+      "height_mm": 96.52,
+      "overlaps": 0,
+      "pdf_words": 145,
+      "svg_labels": 124,
+      "unit": "U1Z",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 16,
+      "height_mm": 50.8,
+      "overlaps": 0,
+      "pdf_words": 71,
+      "svg_labels": 52,
+      "unit": "U1AA",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 6,
+      "height_mm": 43.18,
+      "overlaps": 0,
+      "pdf_words": 41,
+      "svg_labels": 22,
+      "unit": "U1AB",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 9,
+      "height_mm": 43.18,
+      "overlaps": 0,
+      "pdf_words": 50,
+      "svg_labels": 31,
+      "unit": "U1AC",
+      "width_mm": 106.68
+    },
+    {
+      "clipped": 0,
+      "contacts": 4,
+      "height_mm": 38.1,
+      "overlaps": 0,
+      "pdf_words": 37,
+      "svg_labels": 16,
+      "unit": "U1AD",
+      "width_mm": 106.68
+    }
+  ]
+}

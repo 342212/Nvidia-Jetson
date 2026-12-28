@@ -119,3 +119,12 @@ credentials.local.*
 
 # C02-G synthetic qualification only
 !/validation/C02G_*.csv
+
+# C02-B aggregate review records only. Keep populated inspection kits private.
+!/validation/C02B_containment_results.csv
+!/validation/C02B_remaining_blockers.csv
+ORION-AGX-Orin-Preview.*
+ORION-AGX-Orin-Overview.png
+ORION-AGX-Orin-Units.zip
+Jetson_AGX_Orin_64GB_PREVIEW_unit*.svg
+c02b-*/
