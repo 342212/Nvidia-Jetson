@@ -1,0 +1,257 @@
+{
+  "manifest_sha256": "66578a4834dace7f5f99a1e0bbceb506a6d77e4df28af9998fcd55c2e1abe037",
+  "counts": {
+    "outcome": {
+      "ACCEPTED": 43,
+      "DETECTED_UNSUPPORTED": 14,
+      "UNDETECTED_UNSUPPORTED": 6,
+      "DETECTED": 59,
+      "FALSE_NEGATIVE": 5,
+      "HELD": 4
+    },
+    "native": {
+      "LOADED": 128,
+      "LOAD_FAILURE": 3
+    },
+    "label": {
+      "valid": 43,
+      "unsupported": 20,
+      "invalid": 64,
+      "indeterminate": 4
+    }
+  },
+  "scale": {
+    "L_base": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 862.38,
+          "peak_kib": 30976
+        },
+        "source": {
+          "exit": 0,
+          "ms": 559.33,
+          "peak_kib": 30064
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [],
+      "attached_holds": [],
+      "target": ""
+    },
+    "L_conceal": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 623.84,
+          "peak_kib": 31100
+        },
+        "source": {
+          "exit": 1,
+          "ms": 864.14,
+          "peak_kib": 30048
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 1,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [],
+      "attached_holds": [],
+      "target": "Z7.K011"
+    },
+    "L_duplicate": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 864.4,
+          "peak_kib": 31100
+        },
+        "source": {
+          "exit": 1,
+          "ms": 613.94,
+          "peak_kib": 30184
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 698,
+      "hidden": 0,
+      "pairs": 92,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [
+        "K143",
+        "K144"
+      ],
+      "attached_holds": [],
+      "target": "Z7.K144"
+    },
+    "L_transfer": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 620.15,
+          "peak_kib": 31100
+        },
+        "source": {
+          "exit": 1,
+          "ms": 771.14,
+          "peak_kib": 30060
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [
+        "K257"
+      ],
+      "attached_holds": [],
+      "target": "Z7.K257"
+    },
+    "L_type": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 701.09,
+          "peak_kib": 31096
+        },
+        "source": {
+          "exit": 1,
+          "ms": 513.97,
+          "peak_kib": 30064
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [
+        "K374"
+      ],
+      "attached_holds": [],
+      "target": "Z7.K374"
+    },
+    "L_attach": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 536.55,
+          "peak_kib": 31100
+        },
+        "source": {
+          "exit": 1,
+          "ms": 641.13,
+          "peak_kib": 30060
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [],
+      "attached_holds": [
+        "K468"
+      ],
+      "target": "Z7.K468"
+    },
+    "L_stack": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 621.67,
+          "peak_kib": 30968
+        },
+        "source": {
+          "exit": 1,
+          "ms": 583.53,
+          "peak_kib": 30056
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [],
+      "attached_holds": [
+        "K557",
+        "K558"
+      ],
+      "target": "Z7.K558"
+    },
+    "L_label": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 624.54,
+          "peak_kib": 31096
+        },
+        "source": {
+          "exit": 1,
+          "ms": 703.19,
+          "peak_kib": 30060
+        }
+      },
+      "units": 30,
+      "contacts": 699,
+      "distinct": 699,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [],
+      "attached_holds": [
+        "K649"
+      ],
+      "target": "Z7.K649"
+    },
+    "L_last": {
+      "performance": {
+        "combined": {
+          "exit": 1,
+          "ms": 559.43,
+          "peak_kib": 31096
+        },
+        "source": {
+          "exit": 1,
+          "ms": 768.82,
+          "peak_kib": 30044
+        }
+      },
+      "units": 30,
+      "contacts": 698,
+      "distinct": 698,
+      "hidden": 0,
+      "pairs": 93,
+      "returns": 245,
+      "held_schedule": true,
+      "inventory_differences": [
+        "K699"
+      ],
+      "attached_holds": [],
+      "target": "Z7.K699"
+    }
+  }
+}
