@@ -1,0 +1,120 @@
+"""Evaluate native topology separately from mode, firmware and release."""
+import json
+import re
+from collections import defaultdict
+from check_connection_policy import policies
+from .schematic_reader import diagnostic
+
+RULES = set("""MUST_CONNECT MUST_CONNECT_SUPPLY MUST_CONNECT_GROUND MUST_CONNECT_THROUGH_COMPONENT
+ MUST_REMAIN_UNCONNECTED CONDITIONAL_CONNECTION OPTIONAL_CONNECTION INTERNAL_CONNECTION
+ FIRMWARE_DEPENDENT MODE_DEPENDENT REVIEW_HOLD ELECTRICAL_BLOCKED QUARANTINE NO_RELEASE""".split())
+
+
+def load(path):
+    if not path:
+        return {}
+    if path.suffix == ".sqlite":
+        records = policies(path)
+        pins = {}
+        for n, p in records.items():
+            pins[n] = dict(rules=p["connection_policy"].split(), type=p["reviewed_candidate_type"],
+                           destination=p.get("path", {}).get("destination"))
+        return {"symbols": {"U1": {"library": "ORION-X64:Jetson_AGX_Orin_64GB", "pins": pins}}}
+    return json.loads(path.read_text())
+
+
+def check(model, nodes, policy):
+    symbols = policy.get("symbols", {})
+    pins, terminals = {}, defaultdict(dict)
+    markers = defaultdict(list)
+    nets = model["nets"]
+    assignments = {}
+    for s in model["symbols"]:
+        assignments[s["ref"]] = s
+    root = model["sheets"][0]
+
+    def issue(obj, rule, note, related=(), category="violation"):
+        model["findings"].append(diagnostic(obj, rule, note,
+            "Inspect the listed source objects and enforce the approved contact rule", category, related))
+
+    for n in nodes.values():
+        if n["kind"] == "no_connect":
+            attached = [nodes[i] for i in n["attached"]]
+            targets = [p for p in attached if p["kind"] == "pin"]
+            if not targets:
+                issue(n, "ORPHAN_MARKER", "No pin at exact marker location", n["attached"])
+            if any(x["kind"] not in ("pin", "no_connect") for x in attached) or len(targets) > 1:
+                issue(n, "CONNECTED_MARKER", "Marker on conductive geometry", n["attached"])
+            for p in targets:
+                markers[p["id"]].append(n["id"])
+        if n["kind"] == "pin":
+            ref, number = n["ref"], n["number"]
+            key = (ref, number)
+            if key in pins and not (n["common"] and pins[key]["common"]):
+                issue(n, "DUPLICATE_TERMINAL", "Repeated physical number", [pins[key]["id"]])
+            pins[key] = n
+            terminals[ref][number] = n["net"]
+
+    def names(net):
+        return {o["value"] if o.get("power") else o.get("name") for i in nets.get(net, [])
+                if (o := nodes[i]).get("power") or o["kind"].endswith("label")}
+
+    for ref, spec in symbols.items():
+        if ref not in assignments:
+            issue(root, "MISSING_REFERENCE", ref)
+        for num in spec.get("pins", {}):
+            if (ref, num) not in pins:
+                issue(assignments.get(ref, root), "MISSING_CONTACT", ref+"."+num)
+    for p in (x for x in nodes.values() if x["kind"] == "pin"):
+        ref, number, net = p["ref"], p["number"], p["net"]
+        rule = symbols.get(ref, {}).get("pins", {}).get(number, {})
+        rules = set(rule.get("rules", []))
+        related = [i for i in nets[net] if i != p["id"]]
+        peers = [nodes[i] for i in related if nodes[i]["kind"] == "pin"]
+        marks = markers[p["id"]]
+        if rules-RULES:
+            issue(p, "UNKNOWN_POLICY", str(sorted(rules-RULES)), category="unsupported")
+        if p["hidden"]:
+            issue(p, "HIDDEN_PIN", "Hidden physical pin or implicit supply", related)
+        if any(q["symbol_uuid"] == p["symbol_uuid"] and q["sheet"] == p["sheet"] and
+               q["xy"] == p["xy"] for q in peers):
+            issue(p, "STACKED_PIN", "Pins share an endpoint on one symbol", related)
+        if len(marks) > 1:
+            issue(p, "MULTIPLE_MARKERS", "Repeated no-connect markers", marks)
+        mandatory = any(r.startswith("MUST_CONNECT") for r in rules)
+        if mandatory and marks:
+            issue(p, "MANDATORY_MARKER", "Required contact marked unused", marks)
+        if mandatory and not peers:
+            issue(p, "MANDATORY_OPEN", "Missing external terminal", related)
+        if rule.get("type", p["type"]) != p["type"]:
+            issue(p, "DIRECTION_OVERRIDE", "Electrical type differs from policy", related)
+        if related and ("MUST_REMAIN_UNCONNECTED" in rules or p["type"] == "no_connect"):
+            issue(p, "FORBIDDEN_CONNECTION", "Physical attachment to isolated pin", related+marks)
+        if related and rules & {"REVIEW_HOLD", "ELECTRICAL_BLOCKED", "NO_RELEASE", "QUARANTINE"}:
+            issue(p, "HELD_CONNECTION", "No electrical release", related)
+        if related and rules & {"CONDITIONAL_CONNECTION", "MODE_DEPENDENT", "FIRMWARE_DEPENDENT"}:
+            issue(p, "MODE_UNVERIFIED", "External mode or firmware evidence required", related, "missing")
+        if related and "INTERNAL_CONNECTION" in rules:
+            issue(p, "INTERNAL_PATH", "Verify internal paths independently", related, "missing")
+        if rule.get("forbid_drive") and any(q["type"] in ("output", "power_out", "bidirectional",
+                "open_collector", "open_emitter", "tri_state") for q in peers):
+            issue(p, "FORBIDDEN_DRIVER", "Driver on restricted net", related)
+        if "MUST_CONNECT_THROUGH_COMPONENT" in rules:
+            destination = rule.get("destination", "GND")
+            if destination in names(net) or len(peers) > 1:
+                issue(p, "RESISTOR_BYPASS", "Bypass or branch on dedicated strap", related)
+                continue
+            r = assignments.get(peers[0]["ref"]) if peers else None
+            if not r or r["lib"] not in policy.get("resistors", ["Device:R"]) or r["dnp"]:
+                issue(p, "MISSING_RESISTOR", "Require a populated series resistor", related)
+                continue
+            ends = terminals[r["ref"]]
+            if not re.fullmatch(r"0+(?:\.0+)?(?:R|Ω)?|0+R0+", r["properties"].get("Value", ""), re.I):
+                issue(p, "RESISTANCE", "Expected zero ohms", related)
+            other = set(ends.values())-{net}
+            if len(ends) != 2 or len(other) != 1 or destination not in names(next(iter(other))):
+                issue(p, "WRONG_DESTINATION", "Incorrect or missing resistor destination", related)
+        elif rules & {"MUST_CONNECT_GROUND", "MUST_CONNECT_SUPPLY"}:
+            destination = rule.get("destination") or ("GND" if "MUST_CONNECT_GROUND" in rules else None)
+            if not destination or destination not in names(net):
+                issue(p, "WRONG_DOMAIN", "Check supply or ground net", related)
