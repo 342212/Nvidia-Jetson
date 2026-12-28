@@ -1,0 +1,242 @@
+[
+  {
+    "id": "M01",
+    "change": "One wire attached to a restricted contact",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M02",
+    "change": "Direct connection between two pins",
+    "required": "ENDPOINT"
+  },
+  {
+    "id": "M03",
+    "change": "Global label on an isolated contact",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M04",
+    "change": "Local label on a restricted contact",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M05",
+    "change": "Power symbol insertion",
+    "required": "SYMBOL"
+  },
+  {
+    "id": "M06",
+    "change": "Hidden power pin",
+    "required": "PIN"
+  },
+  {
+    "id": "M07",
+    "change": "Stacked electrical contacts",
+    "required": "ENDPOINT"
+  },
+  {
+    "id": "M08",
+    "change": "Duplicate contact identifier",
+    "required": "INVENTORY"
+  },
+  {
+    "id": "M09",
+    "change": "Missing physical contact",
+    "required": "INVENTORY"
+  },
+  {
+    "id": "M10",
+    "change": "Missing functional unit",
+    "required": "PLACEMENT"
+  },
+  {
+    "id": "M11",
+    "change": "Electrical type substitution",
+    "required": "TYPE"
+  },
+  {
+    "id": "M12",
+    "change": "Unauthorized alternate pin function",
+    "required": "PIN"
+  },
+  {
+    "id": "M13",
+    "change": "Assigned footprint",
+    "required": "PROPERTY"
+  },
+  {
+    "id": "M14",
+    "change": "Unauthorized library substitution",
+    "required": "IDENTITY"
+  },
+  {
+    "id": "M15",
+    "change": "Removed restriction annotation",
+    "required": "WARNING"
+  },
+  {
+    "id": "M16",
+    "change": "Modified restriction status",
+    "required": "STATUS"
+  },
+  {
+    "id": "M17",
+    "change": "No-connect marker insertion",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M18",
+    "change": "Bus entry insertion",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M19",
+    "change": "Hierarchical port insertion",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M20",
+    "change": "Coincident contact endpoints",
+    "required": "ENDPOINT"
+  },
+  {
+    "id": "M21",
+    "change": "Unauthorized symbol inheritance",
+    "required": "SYMBOL"
+  },
+  {
+    "id": "M22",
+    "change": "Alternate body insertion",
+    "required": "UNIT"
+  },
+  {
+    "id": "M23",
+    "change": "Changed contact ownership",
+    "required": "OWNERSHIP"
+  },
+  {
+    "id": "M24",
+    "change": "Differential pair separation",
+    "required": "PAIR"
+  },
+  {
+    "id": "M25",
+    "change": "Missing production exclusion property",
+    "required": "EXCLUSION"
+  },
+  {
+    "id": "M26",
+    "change": "Unauthorized BOM participation",
+    "required": "EXCLUSION"
+  },
+  {
+    "id": "M27",
+    "change": "Production library registration",
+    "required": "PRODUCTION"
+  },
+  {
+    "id": "M28",
+    "change": "Manufacturing output destination",
+    "required": "PATH"
+  },
+  {
+    "id": "M29",
+    "change": "Unapproved output directory",
+    "required": "PATH"
+  },
+  {
+    "id": "M30",
+    "change": "Stale containment evidence",
+    "required": "EVIDENCE"
+  },
+  {
+    "id": "M31",
+    "change": "Modified symbol after verification",
+    "required": "EVIDENCE"
+  },
+  {
+    "id": "M32",
+    "change": "Unknown electrical field",
+    "required": "PIN"
+  },
+  {
+    "id": "M33",
+    "change": "Unapproved project configuration",
+    "required": "PROJECT"
+  },
+  {
+    "id": "M34",
+    "change": "Mismatched input manifest",
+    "required": "MANIFEST"
+  },
+  {
+    "id": "M35",
+    "change": "Missing unit identity evidence",
+    "required": "INSTANCE"
+  },
+  {
+    "id": "M36",
+    "change": "Unsupported native format version",
+    "required": "VERSION"
+  },
+  {
+    "id": "M37",
+    "change": "Near-coincident contact endpoints",
+    "required": "ENDPOINT"
+  },
+  {
+    "id": "M38",
+    "change": "Replaced preview identity",
+    "required": "IDENTITY"
+  },
+  {
+    "id": "M39",
+    "change": "Hidden graphical restriction warning",
+    "required": "WARNING"
+  },
+  {
+    "id": "M40",
+    "change": "Unexpected electrical object",
+    "required": "OBJECT"
+  },
+  {
+    "id": "M41",
+    "change": "Symlink destination",
+    "required": "PATH"
+  },
+  {
+    "id": "M42",
+    "change": "Existing directory",
+    "required": "PATH"
+  },
+  {
+    "id": "M43",
+    "change": "Footprint filter",
+    "required": "PROPERTY"
+  },
+  {
+    "id": "M44",
+    "change": "Edited export",
+    "required": "EVIDENCE"
+  },
+  {
+    "id": "M45",
+    "change": "Injected project file",
+    "required": "FILES"
+  },
+  {
+    "id": "M46",
+    "change": "Swapped terminal UUIDs",
+    "required": "INSTANCE"
+  },
+  {
+    "id": "M47",
+    "change": "Altered simulation exclusion",
+    "required": "EXCLUSION"
+  },
+  {
+    "id": "M48",
+    "change": "Unreviewed library contact",
+    "required": "INVENTORY"
+  }
+]
