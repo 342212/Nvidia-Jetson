@@ -116,3 +116,6 @@ credentials.local.*
 
 # Independent synthetic source qualification summaries
 !/validation/C02SV_*.csv
+
+# C02-G synthetic qualification only
+!/validation/C02G_*.csv
