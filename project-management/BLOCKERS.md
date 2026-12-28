@@ -102,3 +102,11 @@ XML nodes. Require verified source and ERC checks before considering a
 restricted preview. See [remaining blockers](../validation/C02V_remaining_blockers.csv)
 and [readiness](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md).
 No production netlist, qualified footprint or hardware tests.
+
+## C02-S · Independent qualification outstanding
+
+The native synthetic suite completed. The same 46 tests as at checkout
+need the controlled C02A_REVIEW, C02A_PLAN or C02V_POLICY inputs.
+See [limitations](../validation/C02S_remaining_limitations.csv) and
+[review scope](../engineering/reviews/C02-S_VERIFICATION_LIMITATIONS.md).
+Gate 8 and all electrical release restrictions remain unchanged.

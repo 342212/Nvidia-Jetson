@@ -1,0 +1,12 @@
+id,scope,evidence,status,required_action
+S01,Bus members and aliases,F33,REVIEW_REQUIRED,Qualify native expansion and entry mapping before use
+S02,Implicit supplies and local power,F09 and F47,REVIEW_REQUIRED,Check hidden pins and power scope against independent native examples
+S03,Unsplit branches and ambiguous interiors,F55,REVIEW_REQUIRED,Use explicit junctions and qualify overlapping or malformed geometry
+S04,Extended symbol semantics,Reader and library checks,REVIEW_REQUIRED,Qualify inheritance and alternate bodies and independently approve baseline inventory
+S05,ERC defaults and exclusions,F28 and F29,REVIEW_REQUIRED,Independently inspect matrix and confirm each suppression against approved configuration
+S06,Evidence provenance,F30,REVIEW_REQUIRED,Retain trusted run records and raw artifacts and verify input inventory
+S07,Source to XML differences,F07 F14 F32 F52,REVIEW_REQUIRED,Check original object paths and actual terminal partitions for each discrepancy
+S08,Controlled regression data,46 skipped tests,BLOCKED,Restore authorized review plan and policy snapshots and rerun controlled suites
+S09,Dynamic behavior and internal ties,F41 F42 F54,BLOCKED,Obtain role and firmware and hardware evidence before electrical decisions
+S10,Independent qualification,57 synthetic cases,REVIEW_REQUIRED,Use independently authored cases before any Gate 8 reassessment
+S11,Production implementation,50 empty sheets,BLOCKED,Preserve all C02-V gate conditions and withhold release

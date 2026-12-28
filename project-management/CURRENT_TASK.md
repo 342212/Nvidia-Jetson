@@ -1,13 +1,10 @@
 # Current task
 
-**C02-V · Electrical pin-type qualification and connection restriction enforcement · EXTRA HIGH · VERIFIED**
+**C02-S · Native KiCad source verification engine · HIGH · VERIFIED**
 
-The [qualification review](../engineering/reviews/C02-V_ELECTRICAL_QUALIFICATION.md)
-covers 699 policy records, 40 candidate changes, 178 continuing reviews,
-six critical blocks and 55 separate quarantines. All 279 isolations remain.
-Two management rate edges were removed. See the [gate decisions](../validation/C02V_gate_assessment.csv).
-
-Verification covers software, synthetic ERC and review only. No production
-netlist or physical test exists. No native preview or production release.
-A05 remains BLOCKED and A05-R3 remains REVIEW_REQUIRED. Full A06 and A07
-remain NOT_STARTED. No task is in progress. Stop after C02-V.
+The [software review](../engineering/reviews/C02-S_SOURCE_VERIFICATION.md)
+records 57 matched synthetic cases and 119 passing Python tests. The same
+46 controlled tests skipped before and after the change. All 50 production
+pages were inspected structurally, with zero electrical objects and no native
+changes. See [limits](../engineering/reviews/C02-S_VERIFICATION_LIMITATIONS.md).
+Gate 8 remains failed. No active subsystem or hardware release.

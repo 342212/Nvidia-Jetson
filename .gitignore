@@ -110,3 +110,6 @@ credentials.local.*
 !/hardware/pinmux/electrical_policy/README.md
 !/hardware/pinmux/electrical_policy/*.csv
 !/validation/C02V_*.csv
+
+# C02-S synthetic verification results only
+!/validation/C02S_*.csv

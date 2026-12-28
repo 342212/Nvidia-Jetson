@@ -1,0 +1,4463 @@
+{
+  "baseline": "7b52abe5535eec67d7f56bcd937f447aad99cae9",
+  "classifications": {
+    "CONSISTENT": 18,
+    "ERC_CONFIGURATION_DIFFERENCE": 2,
+    "EXPECTED_EXPORT_DIFFERENCE": 2,
+    "NETLIST_ONLY_DISCREPANCY": 2,
+    "REVIEW_REQUIRED": 19,
+    "SOURCE_ONLY_VIOLATION": 24,
+    "STALE_EVIDENCE": 1,
+    "UNSUPPORTED_FEATURE": 3
+  },
+  "evidence": {
+    "F01": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "93476f1ea57321e2d5494eefe0d546e8dbf257d9f497289618f90a8bb9025398",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "f78e1026eb6d1efd0647937883d9da22bd52d6d66f3398389e1a28a6196fab5b"
+      },
+      "netlist_sha256": "ce734222bd840cc4c20fcbd7b83aeac0d20bbfa07d3112e1276aa51de9e62987",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "35c96198b64d90d8d1fba66d45f35713d74e0fb1b64769a8ac7976f09c10becd",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:03.029599+00:00",
+      "version": "10.0.9"
+    },
+    "F02": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d7986cb61df572eda11aaf7aa9e27f786a70812966a75b6ede8c93b0430f07d2"
+      },
+      "netlist_sha256": "7298f0c2e62881421ad30bbab9a04965a3477b73b027bf38aef6f570be3be9ca",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "35c96198b64d90d8d1fba66d45f35713d74e0fb1b64769a8ac7976f09c10becd",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:03.036962+00:00",
+      "version": "10.0.9"
+    },
+    "F03": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "2e904438f4f046d08def7c3b28194df5d0bec95a4bc0705331b49aabd3a5a212"
+      },
+      "netlist_sha256": "6fbf221ae3cbc45d055c8d9334915bd7eeb71c4b83ffaae9490b6ee59f80d5b5",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "0d88343daabbea4b6232afc76546c20c93860dca2fa8dfde57fcf609236e7b5e",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:03.030246+00:00",
+      "version": "10.0.9"
+    },
+    "F04": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "ef45406bb620fd219df98339fa0ae295b980a635822e490bc0fb8b9a72825570"
+      },
+      "netlist_sha256": "e9caff2bb2cd1360feeb2a434b25e8050d42fb84b1c862265f992f208536dac0",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "35c96198b64d90d8d1fba66d45f35713d74e0fb1b64769a8ac7976f09c10becd",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:03.030751+00:00",
+      "version": "10.0.9"
+    },
+    "F05": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "86c9b43a1c56b66fb6d8d913187df3865b474030fef8b388d0efc8ac67675101"
+      },
+      "netlist_sha256": "22c81f3dd7c971188b7fdb30c11c865fac398baf9223f0a24268317fe825b4b5",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "623d1c408aeafe925f5aa9a544a6a5c2699dec395fc40cdd95a3460e1c9e3b47",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:04.549967+00:00",
+      "version": "10.0.9"
+    },
+    "F06": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "09bc29e37dcf702e2aca1fe134a8c36f6f499757f9b9f6afadd8feefba249fff",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "021d1333e8b396f54f9d1becda1a573dde5b167552afb35f1a592fe0c96a4766",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "623d1c408aeafe925f5aa9a544a6a5c2699dec395fc40cdd95a3460e1c9e3b47",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:04.645396+00:00",
+      "version": "10.0.9"
+    },
+    "F07": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "04d9cd8d4440effd881906a71b41c620fcadf3935eaa0bd9b1613eec52bd35de"
+      },
+      "netlist_sha256": "cb60a27c2cf3eee8d62e5354b4a30a7c37ed024340081d5698ade65186f429db",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "458f5cf4f606983cb4fe5c7c37cec2b63a14b12de96ff04f0086b4fefe99daf7",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:04.552627+00:00",
+      "version": "10.0.9"
+    },
+    "F08": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 1,
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "57ead07b223f0b129ea969a9fa5d43b9fdad19c7b46b6eaf5a9c5881cdbf6187"
+      },
+      "netlist_sha256": "9271505775f01c0bc8c8d3ea35f81578b84f3eee5eb24e44be12d1d2260de70c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "22050b97b27f831840f2164ac61efd6d03905ae56d8dd0600063ef12430bbdc5",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:04.693073+00:00",
+      "version": "10.0.9"
+    },
+    "F09": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 2
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "e1df25a80a4acbad5b7b2e78fd545355c13063bdcebcc6d7fc385ad2e5fc8023"
+      },
+      "netlist_sha256": "40774ccb249fb10790ae15ae59d4147493f6c8bfc4f955caefe900400184029d",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "cd895013860545d189818e2406fc43231ecad057f6d66988a397bad3cfebb7bf",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:05.889663+00:00",
+      "version": "10.0.9"
+    },
+    "F10": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "d73eac7f76e3b7c9dc9f7f50a12969969f48c2c5874a113168cf04c4e15d0d1b",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "65b5409193f4beb3d591a0dff494c82a4774708b6fe71b54050cc4ae19cd64f5"
+      },
+      "netlist_sha256": "c9f7dd7149f3b3697b457ba2dfea306c6803dd78590e65ff6aa7f8dcd821d998",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "7439c8401c049612aa0432d2f12fd17c1890216f138717590d996f716b300ec6",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:05.900628+00:00",
+      "version": "10.0.9"
+    },
+    "F11": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "9507a3ce2ea92007d951e40afabcb77f40aa9eaca4f5d01af51e688d47a2605c"
+      },
+      "netlist_sha256": "e75457fa82ee02639910bbb6478c1d2d832a08a2a6a9bbcdf9f419f5e23de095",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "d07a77f94652a854ac686efb0e6df1817d21cc73ab68035f739cb1b057a24195",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:06.021056+00:00",
+      "version": "10.0.9"
+    },
+    "F12": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d7ef8de24893c2bdefff81007e4e07b3effe6dd739573413f1ea67a393d8709e"
+      },
+      "netlist_sha256": "a444e47a7a6f140efcdc0b1b2fd835d3f9b74f5d71632632ea2c571b1944cf73",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "f3d39ab5775e0dbe14f0f4c3142eefab3d8e74584a3f375ffab58e59ac471736",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:05.993031+00:00",
+      "version": "10.0.9"
+    },
+    "F13": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "d73eac7f76e3b7c9dc9f7f50a12969969f48c2c5874a113168cf04c4e15d0d1b",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "a31984199d50a7604e723cb59a7c98f82f94eab9c55027941dccc234fa8e252b",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "dc80579cb3e41e6bb18632b4884c3e86138c6c8be70bb5d2858345ec81bdfc62",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:07.148543+00:00",
+      "version": "10.0.9"
+    },
+    "F14": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 3
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "9e0c9d1570ccc9d35394d3c7b3fa06a8e4667e71edf6f56b3d75ad11947130c8"
+      },
+      "netlist_sha256": "c8d07ae348c925e06e2fc2d2185908b3b263355132c11c2569424672477734e4",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "9ae062e9b400d3d21e3c119c51295925dd595b2ad17f8c8389e87149fb1bc11e",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:07.147974+00:00",
+      "version": "10.0.9"
+    },
+    "F15": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "611e1048856c2f832ad2604962294e5b5e298d1df5e127d8e4c32a9146fc3a8f",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "ae150477846f06859090340c3e648cfd859dbd8a1e60ca4d55fcf86abc62a05b"
+      },
+      "netlist_sha256": "4de54171b6112ef2e30f1aa013c44bd8b67daed62dd846747d65e8e7581220d5",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "5e6105e77920a03a316a3745d63dba7f6b88a9e71534142767ae2d48e32a5763",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:07.221007+00:00",
+      "version": "10.0.9"
+    },
+    "F16": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "611e1048856c2f832ad2604962294e5b5e298d1df5e127d8e4c32a9146fc3a8f",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "006be1ffcea3d65c230de63fcc57dab16e75028101d45ae72299efb57c16a76f"
+      },
+      "netlist_sha256": "d109a6aeb37251ab2706f63e2d9efbdd4f2ac9a5659407113e19cc72bdb89f62",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "5e6105e77920a03a316a3745d63dba7f6b88a9e71534142767ae2d48e32a5763",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:07.206684+00:00",
+      "version": "10.0.9"
+    },
+    "F17": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "611e1048856c2f832ad2604962294e5b5e298d1df5e127d8e4c32a9146fc3a8f",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "b08ba935aaa87f4d6dbb9c8ab10a0822a7aac0644e07cdfe31ec4088f22e9a0a"
+      },
+      "netlist_sha256": "2fa952a94a7b9c11044e18e1b220f1b6e7bc2949030f0e7efd3751ab3d8a557a",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a588809ea44f96ba7b38e5e7ab714989961c2aaf5df4a58d486c0a8cb2241d7c",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:08.428982+00:00",
+      "version": "10.0.9"
+    },
+    "F18": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "611e1048856c2f832ad2604962294e5b5e298d1df5e127d8e4c32a9146fc3a8f",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "63b2080d5cf2a3941ab263300b5d2c18d3e2f761780a71e95cedb51df7c808c3"
+      },
+      "netlist_sha256": "70095bda05dfa19c6365c339cfdd84a7fe245490fa2d8c197e773a6faf1809fe",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a588809ea44f96ba7b38e5e7ab714989961c2aaf5df4a58d486c0a8cb2241d7c",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:08.494692+00:00",
+      "version": "10.0.9"
+    },
+    "F19": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "b91eef52c5f2569189885483baa6ee7df21bc6aeea7272e61ccdc601dece9475"
+      },
+      "netlist_sha256": "47f9ce6670b8b95526e78c5ba2baa1bd01da7d5c107bf017b9fca1099f02a44d",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "736e6183e41897b7879532f2d56f913a069489fe68a7c8658d61142c4c444ea9",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:08.500792+00:00",
+      "version": "10.0.9"
+    },
+    "F20": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "5e0a64f71b49d8105be4d7b1dbfc88871123faa4e831e8f0f26506b862454960"
+      },
+      "netlist_sha256": "60fcd9a3cdf26b0d6afb47ac7b9f168b6b9909501d8bfbac132878c8c63e6ea0",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "736e6183e41897b7879532f2d56f913a069489fe68a7c8658d61142c4c444ea9",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:08.567983+00:00",
+      "version": "10.0.9"
+    },
+    "F21": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "9b01910e47e519ab5fc0b13da28c981a04126a0ed681f6d93835aa0095869c50"
+      },
+      "netlist_sha256": "967f8dd7778e1dcc86f72ce1270b336c9facc960e430b5614c67db7ff8e363c1",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "736e6183e41897b7879532f2d56f913a069489fe68a7c8658d61142c4c444ea9",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:09.635523+00:00",
+      "version": "10.0.9"
+    },
+    "F22": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "fd2788cc88495f508314e0e5cedea2f50129cf7ec360e4eb61edfb6b256eeb5a"
+      },
+      "netlist_sha256": "fdb0112dde1e1720b53b537ff52c561bfb95940751346c5655872ff69863de1b",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "15a4a02a69f7de9d87fee4a3e59b53df60a1f4220f31a3d843248c6e5f1edee8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:09.698142+00:00",
+      "version": "10.0.9"
+    },
+    "F23": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d99f78cd8cb47e08585ba53bcad8ce33cb910cd14ad31ceedca14475e1f605c3"
+      },
+      "netlist_sha256": "75ce1b72cb83b9c914fb67633906b6577634dcdfe52d7575ab4cfb4a85c185bf",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "15a4a02a69f7de9d87fee4a3e59b53df60a1f4220f31a3d843248c6e5f1edee8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:09.841319+00:00",
+      "version": "10.0.9"
+    },
+    "F24": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "leaf.kicad_sch": "f17f5265d5f5060c32267735e35783cacc6948824edd1dab2fff90536a26105c",
+        "middle.kicad_sch": "cb2287fccd4583a2c0622de996dbbf82586e80c4507ceb75129e785d518e6445",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "61d497494cbffa0a885f8543ca82bdfd9a71fa4b664d2850e62df11c8d2987e5"
+      },
+      "netlist_sha256": "e268bc3d7b26be9c1a2f1384d90e95956a7955e048f59122a346f5fe8c0ada5c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "fb49b920359669e277a53675c17096e7035190166048edfa209e4c2d3745893c",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:10.080999+00:00",
+      "version": "10.0.9"
+    },
+    "F25": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "child.kicad_sch": "bcb619e37656884072a7b7331e78da22ed36bc0d77285c0adbe0536d53b06a16",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "0825e737c887e1b659aa41c56b03c75088f578cf4b2d5b8ed9808eda9b067b82"
+      },
+      "netlist_sha256": "032956a42ebbfd4d0df808badb3e3ec87d4cebbc83ec870e725a80fe9a561e7a",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "8053515d5269d8b30c27270b448c2d1191882a1625ebb1501b11ef59a9aa2a17",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:10.775485+00:00",
+      "version": "10.0.9"
+    },
+    "F26": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "child.kicad_sch": "e977a746e06a6201a1f4cd079b097b5d7713f1fbcf1ca295c01c82d205f79646",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "0825e737c887e1b659aa41c56b03c75088f578cf4b2d5b8ed9808eda9b067b82"
+      },
+      "netlist_sha256": "214151a33f50167ba54cc3cb474cfaa18caf622ce3bbe2efdbc130c851945325",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "8053515d5269d8b30c27270b448c2d1191882a1625ebb1501b11ef59a9aa2a17",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:10.811042+00:00",
+      "version": "10.0.9"
+    },
+    "F27": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "child.kicad_sch": "bcb619e37656884072a7b7331e78da22ed36bc0d77285c0adbe0536d53b06a16",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "0825e737c887e1b659aa41c56b03c75088f578cf4b2d5b8ed9808eda9b067b82"
+      },
+      "netlist_sha256": "04a7ff9668a438855b5b14aadf4fbb675fc57f7430e3f2e3f65f7ade0992fc60",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "8053515d5269d8b30c27270b448c2d1191882a1625ebb1501b11ef59a9aa2a17",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:11.131691+00:00",
+      "version": "10.0.9"
+    },
+    "F28": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "b64ff7363ffd6583b645c9c62c355541db081f340615d0fba495938411131613",
+      "configuration": {
+        "erc": {
+          "rule_severities": {
+            "pin_not_connected": "warning"
+          }
+        }
+      },
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "d75b4527c8ad8eacc00fd505520b08b4491facec944af1b46ac7867a624a12c2",
+        "test.kicad_sch": "31c379b395e5e9f6449347b43a7021c7b58e1492a759e129d94b9285de62399e"
+      },
+      "netlist_sha256": "aa68f98dc59f56add791b89076807799c827b9dcba9f28413031b9d5a49ca481",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "db60a4e6a9f9a73d17d7a6d8acbabec9644bb81ba5355596327bf1a045a327cf",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:11.568875+00:00",
+      "version": "10.0.9"
+    },
+    "F29": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "7b84923bbd9189cf14cd02e8136f5c8b7fb4fd6e8de68f507cd04a3a3418be80",
+      "configuration": {
+        "erc": {
+          "erc_exclusions": [
+            "pin_not_connected|5080000|5080000|00000000-0000-0000-0000-000000000064|00000000-0000-0000-0000-000000000000|00000000-0000-0000-0000-000000000000|00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      "counts": {
+        "error": 2
+      },
+      "excluded": 1,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "9e16e582d9b20b4407fae0fdce7cfa242d259f2be88a469edae4679d5310ab07",
+        "test.kicad_sch": "31c379b395e5e9f6449347b43a7021c7b58e1492a759e129d94b9285de62399e"
+      },
+      "netlist_sha256": "9ccbdccf864cc56c52490602a25f24021b496949cfe7ee5861b77befe96dfc45",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "8c125eb7fcefa671cc183e2f4a58c19df2ff0cd2671ca699d4841ff12923c278",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:12.251370+00:00",
+      "version": "10.0.9"
+    },
+    "F30": {
+      "changed_inputs": {
+        "test.kicad_sch": "950172c6d9aeca622eeb6a5a26a5d4bf4af2510d971a5433d164f70ac3e7383a"
+      },
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "5f27106d6dd1b40cf4ccdbf52c244c9625821d82b8f1496127e3ece7c68e5f9c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "920a0ffe56defd81f6814c58b7007560443c46b3157532c8848cddfa012b21f3",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:12.257684+00:00",
+      "version": "10.0.9"
+    },
+    "F31": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "d09bc3c93fac5ceb71f2813884eff7b41c206ef5fd68c4813ea0e741eb8d54db",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "9e01c9c276b551dda5bd4a5cb44a29c389e7102ddf426f334d5d80ee85063720",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "3efb9b4446011e27830a7316af8e814cb2067789b40fbe57438898ac39adc5a8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:12.596185+00:00",
+      "version": "10.0.9"
+    },
+    "F32": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 1,
+        "warning": 2
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "93476f1ea57321e2d5494eefe0d546e8dbf257d9f497289618f90a8bb9025398",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "31c61891ca10a184a0e488fa582a05f397c083832cad54438fbc5237d0699132"
+      },
+      "netlist_sha256": "19f662b0f4d180f05d07ac2a72991afec23d261b8745b1c1e40156fdbbd18ff8",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "8a134797b0f91a7264dfed71c385b7c08a2da4b09929ba1699cd5788c09a8053",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:13.069875+00:00",
+      "version": "10.0.9"
+    },
+    "F33": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 1,
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "b915d0c29a029df3536de011511c2ab83b1b2fc5db3937a0e9dc8b6e061b64c2"
+      },
+      "netlist_sha256": "a8bd61e160e9158552b92d5b5341001a48df2406d0f9a78d442f1e6ec43721e8",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "b2f9e32eaabaeca42cc5f7cdd4bdc6b8ef15f8e07579844f9883861d4ebcd61f",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:13.599882+00:00",
+      "version": "10.0.9"
+    },
+    "F34": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "86e6b0fe3d3a6e224f7413ce7d2cbf71fee35e4a3947b3d7e7958fe6d12365b2",
+        "policy.json": "0317ac2743568a38d67f8b37cc45d8451dba5613c7b5d5c98346de6a5cb31cc6",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "ecbc5c769f84de44e040bead56ed9089eaf7dbeb399015a62350eda3a7554a6c"
+      },
+      "netlist_sha256": "6a5ca77f2a32a3b654684aa4720b4dce5c5eee6a13e28df1fd587c0d6ec22279",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "34d8b9d38136fb3f21a0398dfa87ed9fda582c96bf92f2ccf764e29fc02332e4",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:13.631725+00:00",
+      "version": "10.0.9"
+    },
+    "F35": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "0c03042338f0bf075c57b7175c6722db109c44fc9650ce086a47169d33786613",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "fa306ad836065898ffe751f4301f538288466810953d401d022969e492294429"
+      },
+      "netlist_sha256": "9b9bbb96903b740e05e0751ba73245a8c63f69b42d3a86b55f021234697fde4e",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "34d8b9d38136fb3f21a0398dfa87ed9fda582c96bf92f2ccf764e29fc02332e4",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:14.104336+00:00",
+      "version": "10.0.9"
+    },
+    "F36": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f2506b41cb8ae482ae85937e1a22cae7fcbe55c6db0ca749af5545d213c580a7",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "e2d05184f630c95d51f07b343274dd7ef672a5d7afa82f472412416f6d4ec78a",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "0c22d5d63382c84a6f35e5c03daf2281e42c946c8943d299449f6ff938c3b864",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:14.592199+00:00",
+      "version": "10.0.9"
+    },
+    "F37": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "179cfdc33890d1e997a4ba9fa47ac5973c31709bf4c4e9269dcea813e0480188",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "6076a6f4c9952fbce9aaa91ccbfe9385fbcbd08ccd382683a0dc9a921c6aadbf",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "0c22d5d63382c84a6f35e5c03daf2281e42c946c8943d299449f6ff938c3b864",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:14.946695+00:00",
+      "version": "10.0.9"
+    },
+    "F38": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "0416d07096a5fdcacbf1295dfdfa8058c8c4ae28dc777aecf03975c4eebfb9be"
+      },
+      "netlist_sha256": "2fbf8e52fe4db1ae8957d1d55b204d9e5ad9bb7fc306335d0c3581db7d7ab787",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "0c22d5d63382c84a6f35e5c03daf2281e42c946c8943d299449f6ff938c3b864",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:15.058762+00:00",
+      "version": "10.0.9"
+    },
+    "F39": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "611e1048856c2f832ad2604962294e5b5e298d1df5e127d8e4c32a9146fc3a8f",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "f242b9340be2e0a5d22e9eb069a2d4bc317b488ce81512e8f13caed6e5f9aedb"
+      },
+      "netlist_sha256": "b7ee63e27883568b22dc96975ae3bb5ddfa2502689de88b1de1b4e96d9d4a088",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "45d6e26949666fbc4bf48de24a73c0e9b6dcdcf87d25ab10a6be8dd0783c456a",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:15.553143+00:00",
+      "version": "10.0.9"
+    },
+    "F40": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "3dc2fd2cd37e8aff8c8c0b9b89abc55f28f972528d64d337defd889ea43ad783",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d384ac549db84db9d65f8c73eba11d909f020d4aa968ccd8f6c35c10701dc271"
+      },
+      "netlist_sha256": "bdc595a465560d02391040f6b633455acceaec836b421dc0fedc19a21ec6ad0f",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "45d6e26949666fbc4bf48de24a73c0e9b6dcdcf87d25ab10a6be8dd0783c456a",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:16.100160+00:00",
+      "version": "10.0.9"
+    },
+    "F41": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "bb8f748be57707fe62d1f2549194e0adc82bb260745742345c7c3e67e024d728",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d7986cb61df572eda11aaf7aa9e27f786a70812966a75b6ede8c93b0430f07d2"
+      },
+      "netlist_sha256": "e2a92600058905ea578adb80cb6f9c08c37a4de107ba5975049254b788c1059c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "377a1eae552b69baab9c7dd20c64ab3ab7754f322cf5da62069a63431f83d3a8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:16.496639+00:00",
+      "version": "10.0.9"
+    },
+    "F42": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "61bd5f522dffb1e880cf29d5c79d40806c2a5d278d2001d8d04a93d9fea81000",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d7986cb61df572eda11aaf7aa9e27f786a70812966a75b6ede8c93b0430f07d2"
+      },
+      "netlist_sha256": "3b8a5632f8e1c2052bdafb01e67e9a1dfe311a854f68c47b6ef43570f6666254",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "377a1eae552b69baab9c7dd20c64ab3ab7754f322cf5da62069a63431f83d3a8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:16.577591+00:00",
+      "version": "10.0.9"
+    },
+    "F43": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "07c42f6f651051db298a7e1ba1a2741ada53761a8778b2a9e12a3e6d69df69ab"
+      },
+      "netlist_sha256": "070e1aaf6857b4c31222b5f46b4ef110f013e65828d0428561e6b0d9a408d56c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "377a1eae552b69baab9c7dd20c64ab3ab7754f322cf5da62069a63431f83d3a8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:17.064858+00:00",
+      "version": "10.0.9"
+    },
+    "F44": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d0975c715d934140dd136137ed8b19e6db563d519c282442ba64dee6957fa303"
+      },
+      "netlist_sha256": "05be3e053bafb135a51913bcf34ef885575d9fd7ccff9f572be4e164b469e119",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a795efecaac65bc80a9b68da31f828a2e5411601c5d8758c4538614988c49c14",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:17.768284+00:00",
+      "version": "10.0.9"
+    },
+    "F45": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "7ad93a90b03088915f91b426ba1aa51dde58428ebf3b6a8e1743b869aafecd60",
+        "policy.json": "186cdf904a1cf42fff60cc4c9f2a8e69dfc1ee49fd61c0f898f06150dc22d883",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "66f8337637c028e63e7bb7eddf5840400f2f6750366adcb458c20a7d4b0aa6da"
+      },
+      "netlist_sha256": "68fb4e937bed6c0d18fc8d2ef35914c75473e51a7368c2cf4509ed72a0367ca2",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a795efecaac65bc80a9b68da31f828a2e5411601c5d8758c4538614988c49c14",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:18.088559+00:00",
+      "version": "10.0.9"
+    },
+    "F46": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "1fdb1552b40712a8a94f81b30454505fede69c1d59d6afa0b1dffad74d15eb91"
+      },
+      "netlist_sha256": "930299a8d287c7755e51c5b0d206a0b46db63507a009811d68747dc11d0ecdc8",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a795efecaac65bc80a9b68da31f828a2e5411601c5d8758c4538614988c49c14",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:18.076600+00:00",
+      "version": "10.0.9"
+    },
+    "F47": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "7c8ab0d062ad6182bf0da936aa9a8e5768e2a85d5b718f01166da3953cafb6b3",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "ac1190a2ea0f95531a0285feb6006b829f4e599a1229c1b3dc538c36efc4349a"
+      },
+      "netlist_sha256": "db3fd0d48800cfc26a081cb083614b9d8cfe8015f80888c5b639d68c610b9057",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "d7e4ad6fee24b53956c4f9e01948a742acb936b48b92a63f1f9c5eea94add089",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:18.668949+00:00",
+      "version": "10.0.9"
+    },
+    "F48": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "c41d289de8063561f04165e480b368574d3b6c288cc4621dda613f07849e4d6e",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "bf6635f3b7942cebe5b1486a2a4c768341ad48e9231200ae39bfde2c1b76f00e"
+      },
+      "netlist_sha256": "e426d41a99d4cf896b7e3927f7fbf5afe1daef37b6f0dbd2943131cc5310a49c",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a41e3923276536f74a9a0d7a2a6e601d9640193f8106dbc8247473e443c1d04a",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:19.360857+00:00",
+      "version": "10.0.9"
+    },
+    "F49": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "7bd4d21d0818f4ffdadba61c6717a0ffd8a6dec7784936b62edeb1964a9586d2"
+      },
+      "netlist_sha256": "4cfbe6ea1699b585678a3b6cdf8199ae0888cecbbb65e45e34c7dbfab5bf7032",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "a41e3923276536f74a9a0d7a2a6e601d9640193f8106dbc8247473e443c1d04a",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:19.454789+00:00",
+      "version": "10.0.9"
+    },
+    "F50": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "73620bbd085782ec41725d5e82a9098c144db0316f4d884b4fb0f8a8fda08ea4"
+      },
+      "netlist_sha256": "30c916b0d8ede601e2fca1c209906121cf6264448968c93c54af72daf45275ff",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "beee40dcdf4240819af3dd0006278395dc608202584dbd21b1cc529eeb732b17",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:19.797601+00:00",
+      "version": "10.0.9"
+    },
+    "F51": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 2,
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "2226543ad310ee12ccd91d87ae1a5166370844bef7419a324ae421b7a6de6871"
+      },
+      "netlist_sha256": "d4a9dd08dacb2a4f59a788f627bed3c4ab8ab3138a1fc80c2945d21844ba4ea7",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "b63210667ed956ccf47664dd060c81cafb2b732e16b2b02cf28a30a5af25dcdc",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:20.117608+00:00",
+      "version": "10.0.9"
+    },
+    "F52": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "86e6b0fe3d3a6e224f7413ce7d2cbf71fee35e4a3947b3d7e7958fe6d12365b2",
+        "policy.json": "8dbe65f7ff4caf60813c261c76845cd152273a9db4711482ba252a1bf154a23e",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "f9a32f4c4ef79f8d53b48f9e92af8a6a06cbbe1192952968281221888477b755"
+      },
+      "netlist_sha256": "6926423abbc8ec4c3f3ceba34a605d018ad2fa695cc8ebc5aaa421271705141f",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "9342d6d9ab7a4af059129f5a2b97c379f39ee662cb62207ede4f1a5d47457adf",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:20.744649+00:00",
+      "version": "10.0.9"
+    },
+    "F53": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "b873d3c42ed426d39ea40e03a91619b2b355f3866f6e8992044e206428858256",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "006be1ffcea3d65c230de63fcc57dab16e75028101d45ae72299efb57c16a76f"
+      },
+      "netlist_sha256": "0df1bb1be9a9888842a66bfd1834f7ab3b57287b52d6e2b959afcc3d7a684e7f",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "154b61a9f7d24c69a9d6a3f8ed903a2503632279df9da2a653989b77acdd2cd8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:20.825224+00:00",
+      "version": "10.0.9"
+    },
+    "F54": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "01102058a3fc78a44f803e0db5226562cdbb03258f675bf1dd23979085daa1f0",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "d7986cb61df572eda11aaf7aa9e27f786a70812966a75b6ede8c93b0430f07d2"
+      },
+      "netlist_sha256": "f049e68133143787e80881459eb88d4b13f774836d6ece0032138b9293efbb5e",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "154b61a9f7d24c69a9d6a3f8ed903a2503632279df9da2a653989b77acdd2cd8",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:21.085814+00:00",
+      "version": "10.0.9"
+    },
+    "F55": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 5
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {
+        "error": 1,
+        "warning": 1
+      },
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "1fd59a9c3299bb35250ed89c53d7b57445aa83cc298b53078305a54232501ff5",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "ced6d3aa86f20d1685f08eed2a5fabc0a65e066a81a5810e4b8040af85c109d3"
+      },
+      "netlist_sha256": "08a55809d0ffc0053bac3882846e6fc07b3725ba29738853d7752f0e194ca711",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "6c1f625e48be6c41b2fab6b16badf7b4bca0fec8ec04afcebfe54cde38c93166",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:21.398710+00:00",
+      "version": "10.0.9"
+    },
+    "F56": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "45a02c5207a4dc886d4e353a384bc934ae8f33ec5ac2cb9f5089bec242102e45",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "6944ea4a45c12d753cff3e3d2115741247b1bbb9e7ff2383c63016f530c64d1e"
+      },
+      "netlist_sha256": "1c5932c246a0efea43695a6940c0d848c4ada9fa3fbb381e2953787fe8ab6f53",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "e7d298fa91d6d38a22cdfb010abcdf6ed6285a199297f30153a105bb7c2625ef",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:22.019429+00:00",
+      "version": "10.0.9"
+    },
+    "F57": {
+      "changed_inputs": {},
+      "commands": [
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "erc",
+            "--format",
+            "json",
+            "--severity-all",
+            "--exit-code-violations",
+            "-o",
+            "erc.json",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "kicad-cli",
+            "sch",
+            "export",
+            "netlist",
+            "--format",
+            "kicadxml",
+            "-o",
+            "net.xml",
+            "test.kicad_sch"
+          ],
+          "exit": 0
+        }
+      ],
+      "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "configuration": {},
+      "counts": {},
+      "excluded": 0,
+      "ignored": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "included": [
+        "error",
+        "warning",
+        "exclusion"
+      ],
+      "inputs": {
+        "Lab.kicad_sym": "413cb19549a571de19a082cee9a5832bfab4075a5b4c7144b0638091cc063312",
+        "policy.json": "f6d196e12660e23d5998190e3102544af7f0c86e579900e428e5a8f027cff511",
+        "sym-lib-table": "2e13ca6954812d8f5d4f001d5d85bebbd160f69411b37faaac28da22b1b25f83",
+        "test.kicad_pro": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "test.kicad_sch": "a415b04cf88ee472016d9698d5ad96d08c8ee403065098d344794615184f45c2"
+      },
+      "netlist_sha256": "23874566c85f6adf3747f751b1464d21133ce06771c50a2655589b64cab96faa",
+      "project": "test.kicad_pro",
+      "report_format": "json",
+      "report_sha256": "e7d298fa91d6d38a22cdfb010abcdf6ed6285a199297f30153a105bb7c2625ef",
+      "root": "test.kicad_sch",
+      "time": "2026-12-28T00:49:22.119861+00:00",
+      "version": "10.0.9"
+    }
+  },
+  "failed": [],
+  "gate_8": "FAIL",
+  "implementation": "b67be6cd0e7fbae549e68d6dac72475158c455eb",
+  "production": {
+    "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "configuration": {},
+    "electrical_content": false,
+    "electrically_qualified": false,
+    "empty_board": true,
+    "groups": 8,
+    "local_libraries": [
+      "symbols",
+      "footprints"
+    ],
+    "pages": 50,
+    "project_inputs": {
+      "ORION-X64.kicad_pro": "f8afc4ef3237a0bd131543e068c06419b7df7333666b5000e85439e23465f706",
+      "ORION-X64.kicad_sch": "03734cc6a95544f0d5c8d036adfc6163960e1f632c68ccf16816d134a89e7730",
+      "libraries/symbols/ORION-X64.kicad_sym": "ae5923c2a5805da118c3ac4aefe021dda41c9e25edbdf6bcbae57fe2a2bbb669",
+      "sheets/01_Module_Connector.kicad_sch": "09ea9bdbe10b93311b9c339d58a21b30b0147357b207938fd1fbdf5a5d62e538",
+      "sheets/02_Module_Power.kicad_sch": "fdf161dd5e913dc08563362680861c2410b39951c80d4b2448768dc7790bf4d9",
+      "sheets/03_Module_Control.kicad_sch": "1d7802c7d49f969a2e48fd205f14c05aefb92ec6c9ff748570848bef6d480672",
+      "sheets/04_Reset_Recovery.kicad_sch": "6ce4ca69255de1a1634a0db89dafe5ad03cf877e92228b2732f252ee6d565656",
+      "sheets/05_Boot_Configuration.kicad_sch": "edce75a3211bf584d53e2b0351143d4754462fe6934396982da7abaef44991b9",
+      "sheets/06_DC_Input.kicad_sch": "87dc81e32e29b6d19b9324f3121bfe93423186c860534b37b1772dccc3539736",
+      "sheets/07_Input_Protection.kicad_sch": "b1a0e99b54ccf4d333c9b47ce98ebbd6cca64d8c33a3b70095f7e46931e99164",
+      "sheets/08_Main_Power.kicad_sch": "e48e84b12a06b9c8f6350cd3b1e630e88b288776139dcf51dfa4fb44f49556c3",
+      "sheets/09_Peripheral_Power.kicad_sch": "212f2ce0ad9bb3d0341a5b37306f341a49e0522ae8ee38da2979011294a5dd2d",
+      "sheets/10_Auxiliary_Power.kicad_sch": "cdfb5c5b314451ea17887a18851b361426c2a24d723aa59d5a18d78dbd7003c0",
+      "sheets/11_Power_Sequencing.kicad_sch": "8cc75b0043f083526011ef688f3c32cdb94e31a40bd3db466bd8911596eed425",
+      "sheets/12_Power_Monitoring.kicad_sch": "235b30fb93ad831c7bf95114eb37ab6c977fede2882f1f9f50d564b530429588",
+      "sheets/13_PCIe_Clocking.kicad_sch": "dfbca961c7001a6d7cd8441819d1915e00f0899b308e2614f59a94f7d3cb1666",
+      "sheets/14_PCIe_Expansion.kicad_sch": "eab37b61eaf41273a9dc2a36f7c6e526a99a8190ad5b4c206e9f3a3866022b07",
+      "sheets/15_NVMe_M2.kicad_sch": "1bb70d9fae0bd96b0b4c4d5d4609b25eaa476bb5e171a97b5943f438b433b7b8",
+      "sheets/16_Wireless_M2.kicad_sch": "1a479b47f944e9e69aae63d30f1ef2c38a45710b109f84c697a1b28db419d3dc",
+      "sheets/17_Ethernet_PHY.kicad_sch": "d1aa7ff45692e4e10f2df890289cb45df8b08d8dc973782d5c871a9b122b9abb",
+      "sheets/18_Ethernet_Connector.kicad_sch": "a2b7305ae35a6b86b5c1aac3f662c61d48a9d1f2e0f80346f974562e08368058",
+      "sheets/19_USB_Architecture.kicad_sch": "0c58184b0ee610666a1198aa9ac5cca36cda235c7552058579dbc2e23c7f62b7",
+      "sheets/20_USB_Type_C.kicad_sch": "7548ba8f91311380c63aa8eee0b13c27499fc0a4ca82354321911217995f4641",
+      "sheets/21_USB_Power_Delivery.kicad_sch": "15eea13d767d5d88adbca62a64556d87cddf278f00b37aee94e4dcc9e9ba1d99",
+      "sheets/22_USB_Hub.kicad_sch": "30240a3016718436deb9632748b1c6702174fcb642e62def866065a926862997",
+      "sheets/23_USB_Type_A.kicad_sch": "8199186738a19505e78c85d574cd15227f39b53428a2d4289d584177f28cb597",
+      "sheets/24_USB_Recovery.kicad_sch": "cb450df0150d3e81eccfb26b278a577a4bc0c7aec86663692d92f2879a4cdda0",
+      "sheets/25_DisplayPort.kicad_sch": "d4abed6f81b0d45e6db67010ea2914deda0cd049ed7ec33effbc53c891cf703d",
+      "sheets/26_MIPI_CSI.kicad_sch": "c38d097e172f8d0bc96775017211729be78a047250c5e57e28feb8af444cad36",
+      "sheets/27_Camera_Power.kicad_sch": "a2f9e6196ef5e99658b1286d2856fb050e9c4fdd6c8c980f98c2e7d684b7ae32",
+      "sheets/28_CAN_Interfaces.kicad_sch": "50a5a19078da41b9fd2d3c4372728db9d458ad330b6d25b645d1f3bc1998f72f",
+      "sheets/29_RS485.kicad_sch": "b92148b98d8b0e13c6263b2d1b5c14c599baeb0581666505e3dca3a0914fade2",
+      "sheets/30_UART.kicad_sch": "af229aed57eaa35a085b7f54ad1040ee06fc5392c15090f7202a8a861d0f2a55",
+      "sheets/31_SPI.kicad_sch": "e8400eb8729cc0d4c4c05864e0b16905bafa8ff60fafdf71482e1a6d8ff17278",
+      "sheets/32_I2C.kicad_sch": "b5358d91b9239386500f5007baf1d59e4256f6a7ffee4c5cea85e21d8eb28b34",
+      "sheets/33_GPIO_Expansion.kicad_sch": "3cb84afb1a65c0afd2484ad4b5359c2713c63f34e4cd1bc9f36f94edb66fe480",
+      "sheets/34_Audio.kicad_sch": "3bffc221af58fd0538b0ef4c91058b4b5699a874ce567f86816a250a212e528b",
+      "sheets/35_SD_Card.kicad_sch": "5f093b515821944dc9ea83996da845050628c6509d25c81e2085a2e341496b99",
+      "sheets/36_RTC.kicad_sch": "ec23e7fd569c074bf6d4d3443af3526c83bcc6f4bf1e7a3bde47a79b85daceb1",
+      "sheets/37_Debug_JTAG.kicad_sch": "eba7e4747383658f90c28c032a97fd19b4a25332265f03da29445bb468b7965e",
+      "sheets/38_Fan_Control.kicad_sch": "eae9d9040e8393ba9b790a458e3f901f17db3d6995769f2b1c94589adb882dfa",
+      "sheets/39_Temperature_Monitoring.kicad_sch": "f661abbcfcbacc99974344077c58ce12906874cf4456050d1d2a78b9cf6e761b",
+      "sheets/40_Status_Indicators.kicad_sch": "429bbc7a6b08d632fc829c32b3e1f43f1395bec065f90849834a9887dd4bb24b",
+      "sheets/41_Test_Points.kicad_sch": "0e20a94d45db1956eda0877687cd05fd8d341b7eb437758c909171e6c1e89993",
+      "sheets/G01_Module.kicad_sch": "e12b286e4f9f6e43fd6b991cddbb57ab681bc30f3b898421ee6af786746c3653",
+      "sheets/G02_Power_electronics.kicad_sch": "be9412e30b98e7c26f4d6a9348cc4fdd6e4d8a265a309aa5af9497e9181234ab",
+      "sheets/G03_High-speed_storage_and_expansion.kicad_sch": "a3bf1edde7a98a15fb348c4fe96c6aab7295644046ed142cec31ee539dc972f2",
+      "sheets/G04_Networking.kicad_sch": "47232aa09d1aadae83c0b0b666e8786dfc187e5465359f16b390a66a45d2fa6f",
+      "sheets/G05_USB.kicad_sch": "aee28ba105af77f1d6bd52579bc7abaab5f78a0982cd20862c7435833095f167",
+      "sheets/G06_Display_and_cameras.kicad_sch": "e6790eb5b91054feba9f4fbfac603600bc8fb46598b053127799345083cbbb4a",
+      "sheets/G07_Industrial_communication.kicad_sch": "e7747efd9861ba47dfa065daa0d9d82cdf52bd3b2ff53c0d2ea889a061dbdd43",
+      "sheets/G08_Auxiliary_systems.kicad_sch": "78f55ae27afb8f1cdfc60385dc519a0db2ba0294eee40cd79f441c48caf55f91",
+      "sym-lib-table": "1c45b276b3dd55ff4a9e8917f0746fb2d8d446c973d5215c7f9af8d8b012764a"
+    },
+    "state": "STRUCTURALLY_INSPECTED",
+    "status": "PASS",
+    "subsystems": 41,
+    "unique_uuids": 804
+  },
+  "stats": {
+    "clean_erc_source_violation": 21,
+    "erc_clean": 41,
+    "erc_entries": 27,
+    "excluded": 1,
+    "false_negatives": 0,
+    "false_positives": 0,
+    "loaded": 57,
+    "matched": 57,
+    "native_rejected": 0,
+    "negative_controls": 19,
+    "policy_classes": 12,
+    "positive_challenges": 38,
+    "total": 57,
+    "uncited_cases": 24
+  },
+  "status": "SUCCESS",
+  "task": "C02-S",
+  "tests": {
+    "baseline": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 100,
+      "skip_reasons": {
+        "Set C02A_REVIEW for controlled tests": 33,
+        "Set C02V_POLICY for full fixture sweep": 3,
+        "Set C02V_POLICY, C02A_PLAN and C02A_REVIEW for controlled tests": 10
+      },
+      "skipped": 46
+    },
+    "tests": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 119,
+      "skip_reasons": {
+        "Set C02A_REVIEW for controlled tests": 33,
+        "Set C02V_POLICY for full fixture sweep": 3,
+        "Set C02V_POLICY, C02A_PLAN and C02A_REVIEW for controlled tests": 10
+      },
+      "skipped": 46
+    }
+  }
+}
