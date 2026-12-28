@@ -39,3 +39,13 @@ evidence for any preview generator and its export boundaries. Withhold
 acceptance on partial UUID coverage or conflicted native connectivity.
 [Readiness](engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md)
 retains the existing gates. No design or manufacturing approval.
+
+## C02-G · 2026-12-28 · Limit containment to one synthetic inspection sheet
+
+Accept the [frozen profile](engineering/architecture/preview/PREVIEW_CONTAINMENT_CONTRACT.md)
+only with independent native source, endpoint, export, ERC and production
+evidence. Keep strict C02-S REVIEW_REQUIRED on open errors. Only the
+[containment result](engineering/reviews/C02-G_CONTAINMENT_REVIEW.md)
+may pass for the tested isolated case. A real module would require owner
+authorization and its own reviewed controlled profile and page fit.
+No approval of the planned 20-sheet arrangement or change to Gate 8.

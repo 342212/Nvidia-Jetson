@@ -84,3 +84,11 @@ matched the labeled decisions on 131 primary cases and 40 derivative
 grid controls. Native disagreements and unsupported semantics remain
 explicit. [Restricted preview](engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md)
 has insufficient evidence. Gate 8 remains failed. No production change.
+
+[C02-G](engineering/reviews/C02-G_GENERATOR_QUALIFICATION.md) is VERIFIED
+for generic synthetic single-sheet software only. All 699 contact endpoints
+are isolated. The checker rejected 48 of 48 mutations. All 185 repository
+tests passed with controlled inputs available. Native ERC retains 856 errors.
+The [recommendation](engineering/reviews/C02-G_PREVIEW_AUTHORIZATION_RECOMMENDATION.md)
+requires a separate owner decision. Gate 8 stays FAIL. No actual module
+symbol, footprint, wiring, manufacturing approval or production change.

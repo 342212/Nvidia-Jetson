@@ -1,0 +1,11 @@
+scope,status,mandatory_evidence,restriction,reference
+Actual preview decision,BLOCKED,Owner authorization and independent acceptance of the limited containment boundary,No actual module generation,C02-G_PREVIEW_AUTHORIZATION_RECOMMENDATION.md
+Controlled profile,BLOCKED,Verified commercial inputs and independent per-contact ownership type restriction and source hashes,No reuse of synthetic manifest or status counts,C02A_SELECTED_ARCHITECTURE.md
+Real geometry,BLOCKED,Reviewed single-sheet layout for up to 49 positions per bank and visibility checks,Current synthetic capacity is 24 per unit and 20 sheets remain unqualified,C02-SV_RESTRICTED_PREVIEW_READINESS.md
+Actual preview acceptance,NOT_STARTED,Two deterministic builds and independent source XML ERC graphics exclusions BOM and production checks,Only after explicit authorization and no electrical connections,C02-G_CONTAINMENT_REVIEW.md
+Gate 5,FAIL,Resolve 178 reviews and critical type blocks E26 E27 A61 J60 L52 L55,No type release,C02V_remaining_blockers.csv
+Gate 8,FAIL,Authorize and validate the actual library independently and resolve production restrictions,No production symbol,C02V_gate_assessment.csv
+Gate 9,INSUFFICIENT_EVIDENCE,Controlled mating drawings supported connector orientation transform and reference alignment,No footprint,C02V_remaining_blockers.csv
+Gate 10,FAIL,Commercial ordering code FAB PCNs BSP modes pulls drive limits power sequencing off-state behavior and physical verification,No integration or manufacture,C02V_remaining_blockers.csv
+Contact policy,BLOCKED,Resolve D37 input limits and preserve 37 commercial opens J62 sole zero-ohm obligation presence and IDs unused clocks configurable roles and 55 pinmux quarantines,All 699 permissions denied and 279 holds retained,C02A_SELECTED_ARCHITECTURE.md
+Interface evidence,BLOCKED,Correct template choices and management timing roles and SPI document discrepancy and verify affected regressions,No allocation or wiring,C02V_remaining_blockers.csv

@@ -1,7 +1,7 @@
 """Independent closed-format audit for the C02-G synthetic preview."""
 import argparse
 from collections import Counter
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -109,6 +109,10 @@ class Rejected(ValueError):
 
 class Audit:
     def __init__(self):
+        self._reset()
+
+    def _reset(self):
+        self.dispositions=[]
         self.rules=dict.fromkeys(RULES,"NOT_RUN")
         self.where=dict(file=None,object=None,pin=None,unit=None)
         self.summary={"rules":self.rules,"violations":[],"contained":False,
@@ -126,6 +130,7 @@ class Audit:
 
     def destination(self,path):
         """Read-only preflight for a new creation target, distinct from inspecting existing files."""
+        self._reset()
         self.context(path,"new destination")
         try:
             self.require(approved(path) and not Path(path).exists(),"PATH","Forbidden or existing target")
@@ -349,6 +354,7 @@ class Audit:
             self.rules[rule]="PASS"
 
     def run(self,path,manifest=ARCH/"inventory.json",production=PRODUCTION,evidence=None,capture=False):
+        self._reset()
         self.current="PATH"
         try:
             self.inspect(path,manifest,production)
@@ -358,7 +364,7 @@ class Audit:
                 self.summary["contained"]=all(v=="PASS" for v in self.rules.values())
         except Rejected:
             pass
-        except (ValueError,KeyError,TypeError,IndexError,OSError,InvalidOperation,RuntimeError,
+        except (ValueError,KeyError,TypeError,IndexError,OSError,ArithmeticError,RuntimeError,
                 AttributeError,ParseError,subprocess.SubprocessError) as exc:
             self.rules[self.current]="FAIL"
             self.summary["violations"].append(dict(self.where,rule=self.current,detail=str(exc)))

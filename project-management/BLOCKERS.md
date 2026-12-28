@@ -119,3 +119,12 @@ The [preview assessment](../engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READIN
 requires independent generator containment and explicit authorization.
 Near-contact native disagreements and partial cross-sheet evidence remain
 strict holds. Gate 8 and all C02-V hardware restrictions remain unchanged.
+
+## C02-G · Generic qualification complete, real preview withheld
+
+No controlled dependency was missing for regression. The
+[remaining blockers](../validation/C02G_remaining_blockers.csv) require
+owner authorization, independent review of the boundary and a private
+module profile with new page-fit evidence. The synthetic geometry cannot
+fit the planned 49-contact banks. No cross-sheet qualification. Preserve
+all C02-V holds, Gate 8 FAIL and the existing manufacturing prohibition.

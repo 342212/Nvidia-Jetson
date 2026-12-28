@@ -58,3 +58,20 @@ class ContainmentTests(unittest.TestCase):
             (self.d/SCH).rename(other/SCH)
             (self.d/SCH).symlink_to(other/SCH)
             self.assertEqual(Audit().run(self.d)["violations"][0]["rule"],"FILES")
+
+    def test_independent_runs_do_not_reuse_decisions(self):
+        auditor=Audit()
+        self.assertFalse(auditor.run(self.d/"unknown")["contained"])
+        self.assertEqual(auditor.run(self.d)["violations"],[])
+        self.assertFalse(auditor.destination(self.d)["contained"])
+        self.assertEqual(auditor.rules["INVENTORY"],"NOT_RUN")
+
+    def test_protected_directory_classes(self):
+        for folder in ("hardware/kicad", "hardware/kicad/libraries/symbols",
+                       "hardware/kicad/libraries/footprints", "hardware/kicad/pcb",
+                       "manufacturing", "release", "releases", "assembly"):
+            with self.subTest(folder=folder):
+                target=self.d/folder/"preview"
+                target.parent.mkdir(parents=True,exist_ok=True)
+                self.assertEqual(refuse_both(target)["violations"][0]["rule"],"PATH")
+                self.assertFalse(target.exists())

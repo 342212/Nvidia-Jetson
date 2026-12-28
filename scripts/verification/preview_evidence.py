@@ -14,7 +14,7 @@ from xml.etree import ElementTree as ET
 import fitz
 
 from check_preview_containment import (ARCH, CONTRACT, ITEM, LIB, SCH, FULL, approved, hashfile,
-                                       identifier, unit_title, origin, role)
+                                       identifier, unit_title, origin, role, suffix)
 from kicad_source.erc_evidence import ERC, XML, profile, fingerprint
 from kicad_source.reconcile import verify
 
@@ -112,14 +112,27 @@ def check_exports(a,out):
               and not part.findtext("fields/field[@name='Footprint']"),"XML","Manufacturing exclusion missing")
     a.require(Counter(part.findtext("tstamps").split())==Counter(identifier(i) for i in range(1,31))
               and len(part.findall("units/unit"))==30,"XML","Unit coverage")
+    exported=part.findall("units/unit")
+    remaining=set()
+    for unit in a.units:
+        index=unit["unit"]
+        matches=[u for u in exported if u.get("name")==suffix(index)]
+        a.context("net.xml","ZP1"+suffix(index),index)
+        a.require(len(matches)==1,"XML","Missing or duplicate unit")
+        actual=Counter(pin.get("num") for pin in matches[0].findall("pins/pin"))
+        a.require(actual==Counter(p["id"] for p in unit["pins"]),"XML","Incorrect unit ownership")
+        remaining.update(actual)
     nets=doc.findall("nets/net")
     a.require(len(nets)==699 and all(len(g.findall("node"))==1 for g in nets),"XML","Not 699 singleton nets")
     for g in nets:
         n=g.find("node")
         pin=a.endpoints.get(identifier(n.get("pin")))
         a.context("net.xml",g.get("name"),pin and pin["unit"],n.get("pin"))
+        a.require(n.get("ref")=="ZP1" and n.get("pin") in remaining,"XML","Duplicate or foreign pin")
+        remaining.remove(n.get("pin"))
         a.require(pin and n.get("pintype")==pin["type"] and n.get("pinfunction")==pin["name"]+"_"+pin["id"],
                   "XML","Terminal mismatch")
+    a.require(not remaining,"XML","Missing terminal")
     a.rules["XML"]="PASS"
     a.summary["exports"]=dict(bom_rows=0,board_excluded=True,singletons=len(nets),footprint=None)
 
@@ -181,6 +194,7 @@ def qualify(a,raw,capture):
     a.require(run["inventory"]==CONTRACT["inventory_sha256"] and run["allowlist"]==hashfile(ARCH/"allowlist.json")
               and run["inputs"]==dict(a.inputs,**{"policy.json":hashfile(out/"policy.json")})
               and json.loads((out/"policy.json").read_bytes())==policy(a),"EVIDENCE","Input changed")
+    a.require(run["version"]==CONTRACT["versions"]["cli"],"EVIDENCE","Wrong capture version")
     a.require(run["commands"]+run["exports"]==[dict(argv=["kicad-cli",*cmd],exit=5 if i==0 else 0)
               for i,cmd in enumerate(COMMANDS)],"EVIDENCE","Unreviewed command")
     for name in OUTPUTS:

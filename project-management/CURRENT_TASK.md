@@ -1,9 +1,10 @@
 # Current task
 
-**C02-SV · Independent verification engine qualification · EXTRA HIGH · VERIFIED**
+**C02-G · Restricted native preview generator and containment qualification · EXTRA HIGH · VERIFIED**
 
-The [review](../engineering/reviews/C02-SV_INDEPENDENT_QUALIFICATION.md)
-covers 131 frozen cases, 40 derivative grid controls and ten corrected
-defects. All 175 repository tests passed with private inputs restored.
-Verification covers software only. [Gate 8 stays failed](../engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md).
-Production hardware remains untouched. No active engineering subsystem.
+The [qualification](../engineering/reviews/C02-G_GENERATOR_QUALIFICATION.md)
+covers one generic 699-contact component on one sheet. The checker matched
+48 mutations. All 185 repository tests passed without skips. The 856 native
+ERC errors remain open. [Reproduction](../documentation/RESTRICTED_PREVIEW_GENERATOR.md)
+includes the external evidence kit. No production edits or actual module
+generation. Gate 8 stays FAIL. No active subsystem.

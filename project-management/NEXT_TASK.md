@@ -1,12 +1,12 @@
 # Next execution
 
-No follow-on task assigned. Recommend separate qualification of a
-generic-only preview containment checker. Exercise prohibited fields
-and export paths against the [proposed conditions](../engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md).
-A separate authorization decision must precede any real module preview.
-Gate 8 remains failed. No hardware or electrical work authorized.
+No follow-on task assigned. Await a separate owner decision on the
+[restricted single-sheet recommendation](../engineering/reviews/C02-G_PREVIEW_AUTHORIZATION_RECOMMENDATION.md).
+Review the [mandatory blockers](../validation/C02G_remaining_blockers.csv)
+before any new work. C02-G permits synthetic inspection only. Gate 8
+remains failed. No real symbol, footprint or electrical work authorized.
 
-See [C02-SV reproduction](../engineering/reviews/C02-SV_INDEPENDENT_QUALIFICATION.md#reproduce)
+See [C02-G reproduction](../documentation/RESTRICTED_PREVIEW_GENERATOR.md)
 and [controlled recovery](../hardware/pinmux/electrical_policy/README.md).
 Keep the historical review and corrected graph separate. Preserve the
 [C02-V restrictions](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md)
