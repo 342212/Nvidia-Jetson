@@ -1,10 +1,9 @@
 # Current task
 
-**C02-S · Native KiCad source verification engine · HIGH · VERIFIED**
+**C02-SV · Independent verification engine qualification · EXTRA HIGH · VERIFIED**
 
-The [software review](../engineering/reviews/C02-S_SOURCE_VERIFICATION.md)
-records 57 matched synthetic cases and 119 passing Python tests. The same
-46 controlled tests skipped before and after the change. All 50 production
-pages were inspected structurally, with zero electrical objects and no native
-changes. See [limits](../engineering/reviews/C02-S_VERIFICATION_LIMITATIONS.md).
-Gate 8 remains failed. No active subsystem or hardware release.
+The [review](../engineering/reviews/C02-SV_INDEPENDENT_QUALIFICATION.md)
+covers 131 frozen cases, 40 derivative grid controls and ten corrected
+defects. All 175 repository tests passed with private inputs restored.
+Verification covers software only. [Gate 8 stays failed](../engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md).
+Production hardware remains untouched. No active engineering subsystem.

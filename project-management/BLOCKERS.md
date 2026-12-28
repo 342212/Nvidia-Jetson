@@ -110,3 +110,12 @@ need the controlled C02A_REVIEW, C02A_PLAN or C02V_POLICY inputs.
 See [limitations](../validation/C02S_remaining_limitations.csv) and
 [review scope](../engineering/reviews/C02-S_VERIFICATION_LIMITATIONS.md).
 Gate 8 and all electrical release restrictions remain unchanged.
+
+## C02-SV · Controlled regression data restored, preview still withheld
+
+The [replay](../validation/C02SV_controlled_regressions.json) resolved
+the 46 missing-input skips in this workspace. Keep those inputs private.
+The [preview assessment](../engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md)
+requires independent generator containment and explicit authorization.
+Near-contact native disagreements and partial cross-sheet evidence remain
+strict holds. Gate 8 and all C02-V hardware restrictions remain unchanged.

@@ -158,3 +158,17 @@ Python discovery passed 119 tests and skipped the same 46 controlled
 cases as the baseline. All 50 pages and project libraries were inspected
 read-only. No electrical or physical qualification. Gate 8 remains failed.
 Stop after C02-S. See the [next assignment recommendation](NEXT_TASK.md).
+
+## C02-SV · Independent qualification · EXTRA HIGH · VERIFIED
+
+Started from clean work at d1d1a33. Verified KiCad 10.0.9 and recovered
+all 46 controlled tests with separate historical and corrected private
+inputs. Pushed 63ac684 for frozen expectations, 465fcc6 for original
+observations and c9cb0a6 for fixes and regressions. The
+[qualification](../engineering/reviews/C02-SV_INDEPENDENT_QUALIFICATION.md)
+records five original missed diagnostics and six unflagged unsupported
+cases. The corrected run accepted 43 controls, caught 64 challenges,
+stopped 20 unsupported inputs and held four dependencies. All 40 grid
+decisions matched. The 175 tests passed without skips. Native files
+and policy remain unchanged. No physical testing or electrical release.
+Gate 8 remains failed. Stop after C02-SV.

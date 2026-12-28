@@ -30,3 +30,12 @@ Keep source attachment findings when XML drops a connection or ERC is clean.
 both cases. Reject stale runs and withhold electrical qualification on
 unsupported semantics. This is a verification method decision only.
 Gate 8 remains failed pending separate review.
+
+## C02-SV · 2026-12-28 · Separate verification from preview containment
+
+Use the [independent results](engineering/reviews/C02-SV_INDEPENDENT_QUALIFICATION.md)
+to restrict generic verification to the tested envelope. Require independent
+evidence for any preview generator and its export boundaries. Withhold
+acceptance on partial UUID coverage or conflicted native connectivity.
+[Readiness](engineering/reviews/C02-SV_RESTRICTED_PREVIEW_READINESS.md)
+retains the existing gates. No design or manufacturing approval.
