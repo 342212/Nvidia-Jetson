@@ -128,3 +128,8 @@ ORION-AGX-Orin-Overview.png
 ORION-AGX-Orin-Units.zip
 Jetson_AGX_Orin_64GB_PREVIEW_unit*.svg
 c02b-*/
+
+# C02-C public review summaries only
+!/validation/C02C_unit_review.csv
+!/validation/C02C_remaining_blockers.csv
+ORION-AGX-Orin-Preview-*.zip

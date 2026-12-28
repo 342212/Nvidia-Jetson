@@ -1,0 +1,31 @@
+index,reference,title,contacts,left,right,pairs,restricted,quarantined,domain_records,width_mm,height_mm,svg_labels,pdf_words,clipped,word_intersections,endpoints,unit_art,canonical_frame,corrected_frame,observations
+1,U1A,Main power,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,HV and MV names and group gaps remain distinct. PWR means candidate type.
+2,U1B,Ground 1,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,Return bank starts the repeated 25/24 split. IDs distinguish repeated names.
+3,U1C,Ground 2,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,Repeated names stay aligned. Short gaps separate runs without hiding returns.
+4,U1D,Ground 3,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,Both number columns clear the outline. The unmatched last left position is visible.
+5,U1E,Ground 4,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,Separate return endpoints continue across both sides. No overlap with adjacent bank.
+6,U1F,Ground 5,49,25,24,0,0,0,49,106.68,99.06,151,171,0,0,PASS,PASS,PASS,PASS,Final return bank clears right frame. All 49 PWR annotations remain legible.
+7,U1G,Standby & RTC,4,2,2,0,4,0,4,106.68,35.56,16,38,0,0,PASS,PASS,PASS,PASS,Compact layout separates BLOCK from V LIMIT. No numeric RTC limit implied.
+8,U1H,Sequencing,5,4,1,0,5,0,5,106.68,40.64,19,38,0,0,PASS,PASS,PASS,PASS,Three BLOCK boxes stay on separate lines. The active-low label survives.
+9,U1I,Reset & boot,4,2,2,0,4,0,4,106.68,35.56,16,37,0,0,PASS,PASS,PASS,PASS,Two columns keep the strap separate from mode and review holds.
+10,U1J,ID & exceptions,5,2,3,0,5,0,0,106.68,38.1,19,44,0,0,PASS,PASS,PASS,PASS,ID GND and ID OPEN are distinct. Boxed resistor obligation and two LOOP labels readable.
+11,U1K,Reserved,37,16,21,0,37,0,0,106.68,86.36,115,171,0,0,PASS,PASS,P2,PASS,NC crosses intrinsic. Legacy and commercial badges distinguish opens. C02-C.1 clears title block.
+12,U1L,UPHY block 0,32,16,16,16,0,0,0,106.68,71.12,100,121,0,0,PASS,PASS,PASS,PASS,Opposite sides separate RX and TX. Four line groups read as adjacent pairs.
+13,U1M,UPHY block 1,32,16,16,16,0,0,0,106.68,71.12,100,121,0,0,PASS,PASS,PASS,PASS,Group gaps separate the paired runs. Long lane names stay inside both columns.
+14,U1N,UPHY block 2,32,16,16,16,0,0,0,106.68,71.12,100,121,0,0,PASS,PASS,PASS,PASS,Polarity follows official spelling in each run. No side swap at group boundaries.
+15,U1O,Reference clocks,24,8,16,12,10,0,0,106.68,73.66,76,96,0,0,PASS,PASS,PASS,PASS,Blocked clock legs are adjacent and distinct from UNUSED. Direction disputed.
+16,U1P,PCIe controls,19,10,9,0,19,0,19,106.68,55.88,61,81,0,0,PASS,PASS,PASS,PASS,Mode badges stay between control names. Longer labels clear the inner column.
+17,U1Q,CSI 0-3,24,24,0,12,24,24,0,106.68,96.52,76,96,0,0,PASS,PASS,PASS,PASS,One-sided CSI leaves space at right. Four groups and all quarantine labels separated.
+18,U1R,CSI 4-7,24,24,0,12,24,24,0,106.68,96.52,76,96,0,0,PASS,PASS,PASS,PASS,Second one-sided bank repeats the grouped clock and data layout. All holds visible.
+19,U1S,Display,12,4,8,5,4,0,4,106.68,48.26,40,59,0,0,PASS,PASS,PASS,PASS,Paired outputs clear the right outline. AUX review badges visible together.
+20,U1T,USB 2.0,10,6,4,4,9,7,2,106.68,48.26,34,54,0,0,PASS,PASS,PASS,PASS,Quarantines remain pin-specific. No whole-pair inference from a neighboring badge.
+21,U1U,Ethernet,18,11,7,0,18,0,18,106.68,58.42,58,77,0,0,PASS,PASS,PASS,PASS,RX and TX groups are readable. Management labels remain separate at the bottom.
+22,U1V,Serial ports,16,9,7,0,16,0,16,106.68,58.42,52,72,0,0,PASS,PASS,PASS,PASS,STRAP and MODE can be read independently across separated serial groups.
+23,U1W,SPI,14,5,9,0,14,0,14,106.68,53.34,46,65,0,0,PASS,PASS,PASS,PASS,Unequal columns preserve functional gaps. Longer right-hand group stays clear of footer.
+24,U1X,I2C,14,8,6,0,14,0,14,106.68,55.88,46,65,0,0,PASS,PASS,PASS,PASS,AUX and bus groups separated by gaps. Individual MODE labels remain readable.
+25,U1Y,CAN,4,2,2,0,4,0,4,106.68,33.02,16,35,0,0,PASS,PASS,PASS,PASS,Short two-sided layout has spare width. No clipping of paired controller groups.
+26,U1Z,GPIO & clocks,40,21,19,0,40,0,40,106.68,96.52,124,145,0,0,PASS,PASS,PASS,PASS,Densest peripheral badge columns remain separated. Lower warnings clear the legend.
+27,U1AA,Audio,16,8,8,0,16,0,16,106.68,50.8,52,71,0,0,PASS,PASS,PASS,PASS,Left and right groups maintain alignment. MODE labels do not cover signal names.
+28,U1AB,Storage,6,6,0,0,6,0,6,106.68,43.18,22,41,0,0,PASS,PASS,PASS,PASS,One-sided storage group has spare width. All six badges share the left column.
+29,U1AC,Debug,9,6,3,0,2,0,9,106.68,43.18,31,50,0,0,PASS,PASS,PASS,PASS,Debug and UART sections are distinct. Candidate directions and holds remain visible.
+30,U1AD,Fan & alerts,4,3,1,0,4,0,4,106.68,38.1,16,37,0,0,PASS,PASS,PASS,PASS,Short final unit loads as AD. All four MODE badges are readable.

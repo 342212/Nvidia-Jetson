@@ -55,7 +55,7 @@ class ProfileTests(unittest.TestCase):
         for row, (_, ids) in enumerate(spec.ROWS):
             for col, i in enumerate(ids):
                 r,x,y,w,h = g[i]
-                self.assertEqual((r,x,y-h,w), (row,61+108*col,(53,149,199,275,369)[row],42))
+                self.assertEqual((r,x,y-h,w), (row,61+108*col,(53,147,195,269,361)[row],42))
                 self.assertLess((x+w+4)*1.27,841)
                 self.assertLess((y+h)*1.27,577)
                 self.assertLessEqual(2*(w+4),108)
@@ -145,3 +145,41 @@ class ContainmentTests(unittest.TestCase):
         from orin_native_evidence import expected_erc
         self.assertEqual(Counter(t for _,t in expected_erc(self.units)),
                          {"pin_not_connected":662,"power_pin_not_driven":295,"pin_not_driven":119})
+
+    def test_default_worksheet_clearance(self):
+        """Include the A1 drawing sheet that the inspection PDF intentionally omits."""
+        import shutil
+        import subprocess
+        import fitz
+
+        # KiCad can write a local .kicad_prl beside the source. Keep the input immutable.
+        with tempfile.TemporaryDirectory() as tmp:
+            source = shutil.copytree(self.folder, Path(tmp) / "worksheet copy")
+            pages = []
+            for name, flags in (("frame", []), ("art", ["-e"])):
+                pdf = Path(tmp) / (name + ".pdf")
+                subprocess.run(["kicad-cli", "sch", "export", "pdf", *flags,
+                                "--exclude-pdf-property-popups", "-o", str(pdf),
+                                str(source / spec.SHEET)], check=True,
+                               capture_output=True)
+                with fitz.open(pdf) as doc:
+                    boxes = [d["rect"] for d in doc[0].get_drawings()]
+                    words = [fitz.Rect(w[:4]) for w in doc[0].get_text("words")]
+                    pages.append((boxes, words))
+        (framed, _), (art, words) = pages
+        mm = 72 / 25.4
+
+        def worksheet_box(bounds):
+            # Read the actual KiCad 10 default frame and title block from the plot.
+            matches = [r for r in framed if all(abs(x/mm-y) < 0.05 for x,y in zip(r, bounds))]
+            self.assertEqual(len(matches), 1)
+            return matches[0]
+
+        inner = worksheet_box((12, 12, 829, 582))
+        title = worksheet_box((721, 550, 829, 582))
+        self.assertGreater(len(words), 699 * 2)
+        # Skip the full-page background. Include strokes and a 1 mm safety margin.
+        for box in words + [r for r in art if r.width < 840 * mm]:
+            padded = box + (-mm, -mm, mm, mm)
+            self.assertTrue(inner.contains(padded), f"Drawing frame collision at {box}")
+            self.assertFalse(title.intersects(padded), f"Title block collision at {box}")

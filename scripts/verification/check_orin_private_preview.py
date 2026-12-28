@@ -9,7 +9,7 @@ from verify_orin_preview_manifest import checked_file, guard, load, private, req
 import orin_preview_profile as spec
 
 FLAGS = [["exclude_from_sim","yes"],["in_bom","no"],["on_board","no"]]
-TOP = (53,149,199,275,369)
+TOP = (53,147,195,269,361)
 GRID = Decimal("1.27")
 
 
@@ -24,7 +24,7 @@ def uid(key):
 def geometry(u):
     row, col = next((i,ids.index(u["unit"])) for i,(_,ids) in enumerate(spec.ROWS) if u["unit"] in ids)
     height = 24+max(p["slot"] for p in u["pins"])
-    require(height % 2 == 0 and TOP[row]+height <= (TOP+(463,))[row+1]-18, "Row overflow")
+    require(height % 2 == 0 and TOP[row]+height <= (TOP+(453,))[row+1]-16, "Row overflow")
     return row, 61+col*108, TOP[row], height
 
 
@@ -58,6 +58,8 @@ def preflight(manifest):
         require((u["unit"],u["ref"]) == (i,"U1"+suffix(i)), "Unit reference")
         _,cx,top,h = geometry(u)
         require(cx-46 > 0 and (cx+46)*GRID < 841 and (top+h)*GRID < 577, "Sheet fit")
+        if (cx+46)*GRID >= 720:
+            require((top+h)*GRID < 549, "Default A1 title block collision")
         for p in u["pins"]:
             point = endpoint(u,p)
             require(point not in points and p["unit"]==u["key"] and p["slot"]%2==0, p["id"]+" slot")
@@ -126,13 +128,13 @@ def check_definition(symbol, units):
 
 
 def captions():
-    yield spec.TITLE,12,5.4
-    yield "ORION-X64    /    REV-A    /    ABDERRAHIM AKABL",21,2.4
+    yield spec.TITLE,15,5.4
+    yield "ORION-X64    /    REV-A    /    ABDERRAHIM AKABL",23,2.4
     yield "RESTRICTED ENGINEERING PREVIEW    /    U1    /    699 CONTACTS    /    30 UNITS",29,2.5
     yield "    /    ".join(spec.WARNINGS),36,1.85
     for (name,_), top in zip(spec.ROWS,TOP):
         yield name,top-6,2.55
-    yield "CANDIDATE TYPES ONLY    /    QUAR = PINMUX QUARANTINE    /    ALL CONNECTIONS DENIED",458,2.2
+    yield "CANDIDATE TYPES ONLY    /    QUAR = PINMUX QUARANTINE    /    ALL CONNECTIONS DENIED",451,2.2
 
 
 def inspect(folder, units):
