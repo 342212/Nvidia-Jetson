@@ -1,0 +1,179 @@
+{
+  "scope": "DG Fig 3-2 module to upright carrier drawing, index units only",
+  "dg_sha256": "ec8bdadfe7a534cfe7e8eb0cd3a4cf0a103a7df5f5b09b40a2e553c4fa7726a0",
+  "pin_sha256": "c544f3a26dfaa51cf0fe6e88b5080eeb7967f7c2c11da1d274ced97f247e2682",
+  "cells": 715,
+  "occupied": 699,
+  "reserved_included": 38,
+  "voids": [
+    "A1",
+    "A2",
+    "A64",
+    "A65",
+    "B1",
+    "B2",
+    "B64",
+    "B65",
+    "K1",
+    "K2",
+    "K64",
+    "K65",
+    "L1",
+    "L2",
+    "L64",
+    "L65"
+  ],
+  "occupancy_mismatches": 0,
+  "transforms": {
+    "identity": {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "preserves_occupied_set": true,
+      "dg_callout_matches": 0
+    },
+    "flip_x": {
+      "matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        64,
+        0
+      ],
+      "preserves_occupied_set": true,
+      "dg_callout_matches": 0
+    },
+    "flip_y": {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        0,
+        10
+      ],
+      "preserves_occupied_set": true,
+      "dg_callout_matches": 4
+    },
+    "rotate_180": {
+      "matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "translation": [
+        64,
+        10
+      ],
+      "preserves_occupied_set": true,
+      "dg_callout_matches": 0
+    },
+    "rotate_90_cw": {
+      "matrix": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        10,
+        0
+      ],
+      "preserves_occupied_set": false,
+      "dg_callout_matches": 0
+    },
+    "rotate_270_cw": {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        64
+      ],
+      "preserves_occupied_set": false,
+      "dg_callout_matches": 0
+    },
+    "transpose": {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "preserves_occupied_set": false,
+      "dg_callout_matches": 0
+    },
+    "anti_transpose": {
+      "matrix": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "translation": [
+        10,
+        64
+      ],
+      "preserves_occupied_set": false,
+      "dg_callout_matches": 0
+    }
+  },
+  "independent_landmarks": 4,
+  "additional_predictions": 4,
+  "manufacturer_checked": false,
+  "reference_layout_checked": false,
+  "pcb_transform": "INSUFFICIENT_EVIDENCE",
+  "footprint_authorized": false
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="DejaVu Sans,sans-serif">
+<title>Drawing frames and orientation landmarks</title>
+<rect x="0" y="0" width="1280" height="760" fill="#f5f8fc" stroke="none"/>
+<rect x="0" y="0" width="1280" height="110" fill="#132e48" stroke="none"/>
+<text x="40" y="36" fill="#94dfd8" font-size="16" font-weight="700" text-anchor="start">ORION-X64    /    REV-A     •     C03-A     /     02</text>
+<text x="40" y="82" fill="white" font-size="32" font-weight="700" text-anchor="start">Drawing frames and orientation landmarks</text>
+<text x="40" y="144" fill="#526478" font-size="18" font-weight="400" text-anchor="start">DG 1.81 Fig 3-2   •   Abstract indices, x right and y down. Only the four corner callouts independently constrain this comparison.</text>
+<path d="M40,680 L1240,680" fill="none" stroke="#b1c3d4" stroke-width="1"/>
+<rect x="40" y="708" width="13" height="13" fill="#006d68" stroke="none"/>
+<text x="63" y="721" fill="#006d68" font-size="15" font-weight="700" text-anchor="start">CONFIRMED</text>
+<rect x="303" y="708" width="13" height="13" fill="#99510c" stroke="none"/>
+<text x="326" y="721" fill="#99510c" font-size="15" font-weight="700" text-anchor="start">PROVISIONAL</text>
+<rect x="560" y="708" width="13" height="13" fill="#9c314a" stroke="none"/>
+<text x="583" y="721" fill="#9c314a" font-size="15" font-weight="700" text-anchor="start">UNKNOWN</text>
+<rect x="779" y="708" width="13" height="13" fill="#526478" stroke="none"/>
+<text x="802" y="721" fill="#526478" font-size="15" font-weight="700" text-anchor="start">REFERENCE_ONLY</text>
+<text x="1240" y="721" fill="#9c314a" font-size="15" font-weight="700" text-anchor="end">NO FABRICATION</text>
+<text x="40" y="201" fill="#132e48" font-size="20" font-weight="700" text-anchor="start">Module face as drawn</text>
+<rect x="40" y="224" width="755" height="164" fill="white" stroke="#b1c3d4"/>
+<text x="123" y="251" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">A3</text>
+<text x="712" y="251" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">A63</text>
+<path d="M162,245 L673,245" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="74" y="285" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">C1</text>
+<text x="761" y="285" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">C65</text>
+<path d="M113,279 L722,279" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="74" y="341" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">J1</text>
+<text x="761" y="341" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">J65</text>
+<path d="M113,335 L722,335" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="123" y="375" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">L3</text>
+<text x="712" y="375" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">L63</text>
+<path d="M162,369 L673,369" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="418" y="313" fill="#526478" font-size="15" font-weight="400" text-anchor="middle">x →     numeric index increases</text>
+<text x="40" y="453" fill="#132e48" font-size="20" font-weight="700" text-anchor="start">Upright carrier as drawn</text>
+<rect x="40" y="476" width="755" height="164" fill="white" stroke="#b1c3d4"/>
+<text x="123" y="503" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">L3</text>
+<text x="712" y="503" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">L63</text>
+<path d="M162,497 L673,497" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="74" y="537" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">J1</text>
+<text x="761" y="537" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">J65</text>
+<path d="M113,531 L722,531" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="74" y="593" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">C1</text>
+<text x="761" y="593" fill="#99510c" font-size="18" font-weight="700" text-anchor="middle">C65</text>
+<path d="M113,587 L722,587" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="123" y="627" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">A3</text>
+<text x="712" y="627" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">A63</text>
+<path d="M162,621 L673,621" fill="none" stroke="#dae3ed" stroke-width="1"/>
+<text x="418" y="565" fill="#526478" font-size="15" font-weight="400" text-anchor="middle">x →     numeric index increases</text>
+<text x="851" y="207" fill="#006d68" font-size="21" font-weight="700" text-anchor="start">Index relationship</text>
+<text x="851" y="248" fill="#132e48" font-size="23" font-weight="700" text-anchor="start">(x, y)  →  (x, 10 − y)</text>
+<text x="851" y="298" fill="#006d68" font-size="17" font-weight="700" text-anchor="start">A and L   /   labeled corners</text>
+<text x="851" y="343" fill="#99510c" font-size="17" font-weight="700" text-anchor="start">C and J   /   predictions only</text>
+<text x="851" y="388" fill="#526478" font-size="17" font-weight="700" text-anchor="start">Top ↔ bottom views need a datum</text>
+<text x="851" y="433" fill="#9c314a" font-size="17" font-weight="700" text-anchor="start">Molex land view    UNKNOWN</text>
+<text x="851" y="478" fill="#9c314a" font-size="17" font-weight="700" text-anchor="start">Carrier PCB top      UNKNOWN</text>
+<text x="851" y="523" fill="#9c314a" font-size="17" font-weight="700" text-anchor="start">Carrier PCB back    UNKNOWN</text>
+<text x="851" y="568" fill="#9c314a" font-size="17" font-weight="700" text-anchor="start">KiCad F.Cu               UNKNOWN</text>
+<text x="851" y="633" fill="#9c314a" font-size="18" font-weight="700" text-anchor="start">Do not apply a second mirror.</text>
+</svg>
