@@ -19,3 +19,9 @@ compare the tip with origin/work before continuing.
    tree. validate_connector_geometry.py passed on 699 sites and 29 transforms.
    Resume with all-pairs clearance, copper union and aperture analysis,
    followed by independent comparison, drawings, viewer and release review.
+
+3. Verified 23b37be2e009e2384425059f5790b6a15dc10677 on origin/work.
+   All-pairs and separate Gerber union results are in private analysis/.
+   28 disposable negative controls rejected. Next compare raw ASCII,
+   Valor, artwork, drawings and NVIDIA evidence. Build and check the
+   private interactive HTML and ten-sheet vector set.

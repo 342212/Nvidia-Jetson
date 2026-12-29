@@ -1,0 +1,9 @@
+model,metric,minimum_mm,example_a,example_b,ties,qualification
+isolated,center,0.900,A3,A4,611,exact nominal
+isolated,copper_edge,0.400,A3,A4,611,exact nominal
+isolated,mask_web,0.300,A3,A4,301,exact nominal
+isolated,paste_edge,0.400,A3,A4,611,exact nominal
+artwork,shared_continuous_copper,0,C1,C2,NA,not an isolated gap
+artwork,exposed_edge,0.300,A22,A23,NA,polygon estimate
+artwork,mask_web,0.300,A3,A4,301,J3 openings only
+artwork,paste_edge,0.400,A3,A4,611,Allegro and ODB only

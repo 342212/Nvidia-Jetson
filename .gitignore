@@ -151,3 +151,13 @@ ORION-AGX-Orin-Preview-*.zip
 !/validation/C03A3_mating_results.csv
 !/validation/C03A3_land_pattern_assessment.csv
 !/validation/C03A3_remaining_evidence.csv
+
+# C03-B aggregate reference results only
+!/validation/C03B_coordinate_results.csv
+!/validation/C03B_clearance_results.csv
+!/validation/C03B_remaining_blockers.csv
+ORION-X64-C03-B-Geometry.*
+ORION-X64-Connector-Geometry.html
+/mechanical/connector/geometry/*
+!/mechanical/connector/geometry/README.md
+!/mechanical/connector/geometry/*.schema.json
