@@ -1,0 +1,62 @@
+{
+  "P3737_A05_BOM.xlsx": {
+    "bytes": 97780,
+    "sha256": "28b91a106fa96f2af8d0216b641ccf83995764d582e926cdd860808d510dba2a",
+    "members": 10,
+    "CRC": "pass"
+  },
+  "P3737_A05_Allegro_layout_ascii_extract.zip": {
+    "bytes": 7842832,
+    "sha256": "b18b0001b2a0f6f6cb3823870bb4b888b294e4a4d5ae31f1c3c0ef5ed5bc9ec7",
+    "members": 1,
+    "CRC": "pass"
+  },
+  "P3737_A05_ValorODB_database.zip": {
+    "bytes": 7208491,
+    "sha256": "4074871442a1d050727244536f3adb11d22e615284a66c809f43fc5a17454015",
+    "members": 2,
+    "CRC": "pass"
+  },
+  "P3737_A05_Gerber_files.zip": {
+    "bytes": 3384794,
+    "sha256": "afb0ec814b48cbc86d29d7f12797ac87c0de6943b4b20c12014e5f32c3b23cad",
+    "members": 35,
+    "CRC": "pass"
+  },
+  "P3737_A05_Allegro_layout.zip": {
+    "bytes": 22686538,
+    "sha256": "130a796aa26e3760a20852346aed50a14f5eb5929d435704cb2c23e05a5ee6ed",
+    "members": 1,
+    "CRC": "pass"
+  },
+  "2048430001_sd.pdf": {
+    "bytes": 1573198,
+    "sha256": "1501f64d5f783f816c2d0374ca28ed767360a6596599401e2aa7ce566afd640a",
+    "pages": 2,
+    "format": "PDF 1.7"
+  },
+  "2034560003_sd.pdf": {
+    "bytes": 2199323,
+    "sha256": "2da852942a97f02ec85e0bb6d777dfbd111c9ee9b61867428984825af0d4678b",
+    "pages": 2,
+    "format": "PDF 1.7"
+  },
+  "P3737_A05_PCB_stackup.pdf": {
+    "bytes": 228170,
+    "sha256": "c74ef6cde0ec4072fbc9c1fd8f31dbd092fee468285dbb27d86743f0d8845426",
+    "pages": 2,
+    "format": "PDF 1.6"
+  },
+  "P3737_A05_PCB_assembly_drawing.pdf": {
+    "bytes": 141444,
+    "sha256": "5823ec5097288584b98904fc65971739b63c96f0a49ead024ce7d6161e1f96e8",
+    "pages": 2,
+    "format": "PDF 1.6"
+  },
+  "P3737_A05_Concept_schematics.pdf": {
+    "bytes": 991411,
+    "sha256": "eea5d59406028f727a0d6094eafecb6476b3c3c7f1a9693b219e0fcb6698fdf7",
+    "pages": 38,
+    "format": "PDF 1.6"
+  }
+}
