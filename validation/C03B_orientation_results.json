@@ -1,0 +1,62 @@
+{
+  "candidates": [
+    {
+      "determinant": 1,
+      "identifier_matches": 0,
+      "negate_y_first": false,
+      "occupied_matches": 0,
+      "rotation_deg": 0
+    },
+    {
+      "determinant": 1,
+      "identifier_matches": 1,
+      "negate_y_first": false,
+      "occupied_matches": 1,
+      "rotation_deg": 90
+    },
+    {
+      "determinant": 1,
+      "identifier_matches": 0,
+      "negate_y_first": false,
+      "occupied_matches": 0,
+      "rotation_deg": 180
+    },
+    {
+      "determinant": 1,
+      "identifier_matches": 1,
+      "negate_y_first": false,
+      "occupied_matches": 1,
+      "rotation_deg": 270
+    },
+    {
+      "determinant": -1,
+      "identifier_matches": 699,
+      "negate_y_first": true,
+      "occupied_matches": 699,
+      "rotation_deg": 0
+    },
+    {
+      "determinant": -1,
+      "identifier_matches": 0,
+      "negate_y_first": true,
+      "occupied_matches": 4,
+      "rotation_deg": 90
+    },
+    {
+      "determinant": -1,
+      "identifier_matches": 0,
+      "negate_y_first": true,
+      "occupied_matches": 0,
+      "rotation_deg": 180
+    },
+    {
+      "determinant": -1,
+      "identifier_matches": 0,
+      "negate_y_first": true,
+      "occupied_matches": 4,
+      "rotation_deg": 270
+    }
+  ],
+  "reference": "H to E about placement origin",
+  "selected_index": 4
+}

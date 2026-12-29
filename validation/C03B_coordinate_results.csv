@@ -1,0 +1,9 @@
+source,matched_positions,unmatched_positions,radial_max_abs_nm,radial_mean_abs_nm,radial_rms_nm,copper_max_abs_nm,copper_mean_abs_nm,copper_rms_nm,mask_max_abs_nm,mask_mean_abs_nm,mask_rms_nm,paste_max_abs_nm,paste_mean_abs_nm,paste_rms_nm
+ASCII_NV,699,0,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0
+ODB,699,0,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0
+Gerber_copper,699,0,0.0,0.0,0.0,0,0.0,0.0,NA,NA,NA,NA,NA,NA
+Gerber_mask,699,0,0.0,0.0,0.0,NA,NA,NA,0,0.0,0.0,NA,NA,NA
+Gerber_paste,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Molex_A7,NA,NA,NA,NA,NA,0,0.0,0.0,50000,17381.974249,29480.480194,NA,NA,NA
+Molex_A4,NA,NA,NA,NA,NA,0,0.0,0.0,50000,17381.974249,29480.480194,NA,NA,NA
+NVIDIA_DG,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

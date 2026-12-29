@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "copper_diameter_nm": {
+      "const": 500000
+    },
+    "electrical_restriction": {
+      "enum": [
+        "RESERVED_HOLD",
+        "NO_CONNECTION_AUTHORIZED"
+      ]
+    },
+    "geometry_status": {
+      "const": "REFERENCE_ONLY"
+    },
+    "logical_column": {
+      "type": "integer"
+    },
+    "logical_row": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L"
+      ]
+    },
+    "manufacturer_contact_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "manufacturing_status": {
+      "const": "HOLD"
+    },
+    "mask_expansion_nm": {
+      "enum": [
+        25000,
+        50000
+      ]
+    },
+    "mask_opening_nm": {
+      "enum": [
+        550000,
+        600000
+      ]
+    },
+    "mounting_side": {
+      "const": "front"
+    },
+    "nvidia_contact_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "pad_number": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "pad_shape": {
+      "const": "circle"
+    },
+    "paste_expansion_nm": {
+      "const": 0
+    },
+    "paste_opening_nm": {
+      "const": 500000
+    },
+    "rotation": {
+      "const": 0
+    },
+    "source_padstack": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_reference": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "x_local_mm": {
+      "pattern": "^-?[0-9]+\\.[0-9]{6}$",
+      "type": "string"
+    },
+    "x_local_nm": {
+      "type": "integer"
+    },
+    "x_reference_mm": {
+      "pattern": "^-?[0-9]+\\.[0-9]{6}$",
+      "type": "string"
+    },
+    "y_local_mm": {
+      "pattern": "^-?[0-9]+\\.[0-9]{6}$",
+      "type": "string"
+    },
+    "y_local_nm": {
+      "type": "integer"
+    },
+    "y_reference_mm": {
+      "pattern": "^-?[0-9]+\\.[0-9]{6}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "pad_number",
+    "nvidia_contact_id",
+    "manufacturer_contact_id",
+    "logical_row",
+    "logical_column",
+    "x_local_nm",
+    "y_local_nm",
+    "x_local_mm",
+    "y_local_mm",
+    "x_reference_mm",
+    "y_reference_mm",
+    "pad_shape",
+    "copper_diameter_nm",
+    "mask_opening_nm",
+    "paste_opening_nm",
+    "mask_expansion_nm",
+    "paste_expansion_nm",
+    "rotation",
+    "mounting_side",
+    "source_padstack",
+    "source_reference",
+    "geometry_status",
+    "electrical_restriction",
+    "manufacturing_status"
+  ],
+  "title": "C03-B typed pad after CSV conversion",
+  "type": "object"
+}

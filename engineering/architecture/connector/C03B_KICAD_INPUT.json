@@ -1,0 +1,48 @@
+{
+  "contract": "ORION-X64/C03-B/1",
+  "purpose": "PRIVATE_INSPECTION_ONLY",
+  "native_generation_authorized": false,
+  "production_gate_9": "HOLD",
+  "reference": "NVIDIA P3737 A05 J3 / Molex 203456-0003 / C8",
+  "kicad": "10.0.9",
+  "observed_library_version": 20260206,
+  "input_root": "mechanical/connector/geometry",
+  "integrity": "geometry_manifest.json",
+  "schema": "pad.schema.json",
+  "records": "pad_geometry.csv",
+  "layers": "pad_layers.csv",
+  "coordinates": {
+    "frame": "H",
+    "source": "transformation_matrices.json",
+    "anchor": "J3 SYM",
+    "placement_E_nm": [39500000, 71565000],
+    "array_midpoint_H_nm": [0, 200000],
+    "side": "front",
+    "positive_axes": ["right", "down"],
+    "at": ["x_local_nm", "y_local_nm"],
+    "divide_by_for_mm": 1000000,
+    "rotation_deg": 0,
+    "mirror": false
+  },
+  "pad": {
+    "count": 699,
+    "number": "nvidia_contact_id",
+    "type": "smd",
+    "shape": "circle",
+    "size_nm": [500000, 500000],
+    "layers": ["F.Cu", "F.Mask", "F.Paste"],
+    "solder_mask_margin_source_nm": "mask_expansion_nm",
+    "solder_paste_margin_nm": 0,
+    "solder_paste_margin_ratio": 0.0,
+    "expected_paste_opening_nm": 500000,
+    "per_site_match_required": true,
+    "mask_groups": [
+      {"diameter_nm": 600000, "radial_margin_nm": 50000, "count": 456},
+      {"diameter_nm": 550000, "radial_margin_nm": 25000, "count": 243}
+    ]
+  },
+  "voids": {"source": "void_positions.csv", "count": 16, "emit": false},
+  "reserved": {"count": 38, "keep_lands": true, "allow_connections": false},
+  "exclude": ["nets", "drills", "board_copper", "vias", "courtyard", "certified_body", "step_model", "symbol_binding", "production_libraries", "BOM", "placement_files", "manufacturing_outputs"],
+  "future_checks": ["native_round_trip", "effective_margins", "independent_aperture_comparison", "all_699_ids", "voids", "isolation", "review_all_diagnostics"]
+}

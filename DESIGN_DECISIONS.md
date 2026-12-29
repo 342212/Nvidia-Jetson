@@ -107,3 +107,14 @@ populations for a private reference comparison and flag copper context.
 permit planning mathematical and isolated inspection work independently
 of electrical qualification. No electrical implementation or interface
 change.
+
+## C03-B · 2026-12-29 · Use the reference placement pivot for inspection
+
+For the private C8 reference retain NVIDIA IDs and the J3 SYM pivot with
+front-local Y down. The bounding center lies 0.200 mm lower. This keeps
+the reference placement reversible under rotation. A supplier-certified
+mechanical datum remains open. Keep the two actual aperture populations
+and exclude fills and traces from the isolated land definition. This
+does not change an electrical interface or select a production connector.
+[Geometry review](engineering/reviews/C03-B_MATHEMATICAL_GEOMETRY.md)
+and [KiCad mapping](engineering/reviews/C03-B_KICAD_MAPPING.md).
