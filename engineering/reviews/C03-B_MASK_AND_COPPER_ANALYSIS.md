@@ -1,4 +1,4 @@
-# C03-B · Two distinct copper models
+# C03-B · Isolated lands, positive regions and routed copper
 
 **REFERENCE GEOMETRY · NOT PRODUCTION QUALIFIED · NOT FOR MANUFACTURING**
 
@@ -73,3 +73,32 @@ For exact 5 mil (0.127 mm) these are 0.19949113 mm² and 0.984252.
 For the rounded 0.130 mm label they are 0.20420352 mm² and 0.961538.
 The AS A3 p15 examples establish neither the A05 stencil thickness
 nor a process choice. Retain [assembly constraints](C03-A3_MECHANICAL_REVIEW.md).
+
+## Controlled separation of the three models
+
+Model A uses only the mathematical flash disks. Model B is the union
+of positive G36/G37 regions alone, approximately 730.693 mm² in the
+window. Model C includes all positive regions, flashes and stroked lines.
+Board and region polygons are separate private WKB files. A window island
+indicates geometric continuity within this crop only. It does not assert
+electrical connectivity elsewhere or account for drilled material.
+
+| Aperture edge on copper | Full | Partial | None |
+| --- | ---: | ---: | ---: |
+| A · separate lands | 0 | 0 | 699 |
+| B · positive regions | 235 | 39 | 425 |
+| Control · B plus flashes | 235 | 39 | 425 |
+| C · complete artwork | 235 | 142 | 322 |
+
+A3 sampled 360 angular points per aperture. C03-B separately checks
+whether the polygonized edge is contained in the regions, intersects
+them along a positive length, or has zero covered length. All 699
+classifications agree with the A3 samples. The flash control preserves
+each classification. Adding strokes changes 103 larger sites from none
+to partial, leaving 31 larger and 8 smaller partials unchanged. Thus
+39 and 142 describe nested sets. Neither is an area fraction. The
+private model_comparison.csv contains the paired results, region area
+fractions and window island IDs. The exposed.csv table records
+the union area and boundary measurements. A copper-defined perimeter
+does not imply a bare aperture. Even an isolated disk exposes its full
+copper area inside a larger opening.

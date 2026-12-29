@@ -33,3 +33,10 @@ compare the tip with origin/work before continuing.
    reproduced byte for byte. HTML template recovered, no populated viewer
    or drawings yet. Next finish comparison report (4A), viewer and controls
    (4B), sheets (4C), mapping and delivery (5). No native generation.
+
+5. 4A follows verified recovery 6ff9e777115f2543719b64af56c466a6ad428e19.
+   Comparison and coverage reports complete. Identical replay at fast/
+   and recheck/ for the three models and region-plus-flash control.
+   No paste Gerber. Delivery analysis/ now includes regions.wkb,
+   region_path.txt and model_comparison.csv. Next integrate renderer
+   and complete browser checks. Private drafts in /workspace/c03b.

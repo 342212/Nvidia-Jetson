@@ -155,14 +155,7 @@ def artwork(primitives, rows, q, output=None):
         (output / "board_union.wkb").write_bytes(
             sh.to_wkb(sh.normalize(local), byte_order=1)
         )
-        # Display path is separately simplified by up to 1 um.
-        commands = []
-        for p in parts(local.simplify(0.001, preserve_topology=True)):
-            for ring in (p.exterior, *p.interiors):
-                commands.append(
-                    "M" + " ".join(f"{x:.4f},{y:.4f}" for x, y in ring.coords) + "Z"
-                )
-        (output / "display_path.txt").write_text("".join(commands))
+        display_path(local, output / "display_path.txt")
     return dict(
         quadrant_segments=q,
         repaired_paths=invalid,
@@ -172,6 +165,98 @@ def artwork(primitives, rows, q, output=None):
         closest_exposed=[rows[k]["pad_number"] for k in (i, j)],
         fully_covered=sum(r[3] > 0.99999999 for r in report),
         mean_mask_boundary_fraction=round(sum(r[4] for r in report) / len(rows), 8),
+    )
+
+
+def display_path(local, path):
+    # Display path is separately simplified by up to 1 um.
+    commands = []
+    for p in parts(local.simplify(0.001, preserve_topology=True)):
+        for ring in (p.exterior, *p.interiors):
+            commands.append(
+                "M" + " ".join(f"{x:.4f},{y:.4f}" for x, y in ring.coords) + "Z"
+            )
+    path.write_text("".join(commands))
+
+
+def region_comparison(objects, rows, prior, dest, owner):
+    """B = G36/G37 only. Add flashes as a control before the full union."""
+    import shapely as sh
+    from shapely.affinity import affine_transform
+    from gerbonara.graphic_objects import Region, Flash
+
+    window = sh.box(7.15, 60.565, 71.85, 82.565)
+
+    def shapes(cls):
+        for obj in objects:
+            if isinstance(obj, cls):
+                for t in obj.to_primitives():
+                    (l, b), (r, u) = t.bounding_box()
+                    if window.intersects(sh.box(l, b, r, u)):
+                        need(t.polarity_dark, "clear feature in window")
+                        yield polygon(t, 128).intersection(window)
+
+    fills, flashes = list(shapes(Region)), list(shapes(Flash))
+    regions = sh.union_all(fills)
+    trees = sh.STRtree(fills), sh.STRtree(flashes)
+    local = affine_transform(regions, [1, 0, 0, -1, -39.5, 71.565])
+    (dest / "regions.wkb").write_bytes(sh.to_wkb(sh.normalize(local), byte_order=1))
+    display_path(local, dest / "region_path.txt")
+    previous = {p["J3"]: int(p["positive_region_samples_of_360"]) for p in prior}
+    routed = {p["id"]: p for p in records(dest / "exposed.csv")}
+
+    def classify(n, total=1):
+        if n == 0:
+            return "none"
+        if n == total:
+            return "full"
+        return "partial"
+
+    counts = Counter()
+    ledger = []
+    for p in rows:
+        k = p["pad_number"]
+        mask = int(p["mask_opening_nm"])
+        ap = sh.Point(float(p["x_reference_mm"]), float(p["y_reference_mm"])).buffer(
+            mask / 2e6, quad_segs=128
+        )
+
+        def edge(g):
+            if g.covers(ap.boundary):
+                return "full"
+            return "partial" if ap.boundary.intersection(g).length else "none"
+
+        before = classify(previous[k], 360)
+        nearby = sh.union_all([fills[i] for i in trees[0].query(ap)])
+        region = edge(nearby)
+        control = edge(
+            sh.union_all([nearby, *(flashes[i] for i in trees[1].query(ap))])
+        )
+        after = classify(float(routed[k]["aperture_edge_on_copper"]))
+        counts[mask, before, region, control, after] += 1
+        ledger.append(
+            [
+                k,
+                mask,
+                previous[k],
+                region,
+                control,
+                after,
+                round(nearby.intersection(ap).area / ap.area, 9),
+                owner[k],
+            ]
+        )
+    table(
+        dest / "model_comparison.csv",
+        "id mask_nm a3_samples region_edge region_plus_flash_edge union_edge region_area_fraction window_island",
+        ledger,
+    )
+    return dict(
+        region_area_mm2=regions.area,
+        transitions=[
+            dict(mask_nm=m, a3=a, region=b, with_flashes=f, union=c, count=n)
+            for (m, a, b, f, c), n in sorted(counts.items())
+        ],
     )
 
 
@@ -237,7 +322,8 @@ def run(args):
     with tempfile.TemporaryDirectory() as d, zipfile.ZipFile(args.a2 / "G.zip") as z:
         f = Path(d) / "l1_top.art"
         f.write_bytes(z.read(next(n for n in z.namelist() if n.endswith("l1_top.art"))))
-        primitives = [o for t in GerberFile.open(f).objects for o in t.to_primitives()]
+        objects = GerberFile.open(f).objects
+        primitives = [o for t in objects for o in t.to_primitives()]
     metrics["convergence"] = artwork(primitives, rows, 64)
     metrics["artwork"] = artwork(primitives, rows, 128, dest)
     prior = archived(args.a3 / A3_ZIP, "region_samples.csv")
@@ -280,6 +366,7 @@ def run(args):
             for r in exposed
         )
     )
+    metrics["regions"] = region_comparison(objects, rows, prior, dest, owner)
     dump(dest / "metrics.json", metrics)
     print(metrics)
     print({k: (r["min_nm"], r["example"], r["ties"]) for k, r in minima.items()})
