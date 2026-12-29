@@ -141,3 +141,7 @@ ORION-AGX-Orin-Preview-*.zip
 !/validation/C03A_connector_candidates.csv
 !/validation/C03A_missing_dimensions.csv
 !/validation/C03A_footprint_readiness.csv
+
+# C03-A2 aggregate comparisons only
+!/validation/C03A2_contact_comparison.csv
+!/validation/C03A2_dimension_reconciliation.csv

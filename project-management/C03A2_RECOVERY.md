@@ -19,3 +19,10 @@ and compare with origin/work. Each entry records the last verified SHA before it
    All 699 copper and mask sites agree across exports using the NVIDIA mask override.
    Resume with Concept sheets 3–5, DG matrices and SQLite, then orientation,
    Molex tolerances, diagrams and Gate 9. No additional upload needed to continue.
+
+3. Verified 885b194953ebce18f2bcc0c21492ba511de6020e on origin/work.
+   Mapping complete in mechanical/connector/C03A2_ORIENTATION_TRANSFORMATION.md,
+   validation/C03A2_contact_comparison.csv and reference review. Private contacts.py
+   joins all 699 records, groups.py checks common buses. 38 reserved holds.
+   Resume at M01–M18 reconciliation, private visualizations and contract update.
+   No missing assignment input. Production qualification evidence remains separate.

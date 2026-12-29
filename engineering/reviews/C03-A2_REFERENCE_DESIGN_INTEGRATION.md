@@ -78,3 +78,30 @@ cases with reference planes, widths and gaps. Sheet 2 gives no separate
 L6 recipe. Do not mirror L5 automatically. Fabrication controls include
 halogen-free material, Dk verification at 1 GHz and conditional width
 compensation. No ORION-X64 stack, routing rule or fab process is selected.
+
+## Electrical correspondence
+
+The [transform](../../mechanical/connector/C03A2_ORIENTATION_TRANSFORMATION.md)
+and [aggregate checks](../../validation/C03A2_contact_comparison.csv) cover
+each occupied identifier. The private C03A2_contact_comparison.csv joins
+nominal artwork, actual apertures, names, nets, commercial classification
+and Molex carrier labels. Concept 600-13737-0000-500 sheets 3/4/5 yield
+300/131/268 pin rows. Pairing the ID and adjacent inward symbol text
+gives 683 exact names plus four GPIO zero-padding differences and twelve
+PEX L versus C prefix differences. Retain both names. Outward individual
+labels match 405 board nets. PDF line groups corroborate another 293
+connections (244 common grounds, 39 high and 10 medium rail sites).
+Sheet 5 shows the remaining A3 ground directly. Inspect junctions visually,
+especially J62 crossing the ground bus. This is a graphic reconciliation,
+without native Concept netlist signoff.
+
+The read-only corrected SQLite contact_registry and DG 1.81 embedded
+Pin Descriptions 1.5 matrix and DG columns C–E have identical occupied
+keys. Matrix annotations differ from DG column D at the two presence
+loops, J62 and L53. The commercial database resolves the variant on L53.
+Use its 38 reserved holds even where historical functions exist. In
+particular SAFE_3V3 at L53 contradicts commercial use. For J62 the
+symbol's GND_009 name masks a distinct net. Sheet 3, Allegro R324 ends
+and BOM row 1477 corroborate a series zero-ohm part to ground. Do not
+short that site directly. No reference circuit or electrical permission
+transfers to ORION-X64.
