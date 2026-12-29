@@ -1,0 +1,12 @@
+id,scope,state,evidence,required_resolution
+B01,commercial module,HOLD,C03-A3 mating review,Obtain installed connector MPN by assembly and FAB plus applicability of 203456-0002 and approved mating suffixes
+B02,axial seating,HOLD,C03A3 M02 M06 M10 M11,Verify seated travel and engagement limits plus ball collapse coplanarity force and allowable compression
+B03,mechanical stack,HOLD,C03A3 M07 M09 M12-M15 M18,Resolve effective standoff maxima 0.38 mm over the example recommendation and hardware crosswalk plus datums warpage and clearance extremes
+B04,contact ratings,HOLD,Molex 2028280001 PS 000 outstanding,Obtain rated contact current and simultaneous loading derating with temperature and voltage limits
+B05,mask and copper,HOLD,C03A3 M03 M04,Review 235 fully covered aperture edges and partial edge sites against NSMD guidance plus fabrication etch web mask registration and via process
+B06,paste artwork,GERBER_PASTE_ARTWORK_UNAVAILABLE,A05 RS274X_out.log only,Obtain actual top paste artwork for separate Gerber confirmation if required. ASCII and ODB++ agree
+B07,stencil and assembly,HOLD,C03A3 M05 M17,Qualify thickness aperture transfer solder finish reflow rework placement and inspection with assembler
+B08,thermal and physical,HOLD,C03A3 M16,Verify cooling stack and loads plus temperatures and fit on actual assembly
+B09,electrical integration,HOLD,C02-C and C03-A2,Retain all commercial restrictions and reserved sites. Independently review pin policy and orientation for actual module
+B10,private native inspection,SEPARATE_ASSIGNMENT,C03B_KICAD_INPUT.json,Require isolated native round trip and effective apertures including inherited mask and paste checks
+B11,release,HOLD,Production Gate 9,Independent engineering approval and physical evidence required. No production use manufacturing orders or purchases authorized

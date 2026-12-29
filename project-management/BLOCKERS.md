@@ -177,3 +177,11 @@ PS and axial envelope, effective support stack and hardware mismatch,
 copper coverage at mask edges, qualified via, stencil and rework process,
 cooling, loading and physical verification. Official Molex PS and -0002
 retrieval returned proxy 403. Do not infer lifecycle or ratings.
+
+## C03-B · Reference inspection only
+
+No blocker remains for the requested mathematics. The Gerber paste
+image is unavailable. Paste comparisons use Allegro and Valor. Preserve
+the [Gate 9 restrictions](../validation/C03B_remaining_blockers.csv).
+A separate assignment is needed for C03-C. Keep native work, connection,
+manufacturing and procurement on hold.

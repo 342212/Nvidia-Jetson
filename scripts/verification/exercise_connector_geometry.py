@@ -103,6 +103,7 @@ def exercise(args):
     )
     for name, m in [("scale", matrix(a=2)), ("shear", matrix(b=1))]:
         reject(name, lambda: check(m), "Scale or shear")
+    (args.out / "analysis").mkdir(exist_ok=True)
     table(args.out / "analysis/mutations.csv", "case expected_reason result", results)
     print(len(results), "mutations rejected")
 

@@ -139,3 +139,14 @@ held. Both example support maxima exceed the AS recommendation by
 issue at 235 fully covered openings. Preserve all electrical holds.
 59 targeted tests passed. No native change or physical test. C03-B
 unstarted.
+
+## C03-B · Reference geometry complete
+
+**VERIFIED** for [mathematical reconstruction](engineering/reviews/C03-B_MATHEMATICAL_GEOMETRY.md)
+and software inspection of P3737 A05 J3. This supersedes the earlier
+unstarted status. [Raw source comparisons](engineering/reviews/C03-B_REFERENCE_COMPARISON.md)
+match 699 centers at recorded resolution. See [copper scope](engineering/reviews/C03-B_MASK_AND_COPPER_ANALYSIS.md)
+and [acceptance by operation](validation/C03B_geometry_summary.json).
+203 regression tests passed and 28 mutations rejected. Both private
+archives checked after extraction. No hardware tests or native J3
+implementation. Production Gate 9 held. C03-C remains unassigned.

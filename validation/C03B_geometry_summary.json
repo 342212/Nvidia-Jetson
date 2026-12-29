@@ -1,0 +1,192 @@
+{
+  "E_to_H_nm": [
+    [
+      1,
+      0,
+      -39500000
+    ],
+    [
+      0,
+      -1,
+      71565000
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "H_to_E_nm": [
+    [
+      1,
+      0,
+      39500000
+    ],
+    [
+      0,
+      -1,
+      71565000
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "acceptance": {
+    "A_mathematical_geometry": "PASS",
+    "B_reference_coordinates": "PASS",
+    "C_physical_numbering": "PASS",
+    "D_isolated_copper_and_reference_union": "PASS_WITH_RESTRICTIONS",
+    "E_mask_geometry": "PASS",
+    "F_paste_geometry": "PASS_WITH_RESTRICTIONS",
+    "G_interactive_viewer": "PASS",
+    "H_vector_drawings": "PASS",
+    "I_private_native_readiness": "PASS_WITH_RESTRICTIONS",
+    "J_production_footprint": "INSUFFICIENT_EVIDENCE",
+    "K_manufacturing": "INSUFFICIENT_EVIDENCE"
+  },
+  "all_id_matches": 1,
+  "artwork": {
+    "closest_exposed": [
+      "A22",
+      "A23"
+    ],
+    "connected_copper_gap_nm": 0,
+    "copper_window_mm2": 904.10762855,
+    "coverage": 0.7984761365259107,
+    "edge_counts": {
+      "full": 235,
+      "none": 322,
+      "partial": 142
+    },
+    "exposed_mm2": 149.04644453,
+    "fully_covered": 235,
+    "mean_mask_boundary_fraction": 0.37622954,
+    "min_exposed_gap_mm": 0.3,
+    "quadrant_segments": 128,
+    "repaired_paths": 0,
+    "shared_example": [
+      "C1",
+      "C2"
+    ]
+  },
+  "baseline": "11e30ad83f30d6651a7715834f1b6f80c16358a2",
+  "boundary": "P3737 A05 J3 C8 reference only",
+  "copper_nm": 500000,
+  "drawing_sheets": 10,
+  "exact_center_matches": {
+    "ASCII_NV": 699,
+    "Gerber_copper": 699,
+    "Gerber_mask": 699,
+    "ODB": 699
+  },
+  "frame_pairs": 29,
+  "gate_9": "HOLD",
+  "gerber_paste": "GERBER_PASTE_ARTWORK_UNAVAILABLE",
+  "isolated": {
+    "copper_boundary_fraction": 1,
+    "copper_mm2": 137.24832905370408,
+    "coverage": 0.7352709141973555,
+    "exposed_mm2": 137.24832905370408,
+    "mask_boundary_fraction": 0,
+    "mask_mm2": 186.66361799926307,
+    "paste_mm2": 137.24832905370408
+  },
+  "isolated_minimum_nm": {
+    "center": 900000,
+    "copper": 400000,
+    "mask": 300000,
+    "paste": 400000
+  },
+  "layers": 2097,
+  "logical_positions": 715,
+  "manufacturing_authorized": false,
+  "mask": [
+    {
+      "count": 456,
+      "diameter_nm": 600000,
+      "radial_margin_nm": 50000
+    },
+    {
+      "count": 243,
+      "diameter_nm": 550000,
+      "radial_margin_nm": 25000
+    }
+  ],
+  "max_center_error_nm": 0.0,
+  "native_implementation": "NOT_STARTED",
+  "negative_controls_rejected": 28,
+  "orientation_candidates": 8,
+  "pair_count": 243951,
+  "paste_evidence": [
+    "Allegro",
+    "ODB++"
+  ],
+  "paste_nm": 500000,
+  "physical_pads": 699,
+  "physical_testing": "NOT_PERFORMED",
+  "region_transitions": [
+    {
+      "a3": "full",
+      "count": 235,
+      "mask_nm": 550000,
+      "region": "full",
+      "union": "full",
+      "with_flashes": "full"
+    },
+    {
+      "a3": "partial",
+      "count": 8,
+      "mask_nm": 550000,
+      "region": "partial",
+      "union": "partial",
+      "with_flashes": "partial"
+    },
+    {
+      "a3": "none",
+      "count": 322,
+      "mask_nm": 600000,
+      "region": "none",
+      "union": "none",
+      "with_flashes": "none"
+    },
+    {
+      "a3": "none",
+      "count": 103,
+      "mask_nm": 600000,
+      "region": "none",
+      "union": "partial",
+      "with_flashes": "none"
+    },
+    {
+      "a3": "partial",
+      "count": 31,
+      "mask_nm": 600000,
+      "region": "partial",
+      "union": "partial",
+      "with_flashes": "partial"
+    }
+  ],
+  "regression_tests_passed": 203,
+  "reserved": 38,
+  "rms_center_error_nm": 0.0,
+  "sha256": {
+    "ORION-X64-C03-B-Geometry.pdf": "a7630ebbbbc762d94f8159c9ae71c7e8b801bb2189fd5111f06bbc08bab167c1",
+    "ORION-X64-Connector-Geometry.html": "cd02d6a45027fab1c51a72909ce2335331d44b269877113e6d74e976825cd9e9",
+    "geometry_manifest.json": "c4044e5122bb0a9295362d8fdd905825da8dd68779bab916452927efa23c2245"
+  },
+  "status": "VERIFIED",
+  "stock_margin_cases": 6,
+  "task": "C03-B",
+  "vector_sites": 7693,
+  "viewer": {
+    "browser": "156.0.8078.79",
+    "errors": [],
+    "frames": 8,
+    "layers": 15,
+    "load": "offline HTML content injection",
+    "pairs": 7
+  },
+  "voids": 16
+}

@@ -55,3 +55,26 @@ compare the tip with origin/work before continuing.
    7,693 plotted instances. Private files under delivery/drawings and
    inspection. Next read installed KiCad 10 formats, document mapping,
    verify regressions and archive portability, close tracking and stop.
+
+8. Final checkpoint follows verified 4C 8fff8cdbac33d4b9be54dff5911346e1567969d8.
+   Completed KiCad mapping and six stock margin checks. All 203 repository
+   tests passed. Confirmed 28 rejections, exact model and analytical replay,
+   byte-identical SVG, PDF and HTML, clean archive extraction, internal
+   checksums and standalone offline browser and drawing regeneration.
+   [Reproduction](../documentation/C03B_REGENERATION.md) and
+   [qualification](../validation/C03B_geometry_summary.json) apply.
+   Git records the closing SHA via the commit with subject
+   `feat(C03-B): complete mathematical connector footprint preparation`.
+   Compare it against origin/work. The local push receipt log is
+   /workspace/c03b/pushes. No further C03-B operations. C03-C unassigned.
+
+Private delivery under /workspace/c03b. The PDF and HTML in delivery/
+are hashed in the public summary. The two ZIPs have independent manifests.
+
+| File | SHA-256 |
+| --- | --- |
+| ORION-X64-C03-B-Geometry.zip | `561b059047b95902e9bd84adabf44086c3f8fc5c25d16e7b70660a00420a72b2` |
+| ORION-X64-C03-B-Diagrams.zip | `1ac5be58beda9e60653ff45215c45854dec884c922c3c8911702d6febc77c5de` |
+
+Production Gate 9 held. Keep the populated models and licensed sources
+outside Git. Do not infer native footprint or manufacturing approval.

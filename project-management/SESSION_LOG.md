@@ -258,3 +258,25 @@ with inputs retained under /workspace/a2 and /workspace/c03a. Rechecked
 59 tests, the stack JSON, native structure, production guard and both
 private preview archive hashes. No physical testing or native changes.
 Stop after C03-A3. Qualification remains open as recorded in BLOCKERS.md.
+
+## C03-B · 2026-12-29 · Mathematical geometry and recovery
+
+Recovered from verified 9ce15b58dd8efe7889766ce8add4f15603fd4d3c. Preserved
+the comparator, two aggregates, HTML template and private model before
+continuing. The [recovery record](C03B_RECOVERY.md) lists checkpoints,
+source paths, delivery hashes and continuation status. Added engineering
+reviews, a machine-readable contract, checks and private replay tools.
+
+203 repository tests passed in discovery, including the 59 targeted
+cases. Used clean C02C1B for the inventory fixture because C02C1A contains
+a local preferences file. Both were preserved. Fixed standalone negative
+test output directory creation. All 28 mutations rejected. Rechecked
+production containment, both preview hashes, stack arithmetic, KiCad
+structure and six margin inheritance probes. Visual checks passed after
+fixing a viewer startup selection error and moving measurement text
+off the geometry. Compared replay outputs and tested the extracted kit.
+See [regeneration instructions](../documentation/C03B_REGENERATION.md).
+
+C03-B VERIFIED for mathematics only. No production changes, native J3
+model, electrical connections, physical tests or authorization to build.
+Stop here. No subsequent task assigned.

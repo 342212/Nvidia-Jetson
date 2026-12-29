@@ -1,5 +1,15 @@
 # C03-B input contract · Gate 9 held
 
+## C03-B · mathematical inputs verified
+
+The [machine-readable contract](C03B_KICAD_INPUT.json) describes the
+isolated P3737 A05 C8 model. [Mapping and checks](../../reviews/C03-B_KICAD_MAPPING.md)
+supersede historical unknowns for private reference geometry only.
+The J3 origin is provisional. Preserve both per-site mask populations,
+all holds and the complete separation of routed copper. Future native
+inspection requires a separate assignment. The [remaining blockers](../../../validation/C03B_remaining_blockers.csv)
+retain the release conditions below.
+
 ## C03-A3 · separate reference and release decisions
 
 [Readiness by operation](../../reviews/C03-A3_C03B_READINESS.md) supersedes
