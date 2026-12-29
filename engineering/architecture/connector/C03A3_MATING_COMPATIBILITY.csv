@@ -1,0 +1,7 @@
+carrier_mpn,opposing_mpn,nominal_stack_mm,evidence,manufacturer_disposition,orion_scope,installed_module_confirmed
+203456-0003,204843-0001,8.00,A7 and A4 sheet 2 plus AS A3 p23 Fig15,DRAWN_PAIR,C8 reference carrier with conditional mate,NO
+204843-0001,204843-0001,5.00,A4 sheet 2 plus AS A3 p23 Fig15,DRAWN_PAIR,C5 alternative with under-module prohibition,NO
+203456-0003,203456-0003,11.00,A7 sheet 2 plus AS A3 p23 Fig15,DRAWN_PAIR,Outside DG v1.81 p10 cases,NO
+203456-0003,203456-0002,UNKNOWN,A05 ASCII J3 MECH_DIMENSION tag 163013 only,UNVERIFIED,Annotation cannot establish mating or identity,NO
+204843-0001,203456-0002,UNKNOWN,Absent from A4 A7 and AS A3,UNVERIFIED,No supported inference,NO
+203456-0002,203456-0002,UNKNOWN,Absent from A4 A7 and AS A3,UNVERIFIED,No supported inference,NO

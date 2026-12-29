@@ -145,3 +145,9 @@ ORION-AGX-Orin-Preview-*.zip
 # C03-A2 aggregate comparisons only
 !/validation/C03A2_contact_comparison.csv
 !/validation/C03A2_dimension_reconciliation.csv
+
+# C03-A3 supplier review and aggregate calculations only
+!/engineering/architecture/connector/C03A3_MATING_COMPATIBILITY.csv
+!/validation/C03A3_mating_results.csv
+!/validation/C03A3_land_pattern_assessment.csv
+!/validation/C03A3_remaining_evidence.csv
