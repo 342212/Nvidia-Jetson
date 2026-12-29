@@ -25,3 +25,11 @@ compare the tip with origin/work before continuing.
    28 disposable negative controls rejected. Next compare raw ASCII,
    Valor, artwork, drawings and NVIDIA evidence. Build and check the
    private interactive HTML and ten-sheet vector set.
+
+4. Recovery at 9ce15b58dd8efe7889766ce8add4f15603fd4d3c (remote verified).
+   Snapshotted the four untracked files and all private C03-B data in
+   /workspace/c03b/rescue. Replayed the recovered comparator in recheck/
+   against the hash-checked sources. Per-site errors and both aggregates
+   reproduced byte for byte. HTML template recovered, no populated viewer
+   or drawings yet. Next finish comparison report (4A), viewer and controls
+   (4B), sheets (4C), mapping and delivery (5). No native generation.

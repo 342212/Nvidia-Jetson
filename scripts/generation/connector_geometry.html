@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>ORION-X64 • J3 geometry inspection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px Arial,sans-serif;color:#173548;background:#f1f5f6;--mint:#087566;--rule:#ccd9df}
+header,.tools,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{background:#102d40;color:white;padding:16px 22px}header strong{font-size:20px;letter-spacing:1px}
+header span{color:#bcd3df}header b{margin-left:auto;font-size:11px;color:#ffcf88;letter-spacing:.6px}
+.tools{padding:11px 18px;background:white;border-bottom:1px solid var(--rule)}
+button,select,input{border-radius:5px;border:1px solid #afc4cc;background:white;font:inherit;color:inherit;padding:8px}
+button{cursor:pointer;font-weight:600}button:hover{background:#def1ed}button.action{background:var(--mint);color:white}
+#find{width:147px}.space{flex:1}.tools small{color:var(--mint)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 322px;height:calc(100vh - 154px);min-height:660px}
+section{display:flex;flex-direction:column;min-width:0}
+#viewer{flex:1;min-height:310px;width:100%;touch-action:none;cursor:crosshair;user-select:none}
+#viewer text{font-family:Arial,sans-serif;text-anchor:middle;pointer-events:none}
+#viewer g{pointer-events:none}#viewer .hot{pointer-events:all;cursor:pointer}#viewer .hot:hover{stroke:#152b44;stroke-width:.04}
+.info{display:flex;justify-content:space-between;padding:12px 18px;gap:10px;color:#48677a;font:12px monospace}
+.layers{background:#fff;padding:14px 20px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}
+label{display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}input[type=checkbox]{accent-color:var(--mint);width:15px;height:15px}
+i{border-radius:50%;width:10px;height:10px;display:inline-block}
+aside{border-left:1px solid var(--rule);padding:18px;background:white;overflow:auto}
+h2{font-size:12px;letter-spacing:1.25px;color:var(--mint);margin:4px 0 13px}
+h3{font:700 25px monospace;margin:8px 0}h3 small{color:#627884;font:14px Arial}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px;margin:12px 0 16px}dt{color:#516c7c;font-size:13px}dd{margin:0;text-align:right;font:13px monospace}
+.flag{font-size:11px;line-height:1.5;padding:7px;background:#fff3df;color:#893d05;border-radius:4px;font-weight:600}
+hr{border:0;border-top:1px solid var(--rule);margin:17px 0}
+#near button{font:12px monospace;padding:6px;margin:3px 2px}
+p{color:#536c77;font-size:13px;line-height:1.5}footer{font-size:12px;border-top:1px solid var(--rule);padding:10px 18px}
+@media(max-width:920px){main{grid-template-columns:1fr;height:auto}#viewer{height:48vh;flex:auto}aside{border-top:1px solid var(--rule)}header b{margin-left:0}}
+</style></head><body>
+<header><strong>ORION-X64</strong><span> / &nbsp; REV-A &nbsp; • &nbsp; C03-B &nbsp; / &nbsp; P3737 A05 &nbsp; J3</span><b>REFERENCE GEOMETRY · NOT PRODUCTION QUALIFIED · NOT FOR MANUFACTURING</b></header>
+<div class="tools">
+<select id="mode" aria-label="Inspection mode"><option>Isolated land pattern</option><option>Reference PCB artwork</option><option>Reference vs mathematics</option></select>
+<form id="lookup"><input id="find" aria-label="NVIDIA ID, M: Molex ID or X,Y in mm" placeholder="A3, M:L3 or x,y" autocomplete="off"> <button class="action">Locate</button></form>
+<small id="msg" role="status"></small><div class="space"></div>
+<button id="out" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="in" aria-label="Zoom in">+</button>
+<button id="measure">Measure two</button><button id="clear">Clear</button></div>
+<main><section>
+<div class="info"><span>H &nbsp; FRONT &nbsp; / &nbsp; +X → &nbsp; +Y ↓ &nbsp; / &nbsp; mm</span><span id="pos">699 pads &nbsp; 16 voids</span></div>
+<svg id="viewer" viewBox="-36 -14 72 28" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive NVIDIA J3 reference connector geometry">
+<defs><pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="#d4dfe3" stroke-width=".012"/></pattern></defs>
+<rect x="-200" y="-200" width="400" height="400" fill="url(#grid)"/>
+<rect x="-32.35" y="-11" width="64.7" height="22" fill="none" stroke="#65818e" stroke-dasharray=".32 .14" stroke-width=".045"/>
+<g id="dimensions" fill="#35536a" font-size=".57">
+<path d="M-30.3 -9.7H30.3M-30.3 -10V-9.4M30.3 -10V-9.4M-31.3 -7.3V7.7M-31.6 -7.3H-31M-31.6 7.7H-31" stroke="#35536a" stroke-width=".04"/>
+<text y="-9.91">60.600 mm · center span</text><text transform="translate(-31.55 .2)rotate(-90)">15.000 mm</text>
+<text x="-23" y="10.3">Nominal body envelope 64.70 × 22.00</text>
+<path d="M23 10H28M23 9.7V10.3M28 9.7V10.3" stroke="#163548" stroke-width=".09"/><text x="25.5" y="9.6">5 mm</text>
+</g>
+<g id="board" fill="#c9955c" fill-rule="evenodd" opacity=".78"><path d="@@PATH@@"/></g>
+<g id="axes" fill="#35536a" font-size=".5"><path d="M-33 0H33l-.45 -.15m.45 .15l-.45 .15M0 -11.7V11.7l-.15 -.45m.15 .45l.15 -.45" stroke="#28485f" stroke-width=".027" fill="none"/>
+<circle r=".105"/><text x="33.5" y="-.3">+X</text><text x=".6" y="12">+Y</text></g>
+<g id="cu"></g><g id="mask"></g><g id="paste"></g><g id="voids"></g><g id="marks"></g><g id="errors"></g><g id="nv"></g><g id="mx"></g><g id="measures"></g><g id="focus"></g><g id="hits"></g>
+</svg>
+<div class="info"><span id="hint">Wheel to zoom • Drag to pan • Click a site</span><span id="scale"></span></div>
+<div id="layers" class="layers"></div>
+</section>
+<aside><h2>CONTACT INSPECTOR</h2><div id="detail"></div>
+<hr><h2>NEAREST CENTERS · mm</h2><div id="near"></div>
+<hr><h2>MEASUREMENT</h2><div id="measurement"></div>
+<p>Edge distances use separate circular lands. Reference tracks and fills can join neighboring pads.</p>
+<hr><h2>READING THE LAYERS</h2><p>Mask rings show openings. Teal means Ø0.600 and orange means Ø0.550. The magenta comparison rings mark deviations from the supplier’s nominal Ø0.600 opening. Recorded center residuals are zero.</p>
+<p>Board copper is clipped to the nominal envelope. The display path is simplified to 1 µm. The isolated model contains no routing. Search a void ID to locate its logical probe.</p>
+</aside></main>
+<footer>Molex 203456-0003 &nbsp; • &nbsp; C8 &nbsp; / &nbsp; P3737 A05 &nbsp; / &nbsp; KiCad front-local proposal &nbsp; • &nbsp; Private data &nbsp; • &nbsp; All connections withheld</footer>
+<script>
+'use strict';
+const P=@@PADS@@,V=@@VOIDS@@,L=@@MARKS@@;
+const $=id=>document.getElementById(id),svg=$('viewer'), byId=new Map(P.map(p=>[p.k,p]));
+const layers=[['cu','Copper','#9b5421'],['mask','Mask openings','#00816d'],['paste','Paste apertures','#6857c2'],['board','Reference copper','#c9955c'],['mx','Molex numbering','#224c95'],['nv','NVIDIA numbering','#133245'],['marks','Orientation landmarks','#0648ad'],['voids','Empty positions','#bc361c'],['measures','Clearances','#bd3366'],['errors','Reference deviations','#bb1670'],['axes','Origin and axes','#36505b'],['dimensions','Dimensions','#668392']];
+const circ=(p,r,props)=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="'+r+'" '+props+'/>';
+const ring=(p,r,c,w)=>circ(p,r,'fill="none" stroke="'+c+'" stroke-width="'+w+'"');
+function label(p,s,dy,color){return '<text x="'+p.x+'" y="'+(p.y+dy)+'" font-size=".187" font-weight="bold" fill="'+color+'" stroke="white" stroke-width=".047" paint-order="stroke">'+s+'</text>'}
+for(const [id,name,col] of layers){
+ const box=document.createElement('label');
+ box.innerHTML='<input type="checkbox" id="t-'+id+'"><i style="background:'+col+'"></i>'+name;
+ $('layers').append(box);$('t-'+id).onchange=()=>toggle(id,$('t-'+id).checked)
+}
+function toggle(id,on){$(id).style.display=on?'':'none';$('t-'+id).checked=on}
+function mode(){
+ const n=$('mode').selectedIndex;
+ const on=['axes','dimensions','voids','mask','measures','marks',...(n===0?['cu','nv']:n===1?['board','nv']:['board','cu','errors','nv'])];
+ for(const [id] of layers)toggle(id,on.includes(id))
+}
+$('mode').onchange=mode;mode();
+$('cu').innerHTML=P.map(p=>circ(p,.25,'fill="#cc8749" stroke="#754620" stroke-width=".012"')).join('');
+$('mask').innerHTML=P.map(p=>ring(p,p.m/2,p.m===.55?'#de511a':'#007b68',.034)).join('');
+$('paste').innerHTML=P.map(p=>circ(p,.25,'fill="#8471e2" fill-opacity=".45" stroke="#4c2ac7" stroke-width=".022"')).join('');
+$('nv').innerHTML=P.map(p=>label(p,p.k,.065,'#132e41')).join('');
+$('mx').innerHTML=P.map(p=>label(p,p.mc,-.37,'#1442ac')).join('');
+$('marks').innerHTML=L.map(k=>ring(byId.get(k),.38,'#105bc3',.047)).join('');
+$('voids').innerHTML=V.map(p=>'<path stroke="#bd371a" stroke-width=".04" d="M'+p.x+' '+p.y+'m-.16 -.16l.32 .32m0 -.32l-.32 .32"/>'+label(p,p.k,.42,'#a32f11')).join('');
+$('errors').innerHTML=P.filter(p=>p.m===.55).map(p=>ring(p,.32,'#c01480',.055)).join('');
+$('hits').innerHTML=P.map(p=>circ(p,.36,'class="hot" fill="transparent" data-k="'+p.k+'"')).join('');
+let view=[-36,-14,72,28],active=null,first=null,second=null,measuring=false;
+function paint(){svg.setAttribute('viewBox',view.join(' '));$('scale').textContent=(72/view[2]).toFixed(1)+'×   /   grid 1 mm'}
+function at(e){return new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse())}
+function zoom(f,p={x:view[0]+view[2]/2,y:view[1]+view[3]/2}){
+ f=Math.max(2/view[2],Math.min(f,95/view[2]));view=[p.x+(view[0]-p.x)*f,p.y+(view[1]-p.y)*f,view[2]*f,view[3]*f];paint()
+}
+function fit(){view=[-36,-14,72,28];paint()}
+$('fit').onclick=fit;$('in').onclick=()=>zoom(.66);$('out').onclick=()=>zoom(1.5);
+svg.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.22:1/1.22,at(e))},{passive:false});
+let drag=null;
+svg.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,v:view.slice(),key:e.target.dataset.k};svg.setPointerCapture(e.pointerId)};
+svg.onpointermove=e=>{
+ const p=at(e);$('pos').textContent='X '+p.x.toFixed(3)+'    Y '+p.y.toFixed(3);
+ if(!drag)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y,scale=svg.getScreenCTM().a;
+ if(Math.hypot(dx,dy)>3)drag.moved=true;
+ if(drag.moved){view=[drag.v[0]-dx/scale,drag.v[1]-dy/scale,...drag.v.slice(2)];paint()}
+};
+svg.onpointerup=()=>{if(drag&&!drag.moved&&drag.key)select(byId.get(drag.key));drag=null};
+svg.onpointercancel=()=>{drag=null};
+const dist=(p,q)=>Math.hypot(p.x-q.x,p.y-q.y);
+const dl=rows=>'<dl>'+rows.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('')+'</dl>';
+function highlight(){
+ $('focus').innerHTML=ring(active,.425,'#122533',.04);
+ $('measures').innerHTML='';
+ $('measurement').textContent=measuring?'Pick a second site after '+first.k+'.':'Measure two starts at the selected pad.';
+ if(!first||!second)return;
+ const d=dist(first,second),gap=d-.5,web=d-(first.m+second.m)/2;
+ $('measurement').innerHTML='<b>'+first.k+' → '+second.k+'</b>'+dl([['Center',d.toFixed(6)],['Copper / paste gap',gap.toFixed(6)],['Mask web',web.toFixed(6)]]);
+ const mid={x:(first.x+second.x)/2,y:(first.y+second.y)/2};
+ $('measures').innerHTML='<path stroke="#ae1554" stroke-width=".046" d="M'+first.x+' '+first.y+'L'+second.x+' '+second.y+'"/>'+[first,second].map(p=>ring(p,.39,'#ae1554',.05)).join('')+label(mid,d.toFixed(3)+' mm',-.55,'#a31147')
+}
+function select(p){
+ active=p;$('msg').textContent='';
+ if(measuring&&p!==first){second=p;measuring=false;$('measure').textContent='Measure two'}
+ $('detail').innerHTML='<h3>'+p.k+' <small> / Molex '+p.mc+'</small></h3>'+dl([
+ ['Local X / Y',p.x.toFixed(3)+' / '+p.y.toFixed(3)],['Board X / Y',p.ex+' / '+p.ey],['Copper / paste Ø','0.500 / 0.500'],['Mask Ø / margin',p.m.toFixed(3)+' / '+((p.m-.5)/2).toFixed(3)],['Board coverage',(p.cover*100).toFixed(2)+'%'],['Mask boundary',(p.boundary*100).toFixed(1)+'%'],['Center error',p.err+' nm'],['Mask vs nominal',p.m===.55?'−50 µm':'0 µm']])+'<div class="flag">'+p.hold.replaceAll('_',' ')+' · HOLD</div>';
+ $('near').innerHTML='';
+ P.filter(q=>q!==p).sort((a,b)=>dist(a,p)-dist(b,p)).slice(0,4).forEach(q=>{
+  const b=document.createElement('button');b.textContent=q.k+' · '+dist(p,q).toFixed(3);b.onclick=()=>{first=p;measuring=true;select(q)};$('near').append(b)
+ });highlight()
+}
+$('measure').onclick=()=>{first=active;second=null;measuring=true;toggle('measures',true);$('measure').textContent='Pick second';highlight()};
+$('clear').onclick=()=>{first=second=null;measuring=false;$('measure').textContent='Measure two';highlight();$('msg').textContent=''};
+$('lookup').onsubmit=e=>{
+ e.preventDefault();const s=$('find').value.trim().toUpperCase();let q=byId.get(s),msg='';
+ if(s.startsWith('M:'))q=P.find(p=>p.mc===s.slice(2));
+ if(s.includes(',')){
+ const v=s.split(',');if(v.length===2&&v.every(x=>x.trim()&&Number.isFinite(+x))){const c={x:+v[0],y:+v[1]};q=P.reduce((a,b)=>dist(c,a)<dist(c,b)?a:b);msg='Nearest '+q.k+' · '+dist(c,q).toFixed(3)+' mm'}
+ }
+ if(q)select(q);else{q=V.find(p=>p.k===s);if(!q){$('msg').textContent='No matching contact';return}msg=s+' · empty probe only';toggle('voids',true)}
+ view=[q.x-5,q.y-2.5,10,5];paint();$('msg').textContent=msg
+};
+fit();select(byId.get('A3'));
+</script></body></html>
