@@ -161,3 +161,12 @@ ORION-X64-Connector-Geometry.html
 /mechanical/connector/geometry/*
 !/mechanical/connector/geometry/README.md
 !/mechanical/connector/geometry/*.schema.json
+
+# C03-C is private. Only aggregate result tables belong in Git.
+ORION-Footprint-Inspection*/
+ORION-Footprint-Inspection.*
+Molex_203456-0003_699P_PREVIEW.kicad_mod
+ORION-Footprint-Overview.png
+!/validation/C03C_native_comparison.csv
+!/validation/C03C_mutation_results.csv
+!/validation/C03C_remaining_blockers.csv
