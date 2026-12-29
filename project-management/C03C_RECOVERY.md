@@ -32,3 +32,18 @@
    delivery. Native flash CSV hash
    7ee07a7ccf0951aa331beb2593b0c32f664fe0b30f7498c54ba292a49cafc3e3.
    Next finish GUI on the disposable gui test/ copy, DRC and controls.
+
+4. Resumed work at verified 8561424bba9bdde6ec740f64f690113062b5db53.
+   Fetched both branches. origin/main 39479f9 contains this checkpoint,
+   five commits ahead with an identical tree. Continue only on work.
+   No tracked or untracked changes pending. Backed up both canonical
+   runs, stress fixtures, GUI copies, logs and launch settings under
+   /workspace/c03c/resume/snapshot.tgz (SHA-256
+   07eecb7bc1488c7a5568001801f0499691c5017e87e1ebd0d13dc03bfb81e6cd).
+   All four recorded hashes confirmed. The recovered GUI save has
+   different library UUIDs only. Board unchanged. Independent replay
+   of that copy matched all 699 contacts. Prior screenshots were visible
+   in-session only. Retained DRC JSON and SVG/PDF exports. Preserved
+   the working start5 environment in the regeneration guide. Next reopen
+   a disposable copy, verify effective overrides and record GUI evidence,
+   then finish controls, drawings and archive validation.
