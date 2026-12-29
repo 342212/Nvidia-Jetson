@@ -167,3 +167,13 @@ Molex PS 2028280001 and AS 2028280001 with the supplier. Hold selection
 pending exact models, ratings, process margins, support and thermal
 tolerances. The P3737 243 smaller mask openings and 38 reserved positions
 require explicit disposition. No electrical or physical release.
+
+## C03-A3 · Production Gate 9
+
+AS A3 received. No remaining source blocker for P3737 mathematical
+reference work. [Production blockers](../validation/C03A3_remaining_evidence.csv)
+include the commercial installed mate, 203456-0002 history, supplier
+PS and axial envelope, effective support stack and hardware mismatch,
+copper coverage at mask edges, qualified via, stencil and rework process,
+cooling, loading and physical verification. Official Molex PS and -0002
+retrieval returned proxy 403. Do not infer lifecycle or ratings.

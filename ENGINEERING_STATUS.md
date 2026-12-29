@@ -130,3 +130,12 @@ and all existing electrical prohibitions. No approved connector selection.
 [Gate 9 held](validation/C03A2_footprint_readiness.json) pending installed
 module, process and fit evidence. 55 targeted tests and the production
 guard passed. No physical tests. C03-B remains unstarted.
+
+[C03-A3](engineering/reviews/C03-A3_C03B_READINESS.md) · **REVIEW_REQUIRED**.
+Molex AS A3, 27 sheets, reviewed. Reference math and separately scoped
+private inspection have sufficient geometry. Production Gate 9 remains
+held. Both example support maxima exceed the AS recommendation by
+0.38 mm. No qualified axial window. Surface analysis raises an NSMD
+issue at 235 fully covered openings. Preserve all electrical holds.
+59 targeted tests passed. No native change or physical test. C03-B
+unstarted.

@@ -1,5 +1,30 @@
 # C03-B input contract · Gate 9 held
 
+## C03-A3 · separate reference and release decisions
+
+[Readiness by operation](../../reviews/C03-A3_C03B_READINESS.md) supersedes
+the prior blanket hold **for future private reference work only**.
+No implementation is assigned. For A05 reference math the controlling
+evidence is the retained C03-A2 ledger plus A4/A7 and the verified transform.
+A separate, isolated KiCad inspection could compare these inputs without
+PS current ratings. Keep all electrical restrictions. No production
+generator, library registration, PCB placement or order is authorized.
+
+| Boundary | Current input and disposition |
+| --- | --- |
+| Reference geometry | Ready for calculations. Preserve 699 IDs, 16 omissions and 0.001 mm source precision. Top-side NVIDIA numbering already incorporates the mating inversion. |
+| Private inspection | Conditional on a separate task. Preserve 456 + 243 mask populations explicitly and nominal Ø0.500 paste. Document the copper context. Never add generic peg holes from the AS example. |
+| Production footprint | Held. The 235 full-coverage and 39 partially covered mask-edge cases require review of assembled copper, mask, vias and paste. Confirm the fitted pair, travel, reference datums and independent clearances. |
+| Assembly | Held. Verify supports, hardware conflicts, mechanical and thermal load paths, electrical ratings, process and physical acceptance. |
+
+Molex 2028280001-AS A3 is now available. See [mating controls](../../reviews/C03-A3_MATING_QUALIFICATION.md)
+and [18 remaining evidence decisions](../../../validation/C03A3_remaining_evidence.csv).
+The p9 support recommendation is an equivalent stack screen. Fig 17
+specifies lateral X/Y offset only. No axial engagement range is verified.
+The C8 reference demand reaches 8.53 mm and exceeds the upper support
+recommendation by 0.38 mm. C5 has the same excess. Preserve the historical
+snapshots below for provenance.
+
 ## C03-A2 supplement · reference inputs only
 
 The [Molex review](../../reviews/C03-A2_MOLEX_RECONCILIATION.md)

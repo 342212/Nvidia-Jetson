@@ -244,3 +244,17 @@ omissions. Three SVGs and the vector PDF were rendered and inspected.
 55 targeted tests passed. Structure and production guard passed. No
 schematic, PCB, footprint, physical test or manufacturing release.
 Stop after C03-A2. The next assignment requires separate authorization.
+
+## C03-A3 · 2026-12-29 · Molex mating and mechanical qualification
+
+Restored clean work at 74536b8, KiCad 10.0.9 and all ten A05 and drawing
+source hashes. Inspected AS A3 pp1–27 and the J3 package annotation.
+Verified pushes 934c463 (source and compatibility), aceb0da (stack)
+and 03d100a (process). Find the final checkpoint with
+`git log -1 --format=%H -- engineering/reviews/C03-A3_C03B_READINESS.md`.
+The [review](../engineering/reviews/C03-A3_C03B_READINESS.md) records
+the private PDF and ZIP hashes. Private analysis resides in /workspace/a3,
+with inputs retained under /workspace/a2 and /workspace/c03a. Rechecked
+59 tests, the stack JSON, native structure, production guard and both
+private preview archive hashes. No physical testing or native changes.
+Stop after C03-A3. Qualification remains open as recorded in BLOCKERS.md.

@@ -1,0 +1,19 @@
+id,parameter,state,evidence,reference_input,remaining_production_evidence
+M01,Pitch and stagger,RESOLVED_REFERENCE,A4 and A7 sheet 2 plus C03-A2,0.90 and 1.30 steps with 1.50 rows and 0.20 stagger,Review the full indexed pattern against the chosen suffix
+M02,Terminal geometry,PARTIAL,A4 and A7 sheet 1 plus AS p12,SAC ball and free profiles only,Ball dimensions and collapse distribution
+M03,Copper,RESOLVED_REFERENCE,A4 and A7 sheet 2 plus A05,Round 0.500 flash with supplier ±0.05 and true position diameter 0.05,Reconcile finished copper with pours and M04
+M04,Mask and registration,PARTIAL,AS pp5 and 7 plus A05 surface and Gerber checks,Preserve both openings for comparison,Disposition for 235 full and 39 partial region-edge cases plus registration and via process
+M05,Paste and stencil,PARTIAL,AS p15 plus Valor spt,Round 0.500 and supplier 5 mil example,Actual foil and CTE evidence plus deposit and yield trials
+M06,Seating and coplanarity,PARTIAL,AS pp16 and 23 plus A4 and A7,Nominal contributions and placement guidance,Seated plane tolerances and ball coplanarity
+M07,Datums and alignment,PARTIAL,AS pp7 and 10 and 24–25 plus A7 sheet 2,Position datum order and lateral guidance,Final fixture datum transfer and fiducial error budget
+M08,Orientation,RESOLVED_REFERENCE,AS p13 plus DG p9 and J3,Preserve IDs and reverse supplier rows only,Independent check of production transform and machine zero
+M09,Body envelope,PARTIAL,A4 and A7 sheet 1 plus AS p22,Nominal envelope and free profiles,Installed and service envelopes with tolerances
+M10,Stack and engagement,PARTIAL,AS pp9 and 23 plus DG pp10–12,Support recommendation exceeded by 0.38 mm in high cases,Confirm target mate and allowed axial range and minimum wipe
+M11,Compression and force,OPEN,AS pp14 and 16,Pick force only,Axial travel and insertion extraction normal and retention forces
+M12,Flatness and thickness,PARTIAL,A05 stack sheet 1 plus AS pp8–9,Reference thickness and support screening,Loaded flatness bow and local board thickness limits
+M13,Support axes,PARTIAL,AS pp8–9 plus A05 MEC14–17,Two nominal corner distances exceed 30 mm,Effective support map and underside fixture load validation
+M14,Protrusions and exclusions,PARTIAL,DG p10 plus AS pp8 and 14,C5 prohibition and nominal C8 gap,Controlled swept protrusion and rework volumes
+M15,Fasteners and preload,PARTIAL,AS p9 plus DG p13 and TDG pp14–15,Guide projection and four M3 instructions only,Resolve 155-1235-000 vs 155-1132-000 and obtain washer thread and preload evidence
+M16,Thermal stack,OPEN,TDG pp5 and 14–15,80 °C TTP constraint only,Actual TIM and cooler thickness pressure airflow and enclosure clearance
+M17,Placement and rework,PARTIAL,AS pp8 and 14–21,5 mm preferred and 3 mm practice plus placement and reflow guidance,Pick accuracy and nozzle fit plus joint acceptance and cycle limits
+M18,STEP alignment,OPEN,AS p22 plus C03-A model check,No suffix-specific registration,Obtain exact controlled models and verify origins and rotation

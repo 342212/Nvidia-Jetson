@@ -1,5 +1,14 @@
 # Current task
 
+**C03-A3 · Molex mating and mechanical qualification · EXTRA HIGH · REVIEW_REQUIRED**
+
+Review complete. [Four separate decisions](../engineering/reviews/C03-A3_C03B_READINESS.md)
+support reference-only work under a future assignment. Neither the
+commercial module mate nor the production stack is qualified. Gate 9
+held. C03-B unstarted. No active engineering task.
+
+## Previous C03-A2 handoff
+
 **C03-A2 · Reference design integration · REVIEW_REQUIRED**
 
 Reference extraction complete. No active subsystem. See the

@@ -1,5 +1,17 @@
 # C03 · Module-to-carrier connector interface contract
 
+## C03-A3 · current scope
+
+The historical acquisition and geometry gaps below are superseded by
+the [A05 evidence](../reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md)
+and [Molex AS A3 review](../reviews/C03-A3_MATING_QUALIFICATION.md).
+[Reference-only readiness](../reviews/C03-A3_C03B_READINESS.md)
+allows a future separately assigned mathematical study or isolated
+inspection. Production Gate 9 remains held. Retain the earlier release
+requirements and all electrical restrictions.
+
+## Historical C03-A disposition
+
 **Evidence readiness — INSUFFICIENT_EVIDENCE.** Updated by C03-A.
 No connector or height is selected. No footprint, board transform, pad
 geometry, BOM choice or manufacturing authorization is established.

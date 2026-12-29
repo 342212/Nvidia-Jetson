@@ -94,3 +94,16 @@ and all electrical holds. [Molex A4 and A7](engineering/reviews/C03-A2_MOLEX_REC
 support nominal mechanical pairings. They do not identify the installed
 target half. Gate 9 requires a separate production review before geometry.
 No change to an approved interface, PCB or library.
+
+## C03-A3 · 2026-12-29 · Separate geometric evidence from production release
+
+Retain J3 C8 as the preferred preliminary comparison and C5 as a
+constrained alternative. Neither is selected. The [AS A3 review](engineering/reviews/C03-A3_MATING_QUALIFICATION.md)
+does not settle the module suffix. The [stack screen](mechanical/connector/C03A3_C8_TOLERANCE_ANALYSIS.md)
+and [mask analysis](mechanical/connector/C03A3_MASK_AND_PASTE_ANALYSIS.md)
+prevent mechanical and manufacturing sign-off. Keep the exported mask
+populations for a private reference comparison and flag copper context.
+[Separate decisions](engineering/reviews/C03-A3_C03B_READINESS.md)
+permit planning mathematical and isolated inspection work independently
+of electrical qualification. No electrical implementation or interface
+change.
