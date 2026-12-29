@@ -25,3 +25,10 @@
    All 699 IDs agree and only one orientation matches all 12 landmarks.
    Semantic hash 093cba47278c37783b3f61680224bde96887f232c8fe77cf1bdbbdf78ee7a079.
    Continue with isolated layer plots and disposable margin tests.
+
+3. Readback 994c14dcdb4771dfc2298307a56789ea9f1bc399 verified remotely.
+   C03-C plot and 12-case margin checks completed on both instances.
+   Raw private test outputs in stress1/ and stress2/ are excluded from
+   delivery. Native flash CSV hash
+   7ee07a7ccf0951aa331beb2593b0c32f664fe0b30f7498c54ba292a49cafc3e3.
+   Next finish GUI on the disposable gui test/ copy, DRC and controls.
