@@ -1,0 +1,108 @@
+{
+  "pairs": 243951,
+  "minimum_nm": {
+    "center": 900000.0,
+    "copper": 400000.0,
+    "mask": 300000.0,
+    "paste": 400000.0
+  },
+  "tie_counts": {
+    "center": 611,
+    "copper": 611,
+    "mask": 301,
+    "paste": 611
+  },
+  "bounds_nm": [
+    [
+      -30300000,
+      30300000
+    ],
+    [
+      -7300000,
+      7700000
+    ]
+  ],
+  "midpoint_nm": [
+    0,
+    200000
+  ],
+  "row_pitch_nm": 1500000,
+  "residuals": {
+    "x": {
+      "max_nm": 0,
+      "mean_absolute_nm": 0.0,
+      "rms_nm": 0.0
+    },
+    "y": {
+      "max_nm": 0,
+      "mean_absolute_nm": 0.0,
+      "rms_nm": 0.0
+    },
+    "radial": {
+      "max_nm": 0.0,
+      "mean_absolute_nm": 0.0,
+      "rms_nm": 0.0
+    }
+  },
+  "column_stagger_nm": {
+    "200000": 317,
+    "-200000": 317
+  },
+  "orientation_axes": [
+    "individual sites",
+    "landmarks"
+  ],
+  "semantic_sha256": "093cba47278c37783b3f61680224bde96887f232c8fe77cf1bdbbdf78ee7a079",
+  "placement_nm": [
+    39500000,
+    71565000
+  ],
+  "orientations_sites_and_landmarks": {
+    "+1x,+1y": [
+      699,
+      12
+    ],
+    "+1x,-1y": [
+      0,
+      0
+    ],
+    "-1x,+1y": [
+      0,
+      0
+    ],
+    "-1x,-1y": [
+      0,
+      0
+    ],
+    "+1y,+1x": [
+      1,
+      0
+    ],
+    "+1y,-1x": [
+      0,
+      0
+    ],
+    "-1y,+1x": [
+      0,
+      0
+    ],
+    "-1y,-1x": [
+      1,
+      0
+    ]
+  },
+  "contacts": 699,
+  "symbol": 699,
+  "reserved": 38,
+  "voids": 16,
+  "mask_nm": {
+    "600000": 456,
+    "550000": 243
+  },
+  "horizontal_pitch_nm": {
+    "900000": 611,
+    "1300000": 77
+  },
+  "limits": "Integer nm conversion of nominal source fields. No physical tolerance claim.",
+  "source": "P3737 A05 J3 SYM, TOP and package arcs, ODB++ CAD, Molex A7 sheet 2, DG v1.81 Figure 3-2"
+}
