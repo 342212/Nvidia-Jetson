@@ -1,0 +1,21 @@
+metric,unit,mask_0.550,mask_0.600,evidence,interpretation
+sites,count,243,456,A05 NV layer and Valor smt and Gerber,Reference only
+copper_flash_diameter,mm,0.500,0.500,A05 TOP and Gerber,Check merged copper
+paste_diameter,mm,0.500,0.500,A05 paste and Valor spt,AS p15 nominal
+radial_expansion,mm,0.025,0.050,Isolated nominal circles,Excludes registration and pours
+lower_diameter_margin,mm,0.000,0.050,A4 and A7 s2,No downward tolerance at 0.550
+ground,count,194,52,A05 net ledger,Association only
+two_main_supply_nets,count,49,0,A05 net ledger,All 39 VCC_SRC and 10 VDD_5V
+other_nets,count,0,404,A05 net ledger,No functional transfer
+outer_rows,count,18,104,A05 grid,Rows A and L
+ten_columns_each_end,count,61,143,A05 grid,No blanket end treatment
+surface_contains_center,count,243,20,Valor top untagged positive surfaces,Excludes tagged teardrops
+surface_covers_opening,count,235,0,Valor boundaries and Gerber edge sampling,NSMD concern
+partial_region_edge,count,8,31,Gerber 360 samples,Inspect copper connection
+laser_on_center,count,135,157,Valor d_top_l2 plus NC T01,Check via process
+laser_within_land,count,239,249,Nearest center within 0.250 mm,No cap evidence
+laser_noncentral_neighbor,count,119,218,At least one within 0.750 mm,May overlap centered count
+mean_top_line_length,mm,0.14656,0.75289,Radius 0.750 mm,Linear routing proxy
+same_size_min_web,mm,0.350,0.300,Pairwise distance less radii,Mixed minimum 0.325
+nominal_paste_area_ratio,dimensionless,0.96154,0.96154,AS p15 at 0.130 mm,Ideal straight walls
+nominal_cavity_volume,mm3,0.025525,0.025525,AS p15 at 0.130 mm,Deposit unmeasured

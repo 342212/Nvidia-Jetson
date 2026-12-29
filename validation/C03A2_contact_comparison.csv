@@ -1,0 +1,17 @@
+comparison,scope,checked,matched,disposition
+DG matrix vs SQLite and J3,occupied,699,699,Unique keys
+DG vs J3,void,16,16,No connector lands
+ASCII vs ODB package plus placement,center,699,699,Zero residual
+ASCII vs ODB component,net,699,699,Exact
+Gerber vs ODB,copper,699,699,Round land flashes
+Gerber vs ODB and NV layer,mask,699,699,Two diameters
+Allegro default vs output,mask,699,456,243 reduced
+Allegro vs ODB,paste,699,699,No paste Gerber
+Concept vs ASCII,pin names,699,683,16 reconciled aliases
+Concept vs ASCII,individual labels,405,405,Text comparison
+Concept vs ASCII,power and common grounds,293,293,PDF bus groups
+Concept vs ASCII,presence return,1,1,Visual
+Commercial DG vs reference,functions,699,661,367 literal and 294 rail or ground indexes plus 38 reserved holds
+Molex A7 vs reference,centers,699,699,Normalized graphical comparison
+Molex A4 vs reference,centers,699,699,Normalized graphical comparison
+DG vs carrier,landmarks,8,8,Reference only

@@ -57,6 +57,7 @@ def layout(units):
     # Reserve 1.2 grid steps per glyph plus offset, clearance and the annotation zone.
     half_width = 20 + ceil(longest * 1.2)
     result = {}
+    # C02-C.1 reserves the default A1 worksheet title block below the last column.
     top = 53
     for row, (_, indexes) in enumerate(profile.ROWS):
         heights = []
@@ -65,8 +66,8 @@ def layout(units):
             half = 12 + span//2
             heights.append(2*half)
             result[i] = (row, 61+108*col, top+half, half_width, half)
-        top += max(heights)+18
-    require(half_width+4 <= 49 and (top-18)*1.27 < 577, "A1 geometry exceeded")
+        top += max(heights)+16
+    require(half_width+4 <= 49 and (top-16)*1.27 < 570, "A1 geometry exceeded")
     return result
 
 
@@ -112,13 +113,13 @@ def generate(units):
     core = ('(pin_names (offset 1.27)) '+FLAGS+' '+field("Reference","U")+field("Value",profile.VALUE)
             +field("ki_locked","")+"\n"+"\n".join(body(u,geom[u["unit"]]) for u in units))
     library = f'(kicad_symbol_lib (version 20251024) (generator "c02b") (symbol "{profile.PART}" {core}))\n'
-    captions = [(profile.TITLE,12,5.4), ("ORION-X64    /    REV-A    /    "+profile.OWNER,21,2.4),
+    captions = [(profile.TITLE,15,5.4), ("ORION-X64    /    REV-A    /    "+profile.OWNER,23,2.4),
                 (profile.STATUS+"    /    U1    /    699 CONTACTS    /    30 UNITS",29,2.5),
                 ("    /    ".join(profile.WARNINGS),36,1.85)]
     for name, row in profile.ROWS:
         _, _, y, _, h = geom[row[0]]
         captions.append((name,y-h-6,2.55))
-    captions.append(("CANDIDATE TYPES ONLY    /    QUAR = PINMUX QUARANTINE    /    ALL CONNECTIONS DENIED",458,2.2))
+    captions.append(("CANDIDATE TYPES ONLY    /    QUAR = PINMUX QUARANTINE    /    ALL CONNECTIONS DENIED",451,2.2))
     lines = [f'(text "{label}" (at {mm(331)} {mm(y)} 0) {font(height,True)} (uuid "{uid(label)}"))'
              for label,y,height in captions]
     lines.extend(instance(u,geom[u["unit"]]) for u in units)

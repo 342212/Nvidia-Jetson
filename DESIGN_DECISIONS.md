@@ -60,3 +60,50 @@ Preserve [all holds](engineering/reviews/C02-B_ELECTRICAL_RESTRICTIONS.md)
 and retain actual ERC failures. The single sheet does not qualify the
 planned 20-sheet arrangement. No interface or engineering gate changed.
 Keep populated derivatives outside Git.
+
+## C02-C · 2026-12-28 · Preserve the canonical kit and correct the worksheet
+
+Retain the original C02-B ZIP unchanged. Use private C02-C.1 for inspection
+because the KiCad 10.0.9 default A1 worksheet intersected the title, legend
+and U1K. Change only sheet positions among the native files. Compare
+active unit membership after GUI serialization and recheck diagnostics
+against the new coordinates. See [graphical findings](engineering/reviews/C02-C_GRAPHICAL_REVIEW.md)
+and [portable replay](engineering/reviews/C02-C_PORTABILITY_REVIEW.md).
+No electrical decision changed. The [C03 contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+keeps mating part numbers, land pattern, coordinate transform and stack open.
+
+## C03-A · 2026-12-28 · Retain two carrier candidates and withhold geometry
+
+[SCL and DG evidence](engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md)
+supports 5 and 8 mm nominal PCB separation options. The shorter case
+prohibits components beneath the module. Neither option establishes
+an installed part number or a qualified tolerance chain. Treat the
+DG drawing reflection separately from the supplier PCB view. The
+[contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+records unresolved mating, assembly, cooling and fabrication interfaces.
+No change to electrical or production approvals.
+
+## C03-A2 · 2026-12-29 · Preserve the P3737 transform as reference evidence
+
+The [A05 review](engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md)
+ties the BOM and physical carrier to C8. Use the NVIDIA identifiers in
+reference comparisons. The supplier carrier rows reverse relative to
+those names. Adopting the reference design directly would import historic
+reserved functions and reduced mask openings. Preserve both candidates
+and all electrical holds. [Molex A4 and A7](engineering/reviews/C03-A2_MOLEX_RECONCILIATION.md)
+support nominal mechanical pairings. They do not identify the installed
+target half. Gate 9 requires a separate production review before geometry.
+No change to an approved interface, PCB or library.
+
+## C03-A3 · 2026-12-29 · Separate geometric evidence from production release
+
+Retain J3 C8 as the preferred preliminary comparison and C5 as a
+constrained alternative. Neither is selected. The [AS A3 review](engineering/reviews/C03-A3_MATING_QUALIFICATION.md)
+does not settle the module suffix. The [stack screen](mechanical/connector/C03A3_C8_TOLERANCE_ANALYSIS.md)
+and [mask analysis](mechanical/connector/C03A3_MASK_AND_PASTE_ANALYSIS.md)
+prevent mechanical and manufacturing sign-off. Keep the exported mask
+populations for a private reference comparison and flag copper context.
+[Separate decisions](engineering/reviews/C03-A3_C03B_READINESS.md)
+permit planning mathematical and isolated inspection work independently
+of electrical qualification. No electrical implementation or interface
+change.

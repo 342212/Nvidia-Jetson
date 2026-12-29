@@ -1,0 +1,11 @@
+id,assessment,result,evidence,remaining_action
+A,Module connector identification,INSUFFICIENT_EVIDENCE,DG Fig 3-1 family and 2.5 mm contribution,Obtain installed MPN and FAB proof
+B,Carrier connector identification,PASS_WITH_RESTRICTIONS,Two exact SCL carrier candidates,Select only after stack and pairing evidence
+C,Manufacturer mating compatibility,INSUFFICIENT_EVIDENCE,No accessible Molex mating table,Verify both part numbers and suffixes
+D,NVIDIA supported component applicability,PASS_WITH_RESTRICTIONS,SCL p1 confirms both at series level,Check current commercial FAB and notices
+E,Physical contact numbering,INSUFFICIENT_EVIDENCE,699 logical sites and 16 voids agree,Verify Molex physical terminal identities
+F,Carrier-side orientation,INSUFFICIENT_EVIDENCE,DG drawing Y reflection confirmed,Verify land view and P3737 copper independently
+G,Recommended PCB land pattern,INSUFFICIENT_EVIDENCE,No controlled supplier geometry accessible,Obtain land pattern and process recommendations
+H,Mechanical mating stack,INSUFFICIENT_EVIDENCE,Two DG example stacks calculated,Resolve worst-case engagement and interference
+I,Electrical rating applicability,INSUFFICIENT_EVIDENCE,No applicable Molex rating or derating data,Check simultaneous current thermal voltage and channel limits
+J,Physical footprint generation readiness,FAIL,Gate 9 prerequisites incomplete,Withhold generation and placement

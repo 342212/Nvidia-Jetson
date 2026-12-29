@@ -101,3 +101,41 @@ reload passed. The 198 tests passed with no skips. General ERC failed
 with 1,076 expected open and undriven errors. No personnel sign-off or
 production integration. Gates 5, 8 and 10 stay failed. Gate 9 lacks
 evidence. No active subsystem.
+
+[C02-C](engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md) is VERIFIED
+for independent software inspection. All 699 active contacts, 30 units,
+93 pairs and 279 holds matched. Desktop save and reopen preserved active
+ownership. The [worksheet correction](engineering/reviews/C02-C_GRAPHICAL_REVIEW.md)
+in private C02-C.1 preserves the C02-B.1 library and original ZIP.
+199 tests passed without skips. All 1,076 expected ERC errors remain.
+Restricted preview only. Production gates 5, 8 and 10 remain failed.
+[Gate 9 evidence](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+is insufficient. No physical verification or personnel approval. C03 has
+not started.
+
+[C03-A](engineering/reviews/C03-A_MECHANICAL_EVIDENCE.md) is BLOCKED
+for physical qualification. SCL 20220316 and TDG 1.3 were inspected.
+NVIDIA lists 204843-0001 and 203456-0003 as carrier options. No selection.
+The 699 occupied sites and 16 voids agree in NVIDIA evidence. Only the
+drawing relationship is established. Gate 9 lacks the installed MPN,
+Molex qualification, as-fitted P3737 copper and stack proof. All 55
+targeted tests passed. No hardware change or physical test. C03-B held.
+
+[C03-A2](engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md)
+completed the P3737 A05 reference comparison. **REVIEW_REQUIRED** for
+transfer to REV-A. This supersedes the earlier P3737 access and geometry
+gaps. J3 uses C8, 203456-0003. All 699 pad identities and reference nets
+agree across the layout sources. Retain 38 commercial reserved holds
+and all existing electrical prohibitions. No approved connector selection.
+[Gate 9 held](validation/C03A2_footprint_readiness.json) pending installed
+module, process and fit evidence. 55 targeted tests and the production
+guard passed. No physical tests. C03-B remains unstarted.
+
+[C03-A3](engineering/reviews/C03-A3_C03B_READINESS.md) · **REVIEW_REQUIRED**.
+Molex AS A3, 27 sheets, reviewed. Reference math and separately scoped
+private inspection have sufficient geometry. Production Gate 9 remains
+held. Both example support maxima exceed the AS recommendation by
+0.38 mm. No qualified axial window. Surface analysis raises an NSMD
+issue at 235 fully covered openings. Preserve all electrical holds.
+59 targeted tests passed. No native change or physical test. C03-B
+unstarted.

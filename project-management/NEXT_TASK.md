@@ -1,14 +1,17 @@
 # Next execution
 
-No follow-on assignment. Stop after C02-B. Preserve the
-[private inspection result](../engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
-and [remaining blockers](../validation/C02B_remaining_blockers.csv).
-Keep populated data and editable inspection files outside Git and production.
-No wiring, footprint, integration, manufacturing or procurement authorized.
+Stop after C03-A3. No further assignment. Keep the C02-C.1 preview and
+private reference data isolated. All electrical prohibitions remain.
 
-For controlled recovery use the [reproduction guide](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md).
-Preserve historical and corrected links separately, all
-[C02-V restrictions](../engineering/reviews/C02-V_NATIVE_SYMBOL_READINESS.md)
-and [outstanding evidence](../validation/C02V_remaining_blockers.csv).
-Full A06 still depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
+Recommended next operation, if assigned, is C03-B mathematical preparation
+of the P3737 A05 reference geometry using the [updated input contract](../engineering/architecture/connector/C03B_FOOTPRINT_INPUT_CONTRACT.md).
+A private native inspection is separately scoped. No production footprint,
+placement, assembly, manufacturing or procurement approval.
+
+For qualification obtain the controlled module assembly and installed
+connector crosswalk, Molex 2028280001 PS 000, -0002 disposition, supplier
+travel limits and hardware and process evidence. AS A3 and all ten
+C03-A2 inputs were present. See [remaining evidence](../validation/C03A3_remaining_evidence.csv).
+
+Full A06 depends on A05. Retain the [source queue](../documentation/nvidia/A05_REQUIRED_DOWNLOADS.md)
 and [change notices](../engineering/requirements/PRODUCT_CHANGE_NOTICES.csv).

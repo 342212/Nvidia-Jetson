@@ -1,0 +1,156 @@
+{
+  "task": "C03-A3",
+  "units": "um",
+  "model": "independent rigid endpoints, no added bow or seating allowance",
+  "reference_pcb_thickness": [
+    1420,
+    1720
+  ],
+  "reference_corner_distance_upper_lower": [
+    11838,
+    32238
+  ],
+  "recommended_max_corner_distance": 30000,
+  "reference_proximity_margin_upper_lower": [
+    18162,
+    -2238
+  ],
+  "C8": {
+    "nominal_gap": 8000,
+    "dg_installed_bottom": [
+      3800,
+      4200
+    ],
+    "dg_spacer": [
+      4070,
+      4330
+    ],
+    "as_support_screen_and_dg_example": [
+      7850,
+      8150
+    ],
+    "dg_illustration": [
+      7800,
+      8200
+    ],
+    "plate_gap_at_nominal": [
+      3800,
+      4200
+    ],
+    "plate_gap_over_example": [
+      3650,
+      4350
+    ],
+    "plate_gap_over_illustration": [
+      3600,
+      4400
+    ],
+    "nominal_support_demand": 8200,
+    "support_range": [
+      7870,
+      8530
+    ],
+    "offsets_LL_LH_HL_HH": [
+      -130,
+      130,
+      270,
+      530
+    ],
+    "screen_margins_lower_upper": [
+      20,
+      -380
+    ],
+    "illustration_margins_lower_upper": [
+      70,
+      -330
+    ],
+    "mismatch_vs_example": [
+      -280,
+      680
+    ],
+    "mismatch_vs_illustration": [
+      -330,
+      730
+    ],
+    "spacer_nominal_min_required": 4180,
+    "spacer_nominal_max_permitted": 3820,
+    "fixed_spacer_feasible_with_given_tolerances": false,
+    "dg_nominal_sweep": 1500,
+    "dg_remaining_sweep_at_high_support": 970,
+    "screen_status": "OUTSIDE_DOCUMENTED_RANGE",
+    "absolute_axial_limits": null,
+    "electrical_engagement_range": null,
+    "allowable_compression": null,
+    "minimum_wipe": null,
+    "qualified": false
+  },
+  "C5": {
+    "nominal_gap": 5000,
+    "dg_installed_bottom": [
+      3800,
+      4200
+    ],
+    "dg_spacer": [
+      1070,
+      1330
+    ],
+    "as_support_screen_and_dg_example": [
+      4850,
+      5150
+    ],
+    "dg_illustration": [
+      4800,
+      5200
+    ],
+    "plate_gap_at_nominal": [
+      800,
+      1200
+    ],
+    "plate_gap_over_example": [
+      650,
+      1350
+    ],
+    "plate_gap_over_illustration": [
+      600,
+      1400
+    ],
+    "nominal_support_demand": 5200,
+    "support_range": [
+      4870,
+      5530
+    ],
+    "offsets_LL_LH_HL_HH": [
+      -130,
+      130,
+      270,
+      530
+    ],
+    "screen_margins_lower_upper": [
+      20,
+      -380
+    ],
+    "illustration_margins_lower_upper": [
+      70,
+      -330
+    ],
+    "mismatch_vs_example": [
+      -280,
+      680
+    ],
+    "mismatch_vs_illustration": [
+      -330,
+      730
+    ],
+    "spacer_nominal_min_required": 1180,
+    "spacer_nominal_max_permitted": 820,
+    "fixed_spacer_feasible_with_given_tolerances": false,
+    "dg_nominal_sweep": 1500,
+    "dg_remaining_sweep_at_high_support": 970,
+    "screen_status": "OUTSIDE_DOCUMENTED_RANGE",
+    "absolute_axial_limits": null,
+    "electrical_engagement_range": null,
+    "allowable_compression": null,
+    "minimum_wipe": null,
+    "qualified": false
+  }
+}

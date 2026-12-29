@@ -137,3 +137,43 @@ do not grant personnel approval. The [remaining blockers](../validation/C02B_rem
 include cross-sheet identity, type and mode evidence, production variant,
 drive, sequencing, mechanical and physical validation. All 699 positions
 remain denied. Gate 8 stays failed.
+
+## C02-C · Inspection verified, physical evidence insufficient
+
+C02-C.1 resolves the worksheet defect. [Open evidence](../validation/C02C_remaining_blockers.csv)
+includes 178 reviews, six electrical blocks, 55 quarantines, all production
+gates and independent personnel disposition. No wiring permission.
+The [C03 handoff](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
+identifies the missing approved mating pair, land pattern, alignment,
+stack and tolerance documentation. No connector or height selected.
+
+## C03-A · Physical qualification blocked
+
+The 32 MiB transfer ceiling prevented access to the supplied P3737
+A05 ZIP. Request separately accessible schematic, BOM, layout and
+assembly/mechanical files. The network policy denied the official
+Molex and NVIDIA endpoints. Obtain the [specific evidence](../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md)
+privately, including exact commercial assembly and FAB. The [remaining
+dimensions](../validation/C03A_missing_dimensions.csv) prevent Gate 9
+release. No C03-B work authorized.
+
+## C03-A2 · Gate 9 remains held
+
+The split P3737 files and two customer drawings close the earlier access
+gap. No repeat upload needed. The [remaining requirements](../validation/C03A2_dimension_reconciliation.csv)
+concern target qualification. Obtain the commercial assembly/FAB and
+connector BOM, explain 203456-0002 in the reference graphics, and check
+Molex PS 2028280001 and AS 2028280001 with the supplier. Hold selection
+pending exact models, ratings, process margins, support and thermal
+tolerances. The P3737 243 smaller mask openings and 38 reserved positions
+require explicit disposition. No electrical or physical release.
+
+## C03-A3 · Production Gate 9
+
+AS A3 received. No remaining source blocker for P3737 mathematical
+reference work. [Production blockers](../validation/C03A3_remaining_evidence.csv)
+include the commercial installed mate, 203456-0002 history, supplier
+PS and axial envelope, effective support stack and hardware mismatch,
+copper coverage at mask edges, qualified via, stencil and rework process,
+cooling, loading and physical verification. Official Molex PS and -0002
+retrieval returned proxy 403. Do not infer lifecycle or ratings.

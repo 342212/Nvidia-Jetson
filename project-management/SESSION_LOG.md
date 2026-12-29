@@ -201,3 +201,60 @@ Two identical builds and fresh extraction passed native inspection with
 699 singleton terminals. Retained 1,076 unsuppressed ERC errors. Passed
 198 tests, zero skips. Production unchanged. No physical testing,
 independent personnel approval or electrical release. Stop after C02-B.
+
+## C02-C · Independent native Orin symbol inspection · EXTRA HIGH · VERIFIED
+
+Started from clean work at 37dafa7. Confirmed isolated KiCad CLI, bindings
+and libraries at 10.0.9. Rechecked ZIP integrity and compared the 699
+positions individually to official, historical and corrected evidence.
+[Inspection](../engineering/reviews/C02-C_NATIVE_SYMBOL_INSPECTION.md)
+checkpoint 340bddd. The GUI save cycle preserved all active endpoints.
+The default frame crossed the captions and title area. Corrected and
+regression-tested worksheet layout at 5e42ea8. Both checkpoints matched
+remote work after push. Two identical native builds, archive replay and
+independent relocated exports passed. All 1,076 errors reconciled and
+all 199 tests passed without skips. Production guard passed. See the
+[private kit results](../validation/C02C_portability_results.json) and
+[C03 contract](../engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md).
+No personnel approval, hardware test or manufacturing release. Stop after C02-C.
+
+## C03-A · HIGH · BLOCKED for physical release
+
+Started from clean work b40097d. Verified the KiCad 10.0.9 paths and
+checked five accessible uploads. Published and verified 8d0a52e for
+[NVIDIA candidates](../engineering/reviews/C03-A_CONNECTOR_IDENTIFICATION.md),
+2c59a2f for [orientation](../mechanical/connector/C03A_ORIENTATION_ANALYSIS.md)
+and 0b0324e for [stack bounds](../mechanical/connector/C03A_STACKUP_CALCULATIONS.md)
+and footprint inputs. The simplified STEP recesses reconcile the
+illustrated notch datum. All 55 targeted tests passed. Native projects
+and private archives unchanged. The [readiness record](../validation/C03A_footprint_readiness.csv)
+retains the installed MPN, inaccessible supplier and P3737 evidence,
+process, electrical and stack holds. No hardware testing. Stop after C03-A.
+
+## C03-A2 · 2026-12-29 · Reference design integration
+
+Recovered work from 58978b0 with a clean tree. Rechecked KiCad CLI,
+bindings and local libraries at 10.0.9. Ten files matched by hash.
+BOM, A4/A7 drawings, Concept, assembly, ASCII, Valor, copper, mask and
+stack evidence reconciled. The Allegro binary was identified without
+native reopening. See [recovery](C03A2_RECOVERY.md) for verified commits
+and [readiness](../validation/C03A2_footprint_readiness.json) for private
+delivery hashes. Private scripts replayed all 699 positions and 16
+omissions. Three SVGs and the vector PDF were rendered and inspected.
+55 targeted tests passed. Structure and production guard passed. No
+schematic, PCB, footprint, physical test or manufacturing release.
+Stop after C03-A2. The next assignment requires separate authorization.
+
+## C03-A3 · 2026-12-29 · Molex mating and mechanical qualification
+
+Restored clean work at 74536b8, KiCad 10.0.9 and all ten A05 and drawing
+source hashes. Inspected AS A3 pp1–27 and the J3 package annotation.
+Verified pushes 934c463 (source and compatibility), aceb0da (stack)
+and 03d100a (process). Find the final checkpoint with
+`git log -1 --format=%H -- engineering/reviews/C03-A3_C03B_READINESS.md`.
+The [review](../engineering/reviews/C03-A3_C03B_READINESS.md) records
+the private PDF and ZIP hashes. Private analysis resides in /workspace/a3,
+with inputs retained under /workspace/a2 and /workspace/c03a. Rechecked
+59 tests, the stack JSON, native structure, production guard and both
+private preview archive hashes. No physical testing or native changes.
+Stop after C03-A3. Qualification remains open as recorded in BLOCKERS.md.

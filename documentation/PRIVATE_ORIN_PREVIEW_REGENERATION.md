@@ -1,4 +1,11 @@
-# ORION-X64 · C02-B private reproduction
+# ORION-X64 · Private preview reproduction
+
+The current generator produces `ORION-AGX-Orin-Preview-C02-C.1.zip`.
+The C02-B.1 manifest and symbol library are unchanged. C02-C.1 moves sheet
+captions and rows clear of the default A1 worksheet. Use matching
+generator, checker and evidence versions. For historical C02-B inspection
+use all tooling and instructions from `37dafa75abb1548fc918a20933e2af495b3025dd`
+in a separate checkout. Preserve the original archive and its checksums.
 
 This procedure is for the authorized owner's isolated inspection only.
 No production table, circuit, PCB, firmware or manufacturing changes.

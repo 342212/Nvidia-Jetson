@@ -1,11 +1,27 @@
 # Current task
 
-**C02-B · Actual NVIDIA module native preview · EXTRA HIGH · VERIFIED**
+**C03-A3 · Molex mating and mechanical qualification · EXTRA HIGH · REVIEW_REQUIRED**
 
-[Private graphical inspection](../engineering/reviews/C02-B_NATIVE_PREVIEW_REVIEW.md)
-only. One standalone U1 with all 699 commercial positions, zero connections
-and 279 visible restrictions. Both builds and a fresh archive extraction
-passed containment. The 1,076 native ERC errors remain open. All 198 tests
-passed. [Reproduction](../documentation/PRIVATE_ORIN_PREVIEW_REGENERATION.md)
-requires private inputs. No independent personnel sign-off or production
-release. Gate 8 stays FAIL. No active subsystem.
+Review complete. [Four separate decisions](../engineering/reviews/C03-A3_C03B_READINESS.md)
+support reference-only work under a future assignment. Neither the
+commercial module mate nor the production stack is qualified. Gate 9
+held. C03-B unstarted. No active engineering task.
+
+## Previous C03-A2 handoff
+
+**C03-A2 · Reference design integration · REVIEW_REQUIRED**
+
+Reference extraction complete. No active subsystem. See the
+[reference findings](../engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md),
+[mechanical disposition](../engineering/reviews/C03-A2_MOLEX_RECONCILIATION.md)
+and [recovery record](C03A2_RECOVERY.md). Reference orientation resolved.
+Gate 9 held. No C03-B, electrical connection, manufacturing or purchasing.
+
+## Previous C03-A handoff
+
+**C03-A · Physical connector identification and mechanical interface qualification · HIGH · BLOCKED**
+
+[Evidence review](../engineering/reviews/C03-A_MECHANICAL_EVIDENCE.md)
+delivered. Both carrier candidates are NVIDIA-listed. Installed MPN,
+manufacturer pairing and Gate 9 remain open. See the [readiness record](../validation/C03A_footprint_readiness.csv).
+No native, electrical or physical implementation. No active subsystem.

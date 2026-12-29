@@ -16,7 +16,7 @@ import orin_preview_profile as spec
 
 CROPS = {1:"Main-Power", 2:"Ground-1", 12:"UPHY", 17:"MIPI-CSI", 19:"Display",
          22:"UART", 11:"Reserved", 8:"Critical", 15:"Clocks", 7:"Standby", 10:"Exceptions"}
-ARCHIVE = spec.STEM+".zip"
+ARCHIVE = spec.STEM+"-C02-C.1.zip"
 UNIT_ARCHIVE = "ORION-AGX-Orin-Units.zip"
 
 
@@ -59,6 +59,7 @@ def assets(out,manifest,units):
     data = json.dumps(load(manifest),separators=(",",":")).replace("<",r"\u003c")
     (out/"index.html").write_text(template.replace("/*MANIFEST*/",data))
     (out/"README.txt").write_text("""ORION-X64   /   REV-A   /   ABDERRAHIM AKABL
+C02-C.1   /   Worksheet clearance revision   /   C02-B.1 contact manifest
 NVIDIA Jetson AGX Orin 64GB commercial module
 RESTRICTED ENGINEERING PREVIEW   /   PRIVATE   /   NO REDISTRIBUTION
 ELECTRICALLY UNQUALIFIED   /   DO NOT CONNECT

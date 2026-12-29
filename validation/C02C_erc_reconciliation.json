@@ -1,0 +1,101 @@
+{
+  "scope": "C02-C / canonical private inspection only",
+  "kicad": "10.0.9",
+  "basis": "C02V_erc_experiments.json / each native pin type, open, no marker",
+  "match_key": [
+    "active pin UUID",
+    "x and y in mm",
+    "rule"
+  ],
+  "per_type": {
+    "power_in": {
+      "pins": 295,
+      "rules": [
+        "pin_not_connected",
+        "power_pin_not_driven"
+      ]
+    },
+    "input": {
+      "pins": 119,
+      "rules": [
+        "pin_not_connected",
+        "pin_not_driven"
+      ]
+    },
+    "bidirectional": {
+      "pins": 149,
+      "rules": [
+        "pin_not_connected"
+      ]
+    },
+    "unspecified": {
+      "pins": 7,
+      "rules": [
+        "pin_not_connected"
+      ]
+    },
+    "output": {
+      "pins": 88,
+      "rules": [
+        "pin_not_connected"
+      ]
+    },
+    "passive": {
+      "pins": 3,
+      "rules": [
+        "pin_not_connected"
+      ]
+    },
+    "no_connect": {
+      "pins": 37,
+      "rules": []
+    },
+    "open_collector": {
+      "pins": 1,
+      "rules": [
+        "pin_not_connected"
+      ]
+    }
+  },
+  "expected": {
+    "pin_not_connected": 662,
+    "power_pin_not_driven": 295,
+    "pin_not_driven": 119
+  },
+  "observed": {
+    "pin_not_connected": 662,
+    "power_pin_not_driven": 295,
+    "pin_not_driven": 119
+  },
+  "total": 1076,
+  "severity": "error",
+  "warnings": 0,
+  "excluded": 0,
+  "unexpected": 0,
+  "duplicates": 0,
+  "missing": 0,
+  "project_suppressions": 0,
+  "factory_ignored_checks": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+  ],
+  "canonical_report_sha256": "36ad3e53c468d0008fbd6cffb40fbc80acb4f682925c80c62c1480d2fda45a43",
+  "runs": {
+    "containment_replay": "4466b81c73b90f5358e37ea6e9f3a02af55aae4d8a171f2e1218314a3001daaa",
+    "with_spaces": "566ec82d66a2a83f446c5c0c039e00d68492e6466ba62438a719a7562ab21862",
+    "after_gui_save": "5050accc3b480b5e371e0728745eb8219d9101bdb3763e8958b5d1b3d5ea96f1"
+  },
+  "erc_exit": 5,
+  "strict_source_exit": 1,
+  "strict_source_result": "REVIEW_REQUIRED",
+  "other_findings": 0,
+  "singleton_nets": 699,
+  "connected_nets": 0,
+  "bom_rows": 0,
+  "footprints": 0,
+  "schematic_markers": 0,
+  "isolated_preview": "PASS",
+  "production_erc": "FAIL"
+}

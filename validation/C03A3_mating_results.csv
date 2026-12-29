@@ -1,0 +1,41 @@
+id,page,section,topic,evidence_level,requirement_or_observation,verification_or_limit
+AS01,1-4,1.1-1.3,Scope,FAMILY,Mirror Mezz parallel boards for differential and other signals and power,Check exact sales drawing first then PS and routing guide
+AS02,5,2.1 Fig1,Joint geometry,RECOMMENDED,Prefer NSMD for joint strength and pad position,Avoid mask edge crack initiation
+AS03,6-7,2.2 Figs2-3,Common orientation,RECOMMENDED,Align multiple connectors in the same direction,Single J3 does not require a second connector
+AS04,7,2.3,Pad registration,REQUIRED,True position diameter 0.05 mm,Inspect against sheet 2 datum frame
+AS05,7,2.4 Fig4,Silk,RECOMMENDED,Outline aids placement inspection,No numeric placement accuracy
+AS06,8,2.5,Rework,RECOMMENDED,Allow nozzle room with 5 mm preferred and 3 mm cited in practice,Assess tighter access and shield heat-sensitive neighbors
+AS07,8,2.6 Fig5,Retention,REQUIRED,Use standoffs in all applications,Sharing or reduction depends on stability
+AS08,8,2.6 Fig5,Support radius,RECOMMENDED,Standoff or bolt within 30 mm of every corner,Check all four corner distances
+AS09,9,2.7,Support height,RECOMMENDED,Standoff length equals mated stack ±0.15 mm,Translate through bottom plate for Orin
+AS10,9,2.8,PCB backside,RECOMMENDED,Consider mating force and back each corner within 30 mm,Verify fixture load path separately
+AS11,9,2.9 Fig6,Guidance,RECOMMENDED,Thread projection length based on mating PCB thickness plus 4 mm,Figure shows 4 mm before full mate and gives no engagement limit
+AS12,10-12,2.10-2.12 Figs7-9,Pin layout,ILLUSTRATIVE,Generic A3 and paired grounds with end orphan sites,No peg drilling or pin assignments from example
+AS13,13,2.13 Fig10,Orientation,FAMILY,Both board flip conventions invert mating rows and A3 meets last row column 3,Preserve C03-A2 supplier to NVIDIA transform
+AS14,14,2.14 Fig11,Mating,GUIDANCE,Parallel smooth insertion without impact and marked push points,Bolt boards for reliability
+AS15,14,2.14 Fig11,Fixture,REQUIRED,Within ±3 degrees and allow convergence to parallel,Use tighter DG p13 ±2 degrees for module
+AS16,14,2.14 Fig11,Removal,GUIDANCE,Finger space and gradual pivot limited to ±3 degrees,Remove module screws first per DG p13
+AS17,15,3.1 table,Stencil nominal,RECOMMENDED,5 mil indicated as 0.13 mm with round 0.50 mm across array,Validate CTE and paste transfer
+AS18,15,3.1 table,Bridging,CONDITIONAL,Round 0.40 mm in affected ends or center and round 0.50 elsewhere,Example end zones are ten columns each
+AS19,15,3.1 table,Open joints,CONDITIONAL,Square 0.55 mm with four R0.05 corners locally and round 0.50 elsewhere,Use defect evidence before changing apertures
+AS20,16,3.2,Paste,RECOMMENDED,Lead-free no-clean preferred,Water-soluble discouraged and requires contact protection and thorough drying
+AS21,16,3.3,Placement,RECOMMENDED,Housing corner vision and nozzle bore covering at least 70 percent of cover tape,Center force smoothly on tape with 200 gf recommended minimum
+AS22,16-17,3.4-3.5 Fig12,Thermocouples,GUIDANCE,Measure middle and both ends with center preferably at least 240 °C,Keep three-point temperature difference within 5 °C
+AS23,17,3.5 Fig12,Travel,RECOMMENDED,Long connector axis perpendicular to conveyor rail,Check loaded thermal profile
+AS24,18,3.6 Fig13,Convection profile,STARTING_POINT,60–100 s each for ambient to 100 °C and 150–200 °C and 217 °C liquidus stage,Validate actual process in preferred nitrogen
+AS25,18,3.6 Fig13,Peak,STARTING_POINT,240–250 °C peak and 10–30 s within 5 °C of peak,Ambient to peak maximum 6 min
+AS26,19,3.7,Inverted reflow,CONDITIONAL,Mass in g divided by land area in square inches must be at most 30 for unsupported inversion,Above threshold evaluate fixture or epoxy
+AS27,20,3.8,Rework,REQUIRED,Do not reuse removed parts,Industrial SRT equipment preferred
+AS28,20,3.8.1,Removal example,ILLUSTRATIVE,Example 300 °C equipment setting and about 130 then 240 °C thermocouple readings,No production thermal limit from example
+AS29,21,3.8.2,Replacement,ILLUSTRATIVE,Flux and wick residue then inspect and repeat as needed and mini-stencil and inspect before new part,No quantitative hidden joint criteria
+AS30,22,4.1 Fig14,Body,ILLUSTRATIVE,A3 and pickup area referenced,Dimensions deferred to sales drawings
+AS31,23,4.2 Fig15,Board spacing,FAMILY,2.5 or 5.5 mm halves form 5 or 8 or 11 mm stacks,No suffix list or axial engagement window
+AS32,24,4.3 Fig16,Initial capture X,FAMILY,Section B shows 1.0 with 0.7 minimum in mm,Entry lead-in only
+AS33,24,4.3 Fig16,Initial capture Y,FAMILY,Section A shows 1.2 with 1.0 minimum in mm,No combined XY and angular guarantee
+AS34,25,4.4 Fig17,Rigid offset,MAXIMUM,X and Y each marked ±0.15 mm,No axial or PCB flatness allowance
+AS35,26,5,Handling,GUIDANCE,Use vertical vacuum extraction instead of fingers and avoid touching balls,Keep sealed until use and protect against oxidation
+AS36,26,5,Inspection exclusions,REQUIRED,Exclude units removed for inspection from functional production stock,Segregate inspection samples
+AS37,27,6.1,Shelf life,RECOMMENDED,At most 1 year as vacuum shipped and 3 months after opening,Track both dates
+AS38,27,6.2,Storage,RECOMMENDED,RH below 60 percent and 22–50 °C with under 30 °C preferred,Storage limits only
+AS39,9 and 23-25,2.7 and 4.2-4.4,Axial behavior,UNVERIFIED,No qualified wipe minimum or overtravel or compression or absolute seated range,Obtain PS and mating travel data
+AS40,15-22,3 and 4.1,Coplanarity,UNVERIFIED,No numerical ball coplanarity or PCB flatness or joint collapse limits,Obtain suffix and assembler controls

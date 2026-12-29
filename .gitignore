@@ -128,3 +128,26 @@ ORION-AGX-Orin-Overview.png
 ORION-AGX-Orin-Units.zip
 Jetson_AGX_Orin_64GB_PREVIEW_unit*.svg
 c02b-*/
+
+# C02-C public review summaries only
+!/validation/C02C_unit_review.csv
+!/validation/C02C_remaining_blockers.csv
+ORION-AGX-Orin-Preview-*.zip
+
+# C03-A aggregate evidence and reference dimensions only
+!/engineering/architecture/connector/C03A_CONNECTOR_CANDIDATES.csv
+!/mechanical/connector/C03A_DIMENSION_REGISTER.csv
+!/mechanical/connector/C03A_ORIENTATION_LANDMARKS.csv
+!/validation/C03A_connector_candidates.csv
+!/validation/C03A_missing_dimensions.csv
+!/validation/C03A_footprint_readiness.csv
+
+# C03-A2 aggregate comparisons only
+!/validation/C03A2_contact_comparison.csv
+!/validation/C03A2_dimension_reconciliation.csv
+
+# C03-A3 supplier review and aggregate calculations only
+!/engineering/architecture/connector/C03A3_MATING_COMPATIBILITY.csv
+!/validation/C03A3_mating_results.csv
+!/validation/C03A3_land_pattern_assessment.csv
+!/validation/C03A3_remaining_evidence.csv

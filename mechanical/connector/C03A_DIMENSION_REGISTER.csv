@@ -1,0 +1,39 @@
+id,feature,value,unit,tolerance,dimension_type,source_document,revision,drawing_sheet,applicability,verification_status
+D01,Length,64.70,mm,UNKNOWN,REFERENCE_DIMENSION,DG,1.81,p8 Fig 3-1,Illustrated housing only,REFERENCE_ONLY
+D02,Width,22.00,mm,UNKNOWN,REFERENCE_DIMENSION,DG,1.81,p8 Fig 3-1,Illustrated housing only,REFERENCE_ONLY
+D03,Side profile C5,4.65,mm,UNKNOWN,REFERENCE_DIMENSION,DG,1.81,p8 Fig 3-1,Side outline endpoints as drawn,REFERENCE_ONLY
+D04,Side profile C8,7.65,mm,UNKNOWN,REFERENCE_DIMENSION,DG,1.81,p8 Fig 3-1,Side outline endpoints as drawn,REFERENCE_ONLY
+D05,Long elevation callout,7.91,mm,UNKNOWN,REFERENCE_DIMENSION,DG,1.81,p8 Fig 3-1,Variant and terminal inclusion need supplier drawing,REFERENCE_ONLY
+D06,Module PCB to mating interface,2.50,mm,UNKNOWN,NOMINAL_DIMENSION,DG,1.81,p8 Fig 3-1,Both cases,CONFIRMED
+D07,C5 PCB to mating interface,2.50,mm,UNKNOWN,NOMINAL_DIMENSION,DG and SCL,1.81 and 20220316,p8 Fig 3-1 and p1,204843-0001,CONFIRMED
+D08,C8 PCB to mating interface,5.50,mm,UNKNOWN,NOMINAL_DIMENSION,DG and SCL,1.81 and 20220316,p8 Fig 3-1 and p1,203456-0003,CONFIRMED
+D09,PCB separation C5,5.00,mm,±0.2,TOLERANCED_DIMENSION,DG,1.81,p10 Fig 3-4,Illustrated case,REFERENCE_ONLY
+D10,PCB separation C8,8.00,mm,±0.2,TOLERANCED_DIMENSION,DG,1.81,p10 Fig 3-3,Illustrated case,REFERENCE_ONLY
+D11,PCB separation C5,5.00,mm,±0.15,TOLERANCED_DIMENSION,DG,1.81,pp11–12 §3.3,Molex example,PROVISIONAL
+D12,PCB separation C8,8.00,mm,±0.15,TOLERANCED_DIMENSION,DG,1.81,p11 §3.3,Molex example,PROVISIONAL
+D13,Standoff C5,1.2,mm,±0.13,TOLERANCED_DIMENSION,DG,1.81,pp11–12 Table 3-2,Example,PROVISIONAL
+D14,Standoff C8,4.2,mm,±0.13,TOLERANCED_DIMENSION,DG,1.81,p11 Table 3-1,Example,PROVISIONAL
+D15,Bottom plate installed,4.00,mm,±0.2,TOLERANCED_DIMENSION,DG,1.81,p10 Figs 3-3 and 3-4,Example incl joint variation,PROVISIONAL
+D16,Contact sweep,1.5,mm,UNKNOWN,NOMINAL_DIMENSION,DG,1.81,pp11–12 Tables 3-1 and 3-2,Example only,REFERENCE_ONLY
+D17,Module nominal W x L x H,87.0 x 100.0 x 16.0,mm,.X ±0.25,NOMINAL_DIMENSION,DS,1.81,p53 §7.3.1,Family summary,REFERENCE_ONLY
+D18,Module mounting bore x4,3.50,mm,±0.20,TOLERANCED_DIMENSION,DS,1.81,p54 Fig 7-2,Module only,CONFIRMED
+D19,Module axes X and Y,79.00 x 92.00,mm,.XX ±0.1,TOLERANCED_DIMENSION,DS,1.81,pp53–54 Fig 7-2,Module only,CONFIRMED
+D20,Axis to edge,4.00,mm,.XX ±0.1,TOLERANCED_DIMENSION,DS,1.81,p54 Fig 7-2,As dimensioned,CONFIRMED
+D21,Notch midpoint from indicated axes,39.50 x 20.44,mm,.XX ±0.1,TOLERANCED_DIMENSION,DS,1.81,p55 Fig 7-4,Main view only - detail repeats as reference,CONFIRMED
+D22,Cover stack,15.29,mm,±0.42,TOLERANCED_DIMENSION,DS and TDG,1.81 and 1.3,p54 Fig 7-3 and p14 Fig 3-6,Excludes projection,CONFIRMED
+D23,Upper portion,11.29,mm,±0.32,TOLERANCED_DIMENSION,DS,1.81,p54 Fig 7-3,Detail A,CONFIRMED
+D24,Bottom cover thickness,4.00,mm,±0.10,TOLERANCED_DIMENSION,DS,1.81,p54 Fig 7-3,Detail A,CONFIRMED
+D25,Top face flatness,0.1,mm,zone,TOLERANCED_DIMENSION,DS,1.81,p54 Fig 7-3,TTP surface,CONFIRMED
+D26,Fixture parallelism,0,degree,±2,TOLERANCED_DIMENSION,DG,1.81,p13 §3.4,During mating,CONFIRMED
+D27,Removal rock limit,0,degree,±3,TOLERANCED_DIMENSION,DG,1.81,p13 §3.4,Unmating only,CONFIRMED
+D28,Module mounting torque,4.5,in-lbf,UNKNOWN,NOMINAL_DIMENSION,DG,1.81,p13 §3.4,Four M3 screws,CONFIRMED
+D29,Whole model envelope,87 x 100 x 16.29,mm,NA,MEASURED_GEOMETRY,STEP,20230131,compound,Simplified SKU0,REFERENCE_ONLY
+D30,Connector solid bounds,64.70 x 20.10 x 4.777,mm,NA,MEASURED_GEOMETRY,STEP,20230131,solid index 2,Simplified SKU0,REFERENCE_ONLY
+D31,Connector open shell bounds,64.90 x 20.30 x 5.11,mm,NA,MEASURED_GEOMETRY,STEP,20230131,shell index 3,Simplified SKU0,REFERENCE_ONLY
+D32,Recess midpoint XY,41.00 x 67.31,mm,NA,MEASURED_GEOMETRY,STEP,20230131,solid index 2,Midpoint between end recesses,REFERENCE_ONLY
+D33,Physical pitch and row step,UNKNOWN,mm,UNKNOWN,BASIC_DIMENSION,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN
+D34,Ball or terminal dimensions,UNKNOWN,mm,UNKNOWN,UNKNOWN,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN
+D35,Copper mask and stencil geometry,UNKNOWN,mm,UNKNOWN,RECOMMENDED_LAND_PATTERN,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN
+D36,Seating plane and coplanarity,UNKNOWN,mm,UNKNOWN,UNKNOWN,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN
+D37,Datum key fiducial and PCB thickness requirements,UNKNOWN,mm,UNKNOWN,UNKNOWN,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN
+D38,Mating sweep limits and body keepouts,UNKNOWN,mm,UNKNOWN,UNKNOWN,Molex,UNKNOWN,UNKNOWN,Both mates,UNKNOWN

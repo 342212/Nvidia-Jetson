@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="DejaVu Sans,sans-serif">
+<title>Mating height options</title>
+<rect x="0" y="0" width="1280" height="760" fill="#f5f8fc" stroke="none"/>
+<rect x="0" y="0" width="1280" height="110" fill="#132e48" stroke="none"/>
+<text x="40" y="36" fill="#94dfd8" font-size="16" font-weight="700" text-anchor="start">ORION-X64    /    REV-A     •     C03-A     /     01</text>
+<text x="40" y="82" fill="white" font-size="32" font-weight="700" text-anchor="start">Mating height options</text>
+<text x="40" y="144" fill="#526478" font-size="18" font-weight="400" text-anchor="start">SCL 20220316 p1   /   DG 1.81 Figs 3-1, 3-3 and 3-4   •   Vertical contributions scaled equally in mm. Widths schematic.</text>
+<path d="M40,680 L1240,680" fill="none" stroke="#b1c3d4" stroke-width="1"/>
+<rect x="40" y="708" width="13" height="13" fill="#006d68" stroke="none"/>
+<text x="63" y="721" fill="#006d68" font-size="15" font-weight="700" text-anchor="start">CONFIRMED</text>
+<rect x="303" y="708" width="13" height="13" fill="#99510c" stroke="none"/>
+<text x="326" y="721" fill="#99510c" font-size="15" font-weight="700" text-anchor="start">PROVISIONAL</text>
+<rect x="560" y="708" width="13" height="13" fill="#9c314a" stroke="none"/>
+<text x="583" y="721" fill="#9c314a" font-size="15" font-weight="700" text-anchor="start">UNKNOWN</text>
+<rect x="779" y="708" width="13" height="13" fill="#526478" stroke="none"/>
+<text x="802" y="721" fill="#526478" font-size="15" font-weight="700" text-anchor="start">REFERENCE_ONLY</text>
+<text x="1240" y="721" fill="#9c314a" font-size="15" font-weight="700" text-anchor="end">NO FABRICATION</text>
+<rect x="40" y="175" width="580" height="480" fill="white" stroke="none"/>
+<text x="68" y="218" fill="#006d68" font-size="24" font-weight="700" text-anchor="start">Molex  204843-0001</text>
+<text x="68" y="247" fill="#526478" font-size="17" font-weight="400" text-anchor="start">Carrier candidate   /   699 contacts</text>
+<rect x="74" y="376" width="353" height="18" fill="#132e48" stroke="none"/>
+<text x="85" y="366" fill="#132e48" font-size="15" font-weight="700" text-anchor="start">Module PCB</text>
+<rect x="134" y="394" width="235" height="77.5" fill="#ffecd5" stroke="none"/>
+<text x="251" y="426" fill="#99510c" font-size="17" font-weight="700" text-anchor="middle">Module   2.5</text>
+<text x="251" y="450" fill="#9c314a" font-size="15" font-weight="400" text-anchor="middle">MPN unknown</text>
+<rect x="134" y="471.5" width="235" height="77.5" fill="#d4f1eb" stroke="none"/>
+<text x="251" y="516.25" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">Carrier   2.5</text>
+<path d="M101,471.5 L395,471.5" fill="none" stroke="#526478" stroke-width="1"/>
+<rect x="74" y="549" width="353" height="18" fill="#132e48" stroke="none"/>
+<text x="85" y="591" fill="#132e48" font-size="15" font-weight="700" text-anchor="start">Carrier PCB</text>
+<path d="M464,394 L464,549" fill="none" stroke="#006d68" stroke-width="2"/>
+<path d="M451,394 L477,394" fill="none" stroke="#006d68" stroke-width="2"/>
+<path d="M451,549 L477,549" fill="none" stroke="#006d68" stroke-width="2"/>
+<text x="484" y="471.5" fill="#006d68" font-size="26" font-weight="700" text-anchor="start">5.0</text>
+<text x="484" y="495.5" fill="#526478" font-size="15" font-weight="400" text-anchor="start">nominal</text>
+<text x="68" y="632" fill="#99510c" font-size="17" font-weight="700" text-anchor="start">No components beneath module</text>
+<rect x="660" y="175" width="580" height="480" fill="white" stroke="none"/>
+<text x="688" y="218" fill="#006d68" font-size="24" font-weight="700" text-anchor="start">Molex  203456-0003</text>
+<text x="688" y="247" fill="#526478" font-size="17" font-weight="400" text-anchor="start">Carrier candidate   /   699 contacts</text>
+<rect x="694" y="283" width="353" height="18" fill="#132e48" stroke="none"/>
+<text x="705" y="273" fill="#132e48" font-size="15" font-weight="700" text-anchor="start">Module PCB</text>
+<rect x="754" y="301" width="235" height="77.5" fill="#ffecd5" stroke="none"/>
+<text x="871" y="333" fill="#99510c" font-size="17" font-weight="700" text-anchor="middle">Module   2.5</text>
+<text x="871" y="357" fill="#9c314a" font-size="15" font-weight="400" text-anchor="middle">MPN unknown</text>
+<rect x="754" y="378.5" width="235" height="170.5" fill="#d4f1eb" stroke="none"/>
+<text x="871" y="469.75" fill="#006d68" font-size="18" font-weight="700" text-anchor="middle">Carrier   5.5</text>
+<path d="M721,378.5 L1015,378.5" fill="none" stroke="#526478" stroke-width="1"/>
+<rect x="694" y="549" width="353" height="18" fill="#132e48" stroke="none"/>
+<text x="705" y="591" fill="#132e48" font-size="15" font-weight="700" text-anchor="start">Carrier PCB</text>
+<path d="M1084,301 L1084,549" fill="none" stroke="#006d68" stroke-width="2"/>
+<path d="M1071,301 L1097,301" fill="none" stroke="#006d68" stroke-width="2"/>
+<path d="M1071,549 L1097,549" fill="none" stroke="#006d68" stroke-width="2"/>
+<text x="1104" y="425.0" fill="#006d68" font-size="26" font-weight="700" text-anchor="start">8.0</text>
+<text x="1104" y="449.0" fill="#526478" font-size="15" font-weight="400" text-anchor="start">nominal</text>
+<text x="688" y="632" fill="#99510c" font-size="17" font-weight="700" text-anchor="start">Under-module clearance unqualified</text>
+</svg>
