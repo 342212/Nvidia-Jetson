@@ -74,3 +74,13 @@
    extracted copy via Project Manager and PCB Editor. Replayed readback,
    native plots and DRC on another copy. Finish regression, containment
    checks, engineering review and project tracking.
+
+8. Verified 5A at c90792ada0ee2f63fd55f8717add83e86770601a.
+   Final 5B acceptance covers software inspection only. 203 tests passed.
+   Both symbol archives, production hardware, manufacturing, the global
+   footprint table and C03-B contract remain unchanged. No missing input
+   for C03-C. Retrieve the final SHA with
+   `git log -1 --format=%H --grep='^docs(C03-C): finalize native connector footprint inspection$'`
+   and compare with the work remote. Private push receipts are in
+   /workspace/c03c/pushes. The owner controls merging.
+   No remaining C03-C operation. Preserve the downloads. Stop before C03-D.

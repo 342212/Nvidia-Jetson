@@ -150,3 +150,13 @@ and [acceptance by operation](validation/C03B_geometry_summary.json).
 203 regression tests passed and 28 mutations rejected. Both private
 archives checked after extraction. No hardware tests or native J3
 implementation. Production Gate 9 held. C03-C remains unassigned.
+
+## C03-C · Private native footprint inspection complete
+
+**VERIFIED** for isolated KiCad 10.0.9 software inspection of P3737 A05
+J3. The [review](engineering/reviews/C03-C_NATIVE_FOOTPRINT_REVIEW.md)
+supersedes the prior unassigned status. All 699 sites, three effective
+layers and 12 orientation landmarks passed. Both DRC findings remain
+visible. [Production constraints](validation/C03C_remaining_blockers.csv)
+remain open. No physical validation or project integration. C03-D has
+not begun. Production Gate 9 remains on hold.

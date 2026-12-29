@@ -1,13 +1,12 @@
 # Next execution
 
-Stop after C03-B. No further work assigned. Preserve the C02-C.1
-preview, C03-A2 and A3 archives and [private C03-B delivery](C03B_RECOVERY.md).
-
-A future C03-C assignment could inspect a private reference footprint
-using the [contract](../engineering/architecture/connector/C03B_KICAD_INPUT.json)
-and [mapping](../engineering/reviews/C03-B_KICAD_MAPPING.md).
-No native implementation, library registration or electrical connection
-is authorized. Production Gate 9, manufacturing and procurement remain held.
+Stop after C03-C. No further assignment is active. The standalone reference
+is ready for an independently assigned C03-D review. Preserve the
+[C03-C recovery record](C03C_RECOVERY.md), [C03-B model](C03B_RECOVERY.md),
+C03-A2 and A3 archives and the C02-C.1 symbol. Compare any restored files
+to the [verified digests](../validation/C03C_geometry_summary.json).
+Do not integrate the inspection library or board into production.
+Gate 9 remains held. See [remaining constraints](../validation/C03C_remaining_blockers.csv).
 
 For qualification obtain the controlled module assembly and installed
 connector crosswalk, Molex 2028280001 PS 000, -0002 disposition, supplier

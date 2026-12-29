@@ -167,6 +167,8 @@ ORION-Footprint-Inspection*/
 ORION-Footprint-Inspection.*
 Molex_203456-0003_699P_PREVIEW.kicad_mod
 ORION-Footprint-Overview.png
+ORION-Footprint-Drawings.zip
+ORION-Footprint-Evidence.zip
 !/validation/C03C_native_comparison.csv
 !/validation/C03C_mutation_results.csv
 !/validation/C03C_remaining_blockers.csv

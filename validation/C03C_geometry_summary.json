@@ -1,0 +1,340 @@
+{
+  "scope": "C03-C private P3737 A05 J3 reference inspection only",
+  "baseline": "b1ad4c4fc1a375cfda6f02f3923d35634a76cdb6",
+  "kicad": "10.0.9",
+  "production_gate_9": "HOLD",
+  "acceptance": {
+    "A_native_footprint": "VERIFIED",
+    "B_physical_identity": "VERIFIED",
+    "C_coordinates": "VERIFIED",
+    "D_copper": "VERIFIED",
+    "E_mask": "VERIFIED for explicit per-pad expansion and zero minimum web",
+    "F_paste": "VERIFIED against C03-B with both paste overrides explicit",
+    "G_inheritance": "VERIFIED under the 12 tested conditions per run",
+    "H_symbol_ids": "VERIFIED by number only",
+    "I_gui": "VERIFIED on Linux. Windows 11 untested",
+    "J_private_inspection": "VERIFIED for handoff to independent review",
+    "K_production_footprint": "HOLD",
+    "L_manufacturing": "HOLD"
+  },
+  "readback": {
+    "comparisons": [
+      {
+        "count": 699,
+        "extra": 0,
+        "max_radial_nm": 0.0,
+        "max_x_nm": 0,
+        "max_y_nm": 0,
+        "missing": 0,
+        "rms_nm": 0.0,
+        "source": "library",
+        "wrong_site": 0
+      },
+      {
+        "count": 699,
+        "extra": 0,
+        "max_radial_nm": 0.0,
+        "max_x_nm": 0,
+        "max_y_nm": 0,
+        "missing": 0,
+        "rms_nm": 0.0,
+        "source": "board",
+        "wrong_site": 0
+      },
+      {
+        "count": 699,
+        "extra": 0,
+        "max_radial_nm": 0.0,
+        "max_x_nm": 0,
+        "max_y_nm": 0,
+        "missing": 0,
+        "rms_nm": 0.0,
+        "source": "library_reload",
+        "wrong_site": 0
+      },
+      {
+        "count": 699,
+        "extra": 0,
+        "max_radial_nm": 0.0,
+        "max_x_nm": 0,
+        "max_y_nm": 0,
+        "missing": 0,
+        "rms_nm": 0.0,
+        "source": "board_reload",
+        "wrong_site": 0
+      }
+    ],
+    "landmark_scores": [
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "layer_records": 2097,
+    "mask_nm": {
+      "550000": 243,
+      "600000": 456
+    },
+    "minima_nm": {
+      "center": 900000,
+      "copper": 400000,
+      "mask": 300000,
+      "paste": 400000
+    },
+    "native_semantic_hash": "093cba47278c37783b3f61680224bde96887f232c8fe77cf1bdbbdf78ee7a079",
+    "pair_count": 243951,
+    "reserved": 38,
+    "transforms": 29,
+    "unique_symbol_ids": 699,
+    "voids": 16
+  },
+  "native_layers": {
+    "Cu": {
+      "count": 699,
+      "definitions": 1,
+      "diameters_nm": {
+        "500000": 699
+      },
+      "polarity": "Positive"
+    },
+    "Mask": {
+      "count": 699,
+      "definitions": 2,
+      "diameters_nm": {
+        "550000": 243,
+        "600000": 456
+      },
+      "polarity": "Negative"
+    },
+    "Paste": {
+      "count": 699,
+      "definitions": 1,
+      "diameters_nm": {
+        "500000": 699
+      },
+      "polarity": "Positive"
+    }
+  },
+  "plot_comparison": {
+    "count": 699,
+    "extra": 0,
+    "max_radial_nm": 0.0,
+    "max_x_nm": 0,
+    "max_y_nm": 0,
+    "missing": 0,
+    "rms_nm": 0.0,
+    "source": "native_plot",
+    "wrong_site": 0
+  },
+  "canonical_sha256": {
+    "ORION-Footprint-Inspection.kicad_pcb": "fd3a8baace8d4cacb94130ad80e0126eb2b08459aa6d2ac14ef6d62b19794398",
+    "ORION-Footprint-Inspection.kicad_pro": "1a65076ca8a81938dabd0cb634a4ad61c531d08f55f657cba53d90e52d919de5",
+    "ORION-Footprint-Inspection.pretty/Molex_203456-0003_699P_PREVIEW.kicad_mod": "bc99f4d698c6ffd1ddada1dcb25d4d327f6f46a2a07b3f7eb8527eabe619d79d",
+    "fp-lib-table": "5aa7031051f71c83a2391e1cb0afd7f2df194e622827a3bb0660ea57e8cf40c5",
+    "validation/native_flashes.csv": "7ee07a7ccf0951aa331beb2593b0c32f664fe0b30f7498c54ba292a49cafc3e3"
+  },
+  "source_manifest_sha256": "c4044e5122bb0a9295362d8fdd905825da8dd68779bab916452927efa23c2245",
+  "builds": 2,
+  "stress_cases_per_build": 12,
+  "web_polygon_measures": {
+    "web100": {
+      "by_nominal_diameter_nm": {
+        "550000": {
+          "count": 243,
+          "nominal_area_mm2": 0.23758294442772815,
+          "ranges": {
+            "area_mm2": [
+              0.234577339687,
+              0.234577339687
+            ],
+            "centroid_shift_nm": [
+              0.5811432592194212,
+              0.5811432828882527
+            ],
+            "equivalent_diameter_nm": [
+              546509.9680593772,
+              546509.9680593772
+            ],
+            "inner_radius_nm": [
+              272218.43308729114,
+              272218.43308729114
+            ],
+            "outer_radius_nm": [
+              275000.07846544334,
+              275000.07846544334
+            ]
+          }
+        },
+        "600000": {
+          "count": 456,
+          "nominal_area_mm2": 0.2827433388230814,
+          "ranges": {
+            "area_mm2": [
+              0.27952420822,
+              0.27952420822
+            ],
+            "centroid_shift_nm": [
+              0.0,
+              1.1175870895385742e-08
+            ],
+            "equivalent_diameter_nm": [
+              596574.6186492429,
+              596574.6186492429
+            ],
+            "inner_radius_nm": [
+              297433.0,
+              297433.0
+            ],
+            "outer_radius_nm": [
+              300000.1182016434,
+              300000.1182016434
+            ]
+          }
+        }
+      },
+      "centers_sharing_opening": 0,
+      "connected_openings": 699,
+      "contours": 699,
+      "covered_centers": 699,
+      "exact_circles": false,
+      "minimum_separate_web_nm": 305134.0,
+      "total_open_area_mm2": 184.465332492261
+    },
+    "web350": {
+      "by_nominal_diameter_nm": {
+        "550000": {
+          "count": 243,
+          "nominal_area_mm2": 0.23758294442772815,
+          "ranges": {
+            "area_mm2": [
+              0.233269427921,
+              0.2339521961695
+            ],
+            "centroid_shift_nm": [
+              0.5122948239580941,
+              401.3997323899671
+            ],
+            "equivalent_diameter_nm": [
+              544984.2751921985,
+              545781.2636401562
+            ],
+            "inner_radius_nm": [
+              271149.2876341371,
+              271149.2876341371
+            ],
+            "outer_radius_nm": [
+              275000.07846544334,
+              280716.0000071246
+            ]
+          }
+        },
+        "600000": {
+          "count": 456,
+          "nominal_area_mm2": 0.2827433388230814,
+          "ranges": {
+            "area_mm2": [
+              0.279822620644,
+              0.28012116242
+            ],
+            "centroid_shift_nm": [
+              0.07462988762639618,
+              320.51085414755073
+            ],
+            "equivalent_diameter_nm": [
+              596892.9771034056,
+              597211.3037362281
+            ],
+            "inner_radius_nm": [
+              297433.0,
+              297433.0
+            ],
+            "outer_radius_nm": [
+              306375.00000652793,
+              306377.00000652793
+            ]
+          }
+        }
+      },
+      "centers_sharing_opening": 0,
+      "connected_openings": 699,
+      "contours": 699,
+      "covered_centers": 699,
+      "exact_circles": false,
+      "minimum_separate_web_nm": 287249.0,
+      "total_open_area_mm2": 184.5037768031775
+    }
+  },
+  "electrical": {
+    "nets": 0,
+    "tracks": 0,
+    "vias": 0,
+    "zones": 0,
+    "connections": 0
+  },
+  "drc": {
+    "error": "invalid_outline",
+    "warning": "missing_courtyard",
+    "unconnected": 0,
+    "dispositions": "C03C_drc_summary.json"
+  },
+  "controls": {
+    "detected": 30,
+    "unexpected_acceptance": 0,
+    "false_positives": 0,
+    "valid_controls": 2,
+    "unsupported": 0,
+    "native_loaded": 26,
+    "native_rejected": 0,
+    "non_native": 4
+  },
+  "regression": {
+    "tests": 203,
+    "failures": 0,
+    "errors": 0,
+    "production_unchanged": true,
+    "symbol_archives_unchanged": true
+  },
+  "distribution": {
+    "Molex_203456-0003_699P_PREVIEW.kicad_mod": {
+      "bytes": 167552,
+      "sha256": "bc99f4d698c6ffd1ddada1dcb25d4d327f6f46a2a07b3f7eb8527eabe619d79d"
+    },
+    "ORION-Footprint-Drawings.zip": {
+      "bytes": 6670944,
+      "sha256": "4be1dfc85815dab23a433357b936965723bcd921912d1d5826291e8eaf18f27b"
+    },
+    "ORION-Footprint-Evidence.zip": {
+      "bytes": 1181418,
+      "sha256": "790b3b6a4e1d8dd2549acff9715f81d4660b809c0ff216e27928e33b65db8c3e"
+    },
+    "ORION-Footprint-Inspection.pdf": {
+      "bytes": 811427,
+      "sha256": "ad0d48406a2e64f426ef0c6f1bc62e6e2f02cf9c181b18e4e6909624d7e3d391"
+    },
+    "ORION-Footprint-Inspection.zip": {
+      "bytes": 7902593,
+      "sha256": "3c4aa33b0106eddb83db484677499c6eda099c7c31934a661e8f3116d0cccd0d"
+    },
+    "ORION-Footprint-Overview.png": {
+      "bytes": 550553,
+      "sha256": "7944d79aa000ef29772d0c259f33207ae6f4d37f857c04a9a2f171435af27a05"
+    },
+    "SHA256SUMS": {
+      "bytes": 586,
+      "sha256": "45b7b1329833aaecf9376aecfe814cfd840e4f36376acfe06ed64458d5bab766"
+    }
+  },
+  "archive": {
+    "internal_entries_checked": 55,
+    "drawings": 10,
+    "project_relative": true,
+    "spaces_in_path": true,
+    "replayed": true
+  },
+  "physical_testing": "NOT_STARTED",
+  "production_authorized": false
+}

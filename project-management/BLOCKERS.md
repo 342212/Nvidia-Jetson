@@ -185,3 +185,10 @@ image is unavailable. Paste comparisons use Allegro and Valor. Preserve
 the [Gate 9 restrictions](../validation/C03B_remaining_blockers.csv).
 A separate assignment is needed for C03-C. Keep native work, connection,
 manufacturing and procurement on hold.
+
+## C03-C · Inspection complete, production held
+
+No open blocker for the isolated inspection. The GUI plugin mismatch
+was resolved in a local session. Windows 11 remains untested. Preserve
+[all inherited holds and courtyard requirements](../validation/C03C_remaining_blockers.csv).
+Absence of Edge.Cuts is intentional. C03-D requires a separate assignment.

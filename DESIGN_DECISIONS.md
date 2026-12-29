@@ -118,3 +118,14 @@ and exclude fills and traces from the isolated land definition. This
 does not change an electrical interface or select a production connector.
 [Geometry review](engineering/reviews/C03-B_MATHEMATICAL_GEOMETRY.md)
 and [KiCad mapping](engineering/reviews/C03-B_KICAD_MAPPING.md).
+
+## C03-C · 2026-12-29 · Isolate the KiCad inspection fixture
+
+Keep the reference in a private project with a relative footprint table.
+Use the H pivot and NVIDIA IDs without recentering. Preserve both explicit
+zero paste overrides and a zero minimum web setting. The
+[stress tests](engineering/reviews/C03-C_MARGIN_INHERITANCE.md) show
+why inheriting either paste setting or imposing a mask web would change
+the measured reference. Verify by independent reload and native plots.
+Keep the courtyard and board outline findings visible. This inspection
+decision does not establish production process rules.

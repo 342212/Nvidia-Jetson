@@ -37,3 +37,20 @@ initialization appeared. Both editors closed normally.
 
 This is a Linux GUI test. Windows 11 remains untested. A separate archive
 test covers distribution integrity. No hardware or physical fit was tested.
+
+## Delivered archive
+
+The extracted project passed all 55 internal SHA-256 checks under a
+fresh path containing spaces. The drawings and evidence ZIPs passed
+21 and 29 checks respectively. The main package contains no GUI state,
+vendor originals, raw manufacturing exports, scratch projects or
+workspace-specific file references. On a copy, KiCad Project Manager
+opened the .kicad_pro and launched PCB Editor from its project tree.
+The editor showed 699 pads and zero nets, tracks, vias and unrouted items.
+
+Separate replay on an extracted copy reproduced all five comparisons
+and the byte-identical flash ledger. The DRC report differed only in
+time and the transient PCB object UUID. The original board and library
+digests were preserved. Rendered and inspected all ten sheets. Each
+independent build produced identical SVG and high-resolution PNG sheets.
+The two native sources differ only in generated UUIDs.
