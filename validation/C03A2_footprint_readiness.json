@@ -1,0 +1,85 @@
+{
+  "task": "C03-A2",
+  "scope": "P3737 A05 reference integration",
+  "baseline": "58978b048c51e16a673f1bdffdd3e15c17f23088",
+  "status": "REVIEW_REQUIRED",
+  "gate": 9,
+  "decision": "HOLD",
+  "reference": {
+    "refdes": "J3",
+    "mpn": "203456-0003",
+    "candidate": "C8",
+    "nvidia": "080-1489-000",
+    "physical_contacts": 699,
+    "voids": 16,
+    "reference_net_matches": 699,
+    "commercial_function_matches": 661,
+    "reserved_holds": 38,
+    "orientation": "NVIDIA IDs retained. Reverse supplier rows only."
+  },
+  "dimensional_evidence": {
+    "RESOLVED_REFERENCE": 3,
+    "PARTIAL": 11,
+    "OPEN": 4
+  },
+  "assessments": [
+    {
+      "id": "A",
+      "result": "INSUFFICIENT_EVIDENCE",
+      "basis": "Installed commercial module MPN and FAB unconfirmed. Resolve 203456-0002 graphic."
+    },
+    {
+      "id": "B",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "Reference carrier confirmed. REV-A carrier unselected."
+    },
+    {
+      "id": "C",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "A4 and A7 document nominal pairings. Target suffix pairing open."
+    },
+    {
+      "id": "D",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "Series listing only. Confirm assembly and PCNs."
+    },
+    {
+      "id": "E",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "Physical numbering verified for reference."
+    },
+    {
+      "id": "F",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "Reference transform resolved. Independent production review pending."
+    },
+    {
+      "id": "G",
+      "result": "PASS_WITH_RESTRICTIONS",
+      "basis": "NSMD pattern documented. Resolve mask margin and stencil."
+    },
+    {
+      "id": "H",
+      "result": "INSUFFICIENT_EVIDENCE",
+      "basis": "Travel, engagement, supports, thermal and swept volumes open."
+    },
+    {
+      "id": "I",
+      "result": "INSUFFICIENT_EVIDENCE",
+      "basis": "Obtain qualified electrical and derating limits."
+    },
+    {
+      "id": "J",
+      "result": "FAIL",
+      "basis": "Gate 9 prerequisites incomplete. Hold C03-B."
+    }
+  ],
+  "production_pair": null,
+  "footprint_authorized": false,
+  "manufacturing_authorized": false,
+  "physical_testing": false,
+  "private_evidence_sha256": {
+    "ORION-X64-C03-A2-private.zip": "8dbe5a2d294855a85c4945725bcee915ea7050f080b6a410cf0a50d76e02c5a2",
+    "ORION-X64-C03-A2.pdf": "e3142bc6be8cb4e1ae68d7d72673ef73332e111da23991fa78fabb110e1c4fd3"
+  }
+}

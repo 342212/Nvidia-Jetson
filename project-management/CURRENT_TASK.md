@@ -1,5 +1,15 @@
 # Current task
 
+**C03-A2 · Reference design integration · REVIEW_REQUIRED**
+
+Reference extraction complete. No active subsystem. See the
+[reference findings](../engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md),
+[mechanical disposition](../engineering/reviews/C03-A2_MOLEX_RECONCILIATION.md)
+and [recovery record](C03A2_RECOVERY.md). Reference orientation resolved.
+Gate 9 held. No C03-B, electrical connection, manufacturing or purchasing.
+
+## Previous C03-A handoff
+
 **C03-A · Physical connector identification and mechanical interface qualification · HIGH · BLOCKED**
 
 [Evidence review](../engineering/reviews/C03-A_MECHANICAL_EVIDENCE.md)

@@ -230,3 +230,17 @@ illustrated notch datum. All 55 targeted tests passed. Native projects
 and private archives unchanged. The [readiness record](../validation/C03A_footprint_readiness.csv)
 retains the installed MPN, inaccessible supplier and P3737 evidence,
 process, electrical and stack holds. No hardware testing. Stop after C03-A.
+
+## C03-A2 · 2026-12-29 · Reference design integration
+
+Recovered work from 58978b0 with a clean tree. Rechecked KiCad CLI,
+bindings and local libraries at 10.0.9. Ten files matched by hash.
+BOM, A4/A7 drawings, Concept, assembly, ASCII, Valor, copper, mask and
+stack evidence reconciled. The Allegro binary was identified without
+native reopening. See [recovery](C03A2_RECOVERY.md) for verified commits
+and [readiness](../validation/C03A2_footprint_readiness.json) for private
+delivery hashes. Private scripts replayed all 699 positions and 16
+omissions. Three SVGs and the vector PDF were rendered and inspected.
+55 targeted tests passed. Structure and production guard passed. No
+schematic, PCB, footprint, physical test or manufacturing release.
+Stop after C03-A2. The next assignment requires separate authorization.

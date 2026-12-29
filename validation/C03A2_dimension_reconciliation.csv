@@ -1,0 +1,19 @@
+id,parameter,status,source,evidence_mm_unless_stated,remaining
+M01,Pitch and stagger,RESOLVED_REFERENCE,A4 and A7 s2 plus J3,0.90 and 1.30 steps with 1.50 rows and 0.20 stagger,Review before transfer
+M02,Terminal profile,PARTIAL,A4 and A7 s1,Lead-free SAC balls and free profiles,Obtain ball size and collapse tolerances
+M03,Copper,RESOLVED_REFERENCE,A4 and A7 s2 plus three exports,Round 0.50 ±0.05 with position diameter 0.05 C B A,Verify process capability
+M04,Mask,PARTIAL,A4 and A7 s2 plus exported mask,0.60 ±0.05 vs 456 nominal and 243 at 0.55,Qualify registration and minimum web
+M05,Paste,PARTIAL,J3 and Valor spt,Round 0.50 reference only,Obtain stencil thickness and process guidance
+M06,Seating plane,PARTIAL,A4 and A7 s1–2,Free profiles and nominal interface contributions,Installed seating and coplanarity limits
+M07,True position and keying,PARTIAL,A4 and A7 s1–2,A3 indicator and C B A datum order,Confirm key offsets and assembler fiducials
+M08,Orientation,RESOLVED_REFERENCE,DG p9 and A7 s2 plus J3,Carrier top with supplier row reversal and preserved columns,Review production coordinate frame
+M09,Body envelope,PARTIAL,A4 and A7 s1 plus assembly,64.70 by 22.00 vs 64.90 by 22.20 reference graphics,Seated envelope under load
+M10,Stack and engagement,PARTIAL,A4 and A7 s2 plus DG §3,5 and 8 nominal with competing DG bounds,Confirm module half and minimum overlap
+M11,Compression and force,OPEN,DG §3.3,Example mismatch only,Obtain travel and force curves
+M12,Board flatness,PARTIAL,A05 stack s1 and A7 s2,1.57 ±0.15 reference target and 1.60 illustration,Loaded bow and board process
+M13,Support axes,PARTIAL,Valor CMP and NC T10 plus DS p55,79 by 92 and four plated 2.75 ±0.05 holes,Prove datum transfer and support stack
+M14,Under-module volumes,PARTIAL,DG p10 and retained STEP,C5 exclusion and approximate C8 frame,Obtain controlled protrusion sweep
+M15,Fasteners,OPEN,DS §7 and A05 support locations,No qualified hardware chain,Confirm engagement and washer stack and preload
+M16,Thermal and enclosure,OPEN,TDG 1.3 and C03-A,No target cooler stack,Confirm contact pressure and usable clearance
+M17,Placement and rework,PARTIAL,A4 and A7 s1 plus J3 outline,Pickup pad and reference boundaries,Assembler clearance and placement accuracy
+M18,Connector STEP registration,OPEN,C03-A simplified model,No suffix-specific connector CAD,Obtain supplier model and verify axes

@@ -1,5 +1,26 @@
 # C03-B input contract · Gate 9 held
 
+## C03-A2 supplement · reference inputs only
+
+The [Molex review](../../reviews/C03-A2_MOLEX_RECONCILIATION.md)
+and [dimension ledger](../../../validation/C03A2_dimension_reconciliation.csv)
+supersede the historical UNKNOWN entries **for reference evidence only**.
+The original C03-A snapshot below remains the historical baseline.
+No values are released to a generator. A4 means 2048430001 PSD 000 A4.
+A7 means 2034560003 PSD 000 A7. Dimensions are in mm.
+
+| Input | Reference evidence | Production release condition |
+| --- | --- | --- |
+| Part pair | P3737 A05 J3 C8 203456-0003. A4/A7 sheet 2 mixed pair 8.00. A4 short pair 5.00 | Resolve module assembly, FAB, mating annotation and applicable PCNs. Select one approved pair |
+| Numbering and position | [Carrier transform](../../../mechanical/connector/C03A2_ORIENTATION_TRANSFORMATION.md), J3 top 0° unmirrored, supplier rows reversed. Preserve all 699 IDs and 16 omissions | Independent frame, key and datum review |
+| Pitch | A4/A7 sheet 2, mixed 0.90/1.30 steps, 1.50 rows and 0.20 stagger | Use controlled coordinate evidence after review |
+| Copper | A4/A7 sheet 2 round Ø0.50 ±0.05 NSMD, position Ø0.05 C B A | Validate etch and registration |
+| Mask and paste | Sheet 2 Ø0.60 ±0.05 mask. A05 Ø0.55/0.60 mask and Ø0.50 paste | Require process and stencil limits before adoption |
+| Envelope | A4/A7 sheet 1, 64.70 × 22.00, free heights 4.91/7.91. A05 support axes 79 × 92 | Confirm seated stack, tolerances, model, keepouts and rework |
+| Ratings and fit | Reference evidence only | Require supplier PS and AS, electrical and mechanical margins and explicit Gate 9 review |
+
+## C03-A historical snapshot
+
 C03-A handoff for a future assignment. **No footprint generation.**
 Source keys follow the [identification register](../../reviews/C03-A_CONNECTOR_IDENTIFICATION.md).
 UNKNOWN means no controlled value. The Molex rows name the required

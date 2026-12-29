@@ -82,3 +82,15 @@ DG drawing reflection separately from the supplier PCB view. The
 [contract](engineering/architecture/C03_CONNECTOR_INTERFACE_CONTRACT.md)
 records unresolved mating, assembly, cooling and fabrication interfaces.
 No change to electrical or production approvals.
+
+## C03-A2 · 2026-12-29 · Preserve the P3737 transform as reference evidence
+
+The [A05 review](engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md)
+ties the BOM and physical carrier to C8. Use the NVIDIA identifiers in
+reference comparisons. The supplier carrier rows reverse relative to
+those names. Adopting the reference design directly would import historic
+reserved functions and reduced mask openings. Preserve both candidates
+and all electrical holds. [Molex A4 and A7](engineering/reviews/C03-A2_MOLEX_RECONCILIATION.md)
+support nominal mechanical pairings. They do not identify the installed
+target half. Gate 9 requires a separate production review before geometry.
+No change to an approved interface, PCB or library.

@@ -120,3 +120,13 @@ The 699 occupied sites and 16 voids agree in NVIDIA evidence. Only the
 drawing relationship is established. Gate 9 lacks the installed MPN,
 Molex qualification, as-fitted P3737 copper and stack proof. All 55
 targeted tests passed. No hardware change or physical test. C03-B held.
+
+[C03-A2](engineering/reviews/C03-A2_REFERENCE_DESIGN_INTEGRATION.md)
+completed the P3737 A05 reference comparison. **REVIEW_REQUIRED** for
+transfer to REV-A. This supersedes the earlier P3737 access and geometry
+gaps. J3 uses C8, 203456-0003. All 699 pad identities and reference nets
+agree across the layout sources. Retain 38 commercial reserved holds
+and all existing electrical prohibitions. No approved connector selection.
+[Gate 9 held](validation/C03A2_footprint_readiness.json) pending installed
+module, process and fit evidence. 55 targeted tests and the production
+guard passed. No physical tests. C03-B remains unstarted.

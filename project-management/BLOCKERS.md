@@ -156,3 +156,14 @@ Molex and NVIDIA endpoints. Obtain the [specific evidence](../engineering/review
 privately, including exact commercial assembly and FAB. The [remaining
 dimensions](../validation/C03A_missing_dimensions.csv) prevent Gate 9
 release. No C03-B work authorized.
+
+## C03-A2 · Gate 9 remains held
+
+The split P3737 files and two customer drawings close the earlier access
+gap. No repeat upload needed. The [remaining requirements](../validation/C03A2_dimension_reconciliation.csv)
+concern target qualification. Obtain the commercial assembly/FAB and
+connector BOM, explain 203456-0002 in the reference graphics, and check
+Molex PS 2028280001 and AS 2028280001 with the supplier. Hold selection
+pending exact models, ratings, process margins, support and thermal
+tolerances. The P3737 243 smaller mask openings and 38 reserved positions
+require explicit disposition. No electrical or physical release.

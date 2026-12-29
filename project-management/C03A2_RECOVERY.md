@@ -26,3 +26,14 @@ and compare with origin/work. Each entry records the last verified SHA before it
    joins all 699 records, groups.py checks common buses. 38 reserved holds.
    Resume at M01–M18 reconciliation, private visualizations and contract update.
    No missing assignment input. Production qualification evidence remains separate.
+
+4. Verified e9d60863ed70779ea31073b1ed1c2f575f7745d1 on origin/work.
+   Finished [Molex reconciliation](../engineering/reviews/C03-A2_MOLEX_RECONCILIATION.md),
+   [18 dimensions](../validation/C03A2_dimension_reconciliation.csv),
+   [Gate 9](../validation/C03A2_footprint_readiness.json), contract and tracking.
+   Private ORION-X64-C03-A2-private.zip and ORION-X64-C03-A2.pdf in
+   /workspace/a2. Hashes in the Gate 9 record. Three SVGs, contact, stack
+   and impedance data and replay scripts remain outside Git.
+   No unfinished C03-A2 engineering operations. Stop here. Future separately
+   authorized review starts with target assembly/FAB and supplier PS/AS,
+   then the mating suffix conflict and process margins. No C03-B.
