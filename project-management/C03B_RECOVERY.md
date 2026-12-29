@@ -13,3 +13,9 @@ compare the tip with origin/work before continuing.
 1. Exact nm model conventions and frame algebra prepared. Next derive
    the sequence and membership from the frozen ledgers and populate
    only the private model. No native footprint or PCB work.
+
+2. Verified 52c4918f8c4fc7df59c9d36de6f0018fa1f71b33 on origin/work.
+   build_connector_geometry.py generated the private mechanical/connector/geometry
+   tree. validate_connector_geometry.py passed on 699 sites and 29 transforms.
+   Resume with all-pairs clearance, copper union and aperture analysis,
+   followed by independent comparison, drawings, viewer and release review.
