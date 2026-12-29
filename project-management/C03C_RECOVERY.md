@@ -18,3 +18,10 @@
    Next compare native files and API reloads to the ledger and C02-C.1
    symbol. Follow with layer plots, stress tests, GUI, DRC, mutations,
    drawings and portability. Push receipts in /workspace/c03c/pushes.
+
+2. Verified generation d51443d0f51451267d41e38e456030dc11b7ecbd.
+   Independent S-expression and API readback matches for both runs.
+   C02-C.1 symbol in /workspace/c02b-native-C02C1B matches the archive.
+   All 699 IDs agree and only one orientation matches all 12 landmarks.
+   Semantic hash 093cba47278c37783b3f61680224bde96887f232c8fe77cf1bdbbdf78ee7a079.
+   Continue with isolated layer plots and disposable margin tests.
