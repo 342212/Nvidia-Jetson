@@ -49,3 +49,9 @@ compare the tip with origin/work before continuing.
    disabled. Screenshots and measurements in delivery/inspection. Next
    generate and verify ten SVGs and the consolidated PDF, then mapping,
    final tests, private packaging and tracking.
+
+7. 4C follows verified 4B 981f4dbb986466d140244cc63fd139f883ec418f.
+   Ten SVGs and the A3 vector PDF rendered and reviewed. Validated
+   7,693 plotted instances. Private files under delivery/drawings and
+   inspection. Next read installed KiCad 10 formats, document mapping,
+   verify regressions and archive portability, close tracking and stop.

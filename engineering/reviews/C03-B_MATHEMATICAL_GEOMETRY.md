@@ -55,3 +55,28 @@ The validator tests 699 points in both directions across 29 frame pairs,
 unit determinant magnitude, orthogonality, exact inverse and closure,
 layer polarity and margins, schema and frozen coordinate correspondence.
 Only numerical and software checks are represented.
+
+## Private visual validation
+
+The self-contained HTML displays the carrier from H. Frame selection changes
+the readout, signed displacements and search coordinates, while the front
+view remains fixed. Region and full-artwork overlays stay independent.
+Chromium offline checks compared the 699 IDs, circles and two mask sets
+with the private CSV, toggled 15 controls and exercised eight frames,
+three modes, search, zoom, pan, reset and seven pair calculations.
+The measurement label was moved off the contacts. Screenshots cover
+desktop and phone. No JavaScript errors or external requests observed.
+Managed Chromium disallows file URL navigation. The test injects the
+standalone file contents directly in an offline browser context.
+
+Inspected all ten A3 landscape sheets in order. Moved the sheet 01
+identifiers below the disks for legibility and checked the enlarged
+labels. No clipping or dimension collisions observed. IDs are best
+read at full size or enlarged. Verified 7,693 plotted site instances
+against the local ledger, including both views on 03 and 07 and the four
+detail sites on 08. SVG centers and radii match at six decimal drawing
+units. PDF paths remain vector. Maximum center-component and diameter
+errors on paper were 0.002258 and 0.004120 pt or less respectively from
+export quantization. Checked both axes, A3 dimensions and scale bars.
+These drawing checks have no effect on the exact source comparisons.
+Sheet 09 uses one zero bin per source and a separate mask-difference map.
