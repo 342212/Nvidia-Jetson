@@ -47,3 +47,10 @@
    the working start5 environment in the regeneration guide. Next reopen
    a disposable copy, verify effective overrides and record GUI evidence,
    then finish controls, drawings and archive validation.
+
+5. Recovery pushed and verified at cedd0685165d841712c56204aa21fe384092e4d9.
+   Checkpoint 4A closed and reopened the GUI, traced plugin loads, inspected
+   A3 overrides and the library and verified the rotate/undo save. Only
+   UUIDs changed. Seven private PNGs in resume/delivery under evidence/gui.
+   Reload and new plots identical in geometry. Next classify DRC, quantify
+   polygon populations and run mutation controls on disposable fixtures.
