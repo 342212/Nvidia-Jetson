@@ -12,3 +12,10 @@ and compare with origin/work. Each entry records the last verified SHA before it
    Resume at ASCII J3 PIN and ODB++ CMP 0 extraction, then Gerber, net mapping,
    orientation, stackup, drawing comparison, private diagrams and readiness.
    No C03-B or production changes.
+
+2. Verified 055b46d3f68ff97e480cac1712ed7aad3d843af7 on origin/work.
+   Physical extraction and stack comparison complete in the reference review.
+   Private extract.py produces pads.csv, outlines.csv, stack.csv and impedance.csv.
+   All 699 copper and mask sites agree across exports using the NVIDIA mask override.
+   Resume with Concept sheets 3–5, DG matrices and SQLite, then orientation,
+   Molex tolerances, diagrams and Gate 9. No additional upload needed to continue.

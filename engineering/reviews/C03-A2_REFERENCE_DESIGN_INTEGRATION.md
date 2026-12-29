@@ -30,3 +30,51 @@ export remain untested. Revision keys are P3737 A05, Molex 2034560003
 PSD 000 A7 (2024-08-13) and 2048430001 PSD 000 A4 (2021-05-19).
 The later A7 issue supports comparison today, without establishing the
 issue used for the historical layout. File integrity does not certify provenance.
+
+## Physical extraction
+
+The October 25, 2023 Allegro ASCII export uses millimetres on a 0.001 mm
+grid. J3 SYM and Valor CMP 0 agree on a top-side, unmirrored, 0° placement
+at the body center. Private pads.csv retains absolute coordinates to three
+places. Package 0 PIN + CMP translation, component TOP records and all
+three Allegro PIN layers agree at 699 unique centers. The 2022-03-21 Valor
+data use mm. Integer 0.00001 mm comparisons preserve RS-274X FSLAX45Y45
+MOMM precision, taking the artwork header over the log's generic 4.4.
+Compare modal D13 circular flashes on l1_top and closed G02 regions on
+masktop against top r500, smt circular regions and spt r500. No matching
+land features occur at the 16 logical omissions. The exports share design
+ancestry. This tests design data, without measuring manufactured boards.
+
+| Definition | Result in mm |
+| --- | --- |
+| PSM_BGA_050C_060SM_050PM, TOP | 699 round Ø0.500, confirmed in package, copper layer and Gerber |
+| PASTEMASK_TOP | 699 round Ø0.500, confirmed in spt. No paste Gerber or stencil thickness |
+| SOLDERMASK_TOP | Generic Ø0.600 on every site |
+| NV_SOLDERMASK_TOP | 456 × Ø0.600 and 243 × Ø0.550, exact center and diameter agreement with both manufacturing exports |
+| Reduced openings | 194 ground and 49 supply net sites. Cause and process margin unverified |
+
+The 64.90 × 22.20 mm placement and assembly extents exceed nominal body
+size by 0.20 mm per axis. Private outlines.csv retains 161 lines and
+22 arcs for assembly, both placement boundaries, silk and mating graphics.
+No separate J3 locating drill appears in the pin set. The four MEC14–17
+supports are separate parts on a 79 × 92 mm rectangle consistent with
+DS v1.81 Fig 7-2. Their center falls 25.565 mm below the package origin.
+This supports reference registration only. Do not infer module hardware
+engagement or final board mounting from the layout.
+
+## Stack evidence
+
+NVIDIA 607-13737-1000-A05 (2022-03-20), sheets 1–2, compared with Allegro
+LAYER records, describes ten copper layers, six signal and four plane.
+The private stack.csv preserves all 21 material entries, foil/plating,
+individual dielectric grades, effective Dk and mil values (×0.0254).
+All thicknesses agree to 0.001 mm. The sum excluding masks is 1.577 mm
+against a 1.57 ±0.15 mm target. With both masks it is 1.613 mm, matching
+the ASCII header. Check the regional applicability and mask exclusion in
+sheet 1 note 1 against the controlling fabrication drawing.
+
+The private impedance.csv retains 5 single-ended and 13 edge-coupled
+cases with reference planes, widths and gaps. Sheet 2 gives no separate
+L6 recipe. Do not mirror L5 automatically. Fabrication controls include
+halogen-free material, Dk verification at 1 GHz and conditional width
+compensation. No ORION-X64 stack, routing rule or fab process is selected.
