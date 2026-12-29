@@ -63,3 +63,14 @@
    the extra site alone fails geometry validation. Native parser loaded
    all 26 applicable mutated files. Next build the ten private sheets
    and portable ZIP from the preserved run1 staging copy.
+
+7. Verified 4B at ff40356e62a40d932466b1eabb8b1e45f7fc6bb0.
+   Checkpoint 5A produced ten vector sheets. Both builds agree on all
+   SVG and PNG sheets. The private downloads directory under
+   /workspace/c03c/resume contains the editable ZIP, MOD, PDF, overview,
+   drawings and evidence archives plus SHA256SUMS. ZIP SHA-256
+   3c4aa33b0106eddb83db484677499c6eda099c7c31934a661e8f3116d0cccd0d.
+   Verified all 55 listed files after fresh extraction. Opened an
+   extracted copy via Project Manager and PCB Editor. Replayed readback,
+   native plots and DRC on another copy. Finish regression, containment
+   checks, engineering review and project tracking.
