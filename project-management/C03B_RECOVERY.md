@@ -40,3 +40,12 @@ compare the tip with origin/work before continuing.
    No paste Gerber. Delivery analysis/ now includes regions.wkb,
    region_path.txt and model_comparison.csv. Next integrate renderer
    and complete browser checks. Private drafts in /workspace/c03b.
+
+6. 4B follows verified 4A 55c8c4a2ab5e0372057e0e647a7b3c8ab63e541b.
+   Rendered ORION-X64-Connector-Geometry.html privately. Chromium offline
+   checks passed for 699 sites, 15 layers, eight readout frames, seven
+   pairs and four viewport sizes. The managed browser blocks file URLs,
+   so automation supplied the standalone HTML bytes directly with networking
+   disabled. Screenshots and measurements in delivery/inspection. Next
+   generate and verify ten SVGs and the consolidated PDF, then mapping,
+   final tests, private packaging and tracking.
