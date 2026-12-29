@@ -54,3 +54,12 @@
    UUIDs changed. Seven private PNGs in resume/delivery under evidence/gui.
    Reload and new plots identical in geometry. Next classify DRC, quantify
    polygon populations and run mutation controls on disposable fixtures.
+
+6. Verified 4A at 9138780206bbe8ac945aeb2e3d8704e3633b3819.
+   4B checked both stress runs including polygon coverage. The final
+   DRC preserves invalid_outline and missing_courtyard. Four distinct
+   raw reports retained. Two controls accepted and 30 mutations detected.
+   Fixture 03 initially also lacked a UUID. With an independent UUID
+   the extra site alone fails geometry validation. Native parser loaded
+   all 26 applicable mutated files. Next build the ten private sheets
+   and portable ZIP from the preserved run1 staging copy.

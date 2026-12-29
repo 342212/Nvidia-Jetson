@@ -29,3 +29,25 @@ mm², respectively, versus nominal 186.663618. A 0.350 setting did not
 guarantee a 0.350 gap. Keep minimum web zero to reproduce the exact
 circular openings. Verify the plotted result again after any setting,
 library or KiCad version change. No assembly process is qualified.
+
+## Polygon measurements by nominal mask group
+
+Both builds gave identical metrics. Each connected opening contains
+exactly one expected site. The grouping follows that site's native
+flash ledger. Equivalent diameter is twice the square root of area
+divided by π inside the radical. The private web_polygons.json also
+records nearest and farthest boundary radii relative to each site.
+
+| Web mm | Group mm | Sites | Actual area per aperture mm² | Equivalent diameter µm | Max centroid offset nm |
+| --- | --- | --- | --- | --- | --- |
+| 0.100 | 0.600 | 456 | 0.279524 | 596.575 | <0.001 |
+| 0.100 | 0.550 | 243 | 0.234577 | 546.510 | 0.582 |
+| 0.350 | 0.600 | 456 | 0.279823–0.280121 | 596.893–597.211 | 320.511 |
+| 0.350 | 0.550 | 243 | 0.233269–0.233952 | 544.984–545.781 | 401.400 |
+
+Nominal areas are 0.282743 and 0.237583 mm². Retain zero board
+minimum web, board mask expansion and both paste defaults. Preserve
+explicit pad fields, front layers, plot scale and polarity. Review
+mask sliver settings, inter-pad bridge rules, mask-to-copper clearance,
+pad inheritance, plotting precision, mirroring and any CAM or stencil
+adjustments separately. DRC limits alone cannot verify output artwork.

@@ -1,6 +1,6 @@
 """Measure nonzero-web mask polygons from C03-C's isolated stress cases."""
 
-import re, argparse
+import re, argparse, math
 from pathlib import Path
 import shapely as sh
 from connector_geometry import read, records, dump, need, ROOT
@@ -36,6 +36,32 @@ def inspect(path, pads):
         center = sh.Point(int(p["x_nm"]), int(p["y_nm"]))
         (hit,) = idx.query(center, predicate="within")
         hits.append(int(hit))
+    need(len(set(hits)) == len(parts) == len(pads) == 699, "merged or missing site")
+    groups = {}
+    for row, i in zip(pads, hits):
+        point = sh.Point(int(row["x_nm"]), int(row["y_nm"]))
+        part = parts[i]
+        d = int(row["mask_nm"])
+        samples = groups.setdefault(d, [])
+        samples.append(
+            dict(
+                area_mm2=part.area / 1e12,
+                equivalent_diameter_nm=2 * math.sqrt(part.area / math.pi),
+                centroid_shift_nm=point.distance(part.centroid),
+                inner_radius_nm=point.distance(part.boundary),
+                outer_radius_nm=float(sh.hausdorff_distance(point, part)),
+            )
+        )
+    population = {}
+    for d, sites in groups.items():
+        population[d] = dict(
+            count=len(sites),
+            nominal_area_mm2=math.pi * (d / 2e6) ** 2,
+            ranges={
+                key: [min(r[key] for r in sites), max(r[key] for r in sites)]
+                for key in sites[0]
+            },
+        )
     clearance = min(
         parts[i].distance(parts[j])
         for i, g in enumerate(parts)
@@ -44,6 +70,7 @@ def inspect(path, pads):
     )
     return dict(
         contours=len(polys),
+        by_nominal_diameter_nm=population,
         connected_openings=len(parts),
         covered_centers=len(hits),
         centers_sharing_opening=len(hits) - len(set(hits)),

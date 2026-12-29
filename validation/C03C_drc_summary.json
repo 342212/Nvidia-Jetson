@@ -1,0 +1,116 @@
+{
+  "kicad": "10.0.9",
+  "reports": {
+    "trial": {
+      "original": "evidence/trial.json",
+      "sha256": "f9a18542c22824a3547c17258cc7701fd570e05fc7d7f5e711d025d1f0e0c883",
+      "violations": [
+        {
+          "description": "Board has malformed outline (no edges found on Edge.Cuts layer)",
+          "severity": "error",
+          "type": "invalid_outline",
+          "disposition": "EXPECTED_INSPECTION_FIXTURE",
+          "reason": "Isolated pad inspection has no Edge.Cuts. Do not infer a board profile."
+        }
+      ],
+      "unconnected": 0,
+      "ignored_by_kicad": [
+        "missing_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "drc": {
+      "original": "evidence/drc.json",
+      "sha256": "1c9f56a2f8c4a25457b9ffc1198c7552fcd4bd40bbad027a6087e7a5b206d159",
+      "violations": [
+        {
+          "description": "Board has malformed outline (no edges found on Edge.Cuts layer)",
+          "severity": "error",
+          "type": "invalid_outline",
+          "disposition": "EXPECTED_INSPECTION_FIXTURE",
+          "reason": "Isolated pad inspection has no Edge.Cuts. Do not infer a board profile."
+        },
+        {
+          "description": "Footprint has no courtyard defined",
+          "severity": "warning",
+          "type": "missing_courtyard",
+          "disposition": "UNRESOLVED_MANUFACTURING_REQUIREMENT",
+          "reason": "Production courtyard needs approved mechanical and process limits. Gate 9 HOLD."
+        }
+      ],
+      "unconnected": 0,
+      "ignored_by_kicad": [
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "run2": {
+      "original": "evidence/run2.json",
+      "sha256": "171bc2f9e2eb8095cf239db9060c0d937c87df4484b9cbe313f3e132c4ac991b",
+      "violations": [
+        {
+          "description": "Board has malformed outline (no edges found on Edge.Cuts layer)",
+          "severity": "error",
+          "type": "invalid_outline",
+          "disposition": "EXPECTED_INSPECTION_FIXTURE",
+          "reason": "Isolated pad inspection has no Edge.Cuts. Do not infer a board profile."
+        },
+        {
+          "description": "Footprint has no courtyard defined",
+          "severity": "warning",
+          "type": "missing_courtyard",
+          "disposition": "UNRESOLVED_MANUFACTURING_REQUIREMENT",
+          "reason": "Production courtyard needs approved mechanical and process limits. Gate 9 HOLD."
+        }
+      ],
+      "unconnected": 0,
+      "ignored_by_kicad": [
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    },
+    "final": {
+      "original": "evidence/final.json",
+      "sha256": "4dff5f1e7cebabb8e8489d50d83832463fa488ee9db709edfad431bd8f760934",
+      "violations": [
+        {
+          "description": "Board has malformed outline (no edges found on Edge.Cuts layer)",
+          "severity": "error",
+          "type": "invalid_outline",
+          "disposition": "EXPECTED_INSPECTION_FIXTURE",
+          "reason": "Isolated pad inspection has no Edge.Cuts. Do not infer a board profile."
+        },
+        {
+          "description": "Footprint has no courtyard defined",
+          "severity": "warning",
+          "type": "missing_courtyard",
+          "disposition": "UNRESOLVED_MANUFACTURING_REQUIREMENT",
+          "reason": "Production courtyard needs approved mechanical and process limits. Gate 9 HOLD."
+        }
+      ],
+      "unconnected": 0,
+      "ignored_by_kicad": [
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries",
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch"
+      ]
+    }
+  },
+  "disposition": "Open findings preserved. No exclusions added. Trial used defaults. Enabled missing courtyard warning for both runs and final disposable recheck.",
+  "final_command": "kicad-cli pcb drc --severity-all --all-track-errors --format json",
+  "independent_checks": [
+    "All pad pairs separated on copper, mask and paste",
+    "699 circular SMD front pad records match the private library and embedded instance",
+    "No named nets, tracks, vias, zones, missing references or unintended contacts",
+    "No library consistency diagnostic or unexplained finding. No schematic parity claim."
+  ],
+  "manufacturing": "HOLD"
+}
