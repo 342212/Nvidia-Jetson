@@ -14,3 +14,15 @@
    /workspace/c03d/qualified/physical for all sites, residuals, pairs,
    minimum ties and nearest neighbors. Inventory and orientation passed.
    Next inspect live plots, routed copper, DRC and GUI on disposable copies.
+
+2. Resume confirmed 6c8559bb30a3c9394344a997e3483084cd618085 on work.
+   All input.sha entries passed. Preserved GUI Test, launch recipe,
+   live log, unsuppressed drc.json, experiments and edge.csv under
+   /workspace/c03d and in inspection-backup.tgz (SHA-256
+   ceb3bb35885c8a9c2ef64b254d676e0a8e714dd5276f0082a2ded6be67f5b794).
+   GUI evidence includes the actual saved files and in-session views.
+   No separate C03-D GUI PNGs. The saved library and board compare
+   exactly after excluding UUIDs. Eight private export cases finished.
+   Recovered the completed copper union at 64 and 192 segments per
+   quadrant. Next reconcile the 292 smaller flashes with original via
+   records, finish checkpoint 2, then contacts, controls and handoff.
