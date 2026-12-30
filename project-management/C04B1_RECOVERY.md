@@ -22,3 +22,12 @@ kicad.json and the private Registration JSON. All ten cycles and 699 sites
 passed. Restored the step 1 hash text from the original private manifest.
 Next run source-linked interval and mounting analysis, then controls and PDF.
 Private step2.sha SHA-256 b5b709518279b9f695c07730b42a786815e1a2f25836283c417c8213ebdc630d. Prior verified work c6162fa59307483a7d98143dd4cc93f2dae70d21.
+
+## 3 · Support, drill audit and clearance
+
+tolerances.py reproduced the ±0.33 example spread. drills.py exposed
+coincident PTH and NTH at four axes. C04-B1_MOUNTING_INTERFACE.md is
+correction v1, no native replacement. clearance.py, retry.py and witness.py
+show plane separation, internal overlaps and four unreliable thread volumes.
+Next run frozen controls and regressions, inspect final PDF and validate ZIP.
+Private step3.sha SHA-256 9fb3465d5ec5e2e082556d6f2ffd7296f9e9cc09054ea4d15a7d520042775332. Prior verified work 5aa1b23f68e8b482a4e63108fa1e31ea2e0b96d7.
