@@ -68,3 +68,13 @@
     topology. The suite passed 203 baseline and 24 new tests. Next
     package, extract to a path with spaces and test the extracted files.
     Subject `test(C04-A): independently check transforms and negative controls`.
+
+5A. Verified 9c0640c6404fc29eb00d6e29bdad1c412997c962. Created
+    /workspace/c04a/ORION-X64-C04A-Mechanical.zip with SHA-256
+    1c982c26e66129912f8b4e811b4ed1a94133baa4e2d9737d2200f8cf800609b4.
+    Extracted to Portable acceptance test/ in the same private root.
+    All 34 payload digests passed. The extracted native document passed
+    five further edit/save/reopen cases and the extracted offline viewer
+    reproduced browser.json. Follow [reproduction](../documentation/C04A_REPRODUCTION.md)
+    with new output directories. Next record final acceptance and holds.
+    Subject `docs(C04-A): package and verify portable mechanical inspection`.
