@@ -16,3 +16,10 @@
    The four holes fit nominally. Held-out notch residual −0.005 mm Y.
    See [frames](../engineering/reviews/C04-A_COORDINATE_REGISTRATION.md).
    Next screen vertical stack and open mechanical evidence.
+
+3. Verified 054d08295dfd943cf9e4dae6c5ddc7888ee4cc43. Run
+   evaluate_vertical_stack.py with the private stack.json destination.
+   Reconfirmed five cases and 0.38 mm upper excess. The
+   [open constraints](../validation/C04A_remaining_evidence.csv)
+   keep seating unresolved. Next generate the FreeCAD scene, nine
+   views, offline viewer and numerical tests.

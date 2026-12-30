@@ -1,0 +1,11 @@
+datum,source,coverage,limitation
+Module origin,Creo AP203 reference,PASS,SKU0 only
+Four hole axes,PCB cylindrical faces and A05 ODB++ CMP,PASS,Reference XY
+Notch pair,Four opposing wall faces and STEP placement,PASS,Independent of mounting fit
+C03-D pivot,Carrier CMP J3 and H projection,PASS,No recentering
+Board face,PCB-like planar faces,PASS_WITH_RESTRICTIONS,Finished surfaces require drawings
+Upper TTP side,Top plane and STEP occurrence,PASS_WITH_RESTRICTIONS,No flatness or load approval
+Lower cover,Bottom planar face,PASS_WITH_RESTRICTIONS,Separate from connector shell
+Connector seating planes,Molex A4 and A7 nominal classes,INSUFFICIENT_EVIDENCE,Need seated transforms
+Connector terminals,No controlled supplier model,INSUFFICIENT_EVIDENCE,Require labeled non-collinear terminals and full mapping
+Commercial assembly,SKU0 model only,INSUFFICIENT_EVIDENCE,Need assembly and FAB applicability

@@ -179,3 +179,11 @@ ORION-Footprint-Evidence.zip
 !/validation/C03D_mutation_results.csv
 !/validation/C03D_acceptance_matrix.csv
 ORION-X64-C03-D-Audit.pdf
+
+# C04-A permits only summaries. Populated CAD and projections stay external.
+!/validation/C04A_datum_coverage.csv
+!/validation/C04A_remaining_evidence.csv
+ORION-X64-C04A-*
+*.FCStd
+*.FCStd1
+*.glb
