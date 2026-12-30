@@ -150,3 +150,28 @@ and [acceptance by operation](validation/C03B_geometry_summary.json).
 203 regression tests passed and 28 mutations rejected. Both private
 archives checked after extraction. No hardware tests or native J3
 implementation. Production Gate 9 held. C03-C remains unassigned.
+
+## C03-C · Private native footprint inspection complete
+
+**VERIFIED** for isolated KiCad 10.0.9 software inspection of P3737 A05
+J3. The [review](engineering/reviews/C03-C_NATIVE_FOOTPRINT_REVIEW.md)
+supersedes the prior unassigned status. All 699 sites, three effective
+layers and 12 orientation landmarks passed. Both DRC findings remain
+visible. [Production constraints](validation/C03C_remaining_blockers.csv)
+remain open. No physical validation or project integration. C03-D has
+not begun. Production Gate 9 remains on hold.
+
+## C03-D · Independent footprint qualification
+
+VERIFIED for the [restricted computational review](engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md).
+This supersedes the C03-C handoff. All 699 native positions, nominal
+layers, symbol identifiers and 12 landmarks agree. All 18 targeted
+mutations detected and 203 regression tests passed. Debian 13 GUI
+checked with KiCad 10.0.9. Both DRC findings retained. No C03-C
+correction, physical test or independent human sign-off. See the
+[acceptance matrix](validation/C03D_acceptance_matrix.csv) and
+[handoff](engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md).
+An independent KiCad readback confirmed every clearance tie in integer
+units. All 699 routed copper classifications reproduced. The replay
+passed 203 tests and four additional measurement integrity checks.
+Gate 9 remains held. C04 has not started. No active assignment.

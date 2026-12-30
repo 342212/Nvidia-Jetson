@@ -1,11 +1,30 @@
 # Current task
 
+**C03-D · Independent native footprint qualification · EXTRA HIGH · VERIFIED**
+
+Completed the computational and Linux GUI audit of the private J3
+reference on work. [Final review](../engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md)
+and [recovery](C03D_RECOVERY.md) identify the evidence and remaining holds.
+The replay confirmed all 243,951 distances from native pad positions
+and retained both DRC findings. Gate 9 stays closed. No active assignment.
+C04 has not started.
+
+## Previous C03-C handoff
+
+**C03-C · Native 699-pad footprint · EXTRA HIGH · VERIFIED for private inspection**
+
+Completed on work. No active assignment. See the
+[engineering review](../engineering/reviews/C03-C_NATIVE_FOOTPRINT_REVIEW.md)
+and [recovery record](C03C_RECOVERY.md). C03-D has not begun.
+Gate 9 remains on hold. Preserve the private archives and both original builds.
+
+## Previous C03-B handoff
+
 **C03-B · Mathematical footprint geometry · EXTRA HIGH · VERIFIED**
 
 P3737 A05 J3 model and inspection deliverables complete. Read the
 [results](../validation/C03B_geometry_summary.json) and
-[recovery record](C03B_RECOVERY.md). No active assignment. C03-C
-unstarted. Production Gate 9 remains held. No electrical release.
+[recovery record](C03B_RECOVERY.md). This reference geometry remains the frozen input. Production Gate 9 remains held. No electrical release.
 
 ## Previous C03-A3 handoff
 

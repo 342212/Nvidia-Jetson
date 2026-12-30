@@ -280,3 +280,46 @@ See [regeneration instructions](../documentation/C03B_REGENERATION.md).
 C03-B VERIFIED for mathematics only. No production changes, native J3
 model, electrical connections, physical tests or authorization to build.
 Stop here. No subsequent task assigned.
+
+## 2026-12-29 · C03-C · EXTRA HIGH · VERIFIED for private inspection
+
+Recovered work at 8561424 without altering the owner's merge. Preserved
+the original private runs and confirmed all four hashes. Completed GUI
+reload, DRC, mask polygon analysis, 30 negative controls, ten drawings
+and ZIP replay. All 203 regression tests passed. KiCad 10.0.9 on Linux
+opened the extracted project. Windows and hardware were not tested.
+
+See [recovery](C03C_RECOVERY.md) and [results](../validation/C03C_geometry_summary.json).
+The last verified delivery pipeline commit is c90792a. The final acceptance
+commit is identified by the subject `docs(C03-C): finalize native connector footprint inspection`.
+Production unchanged. No C03-D execution, manufacturing or procurement.
+
+## 2026-12-30 · C03-D · EXTRA HIGH · VERIFIED for private inspection
+
+Resumed checkpoint 6c8559b on work. Preserved GUI and DRC evidence
+at 03e0da8, reconciled routed copper and native plots at 3d5caca,
+and verified contacts and controls at 384e778. All were verified
+against origin/work. See [recovery](C03D_RECOVERY.md) and the
+[final review](../engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md).
+The final acceptance commit is titled
+`docs(C03-D): finalize restricted footprint audit and mechanical handoff`.
+
+699 matches, 18/18 mutations detected and 203/203 tests passed.
+Private PDF and per-site data remain outside Git. Retained the two
+DRC findings. No correction to the canonical delivery. No production
+changes or physical tests. Gate 9 held. No C04 execution or further
+task assigned.
+
+## 2026-12-30 · C03-D recheck · EXTRA HIGH · VERIFIED
+
+The same assignment was submitted again. Verified the existing fourth
+checkpoint e07a004 against origin/work and checked all 69 input hashes.
+Replayed C03-D against a fresh private extraction. Preserved the original
+Linux GUI observations and compared the saved copy and new plots. The
+native clearance proof matched 243,951 squared distances and 1,222
+directed nearest neighbors. All 18 mutations and four additional ledger
+controls were detected. The indexed copper calculation reproduced all
+699 classifications. The 203 regression tests and production guards
+passed. See [recovery](C03D_RECOVERY.md) for both verification methods.
+No new blocker or change to restricted acceptance. No physical testing,
+integration, C04 start or release. Await a separate assignment.

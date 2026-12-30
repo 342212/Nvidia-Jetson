@@ -1,0 +1,33 @@
+case,mutation,semantic_check,result,native_load
+valid1,positive control,all,accepted,see readback
+valid2,positive control,all,accepted,see readback
+01,missing,library geometry,detected,loaded
+02,duplicate,duplicate ID,detected,loaded
+03,occupied void,library geometry,detected,loaded
+04,swapped IDs,library geometry,detected,loaded
+05,mirror X,library geometry,detected,loaded
+06,mirror Y,library geometry,detected,loaded
+07,rotate 180,library geometry,detected,loaded
+08,origin,placement,detected,loaded
+09,recenter on centroid,library geometry,detected,loaded
+10,pitch,library geometry,detected,loaded
+11,stagger,library geometry,detected,loaded
+12,copper,library geometry,detected,loaded
+13,mask,library geometry,detected,loaded
+14,swap mask membership,library geometry,detected,loaded
+15,paste ratio,size or paste ratio,detected,loaded
+16,paste absolute,library geometry,detected,loaded
+17,through hole,technology,detected,loaded
+18,net,electrical net,detected,loaded
+19,zone,board feature,detected,loaded
+20,trace,board feature,detected,loaded
+21,via,board feature,detected,loaded
+22,reserved removed,library geometry,detected,loaded
+23,wrong side,identity or side,detected,loaded
+24,global library substitution,project registration,detected,N/A
+25,embedded drift,board geometry,detected,loaded
+26,production path,No repository output,detected,N/A
+27,missing warning,warning,detected,loaded
+28,mechanical feature,extra feature,detected,loaded
+29,stale flash ledger,stale evidence,detected,N/A
+30,modified manifest,manifest,detected,N/A

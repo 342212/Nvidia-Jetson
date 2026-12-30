@@ -32,3 +32,55 @@
    delivery. Native flash CSV hash
    7ee07a7ccf0951aa331beb2593b0c32f664fe0b30f7498c54ba292a49cafc3e3.
    Next finish GUI on the disposable gui test/ copy, DRC and controls.
+
+4. Resumed work at verified 8561424bba9bdde6ec740f64f690113062b5db53.
+   Fetched both branches. origin/main 39479f9 contains this checkpoint,
+   five commits ahead with an identical tree. Continue only on work.
+   No tracked or untracked changes pending. Backed up both canonical
+   runs, stress fixtures, GUI copies, logs and launch settings under
+   /workspace/c03c/resume/snapshot.tgz (SHA-256
+   07eecb7bc1488c7a5568001801f0499691c5017e87e1ebd0d13dc03bfb81e6cd).
+   All four recorded hashes confirmed. The recovered GUI save has
+   different library UUIDs only. Board unchanged. Independent replay
+   of that copy matched all 699 contacts. Prior screenshots were visible
+   in-session only. Retained DRC JSON and SVG/PDF exports. Preserved
+   the working start5 environment in the regeneration guide. Next reopen
+   a disposable copy, verify effective overrides and record GUI evidence,
+   then finish controls, drawings and archive validation.
+
+5. Recovery pushed and verified at cedd0685165d841712c56204aa21fe384092e4d9.
+   Checkpoint 4A closed and reopened the GUI, traced plugin loads, inspected
+   A3 overrides and the library and verified the rotate/undo save. Only
+   UUIDs changed. Seven private PNGs in resume/delivery under evidence/gui.
+   Reload and new plots identical in geometry. Next classify DRC, quantify
+   polygon populations and run mutation controls on disposable fixtures.
+
+6. Verified 4A at 9138780206bbe8ac945aeb2e3d8704e3633b3819.
+   4B checked both stress runs including polygon coverage. The final
+   DRC preserves invalid_outline and missing_courtyard. Four distinct
+   raw reports retained. Two controls accepted and 30 mutations detected.
+   Fixture 03 initially also lacked a UUID. With an independent UUID
+   the extra site alone fails geometry validation. Native parser loaded
+   all 26 applicable mutated files. Next build the ten private sheets
+   and portable ZIP from the preserved run1 staging copy.
+
+7. Verified 4B at ff40356e62a40d932466b1eabb8b1e45f7fc6bb0.
+   Checkpoint 5A produced ten vector sheets. Both builds agree on all
+   SVG and PNG sheets. The private downloads directory under
+   /workspace/c03c/resume contains the editable ZIP, MOD, PDF, overview,
+   drawings and evidence archives plus SHA256SUMS. ZIP SHA-256
+   3c4aa33b0106eddb83db484677499c6eda099c7c31934a661e8f3116d0cccd0d.
+   Verified all 55 listed files after fresh extraction. Opened an
+   extracted copy via Project Manager and PCB Editor. Replayed readback,
+   native plots and DRC on another copy. Finish regression, containment
+   checks, engineering review and project tracking.
+
+8. Verified 5A at c90792ada0ee2f63fd55f8717add83e86770601a.
+   Final 5B acceptance covers software inspection only. 203 tests passed.
+   Both symbol archives, production hardware, manufacturing, the global
+   footprint table and C03-B contract remain unchanged. No missing input
+   for C03-C. Retrieve the final SHA with
+   `git log -1 --format=%H --grep='^docs(C03-C): finalize native connector footprint inspection$'`
+   and compare with the work remote. Private push receipts are in
+   /workspace/c03c/pushes. The owner controls merging.
+   No remaining C03-C operation. Preserve the downloads. Stop before C03-D.

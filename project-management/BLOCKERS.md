@@ -185,3 +185,24 @@ image is unavailable. Paste comparisons use Allegro and Valor. Preserve
 the [Gate 9 restrictions](../validation/C03B_remaining_blockers.csv).
 A separate assignment is needed for C03-C. Keep native work, connection,
 manufacturing and procurement on hold.
+
+## C03-C · Inspection complete, production held
+
+No open blocker for the isolated inspection. The GUI plugin mismatch
+was resolved in a local session. Windows 11 remains untested. Preserve
+[all inherited holds and courtyard requirements](../validation/C03C_remaining_blockers.csv).
+Absence of Edge.Cuts is intentional. C03-D requires a separate assignment.
+
+## C03-D · Holds after restricted acceptance
+
+No blocker to completing the inspection. Keep production Gate 9 held.
+STEP registration requires the exact module assembly, mating suffix
+resolution, both supplier models and verified seated datums. The C8
+support screen exceeds the recommended upper bound by 0.38 mm. See
+the [mechanical contract](../engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md).
+The [artwork review](../engineering/reviews/C03-D_MANUFACTURING_LIMITATIONS.md)
+leaves routing, NSMD exposure, smaller mask process margins, via
+construction and stencil qualification open. Original NVIDIA paste
+Gerber unavailable. Both fixture DRC findings remain unsuppressed.
+All 279 restrictions and 55 quarantines persist. No physical testing
+or independent human review.

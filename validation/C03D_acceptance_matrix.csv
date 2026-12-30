@@ -1,0 +1,13 @@
+id,scope,result,evidence,restriction
+A,Physical contact inventory,PASS,C03D_independent_geometry.json,699 occupied and 16 void positions on the reference
+B,Symbol identifier correspondence,PASS,C03D_contact_correspondence.csv,All IDs and locations match. Connection remains denied.
+C,Physical orientation,PASS,C03-D_ORIENTATION_PROOF.md,Unique front orientation at the A05 J3 pivot
+D,Coordinate accuracy,PASS,C03D_independent_geometry.json,Zero discrepancies at stated source precision
+E,Copper lands,PASS,C03D_layer_comparison.csv,Isolated lands only. Routed NSMD behavior needs process review.
+F,Mask aperture membership,PASS,C03D_layer_comparison.csv,Exact nominal sets with zero minimum web. No process margin granted.
+G,Paste aperture accuracy,PASS_WITH_RESTRICTIONS,C03-D_MANUFACTURING_LIMITATIONS.md,Allegro and ODB++ match native plots. Original paste Gerber unavailable.
+H,Native portability,PASS_WITH_RESTRICTIONS,C03-D_GUI_AND_DRC.md,Debian 13 with KiCad 10.0.9 only
+I,Restricted engineering footprint acceptance,PASS_WITH_RESTRICTIONS,C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md,Private reference inspection only. Keep both DRC findings visible.
+J,Reference STEP registration readiness,INSUFFICIENT_EVIDENCE,C04_MECHANICAL_INTERFACE_CONTRACT.md,Carrier XY proven. Exact models and installed datums outstanding.
+K,Production footprint qualification,INSUFFICIENT_EVIDENCE,C04_MECHANICAL_INTERFACE_CONTRACT.md,Gate 9 held pending mate fit process and human review
+L,Manufacturing readiness,INSUFFICIENT_EVIDENCE,C03-D_MANUFACTURING_LIMITATIONS.md,No production release or physical validation

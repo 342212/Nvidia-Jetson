@@ -1,0 +1,35 @@
+fixture,layer,form,count,diameter_nm,comparison
+delivered,Cu,circles,699,500000,exact by site
+delivered,Mask,circles,243,550000,exact by site
+delivered,Mask,circles,456,600000,exact by site
+delivered,Paste,circles,699,500000,exact by site
+saved,Cu,circles,699,500000,exact by site
+saved,Mask,circles,243,550000,exact by site
+saved,Mask,circles,456,600000,exact by site
+saved,Paste,circles,699,500000,exact by site
+inherited,Cu,circles,699,500000,exact by site
+inherited,Mask,circles,243,550000,exact by site
+inherited,Mask,circles,456,600000,exact by site
+inherited,Paste,circles,699,500000,exact by site
+no_distance,Cu,circles,699,500000,exact by site
+no_distance,Mask,circles,243,550000,exact by site
+no_distance,Mask,circles,456,600000,exact by site
+no_distance,Paste,circles,699,460000,expected change
+no_ratio,Cu,circles,699,500000,exact by site
+no_ratio,Mask,circles,243,550000,exact by site
+no_ratio,Mask,circles,456,600000,exact by site
+no_ratio,Paste,circles,699,540000,expected change
+no_mask,Cu,circles,699,500000,exact by site
+no_mask,Mask,circles,699,660000,expected change
+no_mask,Paste,circles,699,500000,exact by site
+web100,Cu,circles,699,500000,exact by site
+web100,Mask,regions,699,varies,changed contours
+web100,Paste,circles,699,500000,exact by site
+web350,Cu,circles,699,500000,exact by site
+web350,Mask,regions,699,varies,changed contours
+web350,Paste,circles,699,500000,exact by site
+A05_Cu,Cu,land flashes,699,500000,exact by site
+A05_Cu,Cu,concentric via flashes,292,250000,Allegro TOP via class only
+A05_mask,Mask,circular regions,243,550000,exact by site
+A05_mask,Mask,circular regions,456,600000,exact by site
+A05_Allegro_ODB,Paste,circles,699,500000,original paste Gerber unavailable

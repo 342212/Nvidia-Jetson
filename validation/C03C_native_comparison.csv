@@ -1,0 +1,6 @@
+count,extra,max_radial_nm,max_x_nm,max_y_nm,missing,rms_nm,source,wrong_site
+699,0,0.0,0,0,0,0.0,library,0
+699,0,0.0,0,0,0,0.0,board,0
+699,0,0.0,0,0,0,0.0,library_reload,0
+699,0,0.0,0,0,0,0.0,board_reload,0
+699,0,0.0,0,0,0,0.0,native_plot,0
