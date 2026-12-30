@@ -1,0 +1,20 @@
+{
+  "swap opposite symmetric site IDs": "location",
+  "exchange mask assignments": "aperture",
+  "translate whole array by one nm": "location",
+  "reflect a second time": "location",
+  "rotate board instance only": "instance",
+  "omit paste distance at one site": "pad fields",
+  "omit paste ratio at one site": "pad fields",
+  "activate minimum mask web": "board settings",
+  "exchange reserved and supply IDs": "location",
+  "displace single center by one nm": "location",
+  "alter one plotted mask diameter": "plot diameter",
+  "shift asymmetric landmark": "orientation",
+  "substitute embedded library ID": "library link",
+  "exchange differential polarities": "symbol names",
+  "remove quarantine flag": "policy",
+  "exchange reserved connection rules": "policy",
+  "exchange contact rows keeping columns": "location",
+  "omit courtyard warning policy": "project severity"
+}

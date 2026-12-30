@@ -1,0 +1,12 @@
+overlapping_group,expected,matched,discrepancies,connection
+IDs,699,699,0,DENIED
+returns,245,245,0,DENIED
+HV,39,39,0,DENIED
+MV,10,10,0,DENIED
+special unit,5,5,0,DENIED
+reserved,38,38,0,DENIED
+legacy,6,6,0,DENIED
+restricted,279,279,0,DENIED
+quarantined,55,55,0,DENIED
+pair endpoints,186,186,0,DENIED
+named checks,9,9,0,DENIED

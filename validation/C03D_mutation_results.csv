@@ -1,0 +1,19 @@
+id,mutation,expected,actual,verdict
+1,swap opposite symmetric site IDs,location,location,DETECTED
+2,exchange mask assignments,aperture,aperture,DETECTED
+3,translate whole array by one nm,location,location,DETECTED
+4,reflect a second time,location,location,DETECTED
+5,rotate board instance only,instance,instance,DETECTED
+6,omit paste distance at one site,pad fields,pad fields,DETECTED
+7,omit paste ratio at one site,pad fields,pad fields,DETECTED
+8,activate minimum mask web,board settings,board settings,DETECTED
+9,exchange reserved and supply IDs,location,location,DETECTED
+10,displace single center by one nm,location,location,DETECTED
+11,alter one plotted mask diameter,plot diameter,plot diameter,DETECTED
+12,shift asymmetric landmark,orientation,orientation,DETECTED
+13,substitute embedded library ID,library link,library link,DETECTED
+14,exchange differential polarities,symbol names,symbol names,DETECTED
+15,remove quarantine flag,policy,policy,DETECTED
+16,exchange reserved connection rules,policy,policy,DETECTED
+17,exchange contact rows keeping columns,location,location,DETECTED
+18,omit courtyard warning policy,project severity,project severity,DETECTED

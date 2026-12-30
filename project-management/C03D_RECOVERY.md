@@ -34,3 +34,12 @@
    experiments/web*.csv and drc.json in /workspace/c03d. The nominal
    footprint requires no change. Next compare symbol policy by contact,
    freeze targeted controls and assess integration restrictions.
+
+4. Verified checkpoint 2 at 3d5cacae1b46f0a65f4a0812dc75214845a3f145.
+   Checkpoint 3 used the frozen C02-C.1 manifest, actual native symbol,
+   hashed registry and policy databases and both C03-C files. The private
+   contacts/ directory has 699 individual results, all 93 pair locations
+   and control results. Git retains only group totals. Eighteen outcomes
+   frozen before testing in expectations.json, all detected as expected.
+   No canonical correction required. Next prepare the private audit PDF,
+   run the full regression and finalize the C04 handoff without integration.
