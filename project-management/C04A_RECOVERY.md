@@ -9,3 +9,10 @@
    Exact installed mate and supplier models missing. Next solve XY,
    retain symbolic Z, then screen the stack and build private views.
    Keep Gate 9 on HOLD. Verified push receipts in pushes outside Git.
+
+2. Verified c28dc53238669fded3e07a7fff1b9f7001603658. Run
+   solve_rigid_registration.py with inspection.json, the original
+   ValorODB ZIP (/workspace/a2/O.zip) and the private frame JSON path.
+   The four holes fit nominally. Held-out notch residual −0.005 mm Y.
+   See [frames](../engineering/reviews/C04-A_COORDINATE_REGISTRATION.md).
+   Next screen vertical stack and open mechanical evidence.
