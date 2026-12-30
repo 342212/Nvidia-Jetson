@@ -1,6 +1,6 @@
 # Next execution
 
-Stop after C03-D. No further assignment is active. The
+Stop after the C03-D recheck. No further assignment is active. The
 [mechanical handoff](../engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md)
 records future prerequisites only. No C04 registration, integration
 or production work is authorized. Preserve all private originals,

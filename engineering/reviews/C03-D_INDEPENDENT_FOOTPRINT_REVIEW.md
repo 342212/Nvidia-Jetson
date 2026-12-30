@@ -53,6 +53,25 @@ validate a common upstream error or establish as-built fit.
 | Mask web | 0.300 | 301 |
 | Paste gap | 0.400 | 611 |
 
+### Exact clearance replay
+
+The [native check](../../scripts/verification/c03d/clearance.py) reads
+the packaged library and board through KiCad 10.0.9 and compares effective
+diameters and positions with the independently extracted A05 site table.
+For centers separated by squared distance S and diameters a and b, a
+nonnegative gap g is a lower bound exactly when `4S ≥ (2g + a + b)²`.
+Use zero diameters for center distance. All terms use integer nanometers
+or their squares. The rounded distances in the CSV play no role.
+
+Every pair met all four bounds. Equality reproduced the complete sets
+of tied pairs above. All 1,222 directed nearest-neighbor records match,
+including ties. Four additional checks on disposable result tables
+rejected a squared distance off by 1 nm², a self pair, a missing minimum
+and an omitted nearest neighbor. These check the records separately
+from the 18 native, artwork and policy mutations.
+
+### Contact policy
+
 The [interface contract](../architecture/connector/C03D_SYMBOL_FOOTPRINT_INTERFACE.md)
 covers all 699 unique pin-to-pad matches including 245 direct returns,
 39 HV and 10 MV sites, 93 differential pairs and all nine named checks.

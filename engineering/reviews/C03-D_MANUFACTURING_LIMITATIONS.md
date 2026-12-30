@@ -58,6 +58,17 @@ projection before drilling, etch or fill. Gerbonara and Shapely were
 also used in C03-B. The new implementation independently joins the
 raw artwork to labeled positions but shares those parsing libraries.
 
+The replay indexed copper features by their bounds and clipped them to
+a box around each opening before taking the union. The box extends one
+maximum opening diameter from the center in each direction. It contains
+the entire disk, so copper outside cannot affect the measured boundary
+or area. This retains crossing traces and fills even when their origins
+are outside the box. All 699 edge classifications agreed with the saved
+whole-region calculation. At 192 segments per quadrant the maximum
+absolute site area difference was below 10⁻¹⁵ mm². This quantifies
+floating-point variation between the two calculations at the same
+polygon resolution. The larger tessellation effect above still applies.
+
 | Copper covering mask edge | Ø0.550 | Ø0.600 | Total | With centered TOP via |
 | --- | ---: | ---: | ---: | ---: |
 | Full | 235 | 0 | 235 | 130 |

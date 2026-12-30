@@ -82,5 +82,31 @@ name. Run artwork.py with third argument nvidia and then experiments,
 followed by reconcile.py. Give interface.py a new private third path
 for its contact records. Keep original records immutable.
 
+## Recheck of the same C03-D assignment
+
+Verified the fourth checkpoint at `e07a004099dd506ce6d6a8d073a69e65ca56148d`
+on origin/work before replay. The assignments match byte for byte.
+The private replay lives under /workspace/c03d/recheck-PMu3NurD.
+Use per_site.log for the completed indexed copper calculation. The
+redundant whole-region replay was stopped after comparison against the
+preserved original edge.csv. Physical records, contacts, layer comparisons
+and via classifications reproduce exactly. The DRC report differs only
+in its timestamp and transient PCB object UUID.
+
+After physical.py, run this command from the repository with the activated
+KiCad environment, setting AUDIT to the replay root containing original/
+and physical/.
+
+```sh
+PYTHONPATH=/workspace/kicad10/usr/lib/python3/dist-packages \
+  /usr/bin/python3 scripts/verification/c03d/clearance.py "$AUDIT"
+```
+
+See ledger-controls.log for exact minima and four rejection cases.
+The frozen ledger-expectations.json and check_ledgers.py are private.
+See final-suite.log for regression evidence. Retain the original audit
+PDF, canonical ZIPs, footprint and GUI inspection. The latest receipt
+in pushes identifies the replay commit.
+
 No C03-D work remains. Gate 9 stays held. Await a separate assignment.
 Do not start C04 or modify production hardware.

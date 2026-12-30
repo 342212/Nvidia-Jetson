@@ -75,11 +75,19 @@ def copper(objects, ref, q):
         if window.intersects(poly):
             check(o.polarity_dark, "clear feature")
             polygons.append(poly.intersection(window))
-    union = sh.union_all(polygons)
-    sh.prepare(union)
+    # Clip before union. Every mask disk lies strictly inside its query box,
+    # so this leaves both its boundary classification and exposed area intact.
+    # Index whole polygon bounds to retain crossing traces and enclosing fills.
+    tree = sh.STRtree(sh.get_parts(polygons))
+    span = max(site[3] for site in ref.values()) / 1e6
     result = {}
     for (x, y), k in board_xy(ref).items():
-        disk = sh.Point(x / 1e6, y / 1e6).buffer(ref[k][3] / 2e6, quad_segs=q)
+        cx, cy = x / 1e6, y / 1e6
+        disk = sh.Point(cx, cy).buffer(ref[k][3] / 2e6, quad_segs=q)
+        check(window.contains_properly(disk), "mask outside copper analysis window")
+        box = sh.box(cx - span, cy - span, cx + span, cy + span)
+        local = tree.geometries.take(tree.query(box))
+        union = sh.union_all(sh.intersection(local, box))
         edge = disk.boundary
         label = (
             "full"

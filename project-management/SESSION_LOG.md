@@ -309,3 +309,17 @@ Private PDF and per-site data remain outside Git. Retained the two
 DRC findings. No correction to the canonical delivery. No production
 changes or physical tests. Gate 9 held. No C04 execution or further
 task assigned.
+
+## 2026-12-30 · C03-D recheck · EXTRA HIGH · VERIFIED
+
+The same assignment was submitted again. Verified the existing fourth
+checkpoint e07a004 against origin/work and checked all 69 input hashes.
+Replayed C03-D against a fresh private extraction. Preserved the original
+Linux GUI observations and compared the saved copy and new plots. The
+native clearance proof matched 243,951 squared distances and 1,222
+directed nearest neighbors. All 18 mutations and four additional ledger
+controls were detected. The indexed copper calculation reproduced all
+699 classifications. The 203 regression tests and production guards
+passed. See [recovery](C03D_RECOVERY.md) for both verification methods.
+No new blocker or change to restricted acceptance. No physical testing,
+integration, C04 start or release. Await a separate assignment.

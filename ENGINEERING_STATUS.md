@@ -171,4 +171,7 @@ checked with KiCad 10.0.9. Both DRC findings retained. No C03-C
 correction, physical test or independent human sign-off. See the
 [acceptance matrix](validation/C03D_acceptance_matrix.csv) and
 [handoff](engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md).
+An independent KiCad readback confirmed every clearance tie in integer
+units. All 699 routed copper classifications reproduced. The replay
+passed 203 tests and four additional measurement integrity checks.
 Gate 9 remains held. C04 has not started. No active assignment.
