@@ -23,3 +23,21 @@
    [open constraints](../validation/C04A_remaining_evidence.csv)
    keep seating unresolved. Next generate the FreeCAD scene, nine
    views, offline viewer and numerical tests.
+
+4A. Verified 70f85a7221f0e1a6b9b744cbf8b0a443740788b4 on work.
+    Recovered 1,364 files inventoried in /workspace/c04ar-snapshot/input.sha
+    (SHA-256 4d384d6cad089d5762c2cc1978434a35a16bb3422a78ba4dfc984631d2e53c45).
+    Separate recovery copy of out/ and the tooling retained. Last initial
+    capture was Lands, after seven other views. Reopening records covered
+    four values without individual save tests. Retained unmodified out/
+    and generated an organized copy in /workspace/c04a/delivery with
+    finish_assembly.py. Native checks now cover all five cases including
+    save, reopen and edit. check_native.py takes FCStd, model.stp, C03-D
+    qualified/physical/reference.csv and a fresh test directory.
+    Native_preview.py (lowercase filename) replaced the blank headless
+    thumbnail only. Final CAD SHA-256
+    36ee386b564630872e887db32c432830e608106213330403bade51555a5900d5.
+    See 4A.sha. Resolve this commit via the subject below and pushes.
+    Next finish viewer presets, offline testing, annotation and sections
+    from mesh.json, pads.json and sections.json, then independent tests.
+    Subject `feat(C04-A): recover and qualify the editable FreeCAD assembly`.
