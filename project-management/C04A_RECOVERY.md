@@ -57,3 +57,14 @@
     Chromium blocks local file navigation. Next verify matrices, GLB,
     negative controls and repository regression, then package.
     Subject `feat(C04-A): deliver dimensioned sections and offline viewer tooling`.
+
+4C. Verified 092ba2d1a68eac4bf97dbd5539996d4266db7b05. Independent
+    validate_registration.py takes /workspace/c04a, its delivery folder
+    and the controlled C03-D reference.csv. Checked 54 matrix cases,
+    frame direction, notch residual, GLB indices and meter conversion.
+    See numerical-validation.json SHA-256
+    644db5ec5be8592b05427f1a3e422471f527f7705507417969f14f4ed467051f
+    and 4C.sha. Native copies caught a shifted projection and missing
+    topology. The suite passed 203 baseline and 24 new tests. Next
+    package, extract to a path with spaces and test the extracted files.
+    Subject `test(C04-A): independently check transforms and negative controls`.
