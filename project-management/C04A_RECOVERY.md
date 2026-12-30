@@ -1,0 +1,11 @@
+# C04-A · Registration recovery on work
+
+1. Started at verified 718b45e96993423d2a4f26c0d0cdd9f5b94e77d5.
+   Private workspace /workspace/c04a, output out/, 21 source records
+   in out/sources.json. Original /workspace/c03a/model.stp matches the
+   uploaded SKU0 member. Run scripts/mechanical/inspect_module_step.py
+   with a FreeCAD-enabled Python, STEP path and private JSON destination.
+   Completed out/inspection.json. See [feature review](../engineering/reviews/C04-A_STEP_INSPECTION.md).
+   Exact installed mate and supplier models missing. Next solve XY,
+   retain symbolic Z, then screen the stack and build private views.
+   Keep Gate 9 on HOLD. Verified push receipts in pushes outside Git.
