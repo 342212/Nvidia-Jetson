@@ -34,7 +34,7 @@
     finish_assembly.py. Native checks now cover all five cases including
     save, reopen and edit. check_native.py takes FCStd, model.stp, C03-D
     qualified/physical/reference.csv and a fresh test directory.
-    Native_preview.py (lowercase filename) replaced the blank headless
+    native_preview.py replaced the blank headless
     thumbnail only. Final CAD SHA-256
     36ee386b564630872e887db32c432830e608106213330403bade51555a5900d5.
     See 4A.sha. Resolve this commit via the subject below and pushes.
@@ -78,3 +78,16 @@
     reproduced browser.json. Follow [reproduction](../documentation/C04A_REPRODUCTION.md)
     with new output directories. Next record final acceptance and holds.
     Subject `docs(C04-A): package and verify portable mechanical inspection`.
+
+5B. Verified a75289f748408789086ebd56b35c207e8db54c6f. Final
+    [qualification](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md)
+    and [matrix](../validation/C04A_acceptance_matrix.csv) complete.
+    SHA-256 of delivery/SHA256SUMS is
+    8339f2680d9399cd40c924f392881a3ce98d1379268e827fa8868a0ec3fe6ccb.
+    Verify it before running sha256sum -c SHA256SUMS in the extracted
+    directory. Use git log -1 --format=%H -- project-management/C04A_RECOVERY.md
+    to identify the closing commit titled
+    `docs(C04-A): record final preliminary registration qualification`.
+    The private /workspace/c04a/pushes contains the remote receipts.
+    No C04-A operations remain. Keep the uncertainty register open and
+    Gate 9 held. Await a new assignment. No C04-B work.

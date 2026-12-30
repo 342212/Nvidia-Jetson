@@ -140,3 +140,14 @@ opening perimeters on A05. Copying these features into the library
 would conflate layout and land geometry. Recheck effective mask, paste
 and exposed copper by contact on any future routed output. This review
 sets no production design rule and changes no electrical interface.
+
+## C04-A · Registration conventions for private inspection
+
+Adopt A = B at MEC17 for the preliminary study. Reserve M for the
+original NVIDIA STEP and F for the right-handed footprint frame.
+Keep the four-axis reference fit. The held-out notch difference
+remains visible in the [registration record](engineering/reviews/C04-A_COORDINATE_REGISTRATION.md).
+Keep d variable and roll and pitch conditional on parallel planes.
+Use a proxy frame only for the absent carrier mate. No hardware choice
+or production interface changed. Revalidate every frame, terminal and
+support chain when the commercial assembly evidence arrives.

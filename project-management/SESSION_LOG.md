@@ -323,3 +323,19 @@ controls were detected. The indexed copper calculation reproduced all
 passed. See [recovery](C03D_RECOVERY.md) for both verification methods.
 No new blocker or change to restricted acceptance. No physical testing,
 integration, C04 start or release. Await a separate assignment.
+
+## 2026-12-30 · C04-A and recovery · EXTRA HIGH
+
+Verified baseline 718b45e on work. Completed STEP inspection c28dc53,
+registration 054d082 and support screening 70f85a7. Recovered the
+unfinished scene and tooling. Preserved all original inputs. Qualified
+the grouped native scene 1fe759a, sections and viewer 092ba2d, independent
+controls 9c0640c and archive replay a75289f. Every checkpoint was pushed
+and compared to the remote. The [recovery log](C04A_RECOVERY.md)
+identifies private locations and the closing commit.
+
+All 227 tests passed. No physical fit or thermal tests. See the
+[qualification](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md)
+and [matrix](../validation/C04A_acceptance_matrix.csv). No production
+files or existing electrical restrictions changed. C04-A complete for
+the approved analysis. Stop before C04-B.

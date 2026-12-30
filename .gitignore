@@ -184,6 +184,4 @@ ORION-X64-C03-D-Audit.pdf
 !/validation/C04A_datum_coverage.csv
 !/validation/C04A_remaining_evidence.csv
 ORION-X64-C04A-*
-*.FCStd
-*.FCStd1
-*.glb
+!/validation/C04A_acceptance_matrix.csv

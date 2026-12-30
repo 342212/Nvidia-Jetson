@@ -206,3 +206,12 @@ construction and stencil qualification open. Original NVIDIA paste
 Gerber unavailable. Both fixture DRC findings remain unsuppressed.
 All 279 restrictions and 55 quarantines persist. No physical testing
 or independent human review.
+
+## C04-A · Mechanical fit remains unqualified
+
+The [remaining evidence](../validation/C04A_remaining_evidence.csv)
+covers the production assembly and FAB, exact mate, -0002 disposition,
+supplier models, seating, engagement and travel, support stack, fasteners,
+coplanarity, heat and load, clearance and motion. Upper support excess
+is 0.38 mm. Nominal reference inspection is complete. Production Gate 9
+remains held. No manufacturing, purchase or integration approval.

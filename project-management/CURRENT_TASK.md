@@ -1,5 +1,14 @@
 # Current task
 
+**C04-A · Preliminary coordinate registration · EXTRA HIGH · VERIFIED**
+
+The [reference qualification](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md)
+and [recovery record](C04A_RECOVERY.md) supersede the C03-D handoff.
+Only preliminary private inspection is verified. No approved seating
+or production integration. Gate 9 held. No active assignment.
+
+## Previous C03-D handoff
+
 **C03-D · Independent native footprint qualification · EXTRA HIGH · VERIFIED**
 
 Completed the computational and Linux GUI audit of the private J3
