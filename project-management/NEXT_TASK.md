@@ -1,12 +1,19 @@
 # Next execution
 
-Stop after the C03-D recheck. No further assignment is active. The
-[mechanical handoff](../engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md)
-records future prerequisites only. No C04 registration, integration
-or production work is authorized. Preserve all private originals,
-[calculation records](C03D_RECOVERY.md) and the C02-C.1 symbol.
-Continue to enforce all [contact restrictions](../engineering/architecture/connector/C03D_SYMBOL_FOOTPRINT_INTERFACE.md).
-Gate 9 remains held. See [remaining constraints](../validation/C03C_remaining_blockers.csv).
+Stop after C04-B1. C04-B2 has not started and requires a new assignment.
+Read the [mounting correction](../engineering/reviews/C04-B1_MOUNTING_INTERFACE.md),
+[acceptance decisions](../validation/C04B1_acceptance_matrix.csv) and
+[supplier requests](../validation/C04B1_remaining_evidence.csv) before
+any future integration. Preserve the private packages and Gate 9 HOLD.
+
+## Previous C04-A handoff
+
+Stop after C04-A. No next assignment is active. Before any separately
+authorized C04-B integration, review the [13 evidence items](../validation/C04A_remaining_evidence.csv)
+and the [mechanical decision](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md).
+Preserve the private package, [C04-A recovery](C04A_RECOVERY.md) and
+[C03-D records](C03D_RECOVERY.md). Keep all [connector restrictions](../engineering/architecture/connector/C03D_SYMBOL_FOOTPRINT_INTERFACE.md) in
+force. Gate 9 remains on HOLD.
 
 For qualification obtain the controlled module assembly and installed
 connector crosswalk, Molex 2028280001 PS 000, -0002 disposition, supplier

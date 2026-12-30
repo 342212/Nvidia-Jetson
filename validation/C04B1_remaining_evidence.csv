@@ -1,0 +1,11 @@
+id,issuer,required_document_or_section,decision_needed,disposition
+1,NVIDIA,Commercial Jetson AGX Orin 64GB assembly and FAB controlled BOM or AML and matching STEP or signed SKU0 equivalence,Installed module MPN and applicability of 080-1502-000_4 and 080-1489-000,HOLD
+2,NVIDIA and Molex,Disposition and applicable sales drawing for A05 annotation 203456-0002 vs 203456-0003 and conditional 204843-0001,Actual mating pair and revision,HOLD
+3,Molex,2028280001 PS 000 product specification applicable revision and mating limits supplement,Axial travel wipe force retention compression overtravel and actual tolerance definition,HOLD
+4,Molex,Revision-matched 3D models and terminal datum drawings for both actual halves,Installed seating planes numbered contacts J3-to-notch origin and insertion sweep,HOLD
+5,Molex and assembler,Post-reflow seating and coplanarity specifications for both halves,Separate ball collapse from guaranteed installed limits,HOLD
+6,NVIDIA,P3737 A05 released 606 fabrication drawing and NC hole table with MEC25 variant or ECO disposition,Reconcile simultaneous PTH and NTH instructions,HOLD
+7,NVIDIA,155-1132-000 and 155-1235-000 controlled sections and released MEC14-17 population record,Confirm support thread board anchor upper screw and hardware applicability,HOLD
+8,NVIDIA,Commercial mounting sections and GD&T supplement to DS-10662-001 §7.3 and DG-10653-001 §§3.2-3.4,Support face and joint limits assembly datum hole profiles tilt engagement torque preload and tool access,HOLD
+9,NVIDIA and thermal supplier,Production TTP cooler and TIM interface drawings and load limits supplementing TDG-10943-001 §3.2.1,Loaded compression thermal expansion surface and support reactions,HOLD
+10,Mechanical integrator,Controlled carrier and fixture load-deflection evidence and populated mechanical assembly,Corner support board bow insulation sweep and worst-case interference,HOLD

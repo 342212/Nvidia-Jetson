@@ -1,0 +1,8 @@
+id,severity,finding,consequence,evidence,correction,regression,remaining_risk
+B1-01,HIGH,C04-A plated-hole account omits MEC25 concurrence,Wrong bore or attachment could be copied,A05 NC 1-10 T10 and T22 plus Allegro and ODB++,Mounting correction v1 supersedes finished-hole inference,test_coincident_drills and private drills.py,Released fabrication disposition unknown
+B1-02,HIGH,Example support demand exceeds recommendation,Possible incomplete mating,DG Table 3-1 maximum 8.53 mm,Reject fixed adjustment as a guarantee,test_corners and support conditions,Actual installed travel and compliance unbounded
+B1-03,HIGH,Simplified solids overlap,Invalid clash or mass conclusions,13 positive common volumes plus four strict interior pairs,Restrict STEP to reference use,clearance.py and witness.py,Physical contact and interference unresolved
+B1-04,HIGH,Null or empty common can conceal intersection,False clearance at internal threaded representations,Three null and one zero despite inside witnesses,Record uncertain volumes and require independent inclusion checks,retry.py and witness.py,Four volumes unsupported
+B1-05,MEDIUM,Withheld S differs from J3,Unproven datum transfer,DS Fig 7-4 vs A05 and recess midpoint,Preserve signed difference,test_false_zero and test_wrong_center,Supplier terminal datum absent
+B1-06,HIGH,Two corner distances above guidance,Board flex during mating,32.238 mm screening distance vs AS A3 pp8-9,Require loaded support evaluation,tolerances.py corner_screen_mm,Real supports and fixture unknown
+B1-07,MEDIUM,Model cover datum differs from DG example nominal,Potential double counting,STEP 4.11 vs DG example 4.00,Keep alternative stack separate,test_count_twice and test_shared,Installed joint height unknown

@@ -1,0 +1,249 @@
+{
+  "task": "C04-B1",
+  "baseline": "628e524889444fc17c212021dfc3b34ebb9ba665",
+  "scope": "P3701 SKU0 simplified x P3737 A05 computational review",
+  "branch": "work",
+  "evidence_commits": [
+    "c6162fa59307483a7d98143dd4cc93f2dae70d21",
+    "5aa1b23f68e8b482a4e63108fa1e31ea2e0b96d7",
+    "26898244d4b75cd51ea61e864280a811100d7006"
+  ],
+  "host": "Debian 13 x86_64",
+  "cad": {
+    "freecad": [
+      "1",
+      "0",
+      "0"
+    ],
+    "occt": "7.8.1",
+    "pcbnew": "10.0.9+1",
+    "python": "3.12.14",
+    "bindings": "KiCad system Python with activated 10.0.9 paths"
+  },
+  "sources": {
+    "verified": 21,
+    "base_payloads": 34,
+    "step_sha256": "eda6573c8bf8d5ee32414e16eee6e923c0a20848174a1fa7307e52e2aaf756ba",
+    "fcstd_sha256": "36ee386b564630872e887db32c432830e608106213330403bade51555a5900d5"
+  },
+  "step": {
+    "raw_edges": 5531,
+    "degenerate_edges": 88,
+    "cadquery_topology": {
+      "Solids": 19,
+      "Shells": 33,
+      "Faces": 2021,
+      "Edges": 5443,
+      "Vertices": 3540
+    },
+    "open_shells": 10,
+    "uses": 21,
+    "occurrence_max_abs": 0.0
+  },
+  "registration": {
+    "cases": 48,
+    "proper_exact": 2,
+    "improper_exact": 2,
+    "rms_mm": 0.0,
+    "max_mm": 0.0,
+    "yaw_deg": 0.0,
+    "translation_xy_mm": [
+      -1.5,
+      4.25
+    ],
+    "d": "unresolved",
+    "S_minus_J3_mm": [
+      0.0,
+      -0.0049999999999954525
+    ],
+    "half_turn_y_mm": -51.125,
+    "frames": 8,
+    "rigid_links": 9,
+    "closures": 480,
+    "max_closure": 1.7763568394002505e-15,
+    "pads": 699,
+    "max_pad_roundtrip_mm": 1.0048591735576161e-14
+  },
+  "native": {
+    "objects": 47,
+    "reopens": 10,
+    "separations_mm": [
+      7.85,
+      8.53,
+      7.923,
+      8.15,
+      7.87,
+      8.314,
+      8,
+      8.53,
+      7.85,
+      8
+    ],
+    "drift_mm": 1.7763568394002505e-15
+  },
+  "conditional_screen_um": {
+    "nominal": 8200,
+    "low": 7870,
+    "high": 8530,
+    "margins": [
+      20,
+      -380
+    ],
+    "required_nominal": [
+      4180,
+      3820
+    ],
+    "exact_spacer": [
+      4050,
+      3950
+    ]
+  },
+  "clearance": {
+    "plane_min_solid_mm": 3.0730083396099994,
+    "d_mm": 7.85,
+    "drill_conflicts": 4,
+    "internal_pairs": 171,
+    "box_candidates": 58,
+    "confirmed_overlap_pairs_minimum": 17,
+    "unsupported_volumes": 4,
+    "boolean_failures": 3,
+    "contradicted_zero": 1
+  },
+  "tests": {
+    "passed": 254,
+    "failed": 0,
+    "skipped": 0,
+    "unavailable": 0,
+    "baseline": 227,
+    "new": 27,
+    "command": "python3 -m unittest discover -s scripts/verification -p 'test_*.py' -v",
+    "results": [
+      {
+        "name": "nominal",
+        "expected": "valid",
+        "observed": "valid"
+      },
+      {
+        "name": "arbitrary intermediate",
+        "expected": "valid",
+        "observed": "valid"
+      },
+      {
+        "name": "low endpoint",
+        "expected": "valid",
+        "observed": "valid"
+      },
+      {
+        "name": "high demand",
+        "expected": "valid",
+        "observed": "valid"
+      },
+      {
+        "name": "half turn",
+        "expected": "rotation",
+        "observed": "rotation"
+      },
+      {
+        "name": "mirror",
+        "expected": "reflection",
+        "observed": "reflection"
+      },
+      {
+        "name": "swapped assignments",
+        "expected": "axes",
+        "observed": "axes"
+      },
+      {
+        "name": "inch",
+        "expected": "unit",
+        "observed": "unit"
+      },
+      {
+        "name": "translation sign",
+        "expected": "translation",
+        "observed": "translation"
+      },
+      {
+        "name": "lost pivot",
+        "expected": "array",
+        "observed": "array"
+      },
+      {
+        "name": "wrong center",
+        "expected": "landmark",
+        "observed": "landmark"
+      },
+      {
+        "name": "false zero",
+        "expected": "residual",
+        "observed": "residual"
+      },
+      {
+        "name": "tolerance sign",
+        "expected": "sign",
+        "observed": "sign"
+      },
+      {
+        "name": "count twice",
+        "expected": "stack",
+        "observed": "stack"
+      },
+      {
+        "name": "moving carrier",
+        "expected": "carrier",
+        "observed": "carrier"
+      },
+      {
+        "name": "moving pads",
+        "expected": "projection",
+        "observed": "projection"
+      },
+      {
+        "name": "stale evidence",
+        "expected": "stale",
+        "observed": "stale"
+      },
+      {
+        "name": "wrong occurrence",
+        "expected": "instance",
+        "observed": "instance"
+      },
+      {
+        "name": "invalid d",
+        "expected": "separation",
+        "observed": "separation"
+      },
+      {
+        "name": "missing geometry",
+        "expected": "inventory",
+        "observed": "inventory"
+      },
+      {
+        "name": "shell as solid",
+        "expected": "inventory",
+        "observed": "inventory"
+      }
+    ],
+    "false_acceptances": 0,
+    "false_rejections": 0,
+    "unsupported_mutations": 0,
+    "production_guard": "PASS",
+    "kicad_structure": "PASS"
+  },
+  "delivery": {
+    "sha256": {
+      "ORION-X64-C04B1-Audit.pdf": "d5fecfd5e126a3d509cf37fbb7bd6c9609c0f6482dee69d0a82ca5643dfa630f",
+      "ORION-X64-C04B1-Mounting-Correction-v1.md": "3fb04dacdf1c8c338a26c6bec4c3e797aa2d259df8a73b10ccd348c096e46928",
+      "ORION-X64-C04B1-Registration.json": "60b7f6408558b7f1fbf3a841a37388e66dac46c3f07d00abd000f5932e64a607",
+      "ORION-X64-C04B1-Tolerances.csv": "a6af3ad12d24df0609ddc10f0d205db3bb2009ae65f01eec1e1f2c83d9cb858f",
+      "ORION-X64-C04B1-Evidence.zip": "f1040717e702f39989b7b461ae54b291a4fa1b176c5f6129837835a574b46c6d",
+      "SHA256SUMS": "c6992edbf310ba57acfbf9193f0d85eb68d1f27da1e603b71184d7d8b75607a0"
+    },
+    "fresh_extract_hashes": 18,
+    "visually_reviewed_pdf_pages": 10
+  },
+  "physical_tests": false,
+  "human_approval": false,
+  "production_authorized": false,
+  "gate_9": "HOLD"
+}

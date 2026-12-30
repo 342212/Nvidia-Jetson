@@ -1,0 +1,5 @@
+{
+ "valid": ["nominal", "arbitrary intermediate", "low endpoint", "high demand"],
+ "reject": ["half turn","mirror","swapped assignments","inch","translation sign","lost pivot","wrong center","false zero","tolerance sign","count twice","moving carrier","moving pads","stale evidence","wrong occurrence","invalid d","missing geometry","shell as solid"],
+ "scope": "Reference geometry and arithmetic only. Numeric comparisons in mm at 1e-6 unless specified. A valid parameter is not acceptance of that assembly."
+}

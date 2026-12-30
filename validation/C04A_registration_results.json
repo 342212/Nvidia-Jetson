@@ -1,0 +1,81 @@
+{
+  "module": "SKU0 simplified",
+  "target": "P3737 A05",
+  "status": "PROVISIONAL_XY",
+  "gate9": "HOLD",
+  "seating_height_mm": null,
+  "axes": {
+    "max_mm": 0.0,
+    "rms_mm": 0.0
+  },
+  "fourth": {
+    "max_mm": 1.4210854715202004e-14,
+    "rms_mm": 1.4210854715202004e-14
+  },
+  "off_axis_mm": [
+    0.0,
+    -0.005
+  ],
+  "notch_only": {
+    "max_mm": 0.0049999999999954525,
+    "rms_mm": 0.0049999999999954525
+  },
+  "five_landmarks": {
+    "max_mm": 0.0049999999999954525,
+    "rms_mm": 0.002236067977497756
+  },
+  "axis_fit_alternatives": [
+    {
+      "yaw_deg": 0,
+      "max_mm": 0.0,
+      "rms_mm": 0.0,
+      "pivot_delta_mm": [
+        0.0,
+        -0.005
+      ]
+    },
+    {
+      "yaw_deg": 90,
+      "max_mm": 9.192388155425117,
+      "rms_mm": 9.192388155425117,
+      "pivot_delta_mm": [
+        -25.56,
+        -25.565
+      ]
+    },
+    {
+      "yaw_deg": 180,
+      "max_mm": 0.0,
+      "rms_mm": 0.0,
+      "pivot_delta_mm": [
+        0.0,
+        -51.125
+      ]
+    },
+    {
+      "yaw_deg": 270,
+      "max_mm": 9.192388155425117,
+      "rms_mm": 9.192388155425117,
+      "pivot_delta_mm": [
+        25.56,
+        -25.565
+      ]
+    }
+  ],
+  "registration_numerical_tolerance": 1e-10,
+  "constrained": [
+    "X",
+    "Y",
+    "yaw"
+  ],
+  "assumed": [
+    "parallel planes",
+    "opposed faces"
+  ],
+  "unresolved": [
+    "separation",
+    "actual tilt X",
+    "actual tilt Y",
+    "physical correspondence"
+  ]
+}

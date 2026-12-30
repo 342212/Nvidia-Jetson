@@ -1,5 +1,22 @@
 # Current task
 
+**C04-B1 · Independent mechanical audit · EXTRA HIGH · VERIFIED**
+
+The [review](../engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)
+and [recovery record](C04B1_RECOVERY.md) close the computational task only.
+Gate 9 HOLD. No active assignment or manufacturing authorization.
+
+## Previous C04-A handoff
+
+**C04-A · Preliminary coordinate registration · EXTRA HIGH · VERIFIED**
+
+The [reference qualification](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md)
+and [recovery record](C04A_RECOVERY.md) supersede the C03-D handoff.
+Only preliminary private inspection is verified. No approved seating
+or production integration. Gate 9 held. No active assignment.
+
+## Previous C03-D handoff
+
 **C03-D · Independent native footprint qualification · EXTRA HIGH · VERIFIED**
 
 Completed the computational and Linux GUI audit of the private J3

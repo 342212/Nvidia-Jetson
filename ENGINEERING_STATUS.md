@@ -175,3 +175,23 @@ An independent KiCad readback confirmed every clearance tie in integer
 units. All 699 routed copper classifications reproduced. The replay
 passed 203 tests and four additional measurement integrity checks.
 Gate 9 remains held. C04 has not started. No active assignment.
+
+## C04-A · Preliminary private mechanical registration
+
+VERIFIED within the [reference audit](engineering/reviews/C04-A_FINAL_QUALIFICATION.md).
+The inspection document and 699 projected lands stay private. All five
+separation cases passed save/reopen tests. The original and extracted
+viewer passed offline controls. 227 software tests passed. No physical
+tests. Reference XY is provisional. The −0.005 mm connector residual
+and 0.38 mm support excess remain open. [Gate 9 stays held](validation/C04A_acceptance_matrix.csv).
+No active assignment. C04-B has not started.
+
+## C04-B1 · Independent mechanical qualification
+
+VERIFIED for computational review only. [Independent review](engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)
+and [decisions](validation/C04B1_acceptance_matrix.csv) retain conditional
+reference XY, variable d and the signed −0.005 mm discrepancy. The fixed
+example fails the support screen. Coincident A05 drill operations supersede
+any single finished-hole inference. See [mounting correction](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
+254 software tests passed. No physical qualification or human approval.
+Gate 9 HOLD. No next assignment active.

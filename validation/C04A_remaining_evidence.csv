@@ -1,0 +1,14 @@
+id,constraint,reference,evidence_needed,disposition
+1,Connector engagement,Molex AS A3 Fig 15,Exact installed mate plus PS 2028280001 PS 000 and guaranteed wipe,HOLD
+2,Coplanarity,Molex A7 and A4,Post-reflow ball collapse and installed seating limits for both halves,HOLD
+3,Mounting axes,DS v1.81 Figs 7-2 to 7-5,Production positions tolerances and actual thread and hardware drawings,HOLD
+4,Support height,DG v1.81 Tables 3-1 and 3-2,Bound actual effective stack and deflection over load and temperature,HOLD
+5,Fastener clearance,DG §3.4 and TDG v1.3 §3.2.1,Reconcile M2 and M3 with tools shank engagement and torque path,HOLD
+6,Thermal transfer plate,STEP and TDG,Correct SKU model flatness TIM compression cooler load and heat limits,HOLD
+7,Connector compression,AS §2.7,Maximum force overtravel contact retention and supplier mating spec,HOLD
+8,Assembly tilt,AS Fig 17,Assembly angular tolerance parallelism and guided insertion plan,HOLD
+9,Board bow,AS §§2.6–2.8,Support proximity and deflection from clamp and mating forces,HOLD
+10,Keepouts,DS §7.3 and STEP,Exact mating geometry and insertion removal tooling and enclosure sweeps,HOLD
+11,Under-module clearance,DG §3.2,Loaded local opposing heights and validated air and insulation margins,HOLD
+12,Connector frame,A05 and AS,Resolve 203456-0002 and obtain supplier STEP revisions plus labeled terminals,HOLD
+13,Assembly applicability,NVIDIA commercial 64GB,Controlled assembly and FAB BOM or AML and matching mechanical model,HOLD

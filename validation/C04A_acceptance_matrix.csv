@@ -1,0 +1,14 @@
+id,scope,result,evidence,restriction
+A,Source integrity,PASS,21 controlled digests and ZIP verification,Source identity only
+B,STEP geometry preservation,PASS,19 solids 33 shells 2021 faces 5531 edges 3540 vertices,Includes original open shell geometry
+C,Coordinate-system correctness,PASS,54 proper rigid matrices and independent triad checks,H is a 2D view and C is a proxy
+D,Mounting-axis registration,PASS_WITH_RESTRICTIONS,Four nominal axes and held-out fourth axis,SKU0 to P3737 reference only
+E,Connector datum registration,PASS_WITH_RESTRICTIONS,Off-axis occurrence and notch residual -0.005 mm in Y,Terminal-to-terminal registration unknown
+F,Vertical parameter behavior,PASS,Five nominal and extreme cases checked before and after extraction,Physical seated Z and loaded tilt unknown
+G,FreeCAD native editability,PASS,FreeCAD 1.0.0 expression save reopen and further edit,Tested on Debian 13 only
+H,Engineering drawing quality,PASS,Ten plates visually reviewed and vector references checked,Reference inspection only
+I,Interactive viewer correctness,PASS_WITH_RESTRICTIONS,Offline Chromium 156 WebGL2 exercise on original and extracted HTML,Managed browser blocked direct file navigation
+J,Archive portability,PASS_WITH_RESTRICTIONS,34 verified payloads and replay under a path containing spaces,Same Linux toolchain only
+K,Regression testing,PASS,203 existing tests and 24 new tests all passed,Software only
+L,Manufacturer mating qualification,INSUFFICIENT_EVIDENCE,Missing installed mate and controlled seated transforms,HOLD
+M,Production mechanical readiness,INSUFFICIENT_EVIDENCE,Open support stack hardware loading and fit evidence,Gate 9 HOLD

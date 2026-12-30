@@ -1,0 +1,335 @@
+{
+  "reference": "P3737 A05 / SKU0",
+  "units": "mm",
+  "coordinates": "column vectors; destination_from_source",
+  "M": "Original STEP root, PCB bottom Z0. X across width, Y toward connector, Z toward TTP.",
+  "H": "KiCad 2D, J3 pivot, right and down as seen from +Z. Lift using (x,-y,0).",
+  "F": "J3 at carrier facing plane. Axes parallel to B. Array midpoint y=-0.200.",
+  "B": "Carrier facing plane at MEC17. X toward MEC14, Y toward MEC15, Z toward module.",
+  "C": "Proxy at J3 on B with F axes. Supplier frame unknown.",
+  "S": "STEP connector occurrence, origin at projected notch, axes +X,-Y,-Z of M.",
+  "T": "Mounting rectangle center projected onto model upper face. Axes parallel to M.",
+  "A": "Proposed assembly frame coincident with B.",
+  "variable": "Add d mm to [2,3] of the four listed matrices. d is unresolved.",
+  "d_matrices": [
+    "B_from_M",
+    "F_from_M",
+    "B_from_S",
+    "B_from_T"
+  ],
+  "matrices_at_d_zero": {
+    "B_from_M": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -1.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        4.25
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "B_from_F": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        39.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        71.565
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "F_from_C": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "M_from_S": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        41.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        67.31
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "M_from_T": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        41.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        41.75
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        11.18
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "A_from_B": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "F_from_M": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -41.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -67.315
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "B_from_S": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        39.5
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        71.56
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "B_from_T": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        39.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        46.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        11.18
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "constraints": "Right-handed 3D frames only. No physical qualification.",
+  "status": "PROVISIONAL_XY",
+  "physical_registration": false,
+  "fit": {
+    "axes": {
+      "max_mm": 0.0,
+      "rms_mm": 0.0
+    },
+    "fourth": {
+      "max_mm": 1.4210854715202004e-14,
+      "rms_mm": 1.4210854715202004e-14
+    },
+    "off_axis_mm": [
+      0.0,
+      -0.005
+    ],
+    "notch_only": {
+      "max_mm": 0.0049999999999954525,
+      "rms_mm": 0.0049999999999954525
+    },
+    "five_landmarks": {
+      "max_mm": 0.0049999999999954525,
+      "rms_mm": 0.002236067977497756
+    },
+    "axis_fit_alternatives": [
+      {
+        "yaw_deg": 0,
+        "max_mm": 0.0,
+        "rms_mm": 0.0,
+        "pivot_delta_mm": [
+          0.0,
+          -0.005
+        ]
+      },
+      {
+        "yaw_deg": 90,
+        "max_mm": 9.192388155425117,
+        "rms_mm": 9.192388155425117,
+        "pivot_delta_mm": [
+          -25.56,
+          -25.565
+        ]
+      },
+      {
+        "yaw_deg": 180,
+        "max_mm": 0.0,
+        "rms_mm": 0.0,
+        "pivot_delta_mm": [
+          0.0,
+          -51.125
+        ]
+      },
+      {
+        "yaw_deg": 270,
+        "max_mm": 9.192388155425117,
+        "rms_mm": 9.192388155425117,
+        "pivot_delta_mm": [
+          25.56,
+          -25.565
+        ]
+      }
+    ],
+    "registration_numerical_tolerance": 1e-10,
+    "constrained": [
+      "X",
+      "Y",
+      "yaw"
+    ],
+    "assumed": [
+      "parallel planes",
+      "opposed faces"
+    ],
+    "unresolved": [
+      "separation",
+      "actual tilt X",
+      "actual tilt Y",
+      "physical correspondence"
+    ]
+  }
+}
