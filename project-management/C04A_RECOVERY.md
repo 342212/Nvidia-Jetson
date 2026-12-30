@@ -41,3 +41,19 @@
     Next finish viewer presets, offline testing, annotation and sections
     from mesh.json, pads.json and sections.json, then independent tests.
     Subject `feat(C04-A): recover and qualify the editable FreeCAD assembly`.
+
+4B. Verified 1fe759a885d834f3b90d006735c8e578ce78d6ee. Views and
+    offline controls complete. Reuse /workspace/c04a/plates and the
+    retained OCCT sections. Run build_viewer.py with the private root,
+    delivery and unpacked Three.js 0.160.0 package. Run render_views.py
+    with delivery, Chromium path, a fresh plates directory and all.
+    Run draw_registration.py with private root, plates, delivery and
+    DejaVu font directory. All ten plates reviewed. Corrected the
+    section leader and moved the plane caption clear of another leader.
+    SHA-256 records in 4B.sha. PDF
+    5531dcddf5851874f23271e33309924a3d564d4e22d3645e04e5eabef03b4ad3,
+    viewer c5e0f7f9aa80d84b8904ded4eece84a2b571a2f4b7aee6383322beb9cc8b2a8f.
+    The browser harness loaded the HTML bytes offline because managed
+    Chromium blocks local file navigation. Next verify matrices, GLB,
+    negative controls and repository regression, then package.
+    Subject `feat(C04-A): deliver dimensioned sections and offline viewer tooling`.

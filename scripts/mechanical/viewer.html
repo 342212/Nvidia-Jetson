@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORION-X64 · Datum inspector</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;background:#edf3f6;color:#102f46}header{height:62px;background:#102d43;color:white;padding:0 24px;display:flex;align-items:center;gap:24px}header strong{letter-spacing:2px}header span{color:#a2c6da}header b{margin-left:auto;color:#ffcb72;font-size:12px}
+main{height:calc(100dvh - 62px);display:grid;grid-template-columns:1fr 312px}article{position:relative;min-width:0;overflow:hidden;background:radial-gradient(#fff,#e2ecf0)}canvas{width:100%;height:100%;touch-action:none;display:block}aside{overflow:auto;padding:6px 22px 24px;background:#fff;border-left:1px solid #cddde3}h2{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#387380;margin:18px 0 10px}h1{font-size:21px;margin:0 0 3px}p{font-size:12px;line-height:1.5;color:#466274;margin:6px 0}.cap,footer{position:absolute;left:23px;pointer-events:none}.cap{top:19px}footer{bottom:15px;font-size:12px;color:#435f71}.row{display:flex;align-items:center;justify-content:space-between;gap:7px}.buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}aside{scrollbar-width:thin}label{display:flex;align-items:center;gap:6px;line-height:1.95;font-size:13px}button,select,input{font:inherit;accent-color:#007d76;min-width:0}button,select,input[list]{border-radius:5px;background:#f1f6f7;color:#13394f;border:1px solid #d1e1e5;padding:6px;font-size:12px}button{cursor:pointer}button:hover,button.on{background:#0d736d;color:white}input[type=range]{width:100%}input[list]{width:48%;background:white}select{width:100%;margin-top:6px}output{font:bold 15px monospace;color:#0a7166}#labels{position:absolute;inset:0;pointer-events:none}#labels div{position:absolute;background:#102d43e8;color:#fff;padding:4px 7px;font:11px system-ui;white-space:nowrap;border-left:3px solid #39bfc0;border-radius:2px;transform:translate(5px,-100%)}#answer{display:block;font-size:18px;margin-top:9px}.warn{border-top:1px solid #dee5e7;padding-top:12px;margin-top:15px;color:#875115}body.capture header,body.capture aside,body.capture .cap,body.capture footer{display:none}body.capture main{display:block;height:100vh}body.capture article{height:100%;background:#eff4f6}body.capture #labels div{font-size:18px}
+@media(max-width:760px){main{grid-template-columns:auto;grid-template-rows:minmax(330px,56%) 1fr}header{padding:0 12px;gap:8px}header span{display:none}aside{border:0}.cap{top:8px;left:10px}footer{left:10px;bottom:7px}h1{font-size:16px}}
+</style></head>
+<body><header><strong>ORION-X64</strong><span>REV-A &nbsp; / &nbsp; C04-A &nbsp; / &nbsp; Mechanical inspection</span><b>PROVISIONAL · GATE 9 HOLD</b></header>
+<main><article id="stage"><canvas id="cad"></canvas><div id="labels"></div><div class="cap"><h1 id="viewname">Isometric</h1>SKU0 simplified &nbsp; / &nbsp; carrier frame B &nbsp; / &nbsp; mm</div>
+<footer>Drag to orbit &nbsp; · &nbsp; Shift-drag or right-drag to pan &nbsp; · &nbsp; Scroll to zoom</footer></article>
+<aside>
+<h2>View</h2><div class="buttons" id="views"></div>
+<select id="projection" aria-label="Projection"><option>Orthographic</option><option>Perspective</option></select>
+<div class="row" style="margin-top:6px"><button id="home">Reset camera</button><button id="fit">Fit assembly</button></div><h2>Geometry</h2><div id="switches"></div>
+<div class="row"><h2>PCB separation d</h2><output id="readout"></output></div>
+<select id="cases" aria-label="Separation preset">
+<option value="8">Nominal reference · 8.00</option><option value="7.85">Minimum reference · 7.85</option><option value="8.15">Maximum reference · 8.15</option><option value="7.87">Support minimum · 7.87</option><option value="8.53">Support maximum · 8.53</option><option value="" disabled>Custom position</option></select>
+<input id="height" aria-label="Separation in mm" type="range" min="7.50" max="8.80" step="0.01" value="8">
+<div class="row"><button id="reset">8.00 nominal</button><button id="explode">Explode +24 mm</button></div>
+<p id="band"></p>
+<h2>Measure datums</h2>
+<div class="row"><input aria-label="From" list="locations" id="from" value="MEC17"><input aria-label="To" list="locations" id="to" value="MEC16"></div>
+<datalist id="locations"></datalist><output id="answer"></output><p id="delta"></p>
+<label><input id="measure" type="checkbox">Show measurement</label>
+<p>Choose markers or enter a pad ID such as A3. Distances use analytical coordinates at d. Exploded spacing is excluded. S is the STEP origin. Cover level is a projected datum.</p>
+<p class="warn">Carrier plane only. The model does not identify the installed mate. The open surfaces, support limits and axis lines are reference geometry. No fit or build approval.</p>
+</aside></main>
+<script>__ENGINE__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),T=THREE,V=(...a)=>new T.Vector3(...a),canvas=$("cad"),stage=$("stage");
+const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const world=new T.Scene(),root={},pads=__PADS__,dec=new TextDecoder();
+const buf=Uint8Array.from(atob("__GLB__"),s=>s.charCodeAt(0)).buffer, len=new DataView(buf).getUint32(12,true), gltf=JSON.parse(dec.decode(new Uint8Array(buf,20,len)));
+function data(a){let rec=gltf.accessors[a],start=len+28+gltf.bufferViews[rec.bufferView].byteOffset;return rec.type==='VEC3'?new Float32Array(buf,start,rec.count*3):new Uint32Array(buf,start,rec.count)}
+let refresh=false;
+const toggles={module:"Module solids",shells:"Open STEP surfaces",plane:"Carrier reference plane",pads:"Footprint projection",axes:"Mounting axes",marks:"Coordinate frames",thermal:"Thermal reference face",limits:"Support limits"};
+for(let key in toggles){let g=root[key]=new T.Group();world.add(g);g.visible=!["shells","limits","thermal"].includes(key);$("switches").insertAdjacentHTML("beforeend",'<label><input type="checkbox" id="'+key+'" '+(g.visible?'checked':'')+'>'+toggles[key]+'</label>');$(key).onchange=()=>{g.visible=$(key).checked;draw()}}
+
+for(let node of gltf.nodes){
+ const p=gltf.meshes[node.mesh].primitives[0],g=new T.BufferGeometry(),category=node.extras.category;
+ g.setAttribute("position",new T.BufferAttribute(data(p.attributes.POSITION),3));g.setIndex(new T.BufferAttribute(data(p.indices),1));g.rotateX(Math.PI/2);g.scale(1000,1000,1000);
+ const spec=gltf.materials[p.material],col=parseInt(spec.name,16),op=spec.pbrMetallicRoughness.baseColorFactor[3];
+ const material=new T.MeshStandardMaterial({color:col,roughness:.63,metalness:.09,side:T.DoubleSide,flatShading:true,transparent:op<1,opacity:op,depthWrite:op===1});
+ const obj=new T.Mesh(g,material);obj.name=node.name;root[category].add(obj);
+ if(obj.name==='TTP side'){
+    const xyz=g.getAttribute("position"),idx=g.getIndex(),cap=[];
+    for(let i=0;i<idx.count;i+=3){
+      const q=[idx.getX(i),idx.getX(i+1),idx.getX(i+2)];
+      if(q.every(v=>Math.abs(xyz.getZ(v)-19.18)<.00001))cap.push(...q);
+    }
+    if(!cap.length)throw Error("Missing upper plane");
+    let upper=new T.BufferGeometry();
+    upper.setAttribute("position",xyz);upper.setIndex(cap);
+    root.thermal.add(new T.Mesh(upper,new T.MeshBasicMaterial({color:0x05b9a6,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,side:T.DoubleSide})))
+ }
+}
+world.add(new T.HemisphereLight(0xfaffff,0xbdd1e3,1.72));
+for(let [x,y,z,i] of [[-50,-50,90,1.7],[90,50,30,.85],[-20,5,-100,1.45]]){let l=new T.DirectionalLight(0xffffff,i);l.position.set(x,y,z);world.add(l)}
+function rod(g,a,b,c,r=.17){let p=V(...a),q=V(...b),axis=q.clone().sub(p),m=new T.Mesh(new T.CylinderGeometry(r,r,axis.length(),12),new T.MeshBasicMaterial({color:c}));m.position.lerpVectors(p,q,.5);m.quaternion.setFromUnitVectors(V(0,1,0),axis.normalize());g.add(m);return m}
+const holes={MEC17:[0,0,0],MEC14:[79,0,0],MEC15:[0,92,0],MEC16:[79,92,0]};
+for(let [x,y] of Object.values(holes))rod(root.axes,[x,y,-4],[x,y,28],0x00989a,.27);
+for(let [z,c] of [[7.85,0x008173],[8.15,0x008173],[7.87,0xd34060],[8.53,0xd34060]])rod(root.limits,[90,4,z],[90,88,z],c,.055);
+for(let [x,y,a,b] of [[-9,-9,88,-9],[88,-9,88,101],[88,101,-9,101],[-9,101,-9,-9]])rod(root.plane,[x,y,0],[a,b,0],0x66a8ad,.065);
+const moving=new T.Group();root.marks.add(moving);
+rod(moving,[7.45,71.56,0],[71.55,71.56,0],0xe15545,.18);
+for(let x of [7.45,39.5,71.55]){let m=new T.Mesh(new T.SphereGeometry(.76,20,10),new T.MeshBasicMaterial({color:0xef5845}));m.position.set(x,71.56,0);moving.add(m)}
+for(let [xyz,c] of [[[14,0,0],0xd84540],[[0,14,0],0x119777],[[0,0,14],0x2464c3]])rod(root.marks,[0,0,0],xyz,c,.22);
+function points(d){return {...holes,"B":[0,0,0],"J3":[39.5,71.565,0],"Array":[39.5,71.365,0],"S":[39.5,71.56,d],"Left notch":[7.45,71.56,d],"Right notch":[71.55,71.56,d],"T":[39.5,46,d+11.18],"PCB":[39.5,46,d],"B center":[39.5,46,0],"Cover level":[39.5,46,d-4.11]}}
+$("locations").innerHTML=Object.keys({...points(8),...pads}).map(x=>'<option value="'+x+'">').join('');
+const labels=[["B","B · MEC17"],["MEC16","MEC16"],["T","T · upper face"],["S","S · model only"],["J3","F · J3"]];
+for(let ent of labels){let e=document.createElement("div");e.textContent=ent[1];$("labels").appendChild(e);ent.push(e)}
+let state={target:V(39.5,46,7),yaw:0,el:0,scale:140,exploded:false},camera;
+const presets={
+ Isometric:[Math.PI/4,Math.asin(1/Math.sqrt(3)),154],Top:[0,Math.PI/2,134],Bottom:[Math.PI,-Math.PI/2,134],Front:[0,0,75],Side:[Math.PI/2,0,78],
+ Connector:[.18,-.62,54,39.5,71.56,5],Mount:[-.75,.64,33,0,0,11],Lands:[0,Math.PI/2,42,39.5,71.565,0],Stack:[.14,.13,74]};
+function view(name){
+ let [yaw,el,scale,x=39.5,y=46,z=7]=presets[name];Object.assign(state,{yaw,el,scale,target:V(x,y,z)});
+ $("viewname").textContent=name;for(let b of $("views").children)b.classList.toggle("on",b.textContent===name);
+ if(name==="Lands"||state.lands){for(let a of ["module","shells","plane","marks","axes","thermal","limits"]){root[a].visible=$(a).checked=name!=="Lands"&&!["shells","thermal","limits"].includes(a)}}
+ state.lands=name==="Lands";draw()
+}
+for(let n in presets){let b=document.createElement("button");b.textContent=n;b.onclick=()=>view(n);$("views").appendChild(b)}
+let line=new T.Line(new T.BufferGeometry(),new T.LineBasicMaterial({color:0xdb294b,depthTest:false,transparent:true}));line.renderOrder=999;world.add(line);
+function draw(){
+ const w=stage.clientWidth,h=stage.clientHeight,ar=w/h,scale=state.scale*Math.max(1,1.34/ar),d=+$("height").value,offset=state.exploded?24:0;
+ if(w<2||h<2)return;
+ if(canvas.clientWidth!==w||canvas.clientHeight!==h||canvas.width!==Math.floor(w*renderer.getPixelRatio()))renderer.setSize(w,h,false);
+ const {yaw:a,el:b,target}=state,q=Math.cos(b),dir=V(Math.sin(a)*q,-Math.cos(a)*q,Math.sin(b));
+ const pers=$("projection").selectedIndex>0,dist=pers?scale/(2*Math.tan(Math.PI/12)):330;
+ camera=pers?new T.PerspectiveCamera(30,ar,.05,2000):new T.OrthographicCamera(-scale*ar/2,scale*ar/2,scale/2,-scale/2,.05,2000);
+ camera.up.set(-Math.sin(a)*Math.sin(b),Math.cos(a)*Math.sin(b),q);camera.position.copy(target).addScaledVector(dir,dist);camera.lookAt(target);camera.updateMatrixWorld();
+ root.module.position.z=root.thermal.position.z=root.shells.position.z=d+offset-8;moving.position.z=d+offset;
+ $("cases").value=String(d);$("readout").value=d.toFixed(2)+" mm";$("band").textContent=(d>=7.85&&d<=8.15?"Inside":"Outside")+" the 7.85–8.15 mm reference band. "+(offset?"Exploded for viewing.":"Seating unknown.");
+ const p=points(d),vis=points(d+offset);
+ for(let [id,t,e] of labels){let v=V(...vis[id]).project(camera);e.style.left=(1+v.x)*w/2+"px";e.style.top=(1-v.y)*h/2+"px";e.hidden=!root.marks.visible||Math.abs(v.z)>1||((id==="S"||id==="J3")&&b>.35&&!offset&&root.module.visible)||(id==="T"&&b<0)}
+ const pick=(key,dict)=>dict[key]||(pads[key.toUpperCase()]?[...pads[key.toUpperCase()],0]:null);
+ let ka=$("from").value.trim(),kb=$("to").value.trim(),u=pick(ka,p),v=pick(kb,p);
+ line.visible=false;
+ if(Array.isArray(u)&&Array.isArray(v)){
+ let delta=V(...v).sub(V(...u));$("answer").value=delta.length().toFixed(4)+" mm";$("delta").textContent="ΔX, Y, Z   "+delta.toArray().map(f=>f.toFixed(3)).join("  /  ");
+ if($("measure").checked){line.visible=true;line.geometry.dispose();line.geometry=new T.BufferGeometry().setFromPoints([V(...pick(ka,vis)),V(...pick(kb,vis))])}
+ }else{$("answer").value="Select two datums";$("delta").textContent=""}
+ renderer.render(world,camera)
+}
+$("home").onclick=()=>{$("projection").selectedIndex=0;view("Isometric")};
+$("fit").onclick=()=>{state.target=V(39.5,46,state.exploded?21:10);state.scale=171;$("viewname").textContent="Assembly";draw()};
+$("cases").onchange=()=>{$("height").value=$("cases").value;draw()};
+for(let k of ["projection","from","to","height","measure"])$(k).oninput=draw;
+$("reset").onclick=()=>{$("height").value=8;draw()};
+$("explode").onclick=()=>{$("explode").classList.toggle("on",state.exploded=!state.exploded);draw()};
+let drag=null;canvas.oncontextmenu=e=>e.preventDefault();
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY,e.button!==0||e.shiftKey];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!drag)return;let [x,y,pan]=drag,dx=e.clientX-x,dy=e.clientY-y;drag=[e.clientX,e.clientY,pan];
+ if(pan){let r=V().setFromMatrixColumn(camera.matrixWorld,0);state.target.addScaledVector(r,-dx*state.scale/canvas.clientHeight).addScaledVector(camera.up,dy*state.scale/canvas.clientHeight)}
+ else{state.yaw-=dx*.009;state.el=Math.max(-1.570796,Math.min(1.570796,state.el+dy*.009))}
+ draw()};
+canvas.onlostpointercapture=()=>drag=null;canvas.onwheel=e=>{e.preventDefault();state.scale=Math.min(650,Math.max(2,state.scale*Math.exp(e.deltaY*.001)));draw()};
+new ResizeObserver(()=>{renderer.setSize(stage.clientWidth,stage.clientHeight,false);draw()}).observe(stage);
+window.renderPlate=(name)=>{document.body.classList.add("capture");renderer.setSize(stage.clientWidth,stage.clientHeight,false);view(name);root.marks.visible=false;root.axes.visible=["Isometric","Mount"].includes(name);root.plane.visible=["Isometric","Front","Side","Mount"].includes(name);root.shells.visible=false;draw()};
+view("Isometric");
+</script></body></html>
