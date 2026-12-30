@@ -55,3 +55,34 @@ For 16 separate ±0.001 mm single carrier coordinate perturbations,
 maximal changes were 0.000179233° yaw, 0.000401632 mm translation norm
 and 0.000329957 mm recess prediction. These are numerical sensitivities
 only. A common carrier shift transfers one for one without changing RMS.
+
+## Frame and native behavior
+
+Allegro and ODB++ agree on J3 at B (39.500,71.565) mm, top, 0°.
+C03-B local coordinates, the reloaded C03-C preview (pcbnew 10.0.9)
+and C03-D agree to the integer nanometre on all 699 IDs. H right/down
+maps to F right/up via (x,−y) on Z0. Its inverse is planar only.
+The array extrema midpoint is B (39.500,71.365), 0.200 mm below J3
+in F Y. ID-by-ID comparison with C04-A B coordinates and reverse mapping
+gives ≤1.01e−14 mm. No row reversal. Native disks alone lack ID semantics.
+
+The private Registration JSON uses column vectors, destination first in
+edge keys. Independent poses check all nine rigid edges and inverses at
+d=0 (algebra only) and seven operating study values. All determinants are
++1, including the S flip of both Y and Z. For each d, 60 directed returns
+including inverse pairs, different starts and both senses close within
+1.78e−15. A coincides with B by convention, C with F as a proxy. T is the
+mount centroid projected onto the large thermal plane. No supplier C or
+measured installed S frame is established.
+
+FreeCAD 1.0.0 opened a copy in an empty path with spaces. The 47-object
+inventory includes 16 expression-controlled objects. All references
+resolved locally. No vendor file link surfaced in XML or the document
+graph. Initial read plus ten changes, forced recomputes and ten independent
+save/reopens covered 7.85, 7.87, 7.923, 8, 8.15, 8.314 and 8.53 mm.
+Each pass checks source topology, 3,540 vertices, mounting bores and lines,
+thermal face area and height, connector bottom and recess markers, 15 frame
+axes, labels, fixed plane and all projected centers/radii. Final 8 mm
+vertex drift ≤1.78e−15 mm. Largest discrepancy ~1e−7 mm is the conservative
+connector box extremum. Headless document checks do not qualify GUI layout,
+actual engagement or unrestricted parameter values. No canonical repair.
