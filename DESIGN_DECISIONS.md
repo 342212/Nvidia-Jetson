@@ -129,3 +129,14 @@ why inheriting either paste setting or imposing a mask web would change
 the measured reference. Verify by independent reload and native plots.
 Keep the courtyard and board outline findings visible. This inspection
 decision does not establish production process rules.
+
+## C03-D · Preserve the inspection reference
+
+Retain the canonical C03-C files. Keep the J3 placement pivot even
+though the contact bounds are offset by 0.200 mm. Evaluate isolated
+lands and routed copper separately. The [artwork audit](engineering/reviews/C03-D_MANUFACTURING_LIMITATIONS.md)
+identifies 292 concentric via flashes and 235 fully copper-covered
+opening perimeters on A05. Copying these features into the library
+would conflate layout and land geometry. Recheck effective mask, paste
+and exposed copper by contact on any future routed output. This review
+sets no production design rule and changes no electrical interface.

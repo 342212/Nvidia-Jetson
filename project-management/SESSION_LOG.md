@@ -293,3 +293,19 @@ See [recovery](C03C_RECOVERY.md) and [results](../validation/C03C_geometry_summa
 The last verified delivery pipeline commit is c90792a. The final acceptance
 commit is identified by the subject `docs(C03-C): finalize native connector footprint inspection`.
 Production unchanged. No C03-D execution, manufacturing or procurement.
+
+## 2026-12-30 · C03-D · EXTRA HIGH · VERIFIED for private inspection
+
+Resumed checkpoint 6c8559b on work. Preserved GUI and DRC evidence
+at 03e0da8, reconciled routed copper and native plots at 3d5caca,
+and verified contacts and controls at 384e778. All were verified
+against origin/work. See [recovery](C03D_RECOVERY.md) and the
+[final review](../engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md).
+The final acceptance commit is titled
+`docs(C03-D): finalize restricted footprint audit and mechanical handoff`.
+
+699 matches, 18/18 mutations detected and 203/203 tests passed.
+Private PDF and per-site data remain outside Git. Retained the two
+DRC findings. No correction to the canonical delivery. No production
+changes or physical tests. Gate 9 held. No C04 execution or further
+task assigned.

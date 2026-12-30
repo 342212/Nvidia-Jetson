@@ -1,11 +1,11 @@
 # Next execution
 
-Stop after C03-C. No further assignment is active. The standalone reference
-is ready for an independently assigned C03-D review. Preserve the
-[C03-C recovery record](C03C_RECOVERY.md), [C03-B model](C03B_RECOVERY.md),
-C03-A2 and A3 archives and the C02-C.1 symbol. Compare any restored files
-to the [verified digests](../validation/C03C_geometry_summary.json).
-Do not integrate the inspection library or board into production.
+Stop after C03-D. No further assignment is active. The
+[mechanical handoff](../engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md)
+records future prerequisites only. No C04 registration, integration
+or production work is authorized. Preserve all private originals,
+[calculation records](C03D_RECOVERY.md) and the C02-C.1 symbol.
+Continue to enforce all [contact restrictions](../engineering/architecture/connector/C03D_SYMBOL_FOOTPRINT_INTERFACE.md).
 Gate 9 remains held. See [remaining constraints](../validation/C03C_remaining_blockers.csv).
 
 For qualification obtain the controlled module assembly and installed

@@ -160,3 +160,15 @@ layers and 12 orientation landmarks passed. Both DRC findings remain
 visible. [Production constraints](validation/C03C_remaining_blockers.csv)
 remain open. No physical validation or project integration. C03-D has
 not begun. Production Gate 9 remains on hold.
+
+## C03-D · Independent footprint qualification
+
+VERIFIED for the [restricted computational review](engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md).
+This supersedes the C03-C handoff. All 699 native positions, nominal
+layers, symbol identifiers and 12 landmarks agree. All 18 targeted
+mutations detected and 203 regression tests passed. Debian 13 GUI
+checked with KiCad 10.0.9. Both DRC findings retained. No C03-C
+correction, physical test or independent human sign-off. See the
+[acceptance matrix](validation/C03D_acceptance_matrix.csv) and
+[handoff](engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md).
+Gate 9 remains held. C04 has not started. No active assignment.

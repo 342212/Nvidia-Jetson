@@ -43,3 +43,44 @@
    frozen before testing in expectations.json, all detected as expected.
    No canonical correction required. Next prepare the private audit PDF,
    run the full regression and finalize the C04 handoff without integration.
+
+5. Verified checkpoint 3 at 384e7783fc8866bdf415803ee62e729d02f90622.
+   Checkpoint 4 completes the [review](../engineering/reviews/C03-D_INDEPENDENT_FOOTPRINT_REVIEW.md),
+   [acceptance matrix](../validation/C03D_acceptance_matrix.csv) and
+   [mechanical handoff](../engineering/architecture/connector/C04_MECHANICAL_INTERFACE_CONTRACT.md).
+   Full suite passed 203/203 in suite.log. Containment, KiCad structure,
+   global library table and input hashes passed. Canonical delivery
+   unchanged. All detailed evidence stays private under /workspace/c03d.
+   The five-page ORION-X64-C03-D-Audit.pdf has SHA-256
+   `f08491c9f8b8d32d6e4465ee56f13c350babdb29a3cb7fc901c9c549757cbbde`.
+   See report.py and proof.jpg for generation and page review.
+
+## Recovery after completion
+
+Use `git log -1 --format=%H -- project-management/C03D_RECOVERY.md`
+at the final handoff and compare to `git ls-remote origin refs/heads/work`.
+The private pushes file records each verified remote SHA including the
+closing commit. Preserve the original archives, GUI Test and all audit
+outputs. Check input.sha from the repository root before reuse. The
+physical and qualified/physical CSVs agree byte for byte. Use the
+qualified JSON for the added stagger and orientation labels. Git
+contains aggregate results only.
+
+The original nvidia.log preserves the first copper classification failure.
+Use edge.log for the corrected outcome and vias.csv for the Allegro join.
+The env-resume check uses the default Python 3.12. To check pcbnew use
+the separate /usr/bin/python3 invocation in [KiCad setup](../documentation/KICAD_SETUP.md).
+The binding reported 10.0.9+1, CLI 10.0.9. Symbol and footprint paths
+both resolve under /workspace/kicad10/usr/share/kicad.
+
+The readers in scripts/verification/c03d consume controlled evidence.
+For a separately requested replay use KiCad 10.0.9 and the C03-B Python
+dependencies. Give each reader the workspace root and a fresh private
+audit root containing original/ORION-Footprint-Inspection. Run physical.py
+first. Preserve a separately saved GUI Test copy under the same project
+name. Run artwork.py with third argument nvidia and then experiments,
+followed by reconcile.py. Give interface.py a new private third path
+for its contact records. Keep original records immutable.
+
+No C03-D work remains. Gate 9 stays held. Await a separate assignment.
+Do not start C04 or modify production hardware.
