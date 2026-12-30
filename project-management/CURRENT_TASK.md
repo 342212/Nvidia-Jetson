@@ -1,5 +1,13 @@
 # Current task
 
+**C04-B1 · Independent mechanical audit · EXTRA HIGH · VERIFIED**
+
+The [review](../engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)
+and [recovery record](C04B1_RECOVERY.md) close the computational task only.
+Gate 9 HOLD. No active assignment or manufacturing authorization.
+
+## Previous C04-A handoff
+
 **C04-A · Preliminary coordinate registration · EXTRA HIGH · VERIFIED**
 
 The [reference qualification](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md)

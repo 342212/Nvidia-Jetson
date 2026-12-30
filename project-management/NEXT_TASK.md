@@ -1,5 +1,13 @@
 # Next execution
 
+Stop after C04-B1. C04-B2 has not started and requires a new assignment.
+Read the [mounting correction](../engineering/reviews/C04-B1_MOUNTING_INTERFACE.md),
+[acceptance decisions](../validation/C04B1_acceptance_matrix.csv) and
+[supplier requests](../validation/C04B1_remaining_evidence.csv) before
+any future integration. Preserve the private packages and Gate 9 HOLD.
+
+## Previous C04-A handoff
+
 Stop after C04-A. No next assignment is active. Before any separately
 authorized C04-B integration, review the [13 evidence items](../validation/C04A_remaining_evidence.csv)
 and the [mechanical decision](../engineering/reviews/C04-A_FINAL_QUALIFICATION.md).

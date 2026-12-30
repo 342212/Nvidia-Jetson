@@ -31,3 +31,25 @@ correction v1, no native replacement. clearance.py, retry.py and witness.py
 show plane separation, internal overlaps and four unreliable thread volumes.
 Next run frozen controls and regressions, inspect final PDF and validate ZIP.
 Private step3.sha SHA-256 9fb3465d5ec5e2e082556d6f2ffd7296f9e9cc09054ea4d15a7d520042775332. Prior verified work 5aa1b23f68e8b482a4e63108fa1e31ea2e0b96d7.
+
+## 4 · Final acceptance and delivery
+
+Four valid and 17 negative evidence cases matched the frozen outcomes.
+254 passed, zero failed, skipped or unavailable. Production unchanged.
+All ten PDF pages visually checked. Verified 18 payloads in a fresh
+extraction. External ORION-X64-C04B1-Evidence.zip SHA-256
+f1040717e702f39989b7b461ae54b291a4fa1b176c5f6129837835a574b46c6d.
+The parent SHA256SUMS covers that ZIP and the evidence directory.
+
+Review [decisions](../validation/C04B1_acceptance_matrix.csv),
+[findings](../validation/C04B1_findings.csv) and [missing references](../validation/C04B1_remaining_evidence.csv).
+The task register identifies checkpoint 3 as the engineering evidence
+commit. Resolve the acceptance SHA with
+`git log -1 --format=%H --grep='^docs(C04-B1): close independent mechanical audit' origin/work`.
+The private pushes log records each confirmed remote SHA. Reproduction
+instructions are in scripts/verification/c04b1/README.md.
+
+Stop here. No authorized continuation. No production decisions or changes.
+Four thread-region Boolean volumes unreliable. All supplier and physical
+closures remain subject to new evidence and separate authorization.
+Private step4.sha SHA-256 dcfe083e4dc95020ded78d6d286c320470504ff2549242ab3acc531f7cc13e2b. Prior verified work 26898244d4b75cd51ea61e864280a811100d7006.

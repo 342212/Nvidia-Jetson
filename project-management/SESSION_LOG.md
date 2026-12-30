@@ -339,3 +339,12 @@ All 227 tests passed. No physical fit or thermal tests. See the
 and [matrix](../validation/C04A_acceptance_matrix.csv). No production
 files or existing electrical restrictions changed. C04-A complete for
 the approved analysis. Stop before C04-B.
+
+## C04-B1 · Independent mechanical audit
+
+Recovered all controlled reference inputs. Independently measured STEP
+and planar registration, audited eight frames and 699 pads, cycled FreeCAD,
+bounded the example stack and reconciled drill conflicts. Preserved all
+canonical files. The [recovery record](C04B1_RECOVERY.md) lists evidence,
+checkpoint verification and unresolved restrictions. 254 software tests
+passed. No production edits, physical testing or C04-B2 execution.

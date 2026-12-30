@@ -185,3 +185,9 @@ ORION-X64-C03-D-Audit.pdf
 !/validation/C04A_remaining_evidence.csv
 ORION-X64-C04A-*
 !/validation/C04A_acceptance_matrix.csv
+
+# C04-B1 permits aggregate review records only.
+ORION-X64-C04B1-*
+!/validation/C04B1_acceptance_matrix.csv
+!/validation/C04B1_findings.csv
+!/validation/C04B1_remaining_evidence.csv

@@ -1,0 +1,13 @@
+id,criterion,decision,evidence,limit
+A,Original STEP geometry integrity,PASS_WITH_RESTRICTIONS,XCAF and native topology match,Valid simplified compound with open surfaces and internal overlaps
+B,Independent rigid registration,PASS,Zero XY and yaw change with four exact bore matches,Planar fit only
+C,Orientation uniqueness,PASS_WITH_RESTRICTIONS,Withheld connector rejects half turn by 51.125 mm,Requires facing planes and right-handed axes
+D,Coordinate-frame consistency,PASS,All directed closures and 699 labeled projections verified,Proxy C and proposed A are conventions
+E,Connector datum registration,REVIEW_REQUIRED,S minus J3 is -0.005 mm Y,No installed datum or authorized tolerance
+F,Native FreeCAD parameter behavior,PASS,Ten cycle save and reopen checks including return to nominal,Tested positive settings only
+G,Vertical tolerance correctness,PASS,Exact integer interval and eight corners agree,Conditional DG example only
+H,Support feasibility,FAIL,Spacer nominal needs both >=4.18 and <=3.82 mm,Fixed adjustment cannot guarantee the comparison band
+I,Fastener identification,INSUFFICIENT_EVIDENCE,Conflicting owner records and T10 plus T22 at each axis,No assembled hardware stack
+J,Preliminary interference assessment,PASS_WITH_RESTRICTIONS,Positive distance to empty datum across studied span,Internal overlaps and absent opposing parts
+K,Manufacturer mechanical readiness,INSUFFICIENT_EVIDENCE,Controlled supplier sections and part applicability missing,See remaining evidence
+L,Production integration readiness,FAIL,Support screen fails and critical supplier evidence missing,Gate 9 HOLD

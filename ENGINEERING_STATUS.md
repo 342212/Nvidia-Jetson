@@ -185,3 +185,13 @@ viewer passed offline controls. 227 software tests passed. No physical
 tests. Reference XY is provisional. The −0.005 mm connector residual
 and 0.38 mm support excess remain open. [Gate 9 stays held](validation/C04A_acceptance_matrix.csv).
 No active assignment. C04-B has not started.
+
+## C04-B1 · Independent mechanical qualification
+
+VERIFIED for computational review only. [Independent review](engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)
+and [decisions](validation/C04B1_acceptance_matrix.csv) retain conditional
+reference XY, variable d and the signed −0.005 mm discrepancy. The fixed
+example fails the support screen. Coincident A05 drill operations supersede
+any single finished-hole inference. See [mounting correction](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
+254 software tests passed. No physical qualification or human approval.
+Gate 9 HOLD. No next assignment active.

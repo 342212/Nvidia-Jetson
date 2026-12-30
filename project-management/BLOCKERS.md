@@ -215,3 +215,11 @@ supplier models, seating, engagement and travel, support stack, fasteners,
 coplanarity, heat and load, clearance and motion. Upper support excess
 is 0.38 mm. Nominal reference inspection is complete. Production Gate 9
 remains held. No manufacturing, purchase or integration approval.
+
+## C04-B1 · Gate 9 HOLD
+
+[Ten outstanding evidence groups](../validation/C04B1_remaining_evidence.csv)
+block production. These include module applicability, actual connector
+limits, conflicting A05 drill hits and fastener records, loaded support
+and cooler interfaces. The fixed-support screen fails. Four internal
+overlap volumes are unreliable. No physical or independent human sign-off.

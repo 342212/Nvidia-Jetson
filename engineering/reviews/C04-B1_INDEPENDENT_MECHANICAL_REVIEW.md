@@ -86,3 +86,23 @@ axes, labels, fixed plane and all projected centers/radii. Final 8 mm
 vertex drift ≤1.78e−15 mm. Largest discrepancy ~1e−7 mm is the conservative
 connector box extremum. Headless document checks do not qualify GUI layout,
 actual engagement or unrestricted parameter values. No canonical repair.
+
+## Disposition
+
+**Reference registration retained. Gate 9 HOLD.** Review the
+[mounting correction v1](C04-B1_MOUNTING_INTERFACE.md) before using any
+A05 hardware statement. The correction supersedes the incomplete hole
+interpretation only. No geometry in the C04-A archive was rewritten.
+The [stack proof](C04-B1_TOLERANCE_ANALYSIS.md) rejects fixed support
+adjustment as a worst-case guarantee. The [individual decisions](../../validation/C04B1_acceptance_matrix.csv),
+[findings](../../validation/C04B1_findings.csv) and [evidence requests](../../validation/C04B1_remaining_evidence.csv)
+are the handoff. Document numbers or revisions unavailable in the source set
+remain unspecified.
+
+The computational review adds 27 tests to the prior 227. The same frozen
+17 mutations and four controls ran against the measured record with no
+false acceptances, false rejections or unsupported mutations. These change
+evidence fields, not physical hardware or the canonical model. Three null
+Boolean results and a contradictory zero remain unsupported as volumes.
+The interior witnesses resolve intersection existence for those pairs.
+No human engineering approval or physical testing. No C04-B2 work.

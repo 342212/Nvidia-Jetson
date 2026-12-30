@@ -151,3 +151,14 @@ Keep d variable and roll and pitch conditional on parallel planes.
 Use a proxy frame only for the absent carrier mate. No hardware choice
 or production interface changed. Revalidate every frame, terminal and
 support chain when the commercial assembly evidence arrives.
+
+## C04-B1 · Retain provisional reference frames and hold integration
+
+The [independent fit](engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)
+supports the existing planar transform with opposing faces. Keep d variable.
+Reject a fixed spacer shift as proof of compliance. The coincident MEC25
+drills invalidate any single-bore interpretation. Preserve the original
+model and use [correction v1](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
+No approved mounting, thermal, board or electrical interface changes.
+Repeat registration, tolerance, loaded interference and terminal checks
+against the released assembly before review of any integration.
