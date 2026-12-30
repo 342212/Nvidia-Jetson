@@ -172,3 +172,10 @@ ORION-Footprint-Evidence.zip
 !/validation/C03C_native_comparison.csv
 !/validation/C03C_mutation_results.csv
 !/validation/C03C_remaining_blockers.csv
+
+# C03-D independent review summaries only
+!/validation/C03D_layer_comparison.csv
+!/validation/C03D_contact_correspondence.csv
+!/validation/C03D_mutation_results.csv
+!/validation/C03D_acceptance_matrix.csv
+ORION-X64-C03-D-Audit.pdf

@@ -26,3 +26,11 @@
    Recovered the completed copper union at 64 and 192 segments per
    quadrant. Next reconcile the 292 smaller flashes with original via
    records, finish checkpoint 2, then contacts, controls and handoff.
+
+3. Recovered GUI and artwork checkpoint verified at
+   03e0da82a8a8197c7e7b0fc8501ade2172ed1100. Checkpoint 2 matched
+   the 292 concentric via flashes to A05 TOP via records. All layer,
+   edge and plot cases reconciled. See edge.csv, vias.csv, layers.csv,
+   experiments/web*.csv and drc.json in /workspace/c03d. The nominal
+   footprint requires no change. Next compare symbol policy by contact,
+   freeze targeted controls and assess integration restrictions.
