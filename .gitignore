@@ -191,3 +191,9 @@ ORION-X64-C04B1-*
 !/validation/C04B1_acceptance_matrix.csv
 !/validation/C04B1_findings.csv
 !/validation/C04B1_remaining_evidence.csv
+
+# C04-B2 aggregate review only
+ORION-X64-C04B2-*
+!/validation/C04B2_manufacturer_requirements.csv
+!/validation/C04B2_acceptance_matrix.csv
+!/validation/C04B2_remaining_evidence.csv
