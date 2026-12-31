@@ -231,3 +231,13 @@ by PS A2. Groups 1–2 and 4–10 remain open. The enforced network policy
 blocked Molex. No supplier STEP is verified. Await the exact installed pair,
 force/travel and derating data, rail profiles, seating, mechanical release
 and loaded fixture evidence. The fixed-support guarantee still fails.
+
+## C04-B3 · Qualification boundary
+
+Carrier STEP recovered. The 385 unmodeled balls, installed suffix, native
+mate and installed stack remain unresolved. Free-model overlaps need supplier
+review. The fixed support example cannot guarantee the comparison band.
+MEC25, M2/M3 and both coincident finished sizes remain open. See the
+[exact evidence register](../validation/C04B3_remaining_evidence.csv).
+The SP transfer limit and 3D PDF access denial remain inventory gaps.
+Gate 9 HOLD.

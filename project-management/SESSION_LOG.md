@@ -357,3 +357,15 @@ positions, evaluated 1056 hypothetical and stress-comparison cases and
 supplier STEP was accessible. The ten-page report and separate unsent
 inquiry remain private. All 285 software tests passed. See
 [recovery](C04B2_RECOVERY.md). Gate 9 HOLD. No C04-B3 execution.
+
+## C04-B3 · Private mating inspection
+
+Verified f4ff3b8 on work and retained source digests. Qualified one
+[carrier solid](../engineering/reviews/C04-B3_CAD.md), mapped observed
+features, reopened the separate assembly at six heights and restored 8.00.
+Checked the support envelope, TOP to BOTTOM chart and drill programs.
+Added scripts/verification/c04b3, test_c04b3.py, three engineering reviews
+and validation/C04B3 records. All 307 tests passed, zero skipped. Nine
+audit pages inspected. The private evidence archive passed readback.
+[Recovery and checkpoints](C04B3_RECOVERY.md). No physical testing,
+production changes, procurement, manufacturing or further task.

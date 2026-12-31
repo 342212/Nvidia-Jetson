@@ -1,5 +1,12 @@
 # Next execution
 
+Stop after C04-B3. No next execution authorized. Preserve the sealed
+masters, the [restricted fit](../engineering/reviews/C04-B3_REGISTRATION.md)
+and the [mounting hold](../engineering/reviews/C04-B3_SUPPORT.md).
+Do not select hardware or proceed to production.
+
+## Previous C04-B2 handoff
+
 Stop after C04-B2. No next assignment authorized. C04-B3 has not started.
 Preserve [recovery](C04B2_RECOVERY.md), [supplier gaps](../validation/C04B2_remaining_evidence.csv)
 and the C04-B1 drill correction. The inquiry is a draft only.

@@ -1,0 +1,12 @@
+id,decision,status,basis
+A,Manufacturer CAD identity,PASS_WITH_RESTRICTIONS,TraceParts sidecar links the carrier to 203456-0003. Supplier release revision unconfirmed.
+B,Geometric representation quality,PASS_WITH_RESTRICTIONS,Valid AP242 solid. Fused pickup detail and incomplete termination geometry.
+C,Carrier connector registration,PASS_WITH_RESTRICTIONS,One proper fit. Free ball tangent is provisional in Z.
+D,Module connector registration,INSUFFICIENT_EVIDENCE,Only the simplified occurrence and a 0.005 mm notch discrepancy are known.
+E,Installed mating pair,INSUFFICIENT_EVIDENCE,204843-0001 remains conditional. Resolve 203456-0002 and the production BOM.
+F,Terminal-to-pad correspondence,PASS_WITH_RESTRICTIONS,314 measured balls and 699 positional beam associations. 385 ball centers absent.
+G,Parametric assembly integrity,PASS,Six reopened states plus return. All module vertices follow and all lands remain fixed.
+H,Geometric interference,REVIEW_REQUIRED,Rigid overlaps are real in these files. Installed joint and interlock behavior unknown.
+I,Support architecture feasibility,FAIL,The fixed example cannot guarantee the band. No alternative is qualified.
+J,Mounting hardware evidence,INSUFFICIENT_EVIDENCE,Chart retains incompatible finished sizes. Duplicate rule does not identify survivor.
+K,Production integration readiness,FAIL,Gate 9 HOLD. No release for hardware procurement or manufacturing.

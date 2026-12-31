@@ -197,3 +197,8 @@ ORION-X64-C04B2-*
 !/validation/C04B2_manufacturer_requirements.csv
 !/validation/C04B2_acceptance_matrix.csv
 !/validation/C04B2_remaining_evidence.csv
+
+# C04-B3 permits aggregate decisions only. Derived geometry stays private.
+ORION-X64-C04B3-*
+!/validation/C04B3_acceptance_matrix.csv
+!/validation/C04B3_remaining_evidence.csv

@@ -172,3 +172,13 @@ No aggregate current, connector selection, compression allowance or
 preload follows. Preserve all C03-D denials and C04-B1 mounting holds.
 Revisit electrical and mechanical interfaces after exact pair, installed
 stack, usage profiles and supplier test conditions are controlled.
+
+## C04-B3 · Limit the carrier transform to free geometry
+
+Use the [measured fit](engineering/reviews/C04-B3_REGISTRATION.md) only in
+the private study. Retain C03-D land ownership and the C04-A axis fit.
+No carrier or module interface changes. Neither 699 curved features nor
+the frozen NVIDIA proxy can certify the 385 missing balls or the installed
+pair. Require post-reflow seating and a reviewed load path before acting
+on the rigid overlaps. The fixed-height example fails the conditional
+comparison. Preserve the C04-B1 correction pending released drill disposition.

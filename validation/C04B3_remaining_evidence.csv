@@ -1,0 +1,11 @@
+id,owner,required_evidence,unblocks
+B3-01,Molex,Released 2034560003 mechanical model revision and native terminal data for all 699 positions with assembly state and datum definition,A B C F
+B3-02,NVIDIA,AGX Orin commercial 64GB assembly revision and BOM crosswalk for 080-1502-000_4 and annotated 203456-0002,D E
+B3-03,Molex,203456-0002 suffix history and controlled drawing plus exact approved mate STEP including 2048430001 if applicable,D E
+B3-04,Molex,Post-reflow seating limits and installed mating sections with insertion travel retention load and pickup tape disposition,C D H
+B3-05,NVIDIA and mechanical engineering,Installed bottom assembly GD&T plus four-station metrology with temperature warp and clamp effects,I
+B3-06,NVIDIA and fabricator,A05 fabrication revision and MEC25 applicability plus signed NC disposition with plated sections and first article,J
+B3-07,NVIDIA,155-1132-000 and 155-1235-000 drawings with M2 and M3 interfaces cooling stack and torque limits,J
+B3-08,Mechanical engineering,Approved load path tolerance closure insertion clearance and physical mating cycle checks before integration,H I K
+B3-09,Source custodian,Split original 2043581506SP-000.zip under 32 MiB per part for inventory only. No credit for the 11 mm model.,Inventory
+B3-10,Source custodian,Accessible copy of 2034560003.pdf from the manufacturer CAD URL for independent payload and revision comparison,Inventory

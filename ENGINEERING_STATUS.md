@@ -204,3 +204,12 @@ PS A2 was obtained. Currency, installed pair, supplier STEP, concurrent
 loading and axial limits remain open. No evidence of elastic recovery of the
 0.38 mm excess. See [decisions](validation/C04B2_acceptance_matrix.csv).
 No physical testing or human approval. Gate 9 HOLD. No active assignment.
+
+## C04-B3 · Connector CAD and mechanical feasibility
+
+REVIEW_REQUIRED. The [registered carrier](engineering/reviews/C04-B3_REGISTRATION.md)
+adds a TraceParts solid to a separate editable inspection assembly. Six settings,
+699 native pads and 314 ball centers checked. 307 software tests passed.
+Installed mate, solder seating, [support feasibility and A05 drilling](engineering/reviews/C04-B3_SUPPORT.md)
+remain open. See [A–K dispositions](validation/C04B3_acceptance_matrix.csv).
+No physical qualification. Gate 9 HOLD. No next assignment.
