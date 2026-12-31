@@ -1,0 +1,130 @@
+{
+  "task": "D01-A",
+  "baseline": "5ad4c2ba899595dc09743224a25a1a5617274148",
+  "status": "REVIEW_REQUIRED",
+  "scope": "Computational and documentary only",
+  "physical_tests": false,
+  "spice": false,
+  "release": false,
+  "gate8": "FAIL",
+  "gate9": "HOLD",
+  "environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "python": "3.12.14",
+    "git": "git version 2.56.1",
+    "cli": {
+      "path": "/workspace/kicad10/usr/bin/kicad-cli",
+      "version": "10.0.9"
+    },
+    "bindings": "10.0.9+1 /workspace/kicad10/usr/lib/python3/dist-packages/pcbnew.py",
+    "libraries": "Activated 10.0.9 symbol and footprint directories checked",
+    "ngspice": "47",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "suite": {
+    "discovered": 352,
+    "executed": 352,
+    "passed": 352,
+    "d01a": 45,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "log_sha256": "964b01b5767af9c80484abcae5431c93f1c02ef41802699de2044eb870bc0532"
+  },
+  "sources": {
+    "manifest_sha256": "c28a1731f8978e7addc7624a5b4106dda077eee8fc423b62c6a6773f355c1e30",
+    "controlled_entries": 22,
+    "replayed_files": [
+      "circuit-register.csv",
+      "circuits.txt",
+      "components.csv",
+      "pin-crosscheck.csv",
+      "population-review.csv",
+      "population-review.txt",
+      "positions.csv",
+      "reference-screens.json",
+      "scenarios.json",
+      "sharing.csv",
+      "source-hashes.json",
+      "workbook-index.csv"
+    ],
+    "ds_value_checks": 15,
+    "workbook_rows": 619,
+    "circuit_groups": 41,
+    "device_links": 226,
+    "rendered_omissions": 25,
+    "export_net_matches": 5253
+  },
+  "model": {
+    "domains": 41,
+    "contacts": 699,
+    "states": 19,
+    "transitions": 64,
+    "guards": 13,
+    "contact_sensitivities": 124,
+    "bench_cases": 3,
+    "approved_W": null
+  },
+  "drawings": {
+    "pages": 10,
+    "bounds_checked": true
+  },
+  "viewer": {
+    "chromium": "156.0.8078.79",
+    "offline": true,
+    "requests_and_errors": [],
+    "domains": 41,
+    "windows": 8,
+    "checks": "Node selection, evidence, label bounds, search by sheet, purpose and voltage record, empty results, prerequisite vs parent, both directions, fit, zoom, center, narrow viewport"
+  },
+  "production": {
+    "production_unchanged": true,
+    "rule": "PRODUCTION"
+  },
+  "kicad_structure": {
+    "pages": 50,
+    "groups": 8,
+    "subsystems": 41,
+    "unique_uuids": 804,
+    "local_libraries": [
+      "symbols",
+      "footprints"
+    ],
+    "empty_board": true,
+    "electrical_content": false,
+    "status": "PASS"
+  },
+  "sha256": {
+    "engineering/power/INPUT_ARCHITECTURE_COMPARISON.md": "9ff9c7d798f03157cbc506aa1442508abf3720cd579c9a66dc169adc6ad28d48",
+    "engineering/power/MODULE_POWER_REQUIREMENTS.csv": "5ecc30e4527d1a7d14a1ebbbe3a8540dfd5afadf8f5b9620d6b8da067d991c1e",
+    "engineering/power/POWER_ARCHITECTURE.md": "351787434f1906231c494488e92ef8545bef28a9e31fa96cbd1246e24d7335fa",
+    "engineering/power/POWER_DOMAIN_REGISTER.csv": "4d9c8daef8869b7bbb667c21338c98d1b56565e6690273ae987d949f06ed4f7c",
+    "engineering/power/POWER_ENGINEERING_GAPS.csv": "2e98e722abb792232280a774c9ddded8b01e052443daa0d3ba15ce410e1a1ce3",
+    "engineering/power/POWER_SEQUENCE_STATES.csv": "c229292a1aa1a9b92e4dfaf590c3d6f1402d0ed25d4873e8d18ba306c4381b32",
+    "engineering/power/POWER_SEQUENCE_TRANSITIONS.csv": "eb858e322b943f44cc24bb92ffc24d18fa4d17e673ab9ac52012a568465484f3",
+    "engineering/power/POWER_TIMING_GUARDS.csv": "dfb9357cf0af8eff9f723b29d982ab940b6f2e61184c0934feae475e86fa41eb",
+    "engineering/power/REFERENCE_POWER.md": "a4c00e3c6d6525cbcd86d28164638b1a4c3e39444fba27dd670ae7db5a267acc",
+    "engineering/power/SEQUENCING.md": "4b5fbc8f6954ec710dd3b4046ebe2c35777a77670fba22456c909b36ad96e8bc",
+    "engineering/power/evidence.lock.json": "4f9f84ff4eaf3c2889a4d44e936b3fcc1abe09327e336325fa8eec72e9742088",
+    "engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md": "59133ba0432de2f89186e1d0701400c12c3242504c5e78fdaac81a7712eaab83",
+    "scripts/power/check_viewer.py": "0fc5dacf9d0a315a5dc973a85012be3324c5f8d8fde5b8f6fcee1c6dcf702a8a",
+    "scripts/power/circuits.py": "65f8807b0c293f50f6f1af25ec7cb3ecca3a26ba03ec0a094c92ffbffcb6be8d",
+    "scripts/power/contracts.py": "a0f25dc7d9c26ff6a98159b6e6a5d467151a705f2bc6ee3cc956c5f6d79ca99f",
+    "scripts/power/domains.py": "c4ccd342675762b8e8e98504670592e93640554b6690265af75601a7454acbe4",
+    "scripts/power/draw.py": "4ea5ccc88dbf90fb335f7abc0ae9234d468feb49a1bf45256d859ed5bdaba2ed",
+    "scripts/power/examples.py": "a7e0e67d0d6df670d41406220129cc61aba700526a6030693ccaf2ff00d043a4",
+    "scripts/power/extract.py": "cf4981ec0e0588c662fd86468715df2407bd8f3966dd590c56f818a7c2c24108",
+    "scripts/power/flow.py": "4acaeb216321232aec9ae74efaef9a0e36041ec11e91e5662eb6ec1d651c5ec3",
+    "scripts/power/package.py": "e797b6fe54f669a4913cfe49b66d130fcd1c2afb0c9ca9c5ed316682b9232325",
+    "scripts/power/population.py": "e05bc4fb316603a0ae6f5c31a597cb37c3c6bd9ea98501c87cb7788255963b13",
+    "scripts/power/qualify.py": "96aecaf64bd39e098336e7b0b60fdce571cc86fb03b153e86b6b8ce1552ffdc1",
+    "scripts/power/reference.py": "d03a45f55d231f012ddfda7cd0357f2e3a7300bfc0255ee5d03d0296e5525173",
+    "scripts/power/replay.py": "0883efcf89052eeec8fe6acdc72b9669b201c7d84c6bcc1e9ac5c11770a2f288",
+    "scripts/power/sequence.py": "6e546df8a16bf5ae4d83a928c90ae3ba1a694434d4536c4d161436364726b18b",
+    "scripts/power/validate.py": "b35a4f944def0a053b11198c908f04eab41d3b4309217d080f688a732004a6f5",
+    "scripts/power/viewer.py": "918ff5fb45c2bf44aa3916801ddd79d18b2a2df166d0ad540de70324c05de0eb",
+    "scripts/verification/test_d01a.py": "11c95b955154093f8b7b091b70ea0f74c3065f69cde147f49344fc0a178f7f41",
+    "validation/D01A_acceptance_matrix.csv": "7722d31e9fdad87b834a5a2e16df5caec199a3fd64ba47672a7d139070d8709d"
+  }
+}

@@ -49,6 +49,26 @@ def evidence():
     }
 
 
+def check_evidence(lock=None):
+    if lock is None:
+        lock = json.loads((A / "evidence.lock.json").read_text())
+    check(lock == evidence(), "stale public evidence")
+    cross = {r["requirement_id"]: r for r in read(R / "database/requirements.csv")}
+    for r in read(E):
+        id = int(r["limit_id"][2:])
+        if id not in [1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 14, 15]:
+            continue
+        q = cross[f"REQ-PWR-{id:04}"]
+        check(
+            q["parameter"] == r["parameter"]
+            and q["unit"] == r["unit"]
+            and all(q[a + "_value"] == r[a] for a in ["minimum", "typical", "maximum"]),
+            "A06-P mismatch " + str(id),
+        )
+    for id in range(201, 206):
+        check(f"REQ-PWR-{id:04}" in cross, "missing interface record")
+
+
 def requirements():
     rows = {v["limit_id"]: v for v in read(E)}
     result = []
@@ -194,6 +214,10 @@ def private(o):
 
 
 if __name__ == "__main__":
-    write(A / "MODULE_POWER_REQUIREMENTS.csv", requirements())
-    (A / "evidence.lock.json").write_text(json.dumps(evidence(), indent=2) + "\n")
+    check_evidence()
+    check(
+        read(A / "MODULE_POWER_REQUIREMENTS.csv")
+        == [{k: str(v) for k, v in r.items()} for r in requirements()],
+        "supply drift",
+    )
     private(Path(os.environ["O"]))

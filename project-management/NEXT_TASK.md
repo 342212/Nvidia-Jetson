@@ -1,5 +1,12 @@
 # Next execution
 
+Stop after D01-A. D01-B has not started. No next assignment is authorized.
+Before a budget study obtain [G11–G14](../engineering/power/POWER_ENGINEERING_GAPS.csv).
+Keep dynamic supply limits and disputed timings open. Retain all C02 and
+mechanical restrictions. No component, production or purchasing action.
+
+## Previous C04-B3 handoff
+
 Stop after C04-B3. No next execution authorized. Preserve the sealed
 masters, the [restricted fit](../engineering/reviews/C04-B3_REGISTRATION.md)
 and the [mounting hold](../engineering/reviews/C04-B3_SUPPORT.md).

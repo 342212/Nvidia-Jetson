@@ -11,6 +11,12 @@ def domains():
     return read(A / "POWER_DOMAIN_REGISTER.csv")
 
 
+def ancestors(k, d):
+    while d[k]["source"] in d:
+        k = d[k]["source"]
+        yield k
+
+
 def validate(rows):
     reg = {r["subsystem_id"]: r for r in read(REG)}
     d = {r["id"]: r for r in rows}
@@ -54,9 +60,39 @@ def validate(rows):
             )
     check(covered == set(reg), "unmapped sheet")
     list(TopologicalSorter(links).static_order())
+    for k, r in d.items():
+        states = set(r["states"].split())
+        check(
+            states <= set("OFF INPUT STANDBY START RUN SC7 STOP FAULT".split()),
+            "unknown state",
+        )
+        for q in links[k]:
+            check(states <= set(d[q]["states"].split()), "inactive prerequisite")
+        if k not in {
+            "EXT",
+            "PROTECT",
+            "BUS",
+            "AO",
+            "CTRL",
+            "MON",
+            "MV",
+            "HV",
+            "MODULE",
+            "RTC",
+            "RESET",
+            "BOOT",
+            "PDSTART",
+            "FAN",
+            "TEMP",
+        }:
+            check(r["stage"] == "SWITCHED" and states == {"RUN", "STOP"}, "bypass")
+            check("IO" in set(ancestors(k, d)) or k == "IO", "missing IO gate")
+
     check(
         d["HV"]["requires"] == "MV"
-        and d["MV"]["requires"] == "CTRL"
+        and d["MV"]["requires"] == "CTRL MON"
+        and set(d["MODULE"]["requires"].split()) == {"MV", "MON", "CTRL"}
+        and d["MODULE"]["source"] == "HV"
         and d["IO"]["requires"] == "MODULE",
         "startup contract",
     )

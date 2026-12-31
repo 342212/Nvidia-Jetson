@@ -59,7 +59,12 @@ def value(q, dimension, mode="SENSITIVITY", verified=None):
         )
     else:
         need(mode == "SENSITIVITY", "scenario in evidence run")
-    need(not re.search(r"EL00[1-9]|EL01[01]|ABSOLUTE", basis), "stress input")
+    need(
+        not re.search(
+            r"EL0(?:0[1-9]|1[014])|REQ-PWR-00(?:0[1-9]|1[014])|ABSOLUTE", basis, re.I
+        ),
+        "stress input",
+    )
     a, b = bounds if isinstance(bounds, (tuple, list)) else (bounds, bounds)
     factor = UNITS[unit][1]
     return Band(F(str(a)) * factor, F(str(b)) * factor)
@@ -169,6 +174,21 @@ def solve(nodes, state, choices=None, mode="SENSITIVITY", verified=None):
     order = list(TopologicalSorter(all_edges).static_order())
     need(active and set(parent.values()) <= active, "inactive parent or unknown state")
     need(set(choices) <= set(parent), "unused selector")
+    # Ideal buses inherit the actual parent voltage. They cannot silently regulate.
+    voltage = {}
+    for k in order:
+        if k not in active:
+            continue
+        row = d[k]
+        v = value(row.get("voltage"), "V", mode, verified)
+        if v is not None:
+            need(v.lo > 0, "nonpositive source")
+        if row["kind"] in {"load", "bus"}:
+            upstream = voltage[parent[k]]
+            if v is not None and upstream is not None:
+                need(v == upstream, "rail mismatch")
+            v = upstream
+        voltage[k] = v
     results = {}
     for k in reversed(order):
         if k not in active:
@@ -179,18 +199,8 @@ def solve(nodes, state, choices=None, mode="SENSITIVITY", verified=None):
         def q(name, unit):
             return value(row.get(name), unit, mode, verified)
 
-        def volts(node):
-            v = value(d[node].get("voltage"), "V", mode, verified)
-            if v is not None:
-                need(v.lo > 0, "nonpositive source")
-            return v
-
-        v = volts(k)
-        up = volts(parent[k]) if k in parent else None
-        if kind in ["load", "bus"]:
-            if v is not None and up is not None:
-                need(v == up, "rail mismatch")
-            v = up if v is None else v if up is not None else None
+        v = voltage[k]
+        up = voltage[parent[k]] if k in parent else None
         load = add(*(results[j]["input_W"] for j, a in parent.items() if a == k))
         loss = iq = energy = Z
         drop = required = None
@@ -199,7 +209,9 @@ def solve(nodes, state, choices=None, mode="SENSITIVITY", verified=None):
             load = q("power", "W") if "power" in row else mul(v, q("current", "A"))
             if "delta" in row or "duration" in row:
                 increment = mul(v, q("delta", "A"))
-                energy = mul(increment, q("duration", "s"))
+                duration = q("duration", "s")
+                need(duration is None or duration.lo > 0, "duration")
+                energy = mul(increment, duration)
                 load = add(load, increment)
             if "cap" in row or "charge_time" in row:
                 need(

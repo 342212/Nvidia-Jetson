@@ -15,6 +15,8 @@ for code, path in [
             == Path("/workspace/sv/files/" + code + ".pdf").read_bytes()
         )
     for n in d.embfile_names():
+        if Path(n).name != n or not n.endswith(".nvxlsx"):
+            raise ValueError("Unexpected attachment")
         b = d.embfile_get(n)
         (w / n).write_bytes(b)
         wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
@@ -31,7 +33,10 @@ for code, path in [
                 for k, row in enumerate(s.values, 1):
                     print(
                         k,
-                        *[str(v or "").strip().replace("\n", " ") for v in row],
+                        *[
+                            str(v if v is not None else "").strip().replace("\n", " ")
+                            for v in row
+                        ],
                         sep="\t",
                         file=f,
                     )

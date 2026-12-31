@@ -213,3 +213,13 @@ adds a TraceParts solid to a separate editable inspection assembly. Six settings
 Installed mate, solder seating, [support feasibility and A05 drilling](engineering/reviews/C04-B3_SUPPORT.md)
 remain open. See [A–K dispositions](validation/C04B3_acceptance_matrix.csv).
 No physical qualification. Gate 9 HOLD. No next assignment.
+
+## D01-A · Preliminary system power architecture
+
+REVIEW_REQUIRED. The owner authorized this Phase D study independently
+of the mechanical hold. [Review](engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md)
+and [A–L decisions](validation/D01A_acceptance_matrix.csv) cover all 41
+subsystem sheets. 352 software tests passed, zero skipped. Dynamic demand,
+timing and fault energy remain open. No approved input or calculated
+commercial wattage. Gate 8 FAIL, Gate 9 HOLD. No physical testing or
+production changes. No active assignment.

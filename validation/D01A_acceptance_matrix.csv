@@ -1,0 +1,13 @@
+id,question,decision,evidence,limits_or_next_evidence
+A,NVIDIA source completeness,INSUFFICIENT_EVIDENCE,DS DG v1.81 and four workbooks checked,G01 G08 G09
+B,Reference power topology reconstruction,PASS_WITH_RESTRICTIONS,41 circuit groups and 5253 matching exported pin nets,Design population only. G08
+C,Commercial module supply requirements,PASS_WITH_RESTRICTIONS,Operating and stress values reconciled to DS and A06-P,G02 G03 G04. No sizing
+D,Carrier power-domain completeness,PASS,41 functions cover 41 registered sheets,Scope coverage only. G13 for allocation
+E,Connector current constraints,PASS_WITH_RESTRICTIONS,699 policy joins and 124 sensitivity cases,G10. No capacity from pin count
+F,Preliminary calculation engine,PASS,Interval SI examples plus positive and negative controls,Mathematical scope only. No approved operating demands
+G,Startup architecture,REVIEW_REQUIRED,MV then HV then measured release and authorization,G05 G06 G09. No timer substitutes for PG
+H,Shutdown architecture,REVIEW_REQUIRED,Software button and event guards separated,G05 G06 G07. EL049 unresolved
+I,Fault-state coverage,REVIEW_REQUIRED,Brownout loss override and latched restoration traced,G07 G15. Energy and response time unproven
+J,Input architecture selection readiness,INSUFFICIENT_EVIDENCE,Four alternatives compared at equal load assumptions,G02 G03 G07 G11 G13 G14
+K,D01-B power-budget readiness,REVIEW_REQUIRED,Model usable for bounded studies under new assignment,G11–G14 before budgeting. G01–G10 for evidence closure
+L,Production electrical readiness,FAIL,Gate 8 FAIL and Gate 9 HOLD,G01–G15. No implementation hardware validation or release

@@ -182,3 +182,13 @@ the frozen NVIDIA proxy can certify the 385 missing balls or the installed
 pair. Require post-reflow seating and a reviewed load path before acting
 on the rigid overlaps. The fixed-height example fails the conditional
 comparison. Preserve the C04-B1 correction pending released drill disposition.
+
+## D01-A · Bound the power study to commercial operating evidence
+
+Use the [source and verification matrix](engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md).
+Keep standby supervision upstream of switched branches. Require monitored
+MV before HV and both valid before L55 release. Recheck actual permission
+before IO. Preserve event-specific teardown and the module return-energy path.
+EL005 and EL006 remain stress comparisons. EL047–049 cannot define production
+timeouts. The adapter case is conditional on one managed source. No existing
+interface, production component or approved rail has changed.

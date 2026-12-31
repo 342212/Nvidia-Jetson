@@ -18,3 +18,12 @@ The private register contains 41 circuit groups and 226 device links. Each links
 Use the private component and pin tables for feedback and control networks. Same-sheet passive lists are search candidates, particularly on shared rails. Cross-check by net and drawing. BOM listing means design population only. Nearby NO STUFF text is a review cue. Unlisted parts remain unresolved unless the drawing, alternate path and BOM support an omission. Never infer a unique fitted manufacturer from multiple AML rows.
 
 The controlled source manifest covers the DS/DG originals, all four DG attachments and retained supporting files. Workbooks remain private. PCN/errata screening and release-specific software profiles remain open under SRC-009 and SRC-024. The archived Jetson Linux r36.4.4 power-management page returned HTTP 403. No software profile supplies sizing evidence.
+
+## Population and electrical cross-checks
+
+For the 226 selected circuit links use the private population-review.csv in preference to component-level proximity flags. Review of the rendered symbols and K AML identified 25 distinct crossed-out or NO STUFF positions, including alternative input clamps, discharge devices, bias, inductor, bypass and fan options. Their visible part markings document alternatives only. Bare layout sites and assembly callouts alone give no population credit.
+
+* Sheet 32 models the falling warning as 2.0 × (1 + 100/47) V. With opposing 5% divider tolerances and fixed detector threshold, the calculated range is **5.850…6.703 V**, nominal 6.255 V. Even the high corner is below the 7 V HV floor. This screen omits IC tolerances, divider loading and propagation delay. It cannot guarantee warning before loss of regulation. Measure minimum time to rail invalidity from a qualified earlier detector, including control response and discharge obligations.
+* Sheet 34 shows a switched pair of parallel 10 Ω resistors. At 3.3 V and ideal closure the initial current is 0.66 A and each sees 1.089 W versus a 1/8 W steady rating. Verify pulse capability, actual C, repetition, FET drive and removal of the source. An ideal isolated exponential has time constant 5 Ω × C. A stuck switch or energized branch requires separate steady-fault protection. No conclusion about the actual pulse duration or failure is possible.
+
+The reference-screens.json calculations use design values only. No input sense threshold or bleed circuit has been transferred to ORION.

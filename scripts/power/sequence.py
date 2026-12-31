@@ -97,3 +97,16 @@ def validate(events):
 
 if __name__ == "__main__":
     print(validate(transitions()))
+
+
+def guards(case):
+    """Return only applicable numerical constraints, retaining the reference event and usage."""
+    check(
+        case in {"START", "SOFT", "BUTTON", "FAULT", "RESTORE", "OFF"}, "unknown case"
+    )
+    return {
+        r["id"]: r
+        for r in read(A / "POWER_TIMING_GUARDS.csv")
+        if case in r["cases"].split()
+        and r["usage"] not in {"OBSERVE_ONLY", "AMBIGUOUS"}
+    }

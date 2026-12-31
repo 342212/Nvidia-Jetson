@@ -4,7 +4,7 @@
 
 ## Operating contract
 
-[Module table](MODULE_POWER_REQUIREMENTS.csv) is a generated projection of [A05-R2 limits](../requirements/A05R2_ELECTRICAL_LIMITS.csv), joined by EL number with A06-P REQ-PWR-0001…0015 and REQ-PWR-0201…0204. Verify at the actual module connector against its local return, including drop, ripple, load steps and ground movement. Measure the nearest and farthest lands. Do not allocate full tolerance to the regulator.
+[Module table](MODULE_POWER_REQUIREMENTS.csv) is a generated projection of [A05-R2 limits](../requirements/A05R2_ELECTRICAL_LIMITS.csv), joined by EL number with A06-P REQ-PWR-0001…0008 and 0012…0015. REQ-PWR-0201…0205 cover rail use, backup and service isolation. Verify at the actual module connector against its local return, including drop, ripple, load steps and ground movement. Measure the nearest and farthest lands. Do not allocate full tolerance to the regulator.
 
 | NVIDIA DS-10662-001 v1.81 | Application |
 |---|---|

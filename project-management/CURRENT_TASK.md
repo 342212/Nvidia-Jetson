@@ -1,5 +1,14 @@
 # Current task
 
+**D01-A · System power architecture · EXTRA HIGH · REVIEW_REQUIRED**
+
+[Review](../engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md) and
+[recovery](D01A_RECOVERY.md). Preliminary study delivered. No power
+budget, physical qualification or production release. Gate 8 FAIL and
+Gate 9 HOLD. No active assignment.
+
+## Previous C04-B3 handoff
+
 **C04-B3 · Mechanical mating qualification · EXTRA HIGH · REVIEW_REQUIRED**
 
 [Private inspection completed](C04B3_RECOVERY.md). The carrier fit is

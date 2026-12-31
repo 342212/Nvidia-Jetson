@@ -241,3 +241,10 @@ MEC25, M2/M3 and both coincident finished sizes remain open. See the
 [exact evidence register](../validation/C04B3_remaining_evidence.csv).
 The SP transfer limit and 3D PDF access denial remain inventory gaps.
 Gate 9 HOLD.
+
+## D01-A · Evidence and budget boundaries
+
+[Open items G01–G15](../engineering/power/POWER_ENGINEERING_GAPS.csv)
+include hardware applicability, dynamic limits, EL047–049, fault response,
+Molex sharing, source policy and simultaneous loads. No sizing from stress
+values or kit behavior. Gate 8 FAIL and Gate 9 HOLD remain independent.

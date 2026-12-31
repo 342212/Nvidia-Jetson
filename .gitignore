@@ -205,5 +205,10 @@ ORION-X64-C04B3-*
 
 # D01-A public requirements and abstract power graphs
 ORION-X64-D01A-*
-!/engineering/power/*.csv
+!/engineering/power/MODULE_POWER_REQUIREMENTS.csv
+!/engineering/power/POWER_DOMAIN_REGISTER.csv
+!/engineering/power/POWER_SEQUENCE_STATES.csv
+!/engineering/power/POWER_SEQUENCE_TRANSITIONS.csv
+!/engineering/power/POWER_TIMING_GUARDS.csv
+!/engineering/power/POWER_ENGINEERING_GAPS.csv
 !/validation/D01A_acceptance_matrix.csv

@@ -16,3 +16,12 @@ Parent b375762652b3a3ed7d5a410d50b45fd2cb2ae64a. Private step2.sha SHA-256 a2f8c
 
 Remote checkpoint 2 was 8a90e5c6f2ec5ff8565ba4cc9fdd89d24800a14b. Checked Fig 5-2 vector endpoints and Figs 5-3 through 5-5. Keep EL047/048 under review and EL049 unresolved. Verified reachability and guarded roles across 19 states, 64 transitions. A is the conditional study baseline. No input choice authorized. Continue with ten drawings, viewer tests, regressions and restricted delivery.
 Parent 8a90e5c6f2ec5ff8565ba4cc9fdd89d24800a14b. Private step3.sha SHA-256 9b195d819c1ff58821284953f8297544ff1191c99be002cfd056c8927151e795. Source manifest c28a1731f8978e7addc7624a5b4106dda077eee8fc423b62c6a6773f355c1e30.
+
+## 4 · Validation and delivery
+
+Verified remote checkpoint 3 at 28eaffcd06f9e01fec8dc8e30d2ad974f41ea3e8. Reviewed 25 omitted options against rendered symbols and AML. Replayed the controlled joins and checked 22 source hashes, 15 DS entries and DG vector leaders. Ten plates visually reviewed. Chromium exercised 41 domains and eight windows offline. The suite passed 352/352 including 45 power tests. Structure and production guards passed. No physical evaluation.
+
+[Acceptance](../validation/D01A_acceptance_matrix.csv) and [review](../engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md) govern the result. The private delivery directory contains five deliverables and SHA256SUMS. ZIP SHA-256 bfcead1050fb6ad41df7b846eb55574649a93e33e5962287d6010b988604ab59. Verified 54 payload files against the internal manifest after extraction and reran the numerical cases. Keep source masters and private datasets external. See [reproduction instructions](../scripts/power/README.md).
+
+Resolve the delivery commit using git log -1 --format=%H -- project-management/D01A_RECOVERY.md and compare with the fourth readback in private pushes. D01-A stops here. No D01-B assignment. If authorized later, start with the owner inputs G11–G14, then reconcile source and load evidence without converting stress cases into allocations. No hardware release.
+Parent 28eaffcd06f9e01fec8dc8e30d2ad974f41ea3e8. Private step4.sha SHA-256 149492d7c69d28af69bf22544d967194ff67aa152be0e5a2ca6541dfb5daa133. Source manifest c28a1731f8978e7addc7624a5b4106dda077eee8fc423b62c6a6773f355c1e30.
