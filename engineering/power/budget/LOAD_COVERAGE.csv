@@ -1,0 +1,42 @@
+subsystem,name,status,owned,linked,open_items
+SUB-01,Module connector,UNIMPLEMENTED,HV_STAGE MV_STAGE SOCKET,HV_STAGE MV_STAGE SOCKET CPU_HV CPU_MV BACKUP,HV_STAGE Efficiency curve and controller bias | MV_STAGE Efficiency curve and controller bias | SOCKET Both main supply and return contacts | CPU_HV Simultaneous rail split by mode and pulse duration | CPU_MV Simultaneous rail split by mode and pulse duration | BACKUP D37 leakage and retention lifetime
+SUB-02,Module power,UNIMPLEMENTED,CPU_HV CPU_MV,HV_STAGE MV_STAGE SOCKET CPU_HV CPU_MV,HV_STAGE Efficiency curve and controller bias | MV_STAGE Efficiency curve and controller bias | SOCKET Both main supply and return contacts | CPU_HV Simultaneous rail split by mode and pulse duration | CPU_MV Simultaneous rail split by mode and pulse duration
+SUB-03,Module control,UNIMPLEMENTED,SEQ,SEQ,SEQ Active bias and shutdown leakage
+SUB-04,Reset and recovery,UNIMPLEMENTED,RESET,RESET,RESET Active bias and shutdown leakage
+SUB-05,Boot configuration,UNIMPLEMENTED,STRAP,STRAP,STRAP Active bias and shutdown leakage
+SUB-06,DC input,UNIMPLEMENTED,INLET,INLET,INLET Cable and inlet resistance
+SUB-07,Input protection,UNIMPLEMENTED,GUARD,GUARD,GUARD Supervisor and gate drive current excluding conduction
+SUB-08,Main power,UNIMPLEMENTED,PATH FUTURE,PATH FUTURE,PATH Resistance at temperature | FUTURE Unallocated reserve applied once at adapter
+SUB-09,Peripheral power,UNIMPLEMENTED,IO_STAGE,IO_STAGE,IO_STAGE Efficiency curve and controller bias
+SUB-10,Auxiliary power,UNIMPLEMENTED,AO_STAGE,AO_STAGE,AO_STAGE Efficiency curve and controller bias
+SUB-11,Power sequencing,UNIMPLEMENTED,SHARED,SEQ,SEQ Active bias and shutdown leakage
+SUB-12,Power monitoring,UNIMPLEMENTED,METER,METER,METER Active bias and shutdown leakage
+SUB-13,PCIe clocking,UNIMPLEMENTED,REFCLK,REFCLK,REFCLK Clock tree fanout and E26/E27 hold
+SUB-14,PCIe expansion,UNIMPLEMENTED,PCIE_SWITCH PCIE,PCIE_SWITCH PCIE,PCIE_SWITCH Switch topology and width | PCIE Width source rails card limits and remote power
+SUB-15,NVMe M.2,UNIMPLEMENTED,SSD1 SSD2,SSD1 SSD2,SSD1 Read write burst cache flush and power-state limits | SSD2 Read write burst cache flush and power-state limits
+SUB-16,Wireless M.2,UNIMPLEMENTED,RADIO,RADIO,RADIO Radio duty bands and host interfaces
+SUB-17,Ethernet PHY,UNIMPLEMENTED,PHY_10G PHY_1G,PHY_10G PHY_1G,PHY_10G PHY modes line rate and thermal corners | PHY_1G PHY modes line rate and thermal corners
+SUB-18,Ethernet connector,UNIMPLEMENTED,LINK_10G LINK_1G,LINK_10G LINK_1G,LINK_10G External termination bias and active link | LINK_1G External termination bias and active link
+SUB-19,USB architecture,UNIMPLEMENTED,USB_CTL,USB_CTL,USB_CTL Port switches and fault monitor bias
+SUB-20,USB Type-C,UNIMPLEMENTED,PD_CTL SINK USB_C1 USB_C2,PD_CTL SINK USB_C1 USB_C2,PD_CTL Policy controller VCONN and retimer requirements | SINK Unapproved sink policy and bias | USB_C1 Cable role contracts and negotiated power | USB_C2 Cable role contracts and negotiated power
+SUB-21,USB power delivery,UNIMPLEMENTED,SHARED,PD_CTL SINK USB_C1 USB_C2,PD_CTL Policy controller VCONN and retimer requirements | SINK Unapproved sink policy and bias | USB_C1 Cable role contracts and negotiated power | USB_C2 Cable role contracts and negotiated power
+SUB-22,USB hub,UNIMPLEMENTED,USB_HUB,USB_HUB,USB_HUB Hub count mode and clocking
+SUB-23,USB Type-A,UNIMPLEMENTED,USB_A1 USB_A2 USB_A3 USB_A4,USB_A1 USB_A2 USB_A3 USB_A4,USB_A1 Per-port current and ganged limits | USB_A2 Per-port current and ganged limits | USB_A3 Per-port current and ganged limits | USB_A4 Per-port current and ganged limits
+SUB-24,USB recovery,UNIMPLEMENTED,SERVICE,SERVICE,SERVICE Active bias and shutdown leakage
+SUB-25,DisplayPort,UNIMPLEMENTED,DP HDMI DISPLAY_AUX,DP HDMI DISPLAY_AUX,DP Bridge level interface and permitted auxiliary draw | HDMI Bridge level interface and permitted auxiliary draw | DISPLAY_AUX Native output or bridge power contract
+SUB-26,MIPI CSI,UNIMPLEMENTED,CAM1 CAM2 CAM3 CAM4,CAM1 CAM2 CAM3 CAM4,CAM1 Sensor resolution lanes and illumination | CAM2 Sensor resolution lanes and illumination | CAM3 Sensor resolution lanes and illumination | CAM4 Sensor resolution lanes and illumination
+SUB-27,Camera power,UNIMPLEMENTED,CAM_CTL,CAM_CTL,CAM_CTL Switch and translator control bias
+SUB-28,CAN interfaces,UNIMPLEMENTED,CAN1 CAN2,CAN1 CAN2,CAN1 Isolation termination and bus duty | CAN2 Isolation termination and bus duty
+SUB-29,RS-485,UNIMPLEMENTED,RS4851 RS4852,RS4851 RS4852,RS4851 Isolation termination and bus duty | RS4852 Isolation termination and bus duty
+SUB-30,UART,UNIMPLEMENTED,UART,UART,UART Pulls level conversion and activity
+SUB-31,SPI,UNIMPLEMENTED,SPI,SPI,SPI Pulls level conversion and activity
+SUB-32,I2C,UNIMPLEMENTED,I2C,I2C,I2C Pulls level conversion and activity
+SUB-33,GPIO expansion,UNIMPLEMENTED,GPIO AUX,GPIO AUX,GPIO Pulls level conversion and activity | AUX Aggregate header load and fault protection
+SUB-34,Audio,UNIMPLEMENTED,AUDIO,AUDIO,AUDIO Active bias and shutdown leakage
+SUB-35,SD card,UNIMPLEMENTED,SD,SD,SD Active bias and shutdown leakage
+SUB-36,RTC,UNIMPLEMENTED,BACKUP,BACKUP,BACKUP D37 leakage and retention lifetime
+SUB-37,Debug and JTAG,UNIMPLEMENTED,DEBUG,DEBUG,DEBUG Active bias and shutdown leakage
+SUB-38,Fan control,UNIMPLEMENTED,PWM FAN1 FAN2,PWM FAN1 FAN2,PWM Active bias and shutdown leakage | FAN1 PWM curve spin-up stall and locked-rotor protection | FAN2 PWM curve spin-up stall and locked-rotor protection
+SUB-39,Temperature monitoring,UNIMPLEMENTED,TEMP,TEMP,TEMP Active bias and shutdown leakage
+SUB-40,Status indicators,UNIMPLEMENTED,STATUS,STATUS,STATUS Active bias and shutdown leakage
+SUB-41,Test points,UNIMPLEMENTED,PROBE,PROBE,PROBE Active bias and shutdown leakage

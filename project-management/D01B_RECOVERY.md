@@ -8,3 +8,8 @@ D01-A ZIP bfcead1050fb6ad41df7b846eb55574649a93e33e5962287d6010b988604ab59. Owne
 
 Verified owner PR 15 merge on main fe0a11d9927060b646dc8d6cda2a639aa0074e16. Baseline suite via scripts/power/README.md passed 352/352 with zero skips. KiCad 10.0.9 CLI and Python ABI verified, ngspice 47. Lead and independent verifier checked all 22 source hashes, D01-A archive and public hashes. Owner decisions set study targets only. All G01–15 closure conditions retained. Technical brief 6b9fe50c2d00a4e3fc5354da9f703e8033ed031f21b7c07381a2d043d2bab83c. Next reconcile load ownership and profile evidence.
 Verified parent e3883a3a84f2a8d687134a05f2f1f095cebcc491. Private cp1.sha digest 84dfdafaede7f6e69e1d8a1301897d864c623388bcb19f4e8bd307bde715ed1a.
+
+## 2 · map commercial module and peripheral load ownership
+
+Ran python3 scripts/power/budget/inventory.py and unittest test_d01b_inventory (10 passed). Independent enumeration and 41 sheet paths reconciled. 63 records, 54 counted sensitivities, seven loss groups, one independent RTC and one reserve. Exact BSP profiles remain open after HTTP 403. Next freeze scenario activation and resource exclusions.
+Verified parent ce384a7f924e18879122153de8b9933f192fd117. Private cp2.sha digest ea62094c61eb8f3aa19415301ebf9712218dd7af1508d1529ca9797c26e90e16.
