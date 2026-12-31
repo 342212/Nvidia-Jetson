@@ -195,3 +195,12 @@ example fails the support screen. Coincident A05 drill operations supersede
 any single finished-hole inference. See [mounting correction](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
 254 software tests passed. No physical qualification or human approval.
 Gate 9 HOLD. No next assignment active.
+
+## C04-B2 · Manufacturer specification integration
+
+VERIFIED for the [computational review](engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md).
+75 ledger records and 699 denied contacts reconciled. 285 tests passed.
+PS A2 was obtained. Currency, installed pair, supplier STEP, concurrent
+loading and axial limits remain open. No evidence of elastic recovery of the
+0.38 mm excess. See [decisions](validation/C04B2_acceptance_matrix.csv).
+No physical testing or human approval. Gate 9 HOLD. No active assignment.

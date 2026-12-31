@@ -223,3 +223,11 @@ block production. These include module applicability, actual connector
 limits, conflicting A05 drill hits and fastener records, loaded support
 and cooler interfaces. The fixed-support screen fails. Four internal
 overlap volumes are unreliable. No physical or independent human sign-off.
+
+## C04-B2 · Unresolved supplier and system evidence
+
+[Group 3](../validation/C04B2_remaining_evidence.csv) is partially resolved
+by PS A2. Groups 1–2 and 4–10 remain open. The enforced network policy
+blocked Molex. No supplier STEP is verified. Await the exact installed pair,
+force/travel and derating data, rail profiles, seating, mechanical release
+and loaded fixture evidence. The fixed-support guarantee still fails.

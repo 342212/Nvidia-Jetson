@@ -47,3 +47,16 @@ Each test method is indexed by item in the ledger. Obtain applicable EIA
 editions, sample sizes, acceptance plan, exact pair qualification and any
 deviations before specifying laboratory verification. No qualification
 exposures were applied to hardware.
+
+## Handoff
+
+[Electrical screening](C04-B2_ELECTRICAL_CONTACT_ANALYSIS.md),
+[force and support analysis](C04-B2_MECHANICAL_FORCE_ANALYSIS.md) and
+[CAD retrieval limits](C04-B2_STEP_MODEL_QUALIFICATION.md) explain the
+[13 decisions](../../validation/C04B2_acceptance_matrix.csv).
+Of the [ten prior evidence groups](../../validation/C04B2_remaining_evidence.csv)
+only group 3 advanced to partial closure. Nine remain open. No group
+closed. The new electrical requests concern exact copper, loaded sites,
+temperature, contact resistance and operating waveforms. The conditional
+statics supply no fixture qualification for group 10. Gate 9 remains
+on HOLD. No procurement, manufacturing or C04-B3 work.

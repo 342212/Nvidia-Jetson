@@ -1,5 +1,12 @@
 # Next execution
 
+Stop after C04-B2. No next assignment authorized. C04-B3 has not started.
+Preserve [recovery](C04B2_RECOVERY.md), [supplier gaps](../validation/C04B2_remaining_evidence.csv)
+and the C04-B1 drill correction. The inquiry is a draft only.
+No hardware, procurement or manufacturing approval.
+
+## Previous C04-B1 handoff
+
 Stop after C04-B1. C04-B2 has not started and requires a new assignment.
 Read the [mounting correction](../engineering/reviews/C04-B1_MOUNTING_INTERFACE.md),
 [acceptance decisions](../validation/C04B1_acceptance_matrix.csv) and

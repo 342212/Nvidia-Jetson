@@ -348,3 +348,12 @@ bounded the example stack and reconciled drill conflicts. Preserved all
 canonical files. The [recovery record](C04B1_RECOVERY.md) lists evidence,
 checkpoint verification and unresolved restrictions. 254 software tests
 passed. No production edits, physical testing or C04-B2 execution.
+
+## C04-B2 · Manufacturer connector qualification
+
+Read all six PS A2 pages and linked the two drawings. Reconciled the supply
+positions, evaluated 1056 hypothetical and stress-comparison cases and
+36 force scenarios, and checked the native load locations. No applicable
+supplier STEP was accessible. The ten-page report and separate unsent
+inquiry remain private. All 285 software tests passed. See
+[recovery](C04B2_RECOVERY.md). Gate 9 HOLD. No C04-B3 execution.

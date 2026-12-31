@@ -162,3 +162,13 @@ model and use [correction v1](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
 No approved mounting, thermal, board or electrical interface changes.
 Repeat registration, tolerance, loaded interference and terminal checks
 against the released assembly before review of any integration.
+
+## C04-B2 · Restrict PS A2 to its documented test conditions
+
+Apply [PS A2](engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md)
+as family evidence for the linked drawings. Use per-pin copper conditions
+only. Keep the nominal 699-position force normalization conditional.
+No aggregate current, connector selection, compression allowance or
+preload follows. Preserve all C03-D denials and C04-B1 mounting holds.
+Revisit electrical and mechanical interfaces after exact pair, installed
+stack, usage profiles and supplier test conditions are controlled.

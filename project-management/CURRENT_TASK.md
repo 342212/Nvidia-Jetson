@@ -1,5 +1,13 @@
 # Current task
 
+**C04-B2 · Manufacturer connector specification · EXTRA HIGH · VERIFIED**
+
+[Computational qualification](../engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md)
+completed with [restrictions](../validation/C04B2_acceptance_matrix.csv).
+No human or physical approval. Gate 9 HOLD. No active assignment.
+
+## Previous C04-B1 handoff
+
 **C04-B1 · Independent mechanical audit · EXTRA HIGH · VERIFIED**
 
 The [review](../engineering/reviews/C04-B1_INDEPENDENT_MECHANICAL_REVIEW.md)

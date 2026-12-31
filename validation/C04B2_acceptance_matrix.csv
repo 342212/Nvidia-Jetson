@@ -1,0 +1,14 @@
+id,criterion,decision,basis,scope
+A,Manufacturer document authenticity,PASS_WITH_RESTRICTIONS,Six stamped sheets match linked customer drawings and SHA-256,Supplied copy without independent chain of custody
+B,Revision applicability,REVIEW_REQUIRED,A2 issue identified and both drawings cite PS number,Latest revision and exact suffix effectivity unconfirmed
+C,Connector family applicability,PASS_WITH_RESTRICTIONS,PS §2.1 lists both series and note 3 confirms A7 and A4,No inference for -0002
+D,Exact installed mating pair,INSUFFICIENT_EVIDENCE,A05 J3 known but commercial module mate unresolved,No installation approval
+E,Individual contact electrical ratings,PASS_WITH_RESTRICTIONS,PS §§4 and 5 give discrete trace conditions and tests,No project trace or thermal qualification
+F,Simultaneous current qualification,INSUFFICIENT_EVIDENCE,No complete population or duty evidence,No aggregate current authorization
+G,Contact resistance analysis,PASS,Exact screening and independent output checks,No production hot LLCR claim
+H,Mechanical force qualification,PASS_WITH_RESTRICTIONS,Conditional mean limits and local normal criterion,No peak preload or validated fixture
+I,Axial engagement and compression,INSUFFICIENT_EVIDENCE,Wipe compression elastic travel and overtravel unknown,No displacement inferred from force
+J,Vertical-stack compatibility,FAIL,Upper excess 0.38 mm and empty feasible spacer intersection,Conditional DG example against effective recommendation
+K,Supplier STEP availability,INSUFFICIENT_EVIDENCE,No authentic model in available sources and network access denied,External availability unknown
+L,Supplier STEP registration readiness,INSUFFICIENT_EVIDENCE,Actual pair models and datums absent,Metadata tests only
+M,Production mechanical readiness,FAIL,Stack screen fails and actual hardware unresolved,Gate 9 HOLD
