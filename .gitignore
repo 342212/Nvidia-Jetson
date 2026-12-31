@@ -212,3 +212,14 @@ ORION-X64-D01A-*
 !/engineering/power/POWER_TIMING_GUARDS.csv
 !/engineering/power/POWER_ENGINEERING_GAPS.csv
 !/validation/D01A_acceptance_matrix.csv
+
+# D01-B only public model inputs and aggregate review decisions
+ORION-X64-D01B-*
+!/engineering/power/budget/ENGINEERING_ASSUMPTIONS.csv
+!/engineering/power/budget/SOURCE_APPLICABILITY.csv
+!/engineering/power/budget/LOAD_REGISTER.csv
+!/engineering/power/budget/LOAD_COVERAGE.csv
+!/engineering/power/budget/OPERATING_SCENARIOS.csv
+!/engineering/power/budget/SIMULTANEITY_MATRIX.csv
+!/validation/D01B_acceptance_matrix.csv
+!/validation/D01B_remaining_evidence.csv

@@ -1,0 +1,16 @@
+id,D01A_area,D01B_disposition,closure_reference
+G01,Applicability,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G01
+G02,Dynamic load,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G02
+G03,Rail quality,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G03
+G04,Backup,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G04
+G05,Control,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G05
+G06,Signal ownership,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G06
+G07,Failure response,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G07
+G08,Reference,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G08
+G09,Software,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G09
+G10,Distribution,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G10
+G11,Source,24 V adapter study. Need regulation overload cable and disturbance limits,engineering/power/POWER_ENGINEERING_GAPS.csv G11
+G12,Operating modes,Continuous maximum target. Need FAB BSP modes and restart policy,engineering/power/POWER_ENGINEERING_GAPS.csv G12
+G13,Loads,Counts and reserve recorded. Need actual roles device curves and resource proof,engineering/power/POWER_ENGINEERING_GAPS.csv G13
+G14,Environment,Environment and bridge target captured. Need airflow flush time and outage criteria,engineering/power/POWER_ENGINEERING_GAPS.csv G14
+G15,Implementation,OPEN,engineering/power/POWER_ENGINEERING_GAPS.csv G15

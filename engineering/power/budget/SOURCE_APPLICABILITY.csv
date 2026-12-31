@@ -1,0 +1,11 @@
+id,source,revision,locator,classification,use,open
+B01,Owner D01-B,REV-A,sections 3 and 7–10,OWNER_DESIGN_TARGET,Study inputs only,G11–14 detailed implementation and simultaneous roles
+B02,NVIDIA Orin DS-10662-001,1.81,pp8–9 and Tables 7-1/2,VERIFIED_REQUIREMENT,Commercial supply windows and performance context,G01–04 actual assembly dynamic profile ripple and backup
+B03,NVIDIA Orin DG-10653-001,1.81,ch5 and 7 plus display and four embedded workbooks,VERIFIED_REQUIREMENT,Ordering and resource constraints,G05–07 EL047–049 timing pin roles and reverse energy
+B04,NVIDIA P3737 A05,K,Concept sheets 3–36 plus design AML and layout,REFERENCE_DESIGN_OBSERVATION,Reference paths for comparison,G08 current design firmware and fitted variants
+B05,Molex 2028280001 PS 000,A2,4.2–4.3 and section 5 items 1 and 5,MANUFACTURER_TEST_CONDITION,Individual 1 oz comparison and LLCR only,G10 installed mate and distribution evidence
+B06,NVIDIA Orin Thermal Design Guide TDG-10943-001,1.3,p5 Table 2-1 and ch3,VERIFIED_REQUIREMENT,Commercial TTP operating ceiling and workload cautions,G15 installed thermal and failure tests
+B07,Jetson Linux and nvpmodel,UNKNOWN,SRC-024,UNKNOWN,Profiles pending selected release,G09 actual BSP and production unit
+B08,NVIDIA hardware notices,UNKNOWN,SRC-009 and PRODUCT_CHANGE_NOTICES.csv,UNKNOWN,Index mentions only,G01 notices amendments errata and lot applicability
+B09,ORION-X64 D01-A,e3883a3,engineering/power and validation/D01A_validation.json,DERIVED_CALCULATION,Preserve 41 sheets and 19 states and 64 edges plus C02 restrictions,G01–15 all evidence holds preserved
+B10,NVIDIA AGX Orin technical brief TB_10749-001,1.2,p14,REFERENCE_DESIGN_OBSERVATION,Profile context only,G09 release and module specific controls
