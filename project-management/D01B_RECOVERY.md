@@ -13,3 +13,8 @@ Verified parent e3883a3a84f2a8d687134a05f2f1f095cebcc491. Private cp1.sha digest
 
 Ran python3 scripts/power/budget/inventory.py and unittest test_d01b_inventory (10 passed). Independent enumeration and 41 sheet paths reconciled. 63 records, 54 counted sensitivities, seven loss groups, one independent RTC and one reserve. Exact BSP profiles remain open after HTTP 403. Next freeze scenario activation and resource exclusions.
 Verified parent ce384a7f924e18879122153de8b9933f192fd117. Private cp2.sha digest ea62094c61eb8f3aa19415301ebf9712218dd7af1508d1529ca9797c26e90e16.
+
+## 3 · bind conditional demand snapshots to preserved sequence states
+
+Ran scenarios.py and both inventory and scenario test modules (20 passed). Separate path and ownership check passed for all 31 × 63 links. S12 omits slot and radio. S13 assumes fanout and cannot prove direct operation. S19 and S20 use stored energy. Next compute flow from the frozen matrix and compare to the separate oracle.
+Verified parent 5338c112350daf8cee86991197662733ae2fe4f8. Private cp3.sha digest d854878bf2815da0ebec28acde2096f06f37c6f740a9bde18ae746cff850671a.
