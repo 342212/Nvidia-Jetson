@@ -18,3 +18,8 @@ Verified parent ce384a7f924e18879122153de8b9933f192fd117. Private cp2.sha digest
 
 Ran scenarios.py and both inventory and scenario test modules (20 passed). Separate path and ownership check passed for all 31 × 63 links. S12 omits slot and radio. S13 assumes fanout and cannot prove direct operation. S19 and S20 use stored energy. Next compute flow from the frozen matrix and compare to the separate oracle.
 Verified parent 5338c112350daf8cee86991197662733ae2fe4f8. Private cp3.sha digest d854878bf2815da0ebec28acde2096f06f37c6f740a9bde18ae746cff850671a.
+
+## 4 · compute hierarchical budgets and verify adapter thresholds
+
+Run model.py then margins.py with O exported. 1,068 rows checked against a separate 52-digit bisection forecast. All ten applicable fields matched, 13 primary tests passed. First challenge rejected a valid ideal-wire limit. Retained pre-zero-model.py and original responses, permitted explicit zero in the math kernel and verified 8 acceptances, 11 rejections, one unknown and no errors on the same blind cases. Physical conductors remain mandatory. Clarified rearm after rail shutdown versus warm restart. Next verify feed and contact stress.
+Verified parent 526bc47ba8948e68184eb78d8f1d51efa65c5625. Private cp4.sha digest ce4bbebcb84f1d909b308000303797bd5c4255256e2308461391396c5553183c.
