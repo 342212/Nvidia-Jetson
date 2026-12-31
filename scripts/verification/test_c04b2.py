@@ -81,3 +81,85 @@ class Electrical(unittest.TestCase):
             [e.row("SYS_VIN_MV", 6, n, 1, 30, 1)[-2] for n in (10, 8, 5)],
             ["BELOW", "AT", "ABOVE"],
         )
+
+
+from c04b2 import mechanical as m, catalog
+
+
+class Mechanics(unittest.TestCase):
+    def test_averages(self):
+        self.assertEqual(m.force("mate"), Q("244.65"))
+        self.assertEqual(m.force("unmate"), Q("31.455"))
+
+    def test_normal(self):
+        self.assertRaisesRegex(ValueError, "normal", m.force, "normal")
+
+    def test_preload(self):
+        self.assertRaisesRegex(ValueError, "preload", m.force, "mate", "preload")
+
+    def test_stack(self):
+        s = m.screen()
+        self.assertEqual(s["margins"], [20, -380])
+        self.assertEqual(s["exact_spacer"], [4050, 3950])
+
+    def test_seating(self):
+        self.assertRaisesRegex(ValueError, "engagement", m.screen, "engagement")
+
+    def test_compliance(self):
+        self.assertRaisesRegex(ValueError, "compliance", m.screen, compliance=0.38)
+
+    def test_reactions(self):
+        for q in ["lower", "separable", "upper"]:
+            a = m.reactions(Q(92), 39.5, 71.565, q)
+            self.assertEqual(sum(a[2:]), Q("71.565"))
+            self.assertEqual(a[1] + a[3], 46)
+        self.assertEqual(m.reactions(Q(100), 39.5, 46, "separable"), [25] * 4)
+
+    def test_outside(self):
+        self.assertRaises(ValueError, m.reactions, 100, 91, 46, "upper")
+
+
+class CADMetadata(unittest.TestCase):
+    # Contract fields only. No synthetic geometry.
+    def setUp(self):
+        self.base = dict(
+            mpn="203456-0003",
+            units="mm",
+            height_class=5.5,
+            contacts=699,
+            datums=["board", "A3", "end_recesses", "row_axis", "column_axis"],
+            a3_id="L3",
+            last3_id="A3",
+            det=1,
+        )
+
+    def reject(self, why, **changed):
+        self.assertRaisesRegex(
+            ValueError, why, catalog.screening, dict(self.base, **changed)
+        )
+
+    def test_control(self):
+        self.assertEqual(catalog.screening(self.base), "METADATA_ONLY")
+        self.assertEqual(
+            catalog.screening(dict(self.base, mpn="204843-0001", height_class=2.5)),
+            "METADATA_ONLY",
+        )
+
+    def test_step_units(self):
+        self.reject("units", units="inch")
+
+    def test_height(self):
+        self.reject("height", height_class=7.91)
+
+    def test_orientation(self):
+        self.reject("orientation", det=-1)
+        self.reject("orientation", a3_id="A3")
+
+    def test_datums(self):
+        self.reject("datums", datums=["board", "A3"])
+
+    def test_suffix(self):
+        self.reject("suffix", mpn="203456-0002")
+
+    def test_count(self):
+        self.reject("count", contacts=715)

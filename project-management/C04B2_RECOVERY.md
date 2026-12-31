@@ -21,3 +21,12 @@ inventory.json plus 1056 static cases. No aggregate capacity inferred.
 DS Table 7-1 comparisons are stresses. 16 tests passed. Next bound force
 and support, inventory accessible supplier models and close evidence.
 Private step2.sha digest d71d4683bdf422e6c409a2e261edf16e6c9bd7262a7ca140015c0529bc74b59b. Verified parent 320b73e8e892339b2fa8e49acff53ecc0503350d.
+
+## 3 · Mechanical limits, CAD and support
+
+native_load.py compared B-frame load locations with KiCad. mechanical.py
+verified the support failure and produced 36 force cases. catalog.py
+checked ten archives. The Molex CONNECT request was blocked by policy.
+No authentic manufacturer CAD available. All 31 C04-B2 tests passed.
+Next run all regressions, review PDFs, check ZIP and finalize decisions.
+Private step3.sha digest 12dfd3213a3db9ad4c9a3bee64343d4ebfea877d6aaff801237f1d084f295ce9. Verified parent 6be981d59d0e3a4da9d23c0de3bcc2c6d65f47a2.
