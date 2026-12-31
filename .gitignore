@@ -202,3 +202,8 @@ ORION-X64-C04B2-*
 ORION-X64-C04B3-*
 !/validation/C04B3_acceptance_matrix.csv
 !/validation/C04B3_remaining_evidence.csv
+
+# D01-A public requirements and abstract power graphs
+ORION-X64-D01A-*
+!/engineering/power/*.csv
+!/validation/D01A_acceptance_matrix.csv
