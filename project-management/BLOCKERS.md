@@ -223,3 +223,28 @@ block production. These include module applicability, actual connector
 limits, conflicting A05 drill hits and fastener records, loaded support
 and cooler interfaces. The fixed-support screen fails. Four internal
 overlap volumes are unreliable. No physical or independent human sign-off.
+
+## C04-B2 · Unresolved supplier and system evidence
+
+[Group 3](../validation/C04B2_remaining_evidence.csv) is partially resolved
+by PS A2. Groups 1–2 and 4–10 remain open. The enforced network policy
+blocked Molex. No supplier STEP is verified. Await the exact installed pair,
+force/travel and derating data, rail profiles, seating, mechanical release
+and loaded fixture evidence. The fixed-support guarantee still fails.
+
+## C04-B3 · Qualification boundary
+
+Carrier STEP recovered. The 385 unmodeled balls, installed suffix, native
+mate and installed stack remain unresolved. Free-model overlaps need supplier
+review. The fixed support example cannot guarantee the comparison band.
+MEC25, M2/M3 and both coincident finished sizes remain open. See the
+[exact evidence register](../validation/C04B3_remaining_evidence.csv).
+The SP transfer limit and 3D PDF access denial remain inventory gaps.
+Gate 9 HOLD.
+
+## D01-A · Evidence and budget boundaries
+
+[Open items G01–G15](../engineering/power/POWER_ENGINEERING_GAPS.csv)
+include hardware applicability, dynamic limits, EL047–049, fault response,
+Molex sharing, source policy and simultaneous loads. No sizing from stress
+values or kit behavior. Gate 8 FAIL and Gate 9 HOLD remain independent.

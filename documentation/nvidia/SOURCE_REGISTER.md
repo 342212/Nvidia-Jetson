@@ -60,3 +60,12 @@ uses TB for A and AN for B. New software sources provide supporting evidence
 only. See the [acquisition report](A05_ACQUISITION_REPORT.md) for date,
 integrity checks, metadata conventions and access restrictions. Follow the
 [applicability review](A05_DOCUMENT_APPLICABILITY.md) before reusing a claim.
+
+## C04-B2 · Supplier cross-reference for SRC-008
+
+Molex Product Specification for Mirror Mezz, **2028280001 PS 000 A2**,
+EC 641902, 2020-08-18, 6 sheets. Supplied 2028280001-000.pdf, 386116 bytes,
+SHA-256 `9ca9361b59aa853a5299cf73b6eb591b09bded2aff666e01c14f35605d8c6a20`.
+Currency unverified. [Scope and evidence](../../engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md).
+This receipt updates the PS gap in C03-A3. The remaining assembly and
+supplier gaps still apply. No NVIDIA source ID or release status changes.

@@ -1,0 +1,10 @@
+{
+  "engineering/requirements/A05R2_ELECTRICAL_LIMITS.csv": "0c9ff4fcc904e5a688dfa026c30d1e30b5bbfa65ef996f89243e4dd3193ed461",
+  "engineering/requirements/database/subsystem_registry.csv": "3ef98c420e160233fb89385a6d23b0f0da78156e5228a09845307721fdfcb2a4",
+  "engineering/requirements/database/requirements.csv": "3ac7602e8cd54c2f82e25b0331c9ca4c9d710d1cfbbeccec4a76aec216fa9703",
+  "engineering/requirements/database/requirement_sources.csv": "648fa5c0627b10a436d8b9512243b3b5172ec18a3e232cfac15f071c073806a7",
+  "validation/A06V_power_review.csv": "be5eb22c3c980b6fba4c82ad2247297c4254c80f27b93201d69f22a6168a5a0b",
+  "validation/C04B2_manufacturer_requirements.csv": "21df35a4b675870e6cb73f23137b49fcf4b0febded5f91b6fb54feef33e40a60",
+  "engineering/reviews/A06-V_CRITICAL_FINDINGS.md": "b303d416b856f44ca0d08661beacf8ae94416a8592a2085cfe1e951cdf720491",
+  "engineering/reviews/C04-B2_ELECTRICAL_CONTACT_ANALYSIS.md": "deebc460476e9bfd3e18d6bcb05806634783e237f57f0b124f57659cd5501c10"
+}

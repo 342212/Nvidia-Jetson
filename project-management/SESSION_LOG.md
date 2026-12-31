@@ -348,3 +348,35 @@ bounded the example stack and reconciled drill conflicts. Preserved all
 canonical files. The [recovery record](C04B1_RECOVERY.md) lists evidence,
 checkpoint verification and unresolved restrictions. 254 software tests
 passed. No production edits, physical testing or C04-B2 execution.
+
+## C04-B2 · Manufacturer connector qualification
+
+Read all six PS A2 pages and linked the two drawings. Reconciled the supply
+positions, evaluated 1056 hypothetical and stress-comparison cases and
+36 force scenarios, and checked the native load locations. No applicable
+supplier STEP was accessible. The ten-page report and separate unsent
+inquiry remain private. All 285 software tests passed. See
+[recovery](C04B2_RECOVERY.md). Gate 9 HOLD. No C04-B3 execution.
+
+## C04-B3 · Private mating inspection
+
+Verified f4ff3b8 on work and retained source digests. Qualified one
+[carrier solid](../engineering/reviews/C04-B3_CAD.md), mapped observed
+features, reopened the separate assembly at six heights and restored 8.00.
+Checked the support envelope, TOP to BOTTOM chart and drill programs.
+Added scripts/verification/c04b3, test_c04b3.py, three engineering reviews
+and validation/C04B3 records. All 307 tests passed, zero skipped. Nine
+audit pages inspected. The private evidence archive passed readback.
+[Recovery and checkpoints](C04B3_RECOVERY.md). No physical testing,
+production changes, procurement, manufacturing or further task.
+
+## D01-A · System power architecture
+
+Reconstructed P3737 A05 using the rendered Concept, design AML and two
+layout exports. Checked 699 positions, 41 subsystem mappings, 19 states,
+64 transitions and 124 contact cases. Added engineering/power, scripts/power,
+test_d01a.py, [review](../engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md)
+and validation/D01A records. All 352 tests passed. Inspected ten private
+plates, exercised the offline viewer and verified the private archive and
+standalone calculations. See [recovery](D01A_RECOVERY.md). No hardware test,
+budget approval, production changes or further task.

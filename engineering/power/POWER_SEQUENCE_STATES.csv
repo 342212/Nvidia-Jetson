@@ -1,0 +1,20 @@
+id,label,invariant
+OFF,Input disconnected,No module mains. Optional backup isolated.
+INPUT,Input present,"Qualify cable, source and incoming energy."
+STANDBY,Standby,Supervisor alive. L54 low. Switched loads isolated.
+REQUEST,Startup requested,Request admitted only with seated module and clear latch.
+MV,Main MV ramp,L55 held low. No HV ramp yet.
+HV,Main HV ramp,Check both rails at module.
+VALID,Both rails stable,Release L55 to high impedance. Observe line.
+INIT,Module initialization,L54 asserted. No switched IO.
+ENABLE,Carrier supply enable,CPO observed high. Reset interlock enforced.
+RUN,Normal operation,Approved loads only. Monitor faults.
+SC7,Deep sleep,Retain only qualified wake paths. No rail changes inferred.
+SOFT,Software shutdown,System reset first. Await carrier disable.
+BUTTON,Hardware shutdown,Supervisor forces module request low.
+FAULT,Emergency shutdown,Converge fault indications and latch off.
+BROWN,Brownout,Early warning. Maintain timing energy.
+LOSS,Unexpected removal,Hold control until safe. Record shortfall.
+DRAIN,Carrier discharge,CPO low. No IO injection.
+RESTORE,Standby restoration,Verify MV below 100 mV and resolve latch.
+RECOVERY,Recovery boot,Recovery sampled at reset release. Isolate host.

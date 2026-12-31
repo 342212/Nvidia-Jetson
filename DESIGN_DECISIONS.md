@@ -162,3 +162,33 @@ model and use [correction v1](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
 No approved mounting, thermal, board or electrical interface changes.
 Repeat registration, tolerance, loaded interference and terminal checks
 against the released assembly before review of any integration.
+
+## C04-B2 · Restrict PS A2 to its documented test conditions
+
+Apply [PS A2](engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md)
+as family evidence for the linked drawings. Use per-pin copper conditions
+only. Keep the nominal 699-position force normalization conditional.
+No aggregate current, connector selection, compression allowance or
+preload follows. Preserve all C03-D denials and C04-B1 mounting holds.
+Revisit electrical and mechanical interfaces after exact pair, installed
+stack, usage profiles and supplier test conditions are controlled.
+
+## C04-B3 · Limit the carrier transform to free geometry
+
+Use the [measured fit](engineering/reviews/C04-B3_REGISTRATION.md) only in
+the private study. Retain C03-D land ownership and the C04-A axis fit.
+No carrier or module interface changes. Neither 699 curved features nor
+the frozen NVIDIA proxy can certify the 385 missing balls or the installed
+pair. Require post-reflow seating and a reviewed load path before acting
+on the rigid overlaps. The fixed-height example fails the conditional
+comparison. Preserve the C04-B1 correction pending released drill disposition.
+
+## D01-A · Bound the power study to commercial operating evidence
+
+Use the [source and verification matrix](engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md).
+Keep standby supervision upstream of switched branches. Require monitored
+MV before HV and both valid before L55 release. Recheck actual permission
+before IO. Preserve event-specific teardown and the module return-energy path.
+EL005 and EL006 remain stress comparisons. EL047–049 cannot define production
+timeouts. The adapter case is conditional on one managed source. No existing
+interface, production component or approved rail has changed.

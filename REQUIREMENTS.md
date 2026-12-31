@@ -12,3 +12,12 @@ rail design or interface allocation has been approved.
 A05 should confirm source applicability and address [missing references](documentation/nvidia/MISSING_REFERENCES.md).
 A06 is reserved for controlled requirements with source revisions, acceptance
 criteria and verification methods.
+
+## C04-B2 · Connector evidence
+
+[Manufacturer requirements](validation/C04B2_manufacturer_requirements.csv)
+use a separate C04B2- namespace under the SRC-008 connector need.
+The product specification adds conditional limits to the
+[C03-D interface](engineering/architecture/connector/C03D_SYMBOL_FOOTPRINT_INTERFACE.md).
+Do not import test stresses into rail requirements or change an A06
+contact policy. Every entry requires review before design use.

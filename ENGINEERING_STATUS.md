@@ -195,3 +195,31 @@ example fails the support screen. Coincident A05 drill operations supersede
 any single finished-hole inference. See [mounting correction](engineering/reviews/C04-B1_MOUNTING_INTERFACE.md).
 254 software tests passed. No physical qualification or human approval.
 Gate 9 HOLD. No next assignment active.
+
+## C04-B2 · Manufacturer specification integration
+
+VERIFIED for the [computational review](engineering/reviews/C04-B2_MANUFACTURER_QUALIFICATION.md).
+75 ledger records and 699 denied contacts reconciled. 285 tests passed.
+PS A2 was obtained. Currency, installed pair, supplier STEP, concurrent
+loading and axial limits remain open. No evidence of elastic recovery of the
+0.38 mm excess. See [decisions](validation/C04B2_acceptance_matrix.csv).
+No physical testing or human approval. Gate 9 HOLD. No active assignment.
+
+## C04-B3 · Connector CAD and mechanical feasibility
+
+REVIEW_REQUIRED. The [registered carrier](engineering/reviews/C04-B3_REGISTRATION.md)
+adds a TraceParts solid to a separate editable inspection assembly. Six settings,
+699 native pads and 314 ball centers checked. 307 software tests passed.
+Installed mate, solder seating, [support feasibility and A05 drilling](engineering/reviews/C04-B3_SUPPORT.md)
+remain open. See [A–K dispositions](validation/C04B3_acceptance_matrix.csv).
+No physical qualification. Gate 9 HOLD. No next assignment.
+
+## D01-A · Preliminary system power architecture
+
+REVIEW_REQUIRED. The owner authorized this Phase D study independently
+of the mechanical hold. [Review](engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md)
+and [A–L decisions](validation/D01A_acceptance_matrix.csv) cover all 41
+subsystem sheets. 352 software tests passed, zero skipped. Dynamic demand,
+timing and fault energy remain open. No approved input or calculated
+commercial wattage. Gate 8 FAIL, Gate 9 HOLD. No physical testing or
+production changes. No active assignment.

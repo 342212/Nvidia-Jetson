@@ -1,0 +1,195 @@
+{
+  "task": "C04-B2",
+  "branch": "work",
+  "prior": "b9dc8e532c7516481fe0d450aaad92ecde27f746",
+  "engineering_commits": [
+    "320b73e8e892339b2fa8e49acff53ecc0503350d",
+    "6be981d59d0e3a4da9d23c0de3bcc2c6d65f47a2",
+    "4c1a9d3f37d41a29e0953a5d614288146063c2f5"
+  ],
+  "environment": {
+    "kicad_cli": "10.0.9",
+    "pcbnew": "10.0.9+1",
+    "freecad": [
+      "1",
+      "0",
+      "0"
+    ]
+  },
+  "inputs": {
+    "supplied": {
+      "2028280001-000.pdf": "9ca9361b59aa853a5299cf73b6eb591b09bded2aff666e01c14f35605d8c6a20",
+      "2034560003_sd.pdf": "2da852942a97f02ec85e0bb6d777dfbd111c9ee9b61867428984825af0d4678b",
+      "2048430001_sd.pdf": "1501f64d5f783f816c2d0374ca28ed767360a6596599401e2aa7ce566afd640a",
+      "2028280001-AS-000.pdf": "a95058740c12cb7ddc72814c243ddbf8fc12feb19afce41c96ecbe7839c3ea71"
+    },
+    "prior_verified": 23,
+    "sheets_text_sha256": [
+      "7dc44f0fbedd2905d66cff762fac0963b04dc8c2a77fd2cd39a83342e094bd32",
+      "8bb5c2b283473f349ea78e8803848f2839fc2688a48a56a66e454a61e9e8a92c",
+      "b60d1fc0f11c8a776684bca1ea06c5dbdffa78c565a1c9493c64cffd57df6ee6",
+      "f23a8252ddbfdff56c7a8b1100350f27086db657dc275ef932b41523b510659b",
+      "b9d7bdfe18d64625b77747bb55e219f5360149066461b730cc3cd2c02c859cea",
+      "0f1115f23b7abe50ce1f16df7709519e95d83283a12ed3f6d884268f5efb5a07"
+    ],
+    "register": "21df35a4b675870e6cb73f23137b49fcf4b0febded5f91b6fb54feef33e40a60",
+    "requirements": 75,
+    "currency": "UNVERIFIED"
+  },
+  "ps": {
+    "document": "2028280001 PS 000",
+    "revision": "A2",
+    "ec": 641902,
+    "issued": "2020-08-18",
+    "sheets_reviewed": 6,
+    "verification": "text plus rendered review",
+    "current_revision_verified": false
+  },
+  "contact_inventory": {
+    "counts": {
+      "SYS_VIN_HV": 39,
+      "SYS_VIN_MV": 10,
+      "PMIC_BBATT": 1,
+      "GND": 245,
+      "RSVD": 38
+    },
+    "isolation": 279,
+    "quarantine": 55,
+    "denied": 699,
+    "mapping_sha": "48196b3361b3b75939ac42bfa3cb86158f6ec0204ae6cf3770a9158507c7c7a8",
+    "policy_sha": "8111f2ab8955d808ef6bbdaa0250385b17421c7341706815a768ad7ea1a680c2"
+  },
+  "electrical": {
+    "cases": 1056,
+    "stress_references_only": true,
+    "simultaneous_current_A": null,
+    "return_capacity_A": null,
+    "mv_six_site_patterns": 4
+  },
+  "mechanical": {
+    "screen_um": {
+      "low": 7870,
+      "nominal": 8200,
+      "high": 8530,
+      "margins": [
+        20,
+        -380
+      ],
+      "exact_spacer": [
+        4050,
+        3950
+      ],
+      "required_nominal": [
+        4180,
+        3820
+      ]
+    },
+    "rows": 36,
+    "mate_avg_max_N": 244.65,
+    "unmate_avg_min_N": 31.455,
+    "preload": null,
+    "travel": null
+  },
+  "supplier_cad": {
+    "accepted": 0,
+    "archive_inventories": 10,
+    "network": "CONNECT 403, enforced host policy",
+    "supplier_registration": "NOT_RUN",
+    "metadata_only": true
+  },
+  "tests": {
+    "passed": 285,
+    "failed": 0,
+    "unavailable": 0,
+    "skipped": 0,
+    "previous": 254,
+    "new": 31,
+    "valid_controls": [
+      "test_control",
+      "test_units",
+      "test_valid",
+      "test_nonuniform",
+      "test_screen",
+      "test_averages",
+      "test_stack",
+      "test_reactions",
+      "test_linked",
+      "test_strict"
+    ],
+    "negative_tests": [
+      "test_aggregate",
+      "test_compliance",
+      "test_copper",
+      "test_count",
+      "test_datums",
+      "test_denied",
+      "test_height",
+      "test_milliohm",
+      "test_no_extrapolation",
+      "test_normal",
+      "test_orientation",
+      "test_outside",
+      "test_preload",
+      "test_reversed",
+      "test_revision",
+      "test_seating",
+      "test_sharing",
+      "test_stale",
+      "test_step_units",
+      "test_suffix",
+      "test_unknown_family"
+    ],
+    "scope": "Python discovery under scripts/verification",
+    "structure": {
+      "pages": 50,
+      "groups": 8,
+      "subsystems": 41,
+      "unique_uuids": 804,
+      "local_libraries": [
+        "symbols",
+        "footprints"
+      ],
+      "empty_board": true,
+      "electrical_content": false,
+      "status": "PASS"
+    },
+    "production_unchanged": true
+  },
+  "delivery": {
+    "hashes_sha256": {
+      "ORION-X64-C04B2-Evidence.zip": "74042b9ff2e32d9aae6dad3361e1bf4249deef7523406a8086e77455b9773f0b",
+      "ORION-X64-C04B2-Qualification.pdf": "05c01cb50d4f95591a86106e56880df24a626f8ccfbf61cf8092f048c2a902d2",
+      "ORION-X64-C04B2-Supplier-Inquiry.pdf": "99f3a6f8de44c82f09f12dc273b4ac83691b7444fe0691ee78d4c6771de0d7fc",
+      "ORION-X64-C04B2-Force-Analysis.csv": "08925f381cdb604887aca89c012ff9903ceceeb1ac9f3b37f1ff7c9a2d5ba584",
+      "ORION-X64-C04B2-Contact-Analysis.csv": "e6879867a20485cd52fa1e19b86f5ab150dc3b43b039708dd575986aaad2f144"
+    },
+    "pdf_pages_reviewed": [
+      10,
+      2
+    ],
+    "fresh_extraction_payloads": 12,
+    "independently_checked_csv_rows": 1092
+  },
+  "prior_groups": {
+    "resolved": [],
+    "partially_resolved": [
+      3
+    ],
+    "open": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "supplier_contacted": false,
+  "physical_tests": false,
+  "human_approval": false,
+  "production_authorized": false,
+  "gate_9": "HOLD"
+}

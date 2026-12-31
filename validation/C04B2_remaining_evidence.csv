@@ -1,0 +1,11 @@
+C04B1_id,issuer,status,change_in_C04B2,still_required,gate
+1,NVIDIA,OPEN,No module crosswalk,Commercial 64GB ordering code and FAB assembly BOM or AML plus matching STEP and both NVPN identities,HOLD
+2,NVIDIA and Molex,OPEN,PS names series only,A05 J3 annotation disposition and lifecycle evidence plus applicable 203456-0002 drawing and actual pair,HOLD
+3,Molex,PARTIALLY_RESOLVED,PS A2 received with conditional forces and electrical limits,Latest PS applicability and guaranteed axial engagement wipe retention compression travel and overtravel limits,HOLD
+4,Molex,OPEN,No supplier CAD acquired,Exact pair STEP and numbered terminal and notch datums including seating references,HOLD
+5,Molex and assembler,OPEN,PS adds no seated dimensions,Installed post-reflow limits for both halves including coplanarity and joint collapse,HOLD
+6,NVIDIA,OPEN,No change,Released 606 fabrication hole table plus applicable MEC25 ECO resolving T10 plated and T22 non-plated coincidence,HOLD
+7,NVIDIA,OPEN,No change,155-1132-000 and 155-1235-000 support sections and MEC14–17 fitted population and attachment,HOLD
+8,NVIDIA,OPEN,No change to support screen,Commercial hole and bearing GD&T plus loaded plate datum thread engagement and clamp limits,HOLD
+9,NVIDIA and cooler supplier,OPEN,No new thermal interface evidence,Production TTP and TIM stack plus cooler constraints and thermal load limits,HOLD
+10,Mechanical integrator,OPEN,Conditional statics do not establish physical stiffness,Populated carrier and fixture model plus deflection board strain swept clearance and service tests,HOLD

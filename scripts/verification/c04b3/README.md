@@ -1,0 +1,14 @@
+# C04-B3 verification
+
+All populated data stays outside Git. Use a fresh private folder W, a subdirectory I containing the four inspected uploads and both extracted TraceParts members, and a separate empty evidence directory O. B points at the retained C04-B1 folder with Controlled inputs and evidence. Verify the A, B1 and B2 manifests first. Use only the measured source versions in verify.py. The STEP input is 2034560003.stp. No module mate is assumed.
+
+From the repository root, export W, I, O, B and P=ORION-X64-C04B3. Set umask 077. Keep Python assertions enabled. Use Python 3.12 with NumPy, SciPy, PyMuPDF, CadQuery/OCP 7.8.1.1, Pillow, ModernGL with EGL, Matplotlib and ReportLab with Open Sans. For FreeCAD use /usr/bin/python3 with PYTHONPATH=/usr/lib/freecad/lib:/usr/lib/freecad-python3/lib:/usr/share/freecad/Mod/Part. For pcbnew use the separate system Python invocation in [KiCad setup](../../../documentation/KICAD_SETUP.md).
+
+1. Run native.py with FreeCAD 1.0 and kernel.py with OCP. Run inventory.py and register.py. Run lands.py with KiCad 10.0.9 bindings. The default Python 3.12 interpreter cannot load those system bindings.
+2. Copy the controlled C04-A display mesh to W/module.json. views.py checks its digest. Run views.py using EGL. Mesh plates show the first 19 closed solids. C04-A auxiliary open surfaces are excluded from the rendered material.
+3. Stage a copy of Registration.json in a separate empty directory. Override O for assembly.py only to point at that directory. Use offscreen Qt and an isolated FREECAD_USER_HOME. The headless Qt framebuffer may be blank. Run scripts/mechanical/native_preview.py with the staged native file, O/isometric.png and the new O/ORION-X64-C04B3-Mating-Inspection.FCStd. Only the thumbnail changes. Run reopen.py with FreeCAD against O.
+4. Run figures.py, support.py and mounting.py. Manually review the two private chart windows and all visual plates. Keep proprietary extracts outside the repository.
+5. With PYTHONPATH=scripts/verification, run python3 -m unittest test_c04b3 and python3 -m c04b3.verify against the evidence directory containing scope.json. That file records physical_result UNRESOLVED and gate9 HOLD. The complete suite needs the controlled connector fixtures and C02 preview paths per C04-B2. Save the verbose combined log as W/suite.log.
+6. Run python3 -m c04b3.package prepare, then report.py. Visually inspect the PDF. Add private usage notes and run python3 -m c04b3.package pack in the same Python environment. This requires a new W/delivery directory name. Verify both manifests with sha256sum -c SHA256SUMS from their own directories. Rebuilt file hashes may vary with timestamps and native identifiers.
+
+The scripts inspect a fixed revision. The regression fixtures test rejection logic independently of private CAD. The real acceptance evidence comes from the dual transfers, reopened geometry and delivered controls.
