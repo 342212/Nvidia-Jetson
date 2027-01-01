@@ -1,0 +1,46 @@
+{
+  "version": "D01-C1-R1.1",
+  "pass": "All listed valid witnesses accepted. All negative mutations rejected by the corresponding rule. Unknown device maxima and lane releases stay unresolved.",
+  "inventory": {
+    "valid": [
+      "original",
+      "reordered"
+    ],
+    "invalid": [
+      "missing_consumer",
+      "duplicate_owner",
+      "wrong_domain",
+      "wrong_voltage",
+      "split_claim",
+      "split_value",
+      "missing_rail",
+      "commercial_sv",
+      "missing_rtc",
+      "reserve",
+      "bad_state",
+      "standby_dynamic",
+      "stale_hash"
+    ]
+  },
+  "interfaces": {
+    "valid": [
+      "three_roots",
+      "two_links_four_roots",
+      "conditional_fanout",
+      "preserved_conflict"
+    ],
+    "invalid": [
+      "duplicate_controller",
+      "unavailable_lane",
+      "C1_resolution",
+      "unsupported_usb_sharing",
+      "direct_count",
+      "approved_hypothesis",
+      "C1_source_changed",
+      "c7_with_mgbe",
+      "c5_endpoint",
+      "over_width",
+      "stale_source"
+    ]
+  }
+}

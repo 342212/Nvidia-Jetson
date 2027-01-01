@@ -1,0 +1,67 @@
+{
+  "task": "D01-C1",
+  "baseline": "a16ebc670d77735025fc4136d30e23249bb3f719",
+  "review": "Independent sensitivities only. No production authority.",
+  "criteria": [
+    "No missing or duplicate active loads, unowned paths or unverified resource release",
+    "Require exact state, identity, unit, source and availability matches. Preserve unknowns and inactive allocations separately.",
+    "Every significant numerical residual investigated. Upstream power equals consumers plus unique losses. Return currents add before squaring. Storage has no adapter.",
+    "Upper-voltage static root with strictly positive discriminant. Limit I=P/V at zero total R. Positive cable legs for physical cases.",
+    "Individual point requires power and current simultaneously, voltage margin and applicable transient evidence. A calculated allowance is not a current specification.",
+    "One 25% reserve at DC output. Screen minimum rating by maximum simultaneous calculated demand, separately qualify surge and derating.",
+    "No use of absolute maximum current as continuous. Keep service and thermal bounds conditional. No inferred hardware verdict."
+  ],
+  "absolute_SI": 1e-8,
+  "relative": 1e-9,
+  "sheet_abs": 1e-7,
+  "sheet_rel": 1e-8,
+  "scope": "Candidate guard controls, not characterization of D01-B parser. Require zero false accept/reject on determinate cases.",
+  "controls": {
+    "valid": [
+      "nominal",
+      "alternative_split",
+      "storage_only",
+      "shared_roots",
+      "ideal_math",
+      "high_demand_screen"
+    ],
+    "invalid": [
+      "missing_consumer",
+      "duplicate_load",
+      "supply",
+      "split_as_fact",
+      "invalid_allocation",
+      "controller_overbooked",
+      "bias",
+      "efficiency",
+      "missing_return",
+      "resistance_units",
+      "wrong_root",
+      "source_plane",
+      "double_reserve",
+      "wrong_capacity",
+      "no_root",
+      "unknown_zero",
+      "unsupported_current",
+      "export_as_local",
+      "storage_as_adapter",
+      "stale_input",
+      "fold",
+      "contact_omitted",
+      "reserve_omitted",
+      "insufficient_current",
+      "stale_scenario",
+      "ground_credit",
+      "absolute_as_normal",
+      "omitted_return_heat"
+    ],
+    "indeterminate": [
+      "unmeasured_demand",
+      "unspecified_current"
+    ],
+    "unsupported": [
+      "production_release",
+      "dynamic_stability"
+    ]
+  }
+}

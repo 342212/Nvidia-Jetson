@@ -1,0 +1,16 @@
+{
+  "engineering/power/POWER_DOMAIN_REGISTER.csv": "4d9c8daef8869b7bbb667c21338c98d1b56565e6690273ae987d949f06ed4f7c",
+  "engineering/power/POWER_SEQUENCE_STATES.csv": "c229292a1aa1a9b92e4dfaf590c3d6f1402d0ed25d4873e8d18ba306c4381b32",
+  "engineering/power/POWER_SEQUENCE_TRANSITIONS.csv": "eb858e322b943f44cc24bb92ffc24d18fa4d17e673ab9ac52012a568465484f3",
+  "engineering/power/budget/LOAD_COVERAGE.csv": "2709d4dcbbe486cf476f104412b146e67f21abe3518ffcd0ca5365b223037adc",
+  "engineering/power/budget/LOAD_REGISTER.csv": "71233e74b9cb6a5aae0434b1aac057eeec381e053fa5acf8ba6ec58c1f219caf",
+  "engineering/power/budget/OPERATING_SCENARIOS.csv": "344906b08bc6b4a63eb3df5b4b3583d323ace1c11cb27aa5073aabff6a879d77",
+  "engineering/power/budget/OWNER_REQUIREMENTS.md": "d5a3d77bf7f7786cb5c9f83f33beab593cde13482652e10b6af74158a26fa8e0",
+  "engineering/power/budget/SCENARIO_REVIEW.md": "62ac1578a07647bf5ee053fb07be26964c17a7a4aced9f4db80aa1b1ad8de5f6",
+  "engineering/power/budget/SIMULTANEITY_MATRIX.csv": "7127cac43cc15680098f65c7eb406abca0b472431f8cbe08c7dd658ae0dca8f8",
+  "engineering/requirements/database/subsystem_registry.csv": "3ef98c420e160233fb89385a6d23b0f0da78156e5228a09845307721fdfcb2a4",
+  "scripts/verification/d01c1/inventory.py": "923e54fbd8c31186223b62e513e2cbce45e3cf016911b2cf96e2295081287804",
+  "engineering/power/MODULE_POWER_REQUIREMENTS.csv": "5ecc30e4527d1a7d14a1ebbbe3a8540dfd5afadf8f5b9620d6b8da067d991c1e",
+  "engineering/power/budget/PROFILE_REVIEW.md": "7fc4b4d88f9f228c6209f72c16ada0bf4076adf6c74df41046eeb7658cedde62",
+  "engineering/power/budget/ENGINEERING_ASSUMPTIONS.csv": "5fe599a5e0ecb99bd4f33e72af43cad7fb18fd07f060e8779e0c8e8139de2485"
+}
