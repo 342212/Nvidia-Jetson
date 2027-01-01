@@ -1,0 +1,32 @@
+id,parameter,unit,min,nominal,max,plane,condition,ambient_C,duration,applicability,source,revision,locator,classification,confidence,verification
+TR01,Delivered sensitivity,W,60,240,300,downstream aggregate,60 120 150 180 192 200 240 300 includes all retained demand,0 to 50,0.020 s,bridge fixture only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR02,Initial charged voltage,V,19,24,28,open bank,regulation and charged voltage independent of adapter assumption,0 to 50,pre-event,bridge fixture only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR03,Terminal cutoff,V,14,16,18,loaded bank terminals,minimum conversion headroom proxy,0 to 50,bridge endpoint,UVLO unresolved,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR04,Net conversion efficiency,ratio,UNKNOWN,0.9,UNKNOWN,bank terminals to retained aggregate,all conversion overhead included and 1 only as ideal control,0 to 50,0.020 s,bridge fixture only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR05,Series resistance,ohm,0,0.02,0.04,bank branch,ideal or nominal screen or degraded proxy,0 to 50,0.020 s and charging,bridge fixture only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR06,Capacitance tolerance factor,ratio,0.8,1,1.2,bank internal,low for availability high for charging,0 to 50,bridge and charging,bank fixture only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR07a,Capacitance survival with age,ratio,0.9,1,UNKNOWN,bank internal,no age curve available,0 to 50,service age unknown,screen only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR07b,Capacitance survival with bias,ratio,0.9,1,UNKNOWN,bank internal,constant envelope proxy over voltage interval,0 to 50,0.020 s,screen only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR08,Capacitance survival with temperature,ratio,0.9,1,UNKNOWN,bank internal,adverse at either end of study range. No characterization,0 to 50,0.020 s,screen only,ORION-X64,REV-A,D01-B CP6 bridge,SENSITIVITY_CASE,LOW,UNMEASURED
+TR09,Pulse length,s,0.001,0.020,10,adapter output,0.001 0.010 0.020 0.100 1 10 at G11c,0 to 50,pulse,overload unavailable,ORION-X64,REV-A,D01-B CP6 pulses,SENSITIVITY_CASE,LOW,UNMEASURED
+TR10,Between-pulse demand,W,120,192,240,adapter output,recharge lower bound only,0 to 50,between pulses,steady equivalent,ORION-X64,REV-A,D01-B CP6 pulses,SENSITIVITY_CASE,LOW,UNMEASURED
+TR11,Full load interval before shedding,s,0,0.001,0.020,retained demand,0 0.001 0.005 0.010 0.020 at 240 W then 60 or 120 W,0 to 50,0.020 s total,shedding feasibility unknown,ORION-X64,REV-A,D01-B CP6 shedding,SENSITIVITY_CASE,LOW,UNMEASURED
+TR12,Constant charging current,A,1,UNKNOWN,5,bank branch,isolated empty fresh bank with independent regulating source,0 to 50,until target,precharge only,ORION-X64,REV-A,D01-B CP6 charging,SENSITIVITY_CASE,LOW,UNMEASURED
+TR13a,Upper divider resistance,ohm,95000,100000,105000,pre-gate to sense,K AML 5 percent,UNKNOWN,DC,reference only,NVIDIA P3737 A05,K,Concept 32 and BOM 131,REFERENCE_DESIGN_OBSERVATION,HIGH,DESIGN_ONLY
+TR13b,Lower divider resistance,ohm,44650,47000,49350,sense to ground,K AML 5 percent,UNKNOWN,DC,reference only,NVIDIA P3737 A05,K,Concept 32 and BOM 141,REFERENCE_DESIGN_OBSERVATION,HIGH,DESIGN_ONLY
+TR13c,Falling detector threshold,V,UNKNOWN,2,UNKNOWN,supervisor input,held fixed per drawing,UNKNOWN,DC,reference only,NVIDIA P3737 A05,K,Concept 32 equation,REFERENCE_DESIGN_OBSERVATION,MEDIUM,NO_SILICON_LIMIT
+TR14a,Pre-gate voltage minus module HV,V,0,UNKNOWN,0.25,pair incl return,forward droop cases only,0 to 50,around loss event,reference sensitivity,ORION-X64,REV-A,D01-B CP6 detector,SENSITIVITY_CASE,LOW,UNMEASURED
+TR14b,Voltage decay rate,V/s,100,1000,10000,pre-gate node,linear ramp,0 to 50,around loss event,reference sensitivity,ORION-X64,REV-A,D01-B CP6 detector,SENSITIVITY_CASE,LOW,UNMEASURED
+TR15,Detection latency,s,0,UNKNOWN,0.0001,supervisor and response,combined lag,0 to 50,around loss event,reference sensitivity,ORION-X64,REV-A,D01-B CP6 detector,SENSITIVITY_CASE,LOW,UNMEASURED
+TR16a,Fixture voltage,V,19,24,24,source,droop to 19 V otherwise constant,27,0.002 s,ideal source,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR16b,Fixture loop legs,ohm,UNKNOWN,0.05,UNKNOWN,supply and return each,fixed lumped,27,0.002 s,input path,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR16c,Fixture current,A,5,10,10,receiving terminal,step 5 to 10 or steady 10,27,0.002 s,ideal sink,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR16d,Step capacitance,F,UNKNOWN,0.001,UNKNOWN,receiving terminal,ideal shunt,27,0.002 s,step fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR16e,Step ramp duration,s,UNKNOWN,0.00001,UNKNOWN,receiving terminal,starts at 0.0005 s,27,ramp,step fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR16f,Droop ramp duration,s,UNKNOWN,0.001,UNKNOWN,source,starts at 0.0005 s,27,ramp,droop fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR17a,Hold effective capacitance,F,UNKNOWN,0.04,UNKNOWN,isolated bank,24 V start 0.02 ohm series and 0.9 efficiency,27,0.020 s,hold fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR17b,Behavioral denominator floor,V,UNKNOWN,8,UNKNOWN,receiving bus,avoid divide by zero. Require inactive in reported samples,27,0.002 or 0.020 s,CPL and hold fixtures,ORION-X64,REV-A,D01-B CP6 analysis,ENGINEERING_ASSUMPTION,HIGH,NUMERICAL_ONLY
+TR17c,Fixture demand,W,UNKNOWN,240,UNKNOWN,CPL input or hold output,hold draws 240 divided by eta from bank,27,0.002 or 0.020 s,CPL and hold fixtures,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR18a,Passive charging resistance,ohm,UNKNOWN,4.8,UNKNOWN,unloaded branch,24 V step,27,0.240 s,charge fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR18b,Passive charging capacitance,F,UNKNOWN,0.01,UNKNOWN,unloaded branch,zero initial voltage,27,0.240 s,charge fixture,ORION-X64,REV-A,D01-B CP6 analysis,SENSITIVITY_CASE,LOW,SIMULATION_ONLY
+TR19,Early warning level,V,18,20,22,loaded isolated bank,warning while still above hypothetical 16 V floor,0 to 50,bridge only,retained energy study,ORION-X64,REV-A,D01-B CP6 detector,SENSITIVITY_CASE,LOW,UNMEASURED
