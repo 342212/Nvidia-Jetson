@@ -1,0 +1,19 @@
+id,question,decision,evidence,limits_or_next_evidence
+A,Owner requirement capture,PASS,OWNER_REQUIREMENTS.md G11 through G14 and ENGINEERING_ASSUMPTIONS.csv,Preliminary study inputs only
+B,Source applicability,INSUFFICIENT_EVIDENCE,SOURCE_APPLICABILITY.csv and PROFILE_REVIEW.md,G01 G08 G09 actual assembly and effective software and notices
+C,Load inventory completeness,PASS_WITH_RESTRICTIONS,LOAD_COVERAGE.csv reconciles 63 entries to all 41 sheets,G04 G13 leakage and part envelopes unknown
+D,Operating-scenario completeness,PASS_WITH_RESTRICTIONS,31 snapshots and 1953 relationships in SIMULTANEITY_MATRIX.csv,G12 G13 conditional roles and PCIe fanout unproven
+E,Module demand qualification,INSUFFICIENT_EVIDENCE,PROFILE_REVIEW.md commercial 64GB mode labels only,G02 G03 G09 simultaneous rail traces required
+F,Continuous power budget,PASS_WITH_RESTRICTIONS,POWER_BUDGET_METHOD.md and 1044 adapter rows,Illustrative inputs only. 36 rows exceed 240 W
+G,Transient power budget,REVIEW_REQUIRED,TRANSIENTS.md and PULSES.md include 144 periodic trials,G02 G07 G11 actual surge and repetition unknown
+H,Input-source feasibility,FAIL,S12 S13 S22 high exceed 240 W at every source condition,Unrestricted modeled envelope fails. Verify supported subset and source curves
+I,Cable and connector feasibility,INSUFFICIENT_EVIDENCE,INPUT_POWER_FEASIBILITY.md covers 504 feed and 660 contact cases,G03 G10 G11 installed sharing and hot resistance unknown
+J,Distribution losses,PASS_WITH_RESTRICTIONS,D01-B_INDEPENDENT_VERIFICATION.md confirms separate planes,G10 G15 verify actual paths and efficiency curves
+K,Ride-through feasibility,FAIL,S19 second event 14.231 ms and eight failed trains of 36,G07 G14 no guarantee without recharge and rearm limits
+L,Thermal feasibility,FAIL,THERMAL_BUDGET_METHOD.md and 70 nonpositive limits of 4320,Assumed steady envelope fails. Check actual inlet and workload before release
+M,Numerical engine verification,PASS,D01B_validation.json and D01B_defects.csv,Tested computational scope only
+N,Independent calculation agreement,PASS,Independent review of DC thermal storage and targeted controls,Common sensitivity inputs remain hypothetical
+O,Simulation coverage,PASS_WITH_RESTRICTIONS,TRANSIENTS.md verifies six generic fixtures at three refined grids,No device dynamics protection response or physical tests
+P,Spreadsheet and viewer integrity,PASS_WITH_RESTRICTIONS,WORKBOOK_QA.md and 1275 offline comparisons,LibreOfficeDev and Chromium only. Microsoft Excel untested
+Q,D01-C independent review readiness,PASS_WITH_RESTRICTIONS,Decision 14 of D01-B_POWER_BUDGET_REVIEW.md,Separate review assignment required. No implementation
+R,Production electrical readiness,FAIL,D01B_remaining_evidence.csv and POWER_ENGINEERING_GAPS.csv,Gate 8 FAIL and Gate 9 HOLD. No release

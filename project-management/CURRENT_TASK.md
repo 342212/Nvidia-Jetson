@@ -1,5 +1,14 @@
 # Current task
 
+**D01-B · Ultimate performance power budget · EXTRA HIGH · REVIEW_REQUIRED**
+
+The computational study is complete. Read the [decision record](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md),
+[A–R matrix](../validation/D01B_acceptance_matrix.csv) and [recovery log](D01B_RECOVERY.md).
+Upper demand, repeated interruption and cooling screens fail. No approved source,
+physical test or release. Gate 8 FAIL and Gate 9 HOLD. No active assignment.
+
+## Previous D01-A handoff
+
 **D01-A · System power architecture · EXTRA HIGH · REVIEW_REQUIRED**
 
 [Review](../engineering/reviews/D01-A_POWER_ARCHITECTURE_REVIEW.md) and

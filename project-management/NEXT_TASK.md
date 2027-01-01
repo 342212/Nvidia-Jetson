@@ -1,5 +1,12 @@
 # Next execution
 
+Stop after D01-B. D01-C has not started. A separate assignment is needed for the
+[independent review described in decision 14](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
+Preserve [open evidence](../validation/D01B_remaining_evidence.csv), electrical restrictions
+and mechanical holds. No component selection, implementation or production release.
+
+## Previous D01-A handoff
+
 Stop after D01-A. D01-B has not started. No next assignment is authorized.
 Before a budget study obtain [G11–G14](../engineering/power/POWER_ENGINEERING_GAPS.csv).
 Keep dynamic supply limits and disputed timings open. Retain all C02 and

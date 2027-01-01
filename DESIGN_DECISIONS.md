@@ -192,3 +192,13 @@ before IO. Preserve event-specific teardown and the module return-energy path.
 EL005 and EL006 remain stress comparisons. EL047–049 cannot define production
 timeouts. The adapter case is conditional on one managed source. No existing
 interface, production component or approved rail has changed.
+
+## D01-B · Keep power limits conditional on the measurement plane
+
+Apply the [owner reserve](engineering/power/budget/OWNER_REQUIREMENTS.md) once at the
+adapter terminals. Keep storage-only events separate. Retain all endpoints, with
+S13 hypothetical until a controller and fanout review. A first hold-up result cannot
+authorize rearm. Require evidence of recovery under load and cooling at the local
+inlet. These are study rules only. No rail, interface or component changed.
+[Source applicability](engineering/power/budget/SOURCE_APPLICABILITY.csv) and
+[thresholds and verification experiments](engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).

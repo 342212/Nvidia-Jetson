@@ -248,3 +248,12 @@ Gate 9 HOLD.
 include hardware applicability, dynamic limits, EL047–049, fault response,
 Molex sharing, source policy and simultaneous loads. No sizing from stress
 values or kit behavior. Gate 8 FAIL and Gate 9 HOLD remain independent.
+
+## D01-B · Qualification remains open
+
+[Outstanding evidence](../validation/D01B_remaining_evidence.csv) retains G01–G15.
+The owner supplied G11–14 study targets. Installed demand, source overload, contact
+sharing, controller allocation, thermal behavior, shutdown and recharge remain open.
+High concurrent demand exceeds 240 W, the second short-gap bridge fails and 70 cooling
+limits are nonpositive. See [closure tests](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
+No hardware or manufacturing authorization.

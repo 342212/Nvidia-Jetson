@@ -380,3 +380,13 @@ and validation/D01A records. All 352 tests passed. Inspected ten private
 plates, exercised the offline viewer and verified the private archive and
 standalone calculations. See [recovery](D01A_RECOVERY.md). No hardware test,
 budget approval, production changes or further task.
+
+## D01-B · Power study, recovery and final review
+
+Preserved the original D01-B and R1 results, verified the seven checkpoint manifests
+and finished 8A–8C. Retained the independent controls, grid rejection and spreadsheet
+failures. Reviewed 18 plates and verified both archives, all 10,816 formula caches and
+1,275 offline viewer results. All 435 repository tests passed. The 83 D01-B tests
+also passed after independent extraction. See [recovery](D01B_RECOVERY.md) and
+[decision record](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
+Software verification only. No D01-C, production change or release.

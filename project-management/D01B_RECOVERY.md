@@ -48,3 +48,10 @@ Verified parent 70ca3f9832fe43a04e1d880d25c1d6a5de786224. Private cp8A.sha diges
 
 Private r2/delivery preserved before acceptance. SHA256SUMS digest 467dc747841d001fe94296963e16a474e14e4e0e844cf4a1660040320d29bcf6. Reopen via scripts/power/budget/README.md. Recheck all hashes inside both archives. Evidence ZIP 174 members including 41 unmodified unimplemented inventory sheets after first replay exposed missing witnesses. Simulation ZIP unchanged, 85 members. Reopened 10,816 caches, verified 1,275 fields from packaged bytes offline and ran all 83 focused tests from fresh extraction. Original failures remain under r2/xl, xl/trial-57IT and r2/package-up9490w1. LibreOfficeDev only. Next decide A–R, update project handoff and verify containment.
 Verified parent 19ea100f4deeac31e6ae13e4ade281a8681fc422. Private cp8B.sha digest 2badb077fa485f27e4a7eb45f8e083eb503711aeb49ee91faa78396db7e6adcd.
+
+## 8C · record power budget acceptance and stop at the review boundary
+
+Final D01-B checkpoint. No unfinished computational operation. All 435 tests passed in a fresh process, zero errors, failures or skips. Gate 8 FAIL and Gate 9 HOLD. The [A–R matrix](../validation/D01B_acceptance_matrix.csv) and [14 review answers](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md) govern interpretation. Physical qualification remains blocked by [G01–G15](../validation/D01B_remaining_evidence.csv). Production baseline unchanged. Stop. No D01-C assignment.
+
+For recovery, compare git log -1 --format=%H -- project-management/D01B_RECOVERY.md with entry ten of $W/pushes and the remote work history. Verify cp8C and cp8B as above. Read cp8B/package-check.json and run sha256sum -c SHA256SUMS from cp8B/delivery. Use this exact private copy if r2/delivery is lost. The pre-fix copies and failed standalone replay are evidence only. Follow scripts/power/budget/README.md to check fresh extractions. Never upload the private package or substitute prior cached workbooks.
+Verified parent f01fd74c06edc145873a4d2153406e53519df6ce. Private cp8C.sha digest b1401f55ba9d273f4a9e91c17c8bd9c03779b30eb9ed79442c2a387c70023c79.
