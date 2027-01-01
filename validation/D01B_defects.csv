@@ -1,9 +1,10 @@
 id,category,observed,disposition,retest,evidence
 B01,model,Valid synthetic zero wire and contact rejected,Separate mathematical zero from physical inputs,20 original controls now 8 accepted 11 rejected 1 indeterminate,independent review CP4
 B02,simulation,23.318 uV endpoint spread above 20 uV,Tighten timestep without changing tolerance,1.187 uV hold and at most 10.181 uV across six fixtures,TRANSIENTS.md and simulation archive
-B03,spreadsheet,Activation F7 cached 0 instead of 0.05 W,Force formula recalculation on disposable copy,Recovered 10780 caches checked and superseding workbook due 8B,trial-57IT and workbook.json
-B04,spreadsheet,Zero or blank C12 silently reduces F17 to 238.825256 W,Guard physical input and provide separate analytic limit,Pending 8B,precheck.json
-B05,spreadsheet,Blank C29 reduces Ride P7 from 59.9554 to 47.9643 mF,Require all inputs,Pending 8B,precheck.json
-B06,spreadsheet,C27 zero gives division error,Reject invalid parameters before calculation,Pending 8B,precheck.json
+B03,spreadsheet,Activation F7 cached 0 instead of 0.05 W,Force formula recalculation on disposable copy,Recovered 10780 caches checked and 10816 final caches checked in 8B,trial-57IT and workbook.json
+B04,spreadsheet,Zero or blank C12 silently reduces F17 to 238.825256 W,Guard physical input and provide separate analytic limit,Guarded and retested with explicit #N/A in 8B,precheck.json
+B05,spreadsheet,Blank C29 reduces Ride P7 from 59.9554 to 47.9643 mF,Require all inputs,Guarded and retested with explicit #N/A in 8B,precheck.json
+B06,spreadsheet,C27 zero gives division error,Reject invalid parameters before calculation,Guarded and retested with explicit #N/A in 8B,precheck.json
 B07,engineering,Second S19 interruption fails,Retain failure and bound recovery,14.231 ms independently confirmed,final_review.py
 B08,engineering,70 nonpositive cooling limits,Retain infeasible assumptions,All five groups independently reproduced,thermal-exceptions.csv
+B09,packaging,Standalone inventory replay lacked the registered sheet files,Include unchanged 41 unimplemented sheet witnesses and test after extraction,83 focused regressions passed on restored dependencies,package.py and retests.log

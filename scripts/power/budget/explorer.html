@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>ORION-X64 · Power explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f5;color:#132f42;font:14px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102f42;color:white;border-top:4px solid #22b899}
+.top,main{width:min(1380px,100%);margin:auto;padding:18px 28px}
+.top,.line,nav,summary{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+h1,h2,p,h3{margin:0}h1{font-size:24px;letter-spacing:-.6px}h2{font-size:17px}h3{font-size:15px}
+small,.k,.brand,th{font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:720}
+.brand{color:#7ce6cf}main{display:grid;grid-template-columns:278px minmax(0,1fr);gap:18px}
+section,aside,details{background:white;border:1px solid #d7e1e4;padding:18px;border-radius:10px;min-width:0}
+aside{align-self:start}article{min-width:0;display:grid;gap:14px}
+.k,th{color:#506b7a}.soft{font-size:13px;color:#4e6879;margin-top:6px}
+#notice{color:#844200;border-left:4px solid #cf761e;padding:10px 14px;background:#fff4dd;border-radius:4px}
+input,select,button{font:inherit;color:inherit;accent-color:#057662;cursor:pointer}
+button,select{background:white;padding:7px 10px;border:1px solid #c3d3da;border-radius:6px;font-weight:600;max-width:100%}
+button:hover{background:#def6f0}select{width:100%;margin:8px 0;font-size:13px}
+input[type=range]{width:100%;height:6px;margin:10px 0}output{color:#006c5d;font-weight:700}
+label{display:block;font-size:13px}.slider{margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.metric{border-top:3px solid #147e72;padding:13px 15px}.metric b{display:block;font-size:26px;letter-spacing:-.8px}
+.metric span{font-size:13px;color:#4c6671}
+#bars{margin-top:18px}.bar{display:grid;grid-template-columns:60px 1fr 92px;align-items:center;gap:8px;margin:13px 0}
+.track{background:#edf2f4;height:20px;border-radius:3px;position:relative}
+.fill{height:100%;border-radius:3px;background:#13786d}.rule{position:absolute;border-left:2px dashed #ab530a;top:-4px;bottom:-4px}
+strong{text-align:right}table{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px}td,th{padding:7px 3px;text-align:right;border-bottom:1px solid #e3eaed}
+th:first-child,td:first-child{text-align:left}td:nth-child(2){color:#176862;font-weight:600}
+summary{cursor:pointer;font-weight:700}summary:after{content:'+  Open';font-size:12px;color:#006c5d}details[open] summary:after{content:'−  Close'}
+#groups{display:flex;flex-wrap:wrap;gap:7px}#groups label{padding:6px 9px;border:1px solid #cedeeb;border-radius:4px;background:white}
+#status{color:#016957;font-weight:700;font-size:12px}
+.wide{overflow:auto}.bad{color:#ac3c29!important}hr{border:0;border-top:1px solid #dde5ea;margin:15px 0}
+@media(max-width:850px){main{grid-template-columns:1fr;padding:12px}.top{padding:14px}#controls{display:grid;grid-template-columns:1fr 1fr;gap:2px 15px}.metric b{font-size:20px}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}#controls{grid-template-columns:1fr}.bar{grid-template-columns:37px 1fr 78px}.top{gap:4px}section{padding:12px}}
+</style>
+<header><div class="top"><div><div class="brand">ORION-X64 &nbsp; / &nbsp; REV-A &nbsp; / &nbsp; D01-B</div><h1>System power explorer</h1></div>
+<div>Commercial 64 GB &nbsp; · &nbsp; Preliminary study<br><small>Gate 8 FAIL &nbsp; / &nbsp; Gate 9 HOLD</small></div></div></header>
+<main>
+<aside><div class="line"><h2>Study inputs</h2><button id="reset">Reset</button></div>
+<hr><label for="scenario" class="k">Operating snapshot</label><select id="scenario"></select>
+<label for="tier" class="k">Selected demand</label><select id="tier"><option value="0">Low</option><option value="1" selected>Middle</option><option value="2">High</option></select>
+<div id="controls"></div><hr><div class="soft">The efficiency control sets the middle tier. Low adds 5 points and high subtracts 5. Cable values are round trip at 25 °C. Contact resistance applies to both rail groups and 20 assumed returns.</div>
+</aside>
+<article>
+<section><div class="line"><h2 id="name"></h2><span id="status"></span></div><p id="events" class="soft"></p><hr><div class="line"><h3>Active peripheral groups</h3><button id="restore">Restore groups</button></div>
+<div id="groups"></div><p class="soft">Remove groups to test shedding. Bias, shared support and required control costs stay in the model. Changes are hypothetical.</p></section>
+<div class="grid" aria-live="polite">
+<section class="metric"><div class="k" id="plane"></div><b id="watts"></b><span id="range"></span></section>
+<section class="metric"><div class="k">Adapter current</div><b id="amps"></b><span id="drop"></span></section>
+<section class="metric"><div class="k">Margin with reserve</div><b id="margin"></b><span id="rating"></span></section>
+</div>
+<div id="notice"></div>
+<section><div class="line"><h2 id="barTitle">Source demand</h2><div id="ceiling" class="soft"></div></div><div id="bars"></div>
+<p id="reserveNote" class="soft"></p></section>
+<section><h2>Power by functional group</h2><div class="wide"><table><thead><tr><th>Group</th><th>Load W</th><th>Contacts W</th><th>Conversion W</th><th>Bias W</th><th>Bus W</th></tr></thead><tbody id="rails"></tbody></table></div>
+<p id="losses"></p><p id="thermal" class="soft"></p><p id="bridge" class="soft"></p></section>
+<details><summary>Individual allocations and ownership</summary><div class="wide"><table><thead><tr><th>Active consumer</th><th>Group</th><th>Location</th><th>W</th></tr></thead><tbody id="items"></tbody></table></div></details>
+<details><summary>Evidence, assumptions and limits</summary><p class="soft">OWNER_DESIGN_TARGET · G11–14. Adapter terminal budget 240 W, 25% above calculated continuous demand. The 300 W peak has no verified duration or duty. SENSITIVITY_CASE · D01-B REV-A S01–14 and load IDs. No simultaneous physical qualification. Separate D37 backup and off-state leakage remain unknown.</p>
+<p class="soft">HV and MV currents use 12 V and 5 V at the module with shared return. Sizing from EL005 or EL006 is prohibited. No SV or J62 return credit. Shared contact dissipation is counted once. IO and AO are aggregate groups. High-voltage static root only. TTP and silicon thresholds follow NVIDIA TDG v1.3 pp5–8. Air rise, transient currents, startup inrush and protection thresholds need measurements. EL047–049 remain under review. No storage selection, route or ordering authorization.</p></details>
+</article></main>
+<script>
+'use strict';
+const data=__INPUTS__;
+const $=id=>document.getElementById(id),txt=(id,s)=>$(id).textContent=s,num=(id)=>Number($(id).value),fmt=(x,n=2)=>Number(x).toFixed(n);
+const sliders=[['v','Source voltage','V',19,28,1,24],['eta','Efficiency','%',76,94,1,90],['wire','Cable loop','mΩ',10,120,1,40],['rc','Per contact','mΩ',10,40,1,30],['k','Peak / mean','×',1,1.5,.05,1.25],['reserve','System reserve','%',0,50,1,25],['time','Bridge window','ms',1,100,1,20],['temp','Ambient proxy','°C',0,50,1,25]];
+const names={NVME:'NVMe pair',PORT_A:'USB-A power',PORT_C:'USB-C power',CAMERAS:'Cameras',FIELD:'Field buses',SLOT:'PCIe card',WIRELESS:'Radio',EXTRA:'Audio + SD',NET:'Ethernet',DISPLAY:'Display output',DP:'DisplayPort',HDMI:'HDMI'};
+for(const [id,label,u,min,max,step,d] of sliders){
+ $('controls').insertAdjacentHTML('beforeend','<div class="slider"><label for="'+id+'" class="line"><span>'+label+'</span><output id="val'+id+'"></output></label><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+d+'"></div>');
+ $(id).oninput=paint
+}
+for(const [id,row] of Object.entries(data))$('scenario').add(new Option(id+' · '+row[0],id));
+function populate(){
+ const [title,cls,feed,note,cells,mode,state]=data[$('scenario').value];
+ const gs=new Set(cells.map(x=>x[4]));
+ $('groups').replaceChildren();
+ for(const g of gs)if(names[g]&&g!=='DISPLAY'){
+  const box=document.createElement('label');box.innerHTML='<input type="checkbox" id="g'+g+'" checked> '+names[g];
+  box.firstChild.onchange=paint;$('groups').append(box)
+ }
+ if(!$('groups').children.length)txt('groups','No removable groups in this snapshot.');
+ txt('name',$('scenario').value+' · '+title);txt('events',state+' / '+mode+' · '+note);
+ if($('scenario').value==='S22')$('temp').value=50;
+ paint()
+}
+function solve(cells,j,storage){
+ let v=num('v'),e=(num('eta')+5-5*j)/100,r=num('rc')/1000,k=num('k'),t=num('temp');
+ let wire=num('wire')/1000*(1+.00393*(t-25)),R=wire+.03,q={INPUT:0,AO:0,HV:0,MV:0,IO:0},exported=0;
+ for(const a of cells){q[a[2]]+=a[5][j];if(a[3]==='external')exported+=a[5][j]}
+ let h=q.HV/12,m=q.MV/5;
+ function heat(i,n){let p=i*k/n;return r*(p*p+(i-p)**2/(n-1))}
+ let common=heat(h+m,20),fraction=h+m?h/(h+m):0;
+ let c={HV:heat(h,39)+fraction*common,MV:heat(m,10)+(1-fraction)*common};
+ let rows=[],bus=0,conversion=0,bias=0;
+ for(const [key,p] of Object.entries(q)){
+  let a=c[key]||0,b=key==='INPUT'||!p?0:.15,l=key==='INPUT'?0:(p+a)*(1/e-1),u=p+a+b+l;
+  rows.push([key,p,a,l,b,u]);bus+=u;conversion+=l;bias+=b
+ }
+ let disc=v*v-4*R*bus;if(!storage&&disc<=0)return null;
+ let i=storage?null:2*bus/(v+Math.sqrt(disc)),power=storage?bus:i*v,rating=storage?null:power*(1+num('reserve')/100);
+ return {power,i,bus,conversion,bias,contacts:c.HV+c.MV,rows,rating,margin:storage?null:240-rating,exported,wire:storage?null:i*i*wire,heat:power-exported-(storage?0:i*i*wire),bridge:bus*num('time')/1000,mv:k*m/10,e,drop:storage?null:i*R,eta:e,storage,q}
+}
+function paint(){
+ for(const [id,l,u] of sliders)txt('val'+id,$(id).value+' '+u);
+ const [,cls,feed,,cells]=data[$('scenario').value],storage=feed==='STORAGE',off=[...document.querySelectorAll('#groups input:not(:checked)')].map(el=>el.id.slice(1));
+ if(off.includes('DP')||off.includes('HDMI'))off.push('DISPLAY');
+ let active=cells.filter(x=>!off.includes(x[4])),vals=[0,1,2].map(j=>solve(active,j,storage)),s=vals[num('tier')];window.result=s;
+ txt('status',cls==='C'||off.length?'HYPOTHETICAL STRESS / WHAT-IF':'CONDITIONAL • UNQUALIFIED');
+ $('status').classList.toggle('bad',cls==='C'||!!off.length);
+ for(const id of ['v','wire','reserve'])$(id).disabled=storage;
+ txt('plane',storage?'Storage bus':'DC adapter output');txt('watts',s?fmt(s.power)+' W':'Infeasible');
+ txt('range',vals.every(x=>x)?'Sweep '+fmt(vals[0].power,1)+' – '+fmt(vals[2].power,1)+' W':'Upper tier infeasible');
+ txt('amps',storage||!s?'N/A':fmt(s.i)+' A');txt('drop',storage?'Source disconnected':s?fmt(s.drop,3)+' V path drop':'Static limit exceeded');
+ txt('margin',storage||!s?'N/A':fmt(s.margin)+' W');$('margin').classList.toggle('bad',!!s&&!storage&&s.margin<0);
+ txt('rating',storage?'No transfer credit':s?fmt(s.rating)+' W required':'No valid rating');
+ let warn=['Actual demand remains unknown.'];
+ if(storage)warn.push('No adapter credit. Confirm usable energy and control survival.');
+ else if(s){warn.push(s.power>240?'Exceeds 240 W before reserve.':s.margin<0?'Selected reserve exceeds the 240 W budget.':'Within selected arithmetic ceiling only.');
+ if(s.power>300)warn.push('Exceeds even the 300 W pulse point.');
+ if(num('reserve')!==25)warn.push('Owner reserve stays 25%. Owner margin '+fmt(240-1.25*s.power)+' W.')}
+ if(cls==='C')warn.push('S13 needs unverified fanout.');
+ if($('scenario').value==='S22'&&num('temp')!==50)warn.push('S22 away from 50 °C is counterfactual.');
+ if(s&&s.mv>=.75)warn.push('MV reaches the individual contact comparison.');
+ txt('notice',warn.join(' '));txt('barTitle',storage?'Demand at stored-energy bus':'Adapter demand by tier');
+ let cap=240/(1+num('reserve')/100),max=Math.max(storage?1:240,...vals.map(a=>a?a.power:1))*1.03;
+ txt('ceiling',storage?'Source removed':'Dashed line · '+fmt(cap,1)+' W before reserve');
+ $('bars').innerHTML=vals.map((x,j)=>'<div class="bar"><span>'+['Low','Mid','High'][j]+'</span><div class="track"><div class="fill" style="width:'+(x?100*x.power/max:0)+'%;background:'+(x&&!storage&&x.power>cap?'#ba512d':'#08736b')+'"></div>'+(storage?'':'<span class="rule" style="left:'+100*cap/max+'%"></span>')+'</div><strong>'+(x?fmt(x.power,1)+' W':'Invalid')+'</strong></div>').join('');
+ txt('reserveNote','Tiers pair coincident loads with '+(num('eta')+5)+' / '+num('eta')+' / '+(num('eta')-5)+'% efficiency. The interval is a sensitivity sweep.');
+ $('rails').innerHTML=s?s.rows.map(([key,...a])=>'<tr><td>'+key+'</td>'+a.map(x=>'<td>'+fmt(x,3)+'</td>').join('')+'</tr>').join(''):'';
+ $('items').innerHTML=active.map(a=>'<tr><td>'+a[0]+' · '+a[1]+'</td><td>'+a[2]+'</td><td>'+a[3]+'</td><td>'+fmt(a[5][num('tier')],3)+'</td></tr>').join('');
+ txt('losses',s?'Conversion '+fmt(s.conversion)+' W · bias '+fmt(s.bias)+' W · contacts '+fmt(s.contacts,3)+' W · MV peak '+fmt(s.mv,3)+' A/site':'No positive high-voltage solution with margin.');
+ txt('thermal',s?'Inside enclosure '+fmt(s.heat)+' W · exported '+fmt(s.exported)+' W'+(storage?' · excludes bank loss':' · cable '+fmt(s.wire)+' W')+'. Ambient is a cable temperature proxy. Airflow and junction temperatures unknown.':'');
+ txt('bridge',s?'Bus energy for '+num('time')+' ms = '+fmt(s.bridge,3)+' J before storage losses. No shutdown guarantee.':'')
+}
+function defaults(){for(const [id,l,u,a,b,c,d] of sliders)$(id).value=d;$('scenario').value='S12';$('tier').value='1';populate()}
+$('reset').onclick=defaults;$('scenario').onchange=populate;$('tier').onchange=paint;$('restore').onclick=populate;defaults();
+</script></html>

@@ -43,3 +43,8 @@ Verified parent c90d0d65e63bd32388bdb84ed5af6bd863e84716. Private cp7.sha digest
 
 Recovered CP1–7 on work and checked every manifest, including CP6, CP7 and the R1 simulation archive. Preserved unfinished files under r2/snapshot before changes. Blind comparison and 435 tests passed. Kept failures including S19, all 70 thermal cases, stale spreadsheet and invalid cell trials. No physical release. Next verify guarded workbook edits, preserve viewer, render plates and check both extracted archives for 8B.
 Verified parent 70ca3f9832fe43a04e1d880d25c1d6a5de786224. Private cp8A.sha digest 9d2ddbd14ba96f12f45232956a6015345deefb1e7a7c7229fa59ffee5d59313a.
+
+## 8B · verify editable workbook and seal the private power study package
+
+Private r2/delivery preserved before acceptance. SHA256SUMS digest 467dc747841d001fe94296963e16a474e14e4e0e844cf4a1660040320d29bcf6. Reopen via scripts/power/budget/README.md. Recheck all hashes inside both archives. Evidence ZIP 174 members including 41 unmodified unimplemented inventory sheets after first replay exposed missing witnesses. Simulation ZIP unchanged, 85 members. Reopened 10,816 caches, verified 1,275 fields from packaged bytes offline and ran all 83 focused tests from fresh extraction. Original failures remain under r2/xl, xl/trial-57IT and r2/package-up9490w1. LibreOfficeDev only. Next decide A–R, update project handoff and verify containment.
+Verified parent 19ea100f4deeac31e6ae13e4ade281a8681fc422. Private cp8B.sha digest 2badb077fa485f27e4a7eb45f8e083eb503711aeb49ee91faa78396db7e6adcd.
