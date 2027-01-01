@@ -42,3 +42,9 @@ Use W=/workspace/d01c1, X=$W/r2, B=/workspace/d01b. Private assignment X/R2.txt.
 [Three defects](../engineering/reviews/D01-C1_INPUT_VALIDATION_DEFECTS.md) reproduced before repair. See X/qa, X/2A and 17 passing focused tests. X/2A.sha digest 93440971ddc9b2f5c2ae09de1fb867c1e76f65cb377e31181e47e8f8469ad490. Verify manifest paths from the corresponding commit. For each milestone X/<id>/staged.sha records committed path hashes and X/<id>/remote records the verified work tip. Compare X/pushes with git log --reverse --format=%H b06e486..work -- project-management/D01C1_RECOVERY.md.
 
 Next reconcile both storage forecasts by complete keys. Preserve the original comparison. Also address the disabled imported inventory and split checks demonstrated in X/2A/opt_before.log during final quality review. No source study or hardware release.
+
+### 2B · Storage reconciliation
+
+2A verified on work at 3fcd7d0ed273c72d77f6f3dfaac9853f0b831da9. [Storage review](../engineering/reviews/D01-C1_STORAGE_RECONCILIATION.md) and forecast_lock.json bind both implementations and the historical evidence. All 24 changes were plane labels. All other forecast cells match exactly. 14 focused tests passed. Optimized replay matched normal output. X/2B.sha digest c35e3dcaca12dcfcc6a720127b39e8304301b0566e31ad7fe7c45390b9ddb7df.
+
+Next use the locked forecasts and a fresh private reproduction to quantify disagreement, analytical roots and balances. Keep the pre-run challenge classification (X/qa/frozen.json SHA-256 3319807ebb876784f7c172c289280bee3c80378a46c8cb1af8c216f8a6bd48c7). Preserve the forecast tolerances of 1e-12 absolute plus 1e-12 relative. Do not touch later capacity research.

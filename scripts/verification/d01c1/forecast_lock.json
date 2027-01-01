@@ -1,0 +1,17 @@
+{
+  "candidate": "8c5abf652dce6c9e9e1d7505fa4944c68bf484f79dddfe0838dc9b6b509a0ebc",
+  "compared/comparison.json": "d585a11d878771bcbd4b547d386b8e5f81dcae4eb880d3614dc69507cab48a20",
+  "frozen/checks.json": "81600104141d5b2f6086752a9b4922bc0648d3f9ed896e0e390469c9be72b966",
+  "frozen/plan.json": "fac78ef4a8294b5644c8e600dd65ff0427d244c481cfe79469e1418e4e7f4b8b",
+  "frozen/predictions.csv": "0f72c04dbef7ebbba849167eeee0aa23606e7ce9d80015264345e08d87ccd0ff",
+  "frozen/sealed.json": "762ee7851a7bb9aca0a4fcbb8dd00e535d75bc7874294438025f6b7f5d644b1b",
+  "implementation": "e3a2f7e2e8e2be737121b54a7764a62aeb9ea0f25bd9a9679416d0b2c33cdca9",
+  "v1/comparison.log": "d75f6b6cb4d61b5e24e5e859f64b3c2ae1c7608b68cebfd80e472c48016f730f",
+  "v1/delta.json": "b56f2100356d23762688b973497510ba5055bebe1591d3819b580a1da5aff43f",
+  "v1/flow.py": "21e96967e79c8fc487b4deda2b9fe5e609188487549cce6c9ed2bf6cc0b9aa8a",
+  "v2/checks.json": "81600104141d5b2f6086752a9b4922bc0648d3f9ed896e0e390469c9be72b966",
+  "v2/plan.json": "954251eb9b28576ec6ab14fb7999125bd33ed1cf1b3e04f13d5c79e0662b4f47",
+  "v2/predictions.csv": "e4df60f5a77781941c878aa17b5f03173935ed91d257407af726c58e3dccf09f",
+  "v2/sealed.json": "c29e80d845908679dff21fdad1038bf73a41616e52239ad9ba1c71a51c1cb5ee",
+  "v2compare/comparison.json": "d17188c9ef88ba46f7f64d6e6b5ac338cd94571c21a43d60b248b9e49aa6cb80"
+}

@@ -1,0 +1,25 @@
+case_id,state,original_field,original_value,revised_value,numerical_difference,classification,root_cause,engineering_consequence,correction,verification_result
+S19/high/NA/0,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/high/NA/25,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/high/NA/40,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/high/NA/50,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/low/NA/0,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/low/NA/25,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/low/NA/40,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/low/NA/50,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/mid/NA/0,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/mid/NA/25,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/mid/NA/40,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S19/mid/NA/50,LOSS,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/high/NA/0,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/high/NA/25,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/high/NA/40,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/high/NA/50,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/low/NA/0,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/low/NA/25,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/low/NA/40,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/low/NA/50,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/mid/NA/0,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/mid/NA/25,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/mid/NA/40,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS
+S20/mid/NA/50,BROWN,plane,bus,protected bus,0,REFERENCE_PLANE_METADATA,Noncanonical shorthand in v1 storage branch,Ambiguous energy location only,Name protected bus in reviewer forecast,PASS

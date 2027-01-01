@@ -228,3 +228,4 @@ ORION-X64-D01B-*
 !/validation/D01C1_inventory_coverage.csv
 !/validation/D01C1_interface_conflicts.csv
 !/validation/D01C1_defects.csv
+!/validation/D01C1_storage_discrepancies.csv
