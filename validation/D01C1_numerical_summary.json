@@ -1,0 +1,680 @@
+{
+  "absolute_SI": "1E-12",
+  "accuracy": {
+    "actual_W_unknown": 1068,
+    "aggregate": {
+      "max_abs": "4.92353904408749170915349864256E-21",
+      "max_rel": "4.67031432347270844510301705399260478188341952980885447036275240576631796627941128504862106060543E-28",
+      "mean_abs": "3.20213877141035688727931944495978923974893058960722501045587620242576327896277708071936428272689E-24",
+      "n": 57384,
+      "rms": "1.02093933557279250002191007865684468395858926227903073028004870978596680082612634460342047394314E-22",
+      "worst_abs_case": "S22/mid/19/40",
+      "worst_abs_field": "energy_J",
+      "worst_rel_case": "S29/high/24/40",
+      "worst_rel_field": "energy_J"
+    },
+    "arithmetic_unqualified": 0,
+    "by_unit": {
+      "A": {
+        "max_abs": "7.99105072521975568414E-44",
+        "max_rel": "7.07631288043504064396511792919251633299093913858273639671882450093680509991713249321604596191873E-45",
+        "mean_abs": "1.31854568695621238397020924185463659147869674185463659147869674185463659147869674185463659147870E-45",
+        "n": 6384,
+        "rms": "4.51349352837443821435805523265272660730329946683009681468082506073532071199190662208503073129721E-45",
+        "worst_abs_case": "S12/high/19/50",
+        "worst_abs_field": "current_A",
+        "worst_rel_case": "S09/high/19/50",
+        "worst_rel_field": "current_A"
+      },
+      "J": {
+        "max_abs": "4.92353904408749170915349864256E-21",
+        "max_rel": "4.67031432347270844510301705399260478188341952980885447036275240576631796627941128504862106060543E-28",
+        "mean_abs": "1.72051995560498052077023953682826219113520599250936329588014981273408239700374531835205992509363E-22",
+        "n": 1068,
+        "rms": "7.48358540889682312692990151627370447833140504232049804544933061169653570370076345793574663714121E-22",
+        "worst_abs_case": "S22/mid/19/40",
+        "worst_abs_field": "energy_J",
+        "worst_rel_case": "S29/high/24/40",
+        "worst_rel_field": "energy_J"
+      },
+      "V": {
+        "max_abs": "5.1744842831389883733E-44",
+        "max_rel": "9.41264651214423306489742065954028209421600296425536140123375578711701078055883424818381774957745E-45",
+        "mean_abs": "1.30603539305604117631911581518199233716475095785440613026819923371647509578544061302681992337165E-44",
+        "n": 2088,
+        "rms": "2.07695960919217691486790061765187922897633808787020221706844785771317787372178961496363377351254E-44",
+        "worst_abs_case": "S06/high/19/50",
+        "worst_abs_field": "terminal_V",
+        "worst_rel_case": "S23/mid/24/50",
+        "worst_rel_field": "low_branch_V"
+      },
+      "W": {
+        "max_abs": "2.0931370798906E-42",
+        "max_rel": "5.78017947631507067981181447878194948546531649479249829450462453945260567017199728037313643286138E-44",
+        "mean_abs": "2.92989603929641445893896910825238470289664828913975671654852542224555876433009538811586593156559E-44",
+        "n": 45708,
+        "rms": "1.20805716234733938839420778423437426446805158360676427992107900126509841885878889975426492167793E-43",
+        "worst_abs_case": "S12/high/24/50",
+        "worst_abs_field": "margin_W",
+        "worst_rel_case": "S13/mid/19/40",
+        "worst_rel_field": "margin_W"
+      },
+      "ratio": {
+        "max_abs": "0.00",
+        "max_rel": "0",
+        "mean_abs": "0.00",
+        "n": 1068,
+        "rms": "0",
+        "worst_abs_case": "S01/high/19/0",
+        "worst_abs_field": "eta",
+        "worst_rel_case": "S01/high/19/0",
+        "worst_rel_field": "eta"
+      },
+      "s": {
+        "max_abs": "0",
+        "max_rel": "0",
+        "mean_abs": "0.000",
+        "n": 1068,
+        "rms": "0",
+        "worst_abs_case": "S01/high/19/0",
+        "worst_abs_field": "duration_s",
+        "worst_rel_case": "S01/high/19/0",
+        "worst_rel_field": "duration_s"
+      }
+    },
+    "exact": 8832,
+    "failures": 0,
+    "missing_required_values": 0,
+    "not_applicable": 312,
+    "physical_demand_unqualified": 1068
+  },
+  "balances": {
+    "bias_occurrences": {
+      "AO": 1068,
+      "HV": 1032,
+      "IO": 732,
+      "MV": 1032
+    },
+    "groups": 93,
+    "max_residual": {
+      "AO_W": "0",
+      "AO_bias_W": "0",
+      "AO_contact_W": "0",
+      "AO_loss_W": "4.70588235294117647058823529411764705882352941176471E-45",
+      "AO_up_W": "4.44444444444444444444444444444444444444444444444444E-44",
+      "HV_A": "3.33333333333333333333333333333333333333333333333333E-45",
+      "HV_W": "0",
+      "HV_bias_W": "0",
+      "HV_contact_W": "9.17678812415654520917678812415654520917678812415654E-47",
+      "HV_loss_W": "1.198380566801619433198380566801619433198380566801619E-44",
+      "HV_peak_A": "2.05128205128205128205128205128205128205128205128205E-46",
+      "HV_up_W": "7.98920377867746288798920377867746288798920377867746E-44",
+      "INPUT_W": "0",
+      "INPUT_bias_W": "0",
+      "INPUT_contact_W": "0",
+      "INPUT_loss_W": "0",
+      "INPUT_up_W": "0",
+      "IO_W": "0",
+      "IO_bias_W": "0",
+      "IO_contact_W": "0",
+      "IO_loss_W": "1.76470588235294117647058823529411764705882352941176E-44",
+      "IO_up_W": "4.11764705882352941176470588235294117647058823529412E-43",
+      "MV_A": "0",
+      "MV_W": "0",
+      "MV_bias_W": "0",
+      "MV_contact_W": "3.15789473684210526315789473684210526315789473684210E-47",
+      "MV_loss_W": "7.36842105263157894736842105263157894736842105263158E-45",
+      "MV_peak_A": "0",
+      "MV_up_W": "8.24561403508771929824561403508771929824561403508772E-44",
+      "adapter_W": "5E-43",
+      "bias_W": "0",
+      "bus_W": "5.99428435341748035246487258871159799952369611812336E-43",
+      "carrier_W": "0",
+      "contact_W": "1.040485829959514170040485829959514170040485829959513E-46",
+      "conversion_W": "1.028816384853536556322934031912360085734698737794713E-43",
+      "duration_s": "0",
+      "energy_J": "4.92353904408749169100800E-21",
+      "eta": "0",
+      "expansion_W": "5.48E-43",
+      "external_W": "0",
+      "feed_W": "9E-44",
+      "load_W": "0",
+      "margin_W": "1.1000E-42",
+      "module_W": "0",
+      "rating_W": "1.1000E-42",
+      "return_W": "4.38596491228070175438596491228070175438596491228070E-47",
+      "return_peak_A": "3.33333333333333333333333333333333333333333333333333E-46",
+      "source_closure_W": "1.5235E-42",
+      "terminal_V": "2.064562529959755866802811392535918462546632566980852E-43"
+    }
+  },
+  "branches": {
+    "adapter_rows": 1044,
+    "fields_per_row": 19,
+    "max_abs_by_field": {
+      "adapter_W": "4.9773865890553241930739756544971246150E-56",
+      "board_W": "8.2279300470023453835122727098872518729E-58",
+      "cable_output_V": "5.0410032761081669953598952467136055060E-57",
+      "cable_output_W": "9.1680799755710827624630092382167436143E-56",
+      "current_A": "7.44111138777335130181389439700738466197298756574927602755777960248E-65",
+      "feed_W": "1.13308909138111636769367473446399354314030857748676374923624452359781244710E-56",
+      "fold_W": "4.9628237375272948395478039746814450372E-55",
+      "inlet_W": "1.23844415516983376043760752219429493837E-57",
+      "low_branch_A": "4.9974011109693481536502208115491915055336614865937024800778212720867924687E-56",
+      "low_branch_V": "5.65541884306251863243874243116781614702612118328539036660923259666E-66",
+      "protected_bus_V": "1.62449655351923087198174493433048786222E-56",
+      "protected_bus_W": "2.00000000000000000000000000000000000000E-55",
+      "protection_W": "7.5299160118785263355209694758282340569E-58",
+      "protection_input_V": "9.2987034075900879879526858903403464534E-57",
+      "protection_input_W": "1.37523111689660332479124784955611410123E-55",
+      "protection_output_V": "1.30636091628531554250310574228334835892E-56",
+      "protection_output_W": "1.53498005599208098244298602034944784396E-55",
+      "terminal_V": "6.80218869693151098937081548372644601704734900621411071696352041606E-65",
+      "wire_W": "5.0462233793206649582495699112228202465E-57"
+    },
+    "peak_condition": "1.08131040746458596629117546332895381420309568115915817642772654705215382725219212463190875632100311586504823729392967235931188803166",
+    "peak_keys": [
+      [
+        "S13",
+        "high",
+        "19",
+        "50"
+      ]
+    ],
+    "storage_rows": 24,
+    "tolerance": "1e-48 * max(1, abs(analytical SI))"
+  },
+  "candidate_sha256": "8c5abf652dce6c9e9e1d7505fa4944c68bf484f79dddfe0838dc9b6b509a0ebc",
+  "cases": 1068,
+  "challenges": {
+    "false_acceptances": 0,
+    "false_rejections": 0,
+    "lock": "3319807ebb876784f7c172c289280bee3c80378a46c8cb1af8c216f8a6bd48c7",
+    "observed": {
+      "INDETERMINATE": 2,
+      "INSUFFICIENT_EVIDENCE": 1,
+      "INVALID": 44,
+      "UNSUPPORTED": 2,
+      "VALID": 12
+    },
+    "results": [
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "nominal",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "alternative_split",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "storage_only",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "shared_roots",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "ideal_math",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "high_demand_screen",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "shed_storage",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "zero_load",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "near_fold_precise",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "zero_resources",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "at_current_limit",
+        "reason": "accepted"
+      },
+      {
+        "actual": "VALID",
+        "expected": "VALID",
+        "id": "standby",
+        "reason": "accepted"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "voltage_units",
+        "reason": "feed SI units"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "current_units",
+        "reason": "feed SI units"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "resistance_units",
+        "reason": "feed SI units"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "missing_return",
+        "reason": "physical cable requires supply and return"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "negative_resistance",
+        "reason": "feed domain"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "efficiency",
+        "reason": "efficiency"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "zero_efficiency",
+        "reason": "efficiency"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "bias",
+        "reason": "HV controller bias"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "duplicate_bias",
+        "reason": "HV controller bias"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "wrong_root",
+        "reason": "lower-current branch"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "source_plane",
+        "reason": "stored-energy reference"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "storage_as_adapter",
+        "reason": "adapter absent"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "double_cable",
+        "reason": "cable loss"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "double_contact",
+        "reason": "connector loss"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "double_reserve",
+        "reason": "single reserve"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "unknown_zero",
+        "reason": "unknown demand"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "export_as_local",
+        "reason": "export ownership"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "infinite_demand",
+        "reason": "invalid or unsupported SI magnitude"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "nan_demand",
+        "reason": "invalid or unsupported SI magnitude"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "near_fold_rounded",
+        "reason": "near-fold current"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "storage_activation",
+        "reason": "activity"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "false_evidence",
+        "reason": "unrecognized source digest"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "stale_input",
+        "reason": "changed frozen bytes"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "stale_scenario",
+        "reason": "state association"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "fractional_device",
+        "reason": "devices"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "string_flag",
+        "reason": "hub"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "missing_consumer",
+        "reason": "consumer inventory"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "duplicate_load",
+        "reason": "consumer inventory"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "supply",
+        "reason": "module supply"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "split_as_fact",
+        "reason": "unverified rail allocation"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "invalid_allocation",
+        "reason": "invalid allocation"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "controller_overbooked",
+        "reason": "repeated root"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "wrong_capacity",
+        "reason": "terminal margin"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "no_root",
+        "reason": "infeasible"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "unsupported_current",
+        "reason": "no evidenced operating current"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "fold",
+        "reason": "fold"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "contact_omitted",
+        "reason": "connector loss"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "reserve_omitted",
+        "reason": "single reserve"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "insufficient_current",
+        "reason": "source current"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "ground_credit",
+        "reason": "no extra J62 return credit"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "absolute_as_normal",
+        "reason": "no qualified continuous contact rating"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "omitted_return_heat",
+        "reason": "connector loss"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "duplicate_case",
+        "reason": "duplicate key"
+      },
+      {
+        "actual": "INVALID",
+        "expected": "INVALID",
+        "id": "stale_output",
+        "reason": "stale or inconsistent output"
+      },
+      {
+        "actual": "UNSUPPORTED",
+        "expected": "UNSUPPORTED",
+        "id": "production_release",
+        "reason": "outside static arithmetic"
+      },
+      {
+        "actual": "UNSUPPORTED",
+        "expected": "UNSUPPORTED",
+        "id": "dynamic_stability",
+        "reason": "outside static arithmetic"
+      },
+      {
+        "actual": "INDETERMINATE",
+        "expected": "INDETERMINATE",
+        "id": "unmeasured_demand",
+        "reason": "consumer demand unknown"
+      },
+      {
+        "actual": "INDETERMINATE",
+        "expected": "INDETERMINATE",
+        "id": "unspecified_current",
+        "reason": "operating current unknown"
+      },
+      {
+        "actual": "INSUFFICIENT_EVIDENCE",
+        "expected": "INSUFFICIENT_EVIDENCE",
+        "id": "missing_evidence",
+        "reason": "missing source digest"
+      }
+    ],
+    "unexpected": []
+  },
+  "comparison_sha256": "521ef6163f86998d76f3c5ccfd3fe36c5f1236dcf8cc37bcaa238efa7312409e",
+  "forecast_seal": "c29e80d845908679dff21fdad1038bf73a41616e52239ad9ba1c71a51c1cb5ee",
+  "gate8": "FAIL",
+  "gate9": "HOLD",
+  "internal": "1e-22 * max(1, |x|, |y|)",
+  "lock_sha256": "bf702d8eff5a5874ced634b5a7686b7af3371f318a2591272bc17bf29f24712c",
+  "physical_demand": "INSUFFICIENT_EVIDENCE",
+  "probes": {
+    "below_fold": {
+      "binary64_D": 3.999911513119514e-12,
+      "binary64_subtractive_A": 0.9999990000110609,
+      "bus_W": ".999999999999",
+      "condition": "500000.5",
+      "current_A": "0.999999",
+      "disc_V2": "4E-12",
+      "loop_ohm": 1,
+      "loss_W": "0.999998000001",
+      "low_branch_A": "1.000001",
+      "low_branch_V": "0.999999",
+      "source_V": 2,
+      "terminal_V": "1.000001"
+    },
+    "high_R": {
+      "binary64_D": 36.0,
+      "binary64_subtractive_A": 1.0,
+      "bus_W": 8,
+      "condition": "1.33333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333",
+      "current_A": "1",
+      "disc_V2": "36",
+      "loop_ohm": 2,
+      "loss_W": "2",
+      "low_branch_A": "4",
+      "low_branch_V": "2",
+      "source_V": 10,
+      "terminal_V": "8"
+    },
+    "ideal_wire": {
+      "bus_W": 240,
+      "condition": "1",
+      "current_A": "10",
+      "disc_V2": "576",
+      "loop_ohm": 0,
+      "loss_W": "0",
+      "low_branch_A": null,
+      "low_branch_V": null,
+      "source_V": 24,
+      "terminal_V": "24"
+    },
+    "near_fold": {
+      "binary64_D": 0.0,
+      "binary64_subtractive_A": 1.0,
+      "bus_W": ".99999999999999999999",
+      "condition": "5000000000.5",
+      "current_A": "0.9999999999",
+      "disc_V2": "4E-20",
+      "loop_ohm": 1,
+      "loss_W": "0.99999999980000000001",
+      "low_branch_A": "1.0000000001",
+      "low_branch_V": "0.9999999999",
+      "source_V": 2,
+      "terminal_V": "1.0000000001"
+    },
+    "nominal": {
+      "binary64_D": 523.4944,
+      "binary64_subtractive_A": 7.999999999999981,
+      "bus_W": "187.52",
+      "condition": "1.02447552447552447552447552447552447552447552447552447552447552447552447552447552447552447552448",
+      "current_A": "8",
+      "disc_V2": "523.4944",
+      "loop_ohm": ".07",
+      "loss_W": "4.48",
+      "low_branch_A": "334.857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857",
+      "low_branch_V": "0.56",
+      "source_V": 24,
+      "terminal_V": "23.44"
+    },
+    "tiny_R": {
+      "binary64_D": 576.0,
+      "binary64_subtractive_A": 0.0,
+      "bus_W": 240,
+      "condition": "1.00000000000000000000000000000041666666666666666666666666666718750000000000000000000000000072338",
+      "current_A": "10.0000000000000000000000000000041666666666666666666666666666701388888888888888888888888888925058",
+      "disc_V2": "575.999999999999999999999999999040",
+      "loop_ohm": "1e-30",
+      "loss_W": "1.00000000000000000000000000000083333333333333333333333333333420138888888888888888888888888990162E-28",
+      "low_branch_A": "23999999999999999999999999999989.9999999999999999999999999999958333333333333333333333333333298611",
+      "low_branch_V": "1.00000000000000000000000000000041666666666666666666666666666701388888888888888888888888888925058E-29",
+      "source_V": 24,
+      "terminal_V": "23.9999999999999999999999999999899999999999999999999999999999958333333333333333333333333333298611"
+    },
+    "zero_demand": {
+      "binary64_D": 576.0,
+      "binary64_subtractive_A": 0.0,
+      "bus_W": 0,
+      "condition": "1",
+      "current_A": "0E+1",
+      "disc_V2": "576.00",
+      "loop_ohm": ".07",
+      "loss_W": "0",
+      "low_branch_A": "342.857142857142857142857142857142857142857142857142857142857142857142857142857142857142857142857",
+      "low_branch_V": "0.0",
+      "source_V": 24,
+      "terminal_V": "24.0"
+    }
+  },
+  "qualification": "PASS_WITH_RESTRICTIONS",
+  "relative": "1E-12",
+  "release": "DENIED",
+  "storage_metadata_changes": 24,
+  "task": "D01-C1-R2"
+}

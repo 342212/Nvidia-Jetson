@@ -48,3 +48,7 @@ Next reconcile both storage forecasts by complete keys. Preserve the original co
 2A verified on work at 3fcd7d0ed273c72d77f6f3dfaac9853f0b831da9. [Storage review](../engineering/reviews/D01-C1_STORAGE_RECONCILIATION.md) and forecast_lock.json bind both implementations and the historical evidence. All 24 changes were plane labels. All other forecast cells match exactly. 14 focused tests passed. Optimized replay matched normal output. X/2B.sha digest c35e3dcaca12dcfcc6a720127b39e8304301b0566e31ad7fe7c45390b9ddb7df.
 
 Next use the locked forecasts and a fresh private reproduction to quantify disagreement, analytical roots and balances. Keep the pre-run challenge classification (X/qa/frozen.json SHA-256 3319807ebb876784f7c172c289280bee3c80378a46c8cb1af8c216f8a6bd48c7). Preserve the forecast tolerances of 1e-12 absolute plus 1e-12 relative. Do not touch later capacity research.
+
+### 2C · Numerical qualification
+
+2B verified on work at d6c8c85e169b87c8d485e679b65f98134fcf508d. [Numerical review and replay](../engineering/reviews/D01-C1_NUMERICAL_VERIFICATION.md). X/2C.sha digest 273637af303055b5bb459940a8fbc16d967150e2a385e9880dae87585c8d0794. Fresh freeze matched v2. All 57,384 numeric and 8,832 exact comparisons passed. 61 frozen challenges matched all five classifications. 40 focused tests normal and 33 applicable optimized tests passed. Normal and optimized output trees matched. Preserve X/roots, X/qa and X/2C. Next protect imported assertion checks, run final fresh regression, record decisions and stop at 2D.

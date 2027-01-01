@@ -1,0 +1,27 @@
+{
+  "task": "D01-C1-R2",
+  "scope": "Independent DC audit and evidence boundary. No release or sizing.",
+  "tolerance": "2e-22 times max(1, |expected|) for internal SI identities",
+  "VALID": [
+    "nominal", "alternative_split", "storage_only", "shared_roots", "ideal_math",
+    "high_demand_screen", "shed_storage", "zero_load", "near_fold_precise",
+    "zero_resources", "at_current_limit", "standby"
+  ],
+  "INVALID": [
+    "voltage_units", "current_units", "resistance_units", "missing_return",
+    "negative_resistance", "efficiency", "zero_efficiency", "bias", "duplicate_bias",
+    "wrong_root", "source_plane", "storage_as_adapter", "double_cable",
+    "double_contact", "double_reserve", "unknown_zero", "export_as_local",
+    "infinite_demand", "nan_demand", "near_fold_rounded", "storage_activation",
+    "false_evidence", "stale_input", "stale_scenario", "fractional_device",
+    "string_flag",
+    "missing_consumer", "duplicate_load", "supply", "split_as_fact",
+    "invalid_allocation", "controller_overbooked", "wrong_capacity", "no_root",
+    "unsupported_current", "fold", "contact_omitted", "reserve_omitted",
+    "insufficient_current", "ground_credit", "absolute_as_normal",
+    "omitted_return_heat", "duplicate_case", "stale_output"
+  ],
+  "UNSUPPORTED": ["production_release", "dynamic_stability"],
+  "INDETERMINATE": ["unmeasured_demand", "unspecified_current"],
+  "INSUFFICIENT_EVIDENCE": ["missing_evidence"]
+}
