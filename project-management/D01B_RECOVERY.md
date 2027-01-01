@@ -33,3 +33,8 @@ Verified parent 614739460f1d9afeddb2a3ba2a2e6f7cc41f614c. Private cp5.sha digest
 
 Preserved original ZIP and rejected time grids. Rebuild via transients.py and pulses.py as described in TRANSIENTS.md and PULSES.md using new output paths. Six ngspice fixtures on three refined grids, 504 bridge cases, 144 periodic sensitivities, 36 interruption trains and 17 passing tests. Independent integration reproduced S19 high 26.014 then 14.231 ms. Original 20 µV spread bound retained. New simulation archive a88d71bd11c72925d4d181b6ce92ca57b5bc3777cd59c5452bde8003a3f5c64b. EL047–049 remain open. Next check enclosure power partition and plate and junction limits.
 Verified parent 97f6681da309bbb5db67f43ff06ef65c30ceecdd. Private cp6.sha digest e76d5a466e6de30d91eb0a0541fc481157def6ce2fd7471b21224f55c0e86352.
+
+## 7 · partition enclosure heat and bound degraded cooling
+
+Run thermal.py with O containing the preserved budget.csv. Eight thermal tests passed. 1,068 independent balances agree within 2.85e−14 W, 4,320 independently checked θ limits include 70 nonpositive cases. Validate actual local air rise and fan fault response before hardware selection. Next freeze the integrated review and run the complete regression suite in a fresh process.
+Verified parent c90d0d65e63bd32388bdb84ed5af6bd863e84716. Private cp7.sha digest 04b910921c67b043485f14e4d71596d623bcb79853c93af8a28241cb2b1c3bea.
