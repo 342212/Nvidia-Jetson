@@ -1,0 +1,4 @@
+id,scope,input,observed,required,root_cause,correction,verification,status
+QA-01,screen,ss_ports=2.5,accepted,reject,numeric comparison allowed fractions,require nonnegative built-in int,test_qa01_fractional_ports,PASS
+QA-02,screen,devices=fanout=2.5,accepted,reject,matching arithmetic hid nonintegral counts,check both types before arithmetic,test_qa02_fractional_fanout_and_devices,PASS
+QA-03,screen,"hub string False",accepted,reject,nonempty string evaluated true,require built-in bool,test_qa03_false_string,PASS

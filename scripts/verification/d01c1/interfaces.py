@@ -24,11 +24,38 @@ def screen(
     classification=CONDITIONAL,
     c1=HOLD,
     evidence=TRACE,
-    labels=(3, 3, 1)
+    labels=(3, 3, 1),
 ):
     def require(condition, reason):
         if not condition:
             raise ValueError(reason)
+
+    # Reject Python's bool/int aliases, integral floats, truthy strings and
+    # malformed containers before counting, unpacking or hashing identifiers.
+    for key, value in (
+        ("config", config),
+        ("devices", devices),
+        ("ss_ports", ss_ports),
+        ("fanout", fanout),
+    ):
+        require(type(value) is int and value >= 0, key)
+    require(type(hub) is bool, "hub")
+    require(type(mgbe) is bool, "mgbe")
+    require(
+        all(type(x) is str for x in (c5, classification, c1, evidence)),
+        "identifier",
+    )
+    require(type(labels) is tuple and all(type(x) is int for x in labels), "C1 labels")
+    require(type(usb) in (list, tuple) and all(type(x) is int for x in usb), "USB IDs")
+    require(type(roots) in (list, tuple), "roots")
+    for pair in roots:
+        require(
+            type(pair) in (list, tuple)
+            and len(pair) == 2
+            and type(pair[0]) is str
+            and type(pair[1]) is int,
+            "controller and width",
+        )
 
     require(
         evidence

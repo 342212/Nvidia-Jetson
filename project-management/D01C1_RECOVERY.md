@@ -32,3 +32,13 @@ From the checkout source /workspace/kicad10/activate. Use normal assertions. Run
 2. Compare the recovered flow.py against $X/snapshot/scripts/verification/d01c1/flow.py (e3a2f7e2e8e2be737121b54a7764a62aeb9ea0f25bd9a9679416d0b2c33cdca9). If absent, copy only the missing file from that snapshot. Independently inspect the diff against $W/b/v1/flow.py, the frozen inputs, checks and plans and confirm the storage label change preserves every numeric value. Never relabel the historical D01-B dataset.
 3. Validate each hash in $W/b/v2/sealed.json and its recorded implementation before comparison. The existing comparison is provisional. If replay is needed, use a fresh parent created with mktemp -d and pass a nonexistent child as the destination to python3 "$S/flow.py" compare "$W/b/v2" /workspace/d01b/cp4/budget.csv "$parent/comparison". Review both roots, conservation, source planes, exported loads, storage and tolerances. Add the missing permanent flow regressions and checkpoint 2 review before integrating. Preserve the C1 hold in any interpretation. Do not consume source trials as ground truth.
 4. Checkpoint 3 remains deferred. Preserve candidate sources, tests, the initial negative records and controls. No D01-C2 or subsequent task is authorized.
+
+## R2 · Checkpoint 2 only
+
+Use W=/workspace/d01c1, X=$W/r2, B=/workspace/d01b. Private assignment X/R2.txt. Stay on work. At entry b06e4869512d5f7b375527e77f4665f348a7700c matched origin. Rechecked the R1 snapshot, both R1 manifests, the three scripts, numerical and capacity seals, D01-B continuity and KiCad 10.0.9. Source study remains sealed and unintegrated. The exact 445 tests passed in X/base/tree with the two unchanged SQLite fixtures. Log SHA-256 ec90e47407fe48268cfbbf27b07141c82a0d2f8670e533b8332580d8d511614d.
+
+### 2A · Interface validation
+
+[Three defects](../engineering/reviews/D01-C1_INPUT_VALIDATION_DEFECTS.md) reproduced before repair. See X/qa, X/2A and 17 passing focused tests. X/2A.sha digest 93440971ddc9b2f5c2ae09de1fb867c1e76f65cb377e31181e47e8f8469ad490. Verify manifest paths from the corresponding commit. For each milestone X/<id>/staged.sha records committed path hashes and X/<id>/remote records the verified work tip. Compare X/pushes with git log --reverse --format=%H b06e486..work -- project-management/D01C1_RECOVERY.md.
+
+Next reconcile both storage forecasts by complete keys. Preserve the original comparison. Also address the disabled imported inventory and split checks demonstrated in X/2A/opt_before.log during final quality review. No source study or hardware release.
