@@ -38,3 +38,8 @@ Verified parent 97f6681da309bbb5db67f43ff06ef65c30ceecdd. Private cp6.sha digest
 
 Run thermal.py with O containing the preserved budget.csv. Eight thermal tests passed. 1,068 independent balances agree within 2.85e−14 W, 4,320 independently checked θ limits include 70 nonpositive cases. Validate actual local air rise and fan fault response before hardware selection. Next freeze the integrated review and run the complete regression suite in a fresh process.
 Verified parent c90d0d65e63bd32388bdb84ed5af6bd863e84716. Private cp7.sha digest 04b910921c67b043485f14e4d71596d623bcb79853c93af8a28241cb2b1c3bea.
+
+## 8A · reconcile frozen challenges and independent acceptance evidence
+
+Recovered CP1–7 on work and checked every manifest, including CP6, CP7 and the R1 simulation archive. Preserved unfinished files under r2/snapshot before changes. Blind comparison and 435 tests passed. Kept failures including S19, all 70 thermal cases, stale spreadsheet and invalid cell trials. No physical release. Next verify guarded workbook edits, preserve viewer, render plates and check both extracted archives for 8B.
+Verified parent 70ca3f9832fe43a04e1d880d25c1d6a5de786224. Private cp8A.sha digest 9d2ddbd14ba96f12f45232956a6015345deefb1e7a7c7229fa59ffee5d59313a.

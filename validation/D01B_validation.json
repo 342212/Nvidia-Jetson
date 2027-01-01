@@ -1,0 +1,222 @@
+{
+  "scope": "D01-B computational qualification only",
+  "gate8": "FAIL",
+  "gate9": "HOLD",
+  "physical_testing": false,
+  "regression": {
+    "command": "python3 -m unittest discover -s scripts/verification -p 'test_*.py' -v",
+    "passed": 435,
+    "skipped": 0,
+    "errors": 0,
+    "failed": 0,
+    "baseline": 352,
+    "guard_production": "PASS",
+    "kicad_structure": "PASS"
+  },
+  "blind_DC": {
+    "abs_error_max": {
+      "adapter_W": 0.0,
+      "bias_W": 0.0,
+      "bus_W": 0.0,
+      "contact_W": 0.0,
+      "conversion_W": 0.0,
+      "current_A": 0.0,
+      "feed_W": 0.0,
+      "load_W": 0.0,
+      "margin_W": 0.0,
+      "rating_W": 0.0
+    },
+    "abs_limit": 1e-08,
+    "answer_digest": "8c5abf652dce6c9e9e1d7505fa4944c68bf484f79dddfe0838dc9b6b509a0ebc",
+    "discrepancies": [],
+    "expected": 1068,
+    "missing": [],
+    "rel_limit": 1e-09,
+    "rows": 1068,
+    "source_digest": "a56496e2483d6cd6e13657ec41314873ada58a78f556cd0e956dc682d116cd43"
+  },
+  "thermal": {
+    "rows": 1068,
+    "absolute_W_upper": 2.85e-14,
+    "thresholds": 4320,
+    "nonpositive": 70
+  },
+  "transients": {
+    "ngspice_fixtures": 6,
+    "accepted_grids_each": 3,
+    "bridge": 504,
+    "pulses": 144,
+    "trains": 36,
+    "failed_trains": 8
+  },
+  "independent": {
+    "outage": {
+      "case": "S19 high / 25 degC / 40 mF effective / 20 mohm / 5 A recharge",
+      "bus_W": 235.85455298880686,
+      "initial_J": 11.52,
+      "consumed_J": 4.768051548279924,
+      "load_J": 4.717091059776137,
+      "esr_J": 0.05096048850378754,
+      "remaining_J": 6.751948451720075,
+      "end_V": 18.373824386501678,
+      "recharged_V": 20.873824386501678,
+      "recharged_J": 8.714330890370242,
+      "recovery_increment_J": 1.9623824386501667,
+      "charger_esr_J": 0.01,
+      "min_second_start_V": 22.45982433414518,
+      "min_gap_second_s": 0.03268799958114801,
+      "periodic_min_gap_s": 0.04500940490798658,
+      "min_period_s": 0.06500940490798658,
+      "min_A_in_20ms": 11.252351226996645,
+      "first_s": 0.02601429848938592,
+      "second_s": 0.01423126020585312,
+      "zero_esr_s": 0.027135367619143355,
+      "extra_90pct_path_s": 0.023301132132679994
+    },
+    "cooling": [
+      {
+        "module_W": 50.0,
+        "rise_K": 10.0,
+        "target_C": 97.0,
+        "count": 22,
+        "ids": [
+          "S02-high",
+          "S03-high",
+          "S04-high",
+          "S06-mid",
+          "S07-mid",
+          "S08-mid",
+          "S09-mid",
+          "S10-mid",
+          "S11-high",
+          "S12-mid",
+          "S13-mid",
+          "S14-mid",
+          "S15-mid",
+          "S17-high",
+          "S19-mid",
+          "S21-high",
+          "S22-mid",
+          "S23-high",
+          "S24-high",
+          "S25-mid",
+          "S27-high",
+          "S29-high"
+        ]
+      },
+      {
+        "module_W": 60.0,
+        "rise_K": 5.0,
+        "target_C": 97.0,
+        "count": 12,
+        "ids": [
+          "S06-high",
+          "S07-high",
+          "S08-high",
+          "S09-high",
+          "S10-high",
+          "S12-high",
+          "S13-high",
+          "S14-high",
+          "S15-high",
+          "S19-high",
+          "S22-high",
+          "S25-high"
+        ]
+      },
+      {
+        "module_W": 60.0,
+        "rise_K": 5.0,
+        "target_C": 99.0,
+        "count": 12,
+        "ids": [
+          "S06-high",
+          "S07-high",
+          "S08-high",
+          "S09-high",
+          "S10-high",
+          "S12-high",
+          "S13-high",
+          "S14-high",
+          "S15-high",
+          "S19-high",
+          "S22-high",
+          "S25-high"
+        ]
+      },
+      {
+        "module_W": 60.0,
+        "rise_K": 10.0,
+        "target_C": 97.0,
+        "count": 12,
+        "ids": [
+          "S06-high",
+          "S07-high",
+          "S08-high",
+          "S09-high",
+          "S10-high",
+          "S12-high",
+          "S13-high",
+          "S14-high",
+          "S15-high",
+          "S19-high",
+          "S22-high",
+          "S25-high"
+        ]
+      },
+      {
+        "module_W": 60.0,
+        "rise_K": 10.0,
+        "target_C": 99.0,
+        "count": 12,
+        "ids": [
+          "S06-high",
+          "S07-high",
+          "S08-high",
+          "S09-high",
+          "S10-high",
+          "S12-high",
+          "S13-high",
+          "S14-high",
+          "S15-high",
+          "S19-high",
+          "S22-high",
+          "S25-high"
+        ]
+      }
+    ],
+    "supply": {
+      "within reserve": 1008,
+      "above ceiling": 36
+    },
+    "blind": {
+      "correct_accepted": 8,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "incorrect_rejected": 11,
+      "indeterminate": 1,
+      "numerical_mismatch": 0,
+      "unsupported": 0
+    },
+    "challenge": {
+      "correct_accepted": 14,
+      "errors": 0,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "incorrect_rejected": 59,
+      "indeterminate": 1,
+      "unsupported": 1
+    }
+  },
+  "sealed_inputs": {
+    "r2/full.log": "2b9b7fcb2edeafd1fb86e05597e21aaaee48c0f706b8e232a5cafb4fad0b08e8",
+    "r2/env.json": "597f2668f8f99f0962120649644aa369331fbb89d9e07ddb3ad880683ae839c5",
+    "r2/recovered.sha": "5fc0a2924eb498bc3beaa72a5c629c06089a023d20dced80dca6223523a07deb",
+    "r2/findings.json": "557cf7c982dbc7202eba88eef9e951e16889b0af31eb4659b62024716cbd7dcf",
+    "r2/thermal-exceptions.csv": "bbcefcf90ddd50ceed270bb30b1bd2b041aa1adcb67fb6266e6a535b7e1b5e9a",
+    "r2/xl/precheck.json": "6074ceb4afaa5e3fddb5ad1298ca60517d44a43b323842b367f933045585a879",
+    "audit/r1.sha": "d9b58be5491829d2a794fb5f789b8e08981cf1ec97e89bb52d2a389a7cc43a26",
+    "xl/trial-57IT/verified.xlsx": "05dae4c371004d86e4f25d016bdd0e3bb0cc6021915ed598594fe0d990c2f4fc",
+    "evidence/ORION-X64-D01B-Power-Budget.xlsx": "d6db6b34cbdfa05ee7bf82cd797a343f6182f436429d895e4f0ca83ab8d2e984"
+  }
+}
