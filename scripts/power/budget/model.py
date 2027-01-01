@@ -57,7 +57,9 @@ def resistance(temp, wire):
 def feed(p, v, r):
     """High voltage root by rationalized current. At the fold no incremental margin remains."""
     p, v, r = map(num, (p, v, r))
-    need(v > 0 and r > 0 and p >= 0, "source")
+    need(v > 0 and r >= 0 and p >= 0, "source")
+    if r == 0:
+        return p / v, v, None  # ideal limit has no second equilibrium
     disc = v * v - 4 * r * p
     need(disc > 0, "fold or infeasible")
     i = 2 * p / (v + disc.sqrt())

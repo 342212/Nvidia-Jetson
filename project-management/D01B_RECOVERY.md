@@ -23,3 +23,8 @@ Verified parent 5338c112350daf8cee86991197662733ae2fe4f8. Private cp3.sha digest
 
 Run model.py then margins.py with O exported. 1,068 rows checked against a separate 52-digit bisection forecast. All ten applicable fields matched, 13 primary tests passed. First challenge rejected a valid ideal-wire limit. Retained pre-zero-model.py and original responses, permitted explicit zero in the math kernel and verified 8 acceptances, 11 rejections, one unknown and no errors on the same blind cases. Physical conductors remain mandatory. Clarified rearm after rail shutdown versus warm restart. Next verify feed and contact stress.
 Verified parent 526bc47ba8948e68184eb78d8f1d51efa65c5625. Private cp4.sha digest ce4bbebcb84f1d909b308000303797bd5c4255256e2308461391396c5553183c.
+
+## 5 · qualify supply and return paths from recovered distribution study
+
+R1 verified sealed cp1–cp4 and 44 focused regressions. Retained initial uncommitted files privately. The 504 feed and 660 contact records replayed identically. Run distribution.py then distribution_bounds.py with O exported. Independent upper-root bisection, seven sharing controls, 252 regulation and 144 landing cases. Exact ideal total R now returns one equilibrium, physical configurations reject a missing conductor. 52 focused tests passed. No production resistance budget. Next integrate the recovered simulations, interruption repetitions and transient plots.
+Verified parent 614739460f1d9afeddb2a3ba2a2e6f7cc41f614c. Private cp5.sha digest db37e64023213b62d25f1436472c9dad029b2f078f98b84b1dbeeed3e5f2924b.
