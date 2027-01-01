@@ -1,5 +1,12 @@
 # Next execution
 
+No active assignment. Checkpoint 2 needs explicit authorization.
+Use the [D01-C1 recovery instructions](D01C1_RECOVERY.md) to verify the recovered
+numerical review and the 24 label-only discrepancies first. Preserve the original
+solver, trials and source tables. No automatic continuation or hardware release.
+
+## Previous D01-B handoff
+
 Stop after D01-B. D01-C has not started. A separate assignment is needed for the
 [independent review described in decision 14](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
 Preserve [open evidence](../validation/D01B_remaining_evidence.csv), electrical restrictions

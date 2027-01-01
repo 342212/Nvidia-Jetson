@@ -233,3 +233,11 @@ The second short-gap S19 event reaches 14.231 ms. Seventy thermal cases have no
 positive resistance allowance. The 435 passing software tests do not qualify hardware.
 [Delivery and recovery](project-management/D01B_RECOVERY.md). Gate 8 FAIL and Gate 9 HOLD.
 D01-C remains unassigned. No production changes or human approval.
+
+## D01-C1-R1 · Only checkpoint 1 reviewed
+
+REVIEW_REQUIRED. The [checkpoint record](validation/D01C1_checkpoint1.json)
+reports 445 passing software tests. The load register is structurally consistent,
+but real component demand and the 80/20 split remain unqualified. Hold C1 and
+USB P1 coexistence. [Recovery](project-management/D01C1_RECOVERY.md) retains
+unintegrated later work. Gate 8 FAIL and Gate 9 HOLD. No physical qualification.

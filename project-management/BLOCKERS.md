@@ -257,3 +257,10 @@ sharing, controller allocation, thermal behavior, shutdown and recharge remain o
 High concurrent demand exceeds 240 W, the second short-gap bridge fails and 70 cooling
 limits are nonpositive. See [closure tests](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
 No hardware or manufacturing authorization.
+
+## D01-C1-R1 · Controller identity and physical loads
+
+[C1 hold](../engineering/reviews/D01-C1_C1_LANE_CONFLICT.md) requires corrected
+vendor mapping and matched Jetson Linux documentation. The attempted guide was
+inaccessible. Actual simultaneous HV and MV limits, standby paths, peripheral
+contracts, endpoint widths and state coverage remain open. Gate 8 FAIL and Gate 9 HOLD.

@@ -226,3 +226,4 @@ ORION-X64-D01B-*
 !/engineering/power/budget/TRANSIENT_INPUTS.csv
 !/validation/D01B_defects.csv
 !/validation/D01C1_inventory_coverage.csv
+!/validation/D01C1_interface_conflicts.csv

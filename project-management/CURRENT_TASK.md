@@ -1,5 +1,15 @@
 # Current task
 
+**D01-C1-R1 · Checkpoint 1 only · EXTRA HIGH · REVIEW_REQUIRED**
+
+[Inventory](../engineering/reviews/D01-C1_LOAD_INVENTORY_REVIEW.md),
+[split](../engineering/reviews/D01-C1_MODULE_POWER_SPLIT.md),
+[concurrency](../engineering/reviews/D01-C1_INTERFACE_CONCURRENCY.md) and
+[C1 hold](../engineering/reviews/D01-C1_C1_LANE_CONFLICT.md) recorded.
+D01-C1 remains incomplete. Stop at 1B. Gate 8 FAIL and Gate 9 HOLD.
+
+## Previous D01-B handoff
+
 **D01-B · Ultimate performance power budget · EXTRA HIGH · REVIEW_REQUIRED**
 
 The computational study is complete. Read the [decision record](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md),

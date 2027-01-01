@@ -202,3 +202,10 @@ authorize rearm. Require evidence of recovery under load and cooling at the loca
 inlet. These are study rules only. No rail, interface or component changed.
 [Source applicability](engineering/power/budget/SOURCE_APPLICABILITY.csv) and
 [thresholds and verification experiments](engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
+
+## D01-C1-R1 · Quarantine the C1 lane assignment
+
+[DG v1.81 reconciliation](engineering/reviews/D01-C1_C1_LANE_CONFLICT.md)
+requires NVIDIA clarification of the two contradictory lane labels and applicable
+BSP evidence. Keep the root in conditional resource counts only. No pin mapping,
+bifurcation, new component, production change or prior policy relaxation follows.

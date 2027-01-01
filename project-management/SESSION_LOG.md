@@ -390,3 +390,10 @@ failures. Reviewed 18 plates and verified both archives, all 10,816 formula cach
 also passed after independent extraction. See [recovery](D01B_RECOVERY.md) and
 [decision record](../engineering/reviews/D01-B_POWER_BUDGET_REVIEW.md).
 Software verification only. No D01-C, production change or release.
+
+## D01-C1-R1 · Independent checkpoint 1 recovery
+
+Preserved the interrupted reviewer files before resuming. Verified inventory,
+allocation assumptions, controlled contact records and reference layout evidence.
+All 445 checkpoint tests passed after restoring two local fixtures in the isolated
+checkout. No human approval or hardware test. Stopped at 1B. See [recovery](D01C1_RECOVERY.md).

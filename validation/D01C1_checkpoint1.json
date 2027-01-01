@@ -1,0 +1,226 @@
+{
+  "task": "D01-C1-R1",
+  "scope": "checkpoint 1 only",
+  "status": "REVIEW_REQUIRED",
+  "baseline": "a16ebc670d77735025fc4136d30e23249bb3f719",
+  "checkpoint1A": "c17439b1568648474d4d403073d8702a0ba4a0a5",
+  "new_physical_verification": false,
+  "gate8": "FAIL",
+  "gate9": "HOLD",
+  "preservation": {
+    "snapshot_sha256": "acfd200faf454d446287c88b70591e51886f1cb58f391b71675f17df90f4b967",
+    "files": 55,
+    "inventory_sha256": "2fccf3eee8be23461e79000e848c75385ee7dadd8307df56e1d7f7064ec748b9",
+    "source_hashes_rechecked": 22,
+    "original_checkpoints": 10,
+    "agents": "Recovered retained work. Original reviewers no longer running. No fresh solver or capacity study."
+  },
+  "inventory": {
+    "sheets": 41,
+    "entries": 63,
+    "sensitivity_loads": 54,
+    "exercised": 53,
+    "stages": 7,
+    "rtc": 1,
+    "reserve": 1,
+    "scenarios": 31,
+    "activation_rows": 1953,
+    "active": 560,
+    "disabled": 1114,
+    "nonadditive": 279,
+    "path_states": 19,
+    "snapshot_states": 13,
+    "all_transitions": 64,
+    "candidate_transitions": 28,
+    "unwitnessed": [
+      "T15",
+      "T16",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T30",
+      "T31",
+      "T32",
+      "T33",
+      "T34",
+      "T37",
+      "T38",
+      "T39",
+      "T40",
+      "T41",
+      "T42",
+      "T43",
+      "T44",
+      "T45",
+      "T46",
+      "T47",
+      "T48",
+      "T51",
+      "T52",
+      "T55",
+      "T56",
+      "T57",
+      "T58"
+    ],
+    "limitation": "No qualified leakage or part-level demand. Ordered state adjacency alone."
+  },
+  "module": {
+    "split": "UNVERIFIED_SENSITIVITY",
+    "operating_alpha": "UNKNOWN",
+    "split_cases_retained": 7776,
+    "HV": 39,
+    "MV": 10,
+    "GND": 245,
+    "RTC": 1,
+    "J62": "dedicated zero ohm obligation without return credit",
+    "commercial_SV": "excluded"
+  },
+  "interfaces": {
+    "trace_positions": 14,
+    "pin_net_joins": 26,
+    "private_trace_sha256": "1b9d54e8e7fd672a938bd3ec25b1de3c03f5e01104d9cc0a39dd3cc354424368",
+    "matrix": 16,
+    "mapping": "UNRESOLVED_MAPPING",
+    "hold": "C1 RX21/TX21 and coexistence with USB P1",
+    "linux": "HTTP 403 including retry. Commercial BSP unknown.",
+    "conditional_roots_with_MGBE_and_C5_RP": {
+      "three_USB_uplinks": 3,
+      "two_USB_uplinks": 4
+    },
+    "C1_counted_only_on_paper": true,
+    "restricted": 279,
+    "pinmux_quarantine": 55,
+    "commercial_reserved": 38,
+    "hardware_denied": 699
+  },
+  "verification": {
+    "runs": [
+      {
+        "path": "lead/baseline.log",
+        "sha256": "8174e923d9000b3361fdf248c663d2db12afca4ac090686a4a28337ff2ea6147",
+        "passed": 435,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "path": "r1/one/tests.log",
+        "sha256": "26ababc4f9a0f8e88243062ab3881213a4a0df006f60ad639acb506415737f87",
+        "passed": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "path": "r1/two/tests.log",
+        "sha256": "7bbf3925a277082d78093aa3094e0314ebfd408f5eb3511082f867ef7a381c3b",
+        "passed": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "path": "r1/two/restored.log",
+        "sha256": "067fdf6df17e8cc530428972b93d17f2395494e05b5a90139ff27ab60fe5301f",
+        "passed": 445,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "scope": "Full checkpoint tree excludes preserved later work. Two private SQLite fixtures supplied unchanged after two initial setup errors. Runs overlap and must not be added.",
+    "initial_failure_log": "8f3ec160bd18801744fccfd330d0adf588b8a8561d21e7e97c241b4def35f6e3",
+    "controls": {
+      "version": "D01-C1-R1.1",
+      "pass": "All listed valid witnesses accepted. All negative mutations rejected by the corresponding rule. Unknown device maxima and lane releases stay unresolved.",
+      "inventory": {
+        "valid": [
+          "original",
+          "reordered"
+        ],
+        "invalid": [
+          "missing_consumer",
+          "duplicate_owner",
+          "wrong_domain",
+          "wrong_voltage",
+          "split_claim",
+          "split_value",
+          "missing_rail",
+          "commercial_sv",
+          "missing_rtc",
+          "reserve",
+          "bad_state",
+          "standby_dynamic",
+          "stale_hash"
+        ]
+      },
+      "interfaces": {
+        "valid": [
+          "three_roots",
+          "two_links_four_roots",
+          "conditional_fanout",
+          "preserved_conflict"
+        ],
+        "invalid": [
+          "duplicate_controller",
+          "unavailable_lane",
+          "C1_resolution",
+          "unsupported_usb_sharing",
+          "direct_count",
+          "approved_hypothesis",
+          "C1_source_changed",
+          "c7_with_mgbe",
+          "c5_endpoint",
+          "over_width",
+          "stale_source"
+        ]
+      }
+    },
+    "protocol": "69147f5d36b8d4267c7ff9bc91785b26950cb17774c64f3733abde422d6a671e",
+    "valid_accepted": 6,
+    "invalid_rejected": 24,
+    "false_acceptances": 0,
+    "false_rejections": 0,
+    "recovered_controls_separate": [
+      "missing load",
+      "duplicate load",
+      "wrong rail",
+      "wrong activation",
+      "standby export",
+      "wrong location",
+      "illegal edge",
+      "no fanout",
+      "wrong classifier"
+    ],
+    "permutations_rejected_separate": 120,
+    "production_guard": "PASS",
+    "kicad_structure": "PASS",
+    "pcb_empty": true,
+    "electrical_content": false
+  },
+  "decisions": {
+    "structural_coverage": "PASS_WITH_RESTRICTIONS",
+    "physical_loads": "INSUFFICIENT_EVIDENCE",
+    "allocation": "INSUFFICIENT_EVIDENCE",
+    "unrestricted_four_direct_on_three": "INCOMPATIBLE_CONFIGURATION",
+    "fanout": "HYPOTHETICAL_ARCHITECTURE",
+    "software_release": "DENIED",
+    "production": "FAIL"
+  },
+  "deliverables": {
+    "engineering/reviews/D01-C1_C1_LANE_CONFLICT.md": "955b3ffe3a99df39c4b279bd6745719b7ca5ed7b955ac8730efb4330391c3a73",
+    "engineering/reviews/D01-C1_INTERFACE_CONCURRENCY.md": "61e7f6588d193544917da9b53e7fd2a71a42b4adef8384a7fa4bc1bc72cc1094",
+    "engineering/reviews/D01-C1_LOAD_INVENTORY_REVIEW.md": "073898f6f1aff4b3c2c5cc659a8ee92eed7345fd641d4bd468b99c270585cd15",
+    "engineering/reviews/D01-C1_MODULE_POWER_SPLIT.md": "93ed55f23d28367fb34c9a9dba247f8321e3dfff02f96e367561dee598dc7327",
+    "validation/D01C1_interface_conflicts.csv": "a1e67bcf12f3f5d5858ec2d86202bcd2dbc2ceb1037ee8fd290ae9dd4782e3a3",
+    "validation/D01C1_inventory_coverage.csv": "ee42aa02a5a0bd47918a1369de0bec402a6ce46451d4fabcdfc0791c6578bd60"
+  }
+}
